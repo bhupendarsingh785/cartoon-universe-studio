@@ -1,0 +1,90 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body>
+<canvas id="c" width="1280" height="720"></canvas>
+<script type="module">
+import { buildScene, drawSceneFrame } from "./src/core/toon/scene.js";
+import { WORLDS } from "./src/core/toon/worlds.js";
+import { ANIMAL_TYPES, FLYERS } from "./src/core/toon/animals.js";
+import { PLANTS } from "./src/core/toon/nature.js";
+import { BUILDING_TYPES, VEHICLES } from "./src/core/toon/structures.js";
+import { drawPerson, makePerson, walkSpeed } from "./src/core/toon/people.js";
+
+const ctx = document.getElementById("c").getContext("2d", { alpha: false });
+const fails = [];
+function tryIt(name, fn) {
+  try { fn(); } catch (e) { fails.push({ name, err: String(e && e.message || e) }); }
+}
+const times = ["day", "evening", "night"];
+const weathers = ["clear", "rain", "storm", "snow", "fog", "windy", "cloudy", "heavy"];
+
+// 1) har duniya x samay x mausam
+for (const w of Object.keys(WORLDS)) {
+  for (const t of times) {
+    for (const wx of weathers) {
+      tryIt(`scene ${w}/${t}/${wx}`, () => {
+        const S = buildScene({ id: 1, dur: 4, world: w, time: t, weather: wx, crowd: 6, traffic: 3 });
+        drawSceneFrame(ctx, S, 0.5); drawSceneFrame(ctx, S, 2.0); drawSceneFrame(ctx, S, 3.9);
+      });
+    }
+  }
+}
+
+// 2) har jaanwar x action
+const acts = ["stand", "walk", "trot", "run", "graze", "sit", "lie", "sleep", "roar", "display"];
+for (const a of Object.keys(ANIMAL_TYPES)) {
+  for (const act of acts) {
+    tryIt(`animal ${a}/${act}`, () => {
+      const S = buildScene({ id: 1, dur: 3, world: "gaon2", time: "day", animals: [{ type: a, x: 400, y: 620, action: act }] });
+      drawSceneFrame(ctx, S, 1.0);
+    });
+  }
+}
+for (const f of Object.keys(FLYERS)) {
+  tryIt(`flyer ${f}`, () => {
+    const S = buildScene({ id: 1, dur: 3, world: "gaon2", time: "day", animals: [{ type: f, x: 400, y: 300 }] });
+    drawSceneFrame(ctx, S, 1.0);
+  });
+}
+
+// 3) har paudha
+for (const p of Object.keys(PLANTS)) {
+  tryIt(`plant ${p}`, () => {
+    const S = buildScene({ id: 1, dur: 2, world: "gaon2", time: "day", extras: [{ kind: "plant", type: p, x: 300, y: 620 }] });
+    drawSceneFrame(ctx, S, 0.7);
+  });
+}
+
+// 4) har imarat + gaadi
+for (const b of Object.keys(BUILDING_TYPES)) {
+  tryIt(`building ${b}`, () => {
+    const S = buildScene({ id: 1, dur: 2, world: "gaon2", time: "night", extras: [{ kind: "building", type: b, x: 600, y: 620 }] });
+    drawSceneFrame(ctx, S, 0.7);
+  });
+}
+for (const v of Object.keys(VEHICLES)) {
+  tryIt(`vehicle ${v}`, () => {
+    const S = buildScene({ id: 1, dur: 2, world: "gaon2", time: "day", extras: [{ kind: "vehicle", type: v, x: 600, y: 640 }] });
+    drawSceneFrame(ctx, S, 0.7);
+  });
+}
+
+// 5) har insaan: umar x ling x outfit x action
+const ages = ["child", "teen", "adult", "elder"];
+const outfits = ["saree", "salwar", "kurta", "dhoti", "shirt_pants", "tshirt_jeans", "kurti_jeans", "dress", "frock", "school_f", "school_m", "tshirt_shorts"];
+const pacts = ["stand", "walk", "run", "talk", "sit", "wave", "point", "pray", "cry", "fight", "scream", "hide", "reach", "fall", "sleep", "crouch", "jump", "clap", "dance", "think", "salute", "namaste", "kick", "punch", "throw", "laugh", "shiver", "eat", "phone", "stretch", "carry", "kneel", "lie", "sit_ground", "bend", "hips", "bhangra", "cheer"];
+let r = 1;
+for (const age of ages) {
+  for (const gender of ["m", "f"]) {
+    for (const outfit of outfits) {
+      for (const act of pacts) {
+        tryIt(`person ${age}/${gender}/${outfit}/${act}`, () => {
+          const P = makePerson({ chance: (p) => p > 0.5, pick: (a) => a[0], range: (a, b) => a, int: (a, b) => a }, { age, gender, outfit, expression: "neutral" });
+          drawPerson(ctx, P, 300, 620, 240, { mode: act, dir: 1, phase: 0.3, t: 1.2 });
+        });
+      }
+    }
+  }
+}
+
+window.FAILS = fails;
+window.DONE = true;
+</script></body></html>
