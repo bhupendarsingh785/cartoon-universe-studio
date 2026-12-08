@@ -4,7 +4,7 @@ const $ = (s) => document.querySelector(s);
 
 async function main() {
   const app = await bootstrap();
-  const { bus, projects, scenes, characters, keyframes, timeline, renderer, CONFIG } = app;
+  const { bus, projects, scenes, characters, animals, buildings, props, worlds, keyframes, timeline, renderer, CONFIG } = app;
 
   const stage = $("#stage");
   renderer.attach(stage);
@@ -25,13 +25,28 @@ async function main() {
       return;
     }
     timeline.apply(scene);
-    const map = new Map(characters.list().map((c) => [c.id, c]));
-    renderer.drawScene(scene, map);
+    renderer.drawScene(scene, new Map(characters.list().map((c) => [c.id, c])), {
+      animals: new Map(animals.list().map((a) => [a.id, a])),
+      buildings: new Map(buildings.list().map((b) => [b.id, b])),
+      props: new Map(props.list().map((p) => [p.id, p])),
+    });
   }
 
   async function newProject() {
     project = await projects.createProject({ name: "Meri Kahani", ...CONFIG.canvas, frameRate: CONFIG.frameRate });
     scene = scenes.createScene(project, { name: "Scene 1", background: CONFIG.colors.background });
+    scene.world = "village";
+    // duniya bhardo — ped, ghar, gaadi
+    for (const [pr, x] of [["tree_big", 120], ["tree_small", 300], ["bush", 470], ["tree_big", 1100]]) {
+      const o = props.createObject({ preset: pr });
+      scenes.addObject(scene.id, { kind: "prop", ref: o.id, x, y: 640, z: -5 });
+    }
+    const bh = buildings.createBuilding({ preset: "house" });
+    scenes.addObject(scene.id, { kind: "building", ref: bh.id, x: 800, y: 640, z: -4 });
+    const car = props.createObject({ preset: "car" });
+    scenes.addObject(scene.id, { kind: "prop", ref: car.id, x: 980, y: 660, z: 2 });
+    const dg = animals.createAnimal({ preset: "dog" });
+    scenes.addObject(scene.id, { kind: "animal", ref: dg.id, x: 560, y: 655, z: 3 });
     timeline.configure({ frameRate: project.frameRate, totalFrames: scene.duration });
     const c = characters.createCharacter({
       name: "नैना",
@@ -85,6 +100,16 @@ async function main() {
           const a = document.createElement("a");
           a.href = url; a.download = "frame.png"; a.click();
           setStatus("PNG सेव", "ok");
+        }
+        if (act === "addanimal") {
+          const a = animals.createAnimal({ preset: "dog" });
+          scenes.addObject(scene.id, { kind: "animal", ref: a.id, x: 700, y: 650 });
+          draw(); setStatus(`${a.name} जुड़ा`, "ok");
+        }
+        if (act === "addprop") {
+          const o = props.createObject({ preset: "tree_small" });
+          scenes.addObject(scene.id, { kind: "prop", ref: o.id, x: 200 + Math.random() * 800, y: 650 });
+          draw(); setStatus(`${o.name} जुड़ा`, "ok");
         }
         if (act === "addchar") {
           const c = characters.createCharacter({

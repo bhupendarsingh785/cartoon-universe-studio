@@ -1,5 +1,5 @@
 // Offline-first: app shell cache, network par fallback
-const CACHE = "cartoon-universe-v1";
+const CACHE = "cartoon-universe-v2";
 const SHELL = [
   "./", "./index.html", "./manifest.webmanifest",
   "./src/app.js", "./src/bootstrap.js", "./src/config.js",
@@ -10,6 +10,11 @@ const SHELL = [
   "./src/modules/characters/character-presets.js",
   "./src/modules/animation/keyframe-service.js", "./src/modules/animation/timeline-service.js",
   "./src/modules/animation/interpolation.js",
+  "./src/modules/animals/animal-presets.js", "./src/modules/animals/animal-service.js",
+  "./src/modules/buildings/building-presets.js", "./src/modules/buildings/building-service.js",
+  "./src/modules/objects/object-presets.js", "./src/modules/objects/object-service.js",
+  "./src/modules/worlds/world-presets.js", "./src/modules/worlds/world-service.js",
+  "./src/core/animation-engine.js",
   "./src/storage/database.js", "./src/storage/stores.js",
   "./src/utils/ids.js", "./src/utils/errors.js", "./src/utils/math.js", "./src/utils/file-utils.js",
   "./src/styles/base.css", "./src/styles/layout.css", "./src/styles/editor.css", "./src/styles/mobile.css"

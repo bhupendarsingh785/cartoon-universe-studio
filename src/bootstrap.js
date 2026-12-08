@@ -8,6 +8,10 @@ import { createAssetEngine } from "./core/asset-engine.js";
 import { createRenderer } from "./core/renderer.js";
 import { createLifecycleManager } from "./core/lifecycle-manager.js";
 import { createCharacterService } from "./modules/characters/character-service.js";
+import { createAnimalService } from "./modules/animals/animal-service.js";
+import { createBuildingService } from "./modules/buildings/building-service.js";
+import { createObjectService } from "./modules/objects/object-service.js";
+import { createWorldService } from "./modules/worlds/world-service.js";
 import { createKeyframeService } from "./modules/animation/keyframe-service.js";
 import { createTimelineService } from "./modules/animation/timeline-service.js";
 import { createDatabase } from "./storage/database.js";
@@ -28,6 +32,10 @@ export async function bootstrap() {
   const renderer = createRenderer({ bus });
   const lifecycle = createLifecycleManager({ bus });
   const characters = createCharacterService({ bus });
+  const animals = createAnimalService({ bus });
+  const buildings = createBuildingService({ bus });
+  const props = createObjectService({ bus });
+  const worlds = createWorldService({ bus });
   const keyframes = createKeyframeService({ bus });
   const timeline = createTimelineService({ bus, keyframes });
 
@@ -38,5 +46,6 @@ export async function bootstrap() {
   lifecycle.start();
 
   return { bus, db, store, history, validation, projects, scenes, assets,
-           renderer, lifecycle, characters, keyframes, timeline, CONFIG };
+           renderer, lifecycle, characters, animals, buildings, props, worlds,
+           keyframes, timeline, CONFIG };
 }

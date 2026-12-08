@@ -1,4 +1,8 @@
 import { BODY_TEMPLATES, SKINS, HAIRS, EYES, EXPRESSIONS } from "../modules/characters/character-presets.js";
+import { ANIMALS } from "../modules/animals/animal-presets.js";
+import { BUILDINGS } from "../modules/buildings/building-presets.js";
+import { PROPS } from "../modules/objects/object-presets.js";
+import { WORLDS } from "../modules/worlds/world-presets.js";
 
 // Canvas 2D renderer — data se drawing, koi hardcoded art nahi.
 export function createRenderer({ bus } = {}) {
@@ -162,15 +166,258 @@ export function createRenderer({ bus } = {}) {
     return `#${((f(r) << 16) | (f(g) << 8) | f(b)).toString(16).padStart(6, "0")}`;
   }
 
-  function drawScene(scene, characters) {
-    clear(scene.width, scene.height, scene.background);
+
+  // ---------------- jaanwar ----------------
+  function drawAnimal(a, obj) {
+    const p = ANIMALS[a.preset] || ANIMALS.dog;
+    const S = 300 * p.size * (a.scale || 1) * (obj.scale || 1);
+    const col = a.color || p.color;
+    ctx.save();
+    ctx.translate(obj.x, obj.y);
+    if (obj.flip) ctx.scale(-1, 1);
+
+    // parchhai
+    ctx.save(); ctx.globalAlpha = 0.4; ctx.fillStyle = "#000";
+    ctx.beginPath(); ctx.ellipse(0, 0, S * 0.42, S * 0.09, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+
+    const bodyH = S * 0.30, bodyW = S * 0.62, legH = S * 0.30;
+    // taang
+    if (p.legs >= 2) {
+      ctx.fillStyle = shade(col, -0.25);
+      const lw = S * 0.055;
+      for (const dx of [-bodyW * 0.32, -bodyW * 0.12, bodyW * 0.12, bodyW * 0.32]) {
+        if (p.legs === 2 && Math.abs(dx) > bodyW * 0.2) continue;
+        ctx.fillRect(dx - lw / 2, -legH, lw, legH);
+      }
+    }
+    // dhad
+    ctx.fillStyle = col;
+    ctx.beginPath();
+    ctx.ellipse(0, -legH - bodyH * 0.45, bodyW * 0.5, bodyH * 0.5, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // pet
+    ctx.fillStyle = p.belly;
+    ctx.beginPath();
+    ctx.ellipse(0, -legH - bodyH * 0.30, bodyW * 0.34, bodyH * 0.26, 0, 0, Math.PI * 2);
+    ctx.fill();
+    // sir
+    const hx = bodyW * 0.46, hy = -legH - bodyH * 0.72;
+    ctx.fillStyle = col;
+    ctx.beginPath(); ctx.arc(hx, hy, bodyH * 0.46, 0, Math.PI * 2); ctx.fill();
+    // kaan
+    ctx.fillStyle = shade(col, -0.15);
+    if (p.ears === "pointy") {
+      ctx.beginPath(); ctx.moveTo(hx - bodyH * 0.16, hy - bodyH * 0.34);
+      ctx.lineTo(hx - bodyH * 0.05, hy - bodyH * 0.72); ctx.lineTo(hx + bodyH * 0.10, hy - bodyH * 0.34); ctx.closePath(); ctx.fill();
+    } else if (p.ears === "floppy") {
+      ctx.beginPath(); ctx.ellipse(hx - bodyH * 0.34, hy + bodyH * 0.06, bodyH * 0.13, bodyH * 0.26, 0.3, 0, Math.PI * 2); ctx.fill();
+    } else if (p.ears === "huge") {
+      ctx.beginPath(); ctx.ellipse(hx - bodyH * 0.40, hy, bodyH * 0.34, bodyH * 0.46, 0, 0, Math.PI * 2); ctx.fill();
+    } else if (p.ears === "round") {
+      ctx.beginPath(); ctx.arc(hx - bodyH * 0.30, hy - bodyH * 0.24, bodyH * 0.16, 0, Math.PI * 2); ctx.fill();
+    }
+    // aankh
+    ctx.fillStyle = "#0a0a0e";
+    ctx.beginPath(); ctx.arc(hx + bodyH * 0.18, hy - bodyH * 0.08, bodyH * 0.075, 0, Math.PI * 2); ctx.fill();
+    // puchh
+    ctx.strokeStyle = shade(col, -0.2); ctx.lineWidth = Math.max(2, S * 0.035); ctx.lineCap = "round";
+    ctx.beginPath(); ctx.moveTo(-bodyW * 0.48, -legH - bodyH * 0.5);
+    if (p.tail === "up") ctx.quadraticCurveTo(-bodyW * 0.75, -legH - bodyH * 1.2, -bodyW * 0.55, -legH - bodyH * 1.5);
+    else if (p.tail === "curl") ctx.quadraticCurveTo(-bodyW * 0.85, -legH - bodyH * 0.9, -bodyW * 0.6, -legH - bodyH * 0.2);
+    else if (p.tail === "fan") ctx.lineTo(-bodyW * 0.85, -legH - bodyH * 0.3);
+    else ctx.quadraticCurveTo(-bodyW * 0.7, -legH - bodyH * 0.2, -bodyW * 0.62, -legH - bodyH * 0.05);
+    ctx.stroke();
+    // pankh (chamgadad)
+    if (p.wings) {
+      ctx.fillStyle = shade(col, -0.1);
+      ctx.beginPath(); ctx.moveTo(hx - bodyH * 0.1, hy);
+      ctx.quadraticCurveTo(hx + bodyH * 1.5, hy - bodyH * 1.1, hx + bodyH * 1.9, hy + bodyH * 0.4);
+      ctx.quadraticCurveTo(hx + bodyH * 0.9, hy + bodyH * 0.5, hx - bodyH * 0.1, hy + bodyH * 0.2);
+      ctx.closePath(); ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  // ---------------- imarat ----------------
+  function drawBuilding(b, obj) {
+    const p = BUILDINGS[b.preset] || BUILDINGS.house;
+    const w = p.w * (b.scale || 1) * (obj.scale || 1);
+    const h = p.h * (b.scale || 1) * (obj.scale || 1);
+    const wall = b.color || p.wall;
+    ctx.save();
+    ctx.translate(obj.x, obj.y);
+    if (obj.flip) ctx.scale(-1, 1);
+
+    ctx.save(); ctx.globalAlpha = 0.38; ctx.fillStyle = "#000";
+    ctx.beginPath(); ctx.ellipse(0, 0, w * 0.56, h * 0.07, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+
+    // deewar
+    ctx.fillStyle = wall;
+    ctx.fillRect(-w / 2, -h, w, h);
+    // chhat
+    ctx.fillStyle = p.roofColor;
+    if (p.roof === "sloped" || p.roof === "thatched") {
+      ctx.beginPath();
+      ctx.moveTo(-w / 2 - w * 0.08, -h);
+      ctx.lineTo(0, -h - h * 0.38);
+      ctx.lineTo(w / 2 + w * 0.08, -h);
+      ctx.closePath(); ctx.fill();
+    } else if (p.roof === "dome") {
+      ctx.beginPath();
+      ctx.arc(0, -h, w * 0.34, Math.PI, 0); ctx.fill();
+      ctx.fillRect(-w * 0.02, -h - h * 0.6, w * 0.04, h * 0.3);
+    } else if (p.roof === "arched") {
+      ctx.beginPath(); ctx.ellipse(0, -h, w * 0.5, h * 0.16, 0, Math.PI, 0); ctx.fill();
+    } else if (p.roof === "sawtooth") {
+      for (let i = 0; i < 4; i++) {
+        const sx = -w / 2 + (i * w) / 4;
+        ctx.beginPath(); ctx.moveTo(sx, -h); ctx.lineTo(sx + w / 8, -h - h * 0.22);
+        ctx.lineTo(sx + w / 4, -h); ctx.closePath(); ctx.fill();
+      }
+    } else {
+      ctx.fillRect(-w / 2 - w * 0.03, -h - h * 0.06, w * 1.06, h * 0.06);
+    }
+
+    // khidkiyan
+    const nWin = p.windows || (p.cross ? 4 : 2);
+    ctx.fillStyle = "#ffd9a0";
+    for (let i = 0; i < nWin; i++) {
+      const cols = Math.min(nWin, 3);
+      const row = Math.floor(i / cols), col = i % cols;
+      const ww = w * 0.16, wh = h * 0.14;
+      const gx = -w / 2 + w * 0.12 + col * (w * 0.26);
+      const gy = -h + h * 0.12 + row * (h * 0.24);
+      if (gy + wh > -h * 0.12) continue;
+      ctx.fillRect(gx, gy, ww, wh);
+    }
+    // darwaza
+    ctx.fillStyle = shade(wall, -0.42);
+    ctx.fillRect(-w * 0.09, -h * 0.30, w * 0.18, h * 0.30);
+    // cross (hospital)
+    if (p.cross) {
+      ctx.fillStyle = "#e8e8e8";
+      ctx.fillRect(-w * 0.03, -h * 0.82, w * 0.06, h * 0.18);
+      ctx.fillRect(-w * 0.09, -h * 0.76, w * 0.18, h * 0.06);
+    }
+    // chimney
+    if (p.chimney) {
+      ctx.fillStyle = shade(p.roofColor, -0.2);
+      ctx.fillRect(w * 0.28, -h - h * 0.5, w * 0.08, h * 0.5);
+    }
+    ctx.restore();
+  }
+
+  // ---------------- props ----------------
+  function drawProp(pr, obj) {
+    const p = PROPS[pr.preset] || PROPS.tree_small;
+    const w = p.w * (pr.scale || 1) * (obj.scale || 1);
+    const h = p.h * (pr.scale || 1) * (obj.scale || 1);
+    const col = pr.color || p.color;
+    ctx.save();
+    ctx.translate(obj.x, obj.y);
+    if (obj.flip) ctx.scale(-1, 1);
+
+    if (p.group === "plant") {
+      ctx.save(); ctx.globalAlpha = 0.34; ctx.fillStyle = "#000";
+      ctx.beginPath(); ctx.ellipse(0, 0, w * 0.34, h * 0.05, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+      if (p.trunk) {
+        ctx.fillStyle = p.trunk;
+        ctx.fillRect(-w * 0.05, -h * 0.55, w * 0.10, h * 0.55);
+      }
+      ctx.fillStyle = col;
+      const cy = p.trunk ? -h * 0.72 : -h * 0.45;
+      const rx = p.preset === "grass" || p.preset === "bush" ? w * 0.5 : w * 0.42;
+      const ry = p.preset === "grass" || p.preset === "bush" ? h * 0.45 : h * 0.30;
+      ctx.beginPath(); ctx.ellipse(0, cy, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = shade(col, 0.18);
+      ctx.beginPath(); ctx.ellipse(-rx * 0.22, cy - ry * 0.28, rx * 0.55, ry * 0.5, 0, 0, Math.PI * 2); ctx.fill();
+    } else if (p.group === "vehicle") {
+      ctx.save(); ctx.globalAlpha = 0.4; ctx.fillStyle = "#000";
+      ctx.beginPath(); ctx.ellipse(0, 0, w * 0.5, h * 0.09, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+      const bodyH = h * 0.62;
+      ctx.fillStyle = col;
+      if (pr.preset === "cycle") {
+        ctx.strokeStyle = col; ctx.lineWidth = Math.max(2, w * 0.04);
+        ctx.beginPath(); ctx.arc(-w * 0.28, -h * 0.28, h * 0.26, 0, Math.PI * 2); ctx.stroke();
+        ctx.beginPath(); ctx.arc(w * 0.28, -h * 0.28, h * 0.26, 0, Math.PI * 2); ctx.stroke();
+      } else {
+        roundRect(-w / 2, -bodyH, w, bodyH, w * 0.06);
+        ctx.fillStyle = shade(col, 0.25);
+        roundRect(-w * 0.34, -bodyH - h * 0.24, w * 0.5, h * 0.26, w * 0.05);
+        ctx.fillStyle = "#1a1a1e";
+        for (const dx of [-w * 0.30, w * 0.30]) {
+          ctx.beginPath(); ctx.arc(dx, 0, h * 0.16, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.fillStyle = "#ffe9b0";
+        ctx.beginPath(); ctx.arc(w * 0.47, -bodyH * 0.6, h * 0.07, 0, Math.PI * 2); ctx.fill();
+      }
+    } else {
+      ctx.fillStyle = col;
+      ctx.fillRect(-w / 2, -h, w, h);
+      if (p.glow) {
+        ctx.save(); ctx.globalCompositeOperation = "lighter";
+        const g = ctx.createRadialGradient(0, -h, 0, 0, -h, w * 2);
+        g.addColorStop(0, "rgba(255,217,160,0.55)"); g.addColorStop(1, "rgba(255,180,90,0)");
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, -h, w * 2, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+      }
+    }
+    ctx.restore();
+  }
+
+  // ---------------- duniya (background) ----------------
+  function drawWorld(worldPreset) {
+    const w = WORLDS[worldPreset] || WORLDS.village;
+    const { width, height } = canvas;
+    const g = ctx.createLinearGradient(0, 0, 0, height);
+    g.addColorStop(0, w.sky[0]); g.addColorStop(1, w.sky[1]);
+    ctx.fillStyle = g; ctx.fillRect(0, 0, width, height);
+
+    // door ki pahadi
+    ctx.fillStyle = w.far;
+    ctx.beginPath(); ctx.moveTo(0, height * 0.62);
+    for (let i = 0; i <= 12; i++) {
+      ctx.lineTo((i * width) / 12, height * 0.62 - 40 * Math.sin(i * 1.7) - 22 * Math.cos(i * 0.9));
+    }
+    ctx.lineTo(width, height); ctx.lineTo(0, height); ctx.closePath(); ctx.fill();
+
+    // paani (nadi/samudra)
+    if (w.water) {
+      ctx.fillStyle = w.mid;
+      ctx.fillRect(0, height * 0.66, width, height * 0.12);
+      ctx.fillStyle = "rgba(255,255,255,0.10)";
+      for (let i = 0; i < 14; i++) {
+        ctx.fillRect((i * width) / 14, height * 0.68 + (i % 3) * 12, width / 22, 3);
+      }
+    }
+
+    // zameen
+    ctx.fillStyle = w.ground;
+    ctx.fillRect(0, height * 0.74, width, height * 0.26);
+
+    // dhundh
+    const fg = ctx.createLinearGradient(0, height * 0.55, 0, height * 0.85);
+    fg.addColorStop(0, "rgba(150,175,205,0)");
+    fg.addColorStop(0.5, `rgba(150,175,205,${w.fog * 0.35})`);
+    fg.addColorStop(1, "rgba(150,175,205,0)");
+    ctx.fillStyle = fg; ctx.fillRect(0, height * 0.55, width, height * 0.30);
+  }
+
+  function drawScene(scene, characters, others = {}) {
+    if (scene.world) drawWorld(scene.world);
+    else clear(scene.width, scene.height, scene.background);
     for (const o of scene.objects) {
       if (o.kind === "character") {
         const c = characters.get(o.ref);
         if (c) drawCharacter(c, o);
+      } else if (o.kind === "animal") {
+        const a = others.animals && others.animals.get(o.ref);
+        if (a) drawAnimal(a, o);
+      } else if (o.kind === "building") {
+        const b = others.buildings && others.buildings.get(o.ref);
+        if (b) drawBuilding(b, o);
       } else if (o.kind === "prop") {
-        ctx.fillStyle = o.props.color || "#3a4048";
-        ctx.fillRect(o.x - 20, o.y - 40, 40, 40);
+        const pr = others.props && others.props.get(o.ref);
+        if (pr) drawProp(pr, o);
       }
     }
     if (bus) bus.emit("renderer:drawn", { objects: scene.objects.length });
@@ -179,5 +426,6 @@ export function createRenderer({ bus } = {}) {
   function detach() { ctx = null; canvas = null; }
   function context() { return ctx; }
 
-  return { attach, detach, clear, drawCharacter, drawScene, context, shade, roundRect };
+  return { attach, detach, clear, drawCharacter, drawAnimal, drawBuilding, drawProp, drawWorld,
+           drawScene, context, shade, roundRect };
 }
