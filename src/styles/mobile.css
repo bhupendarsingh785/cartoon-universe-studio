@@ -1,0 +1,6 @@
+@media (max-width:760px){
+  #workspace{grid-template-columns:1fr;grid-template-rows:1fr auto}
+  #panels{max-height:38vh;border-left:0;border-top:1px solid var(--line)}
+  .brand{display:none}
+  button{padding:8px 11px;font-size:13px}
+}

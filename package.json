@@ -1,0 +1,14 @@
+{
+  "name": "cartoon-universe-studio",
+  "version": "1.0.0",
+  "description": "Offline 2D cartoon animation studio — PWA, Android 2-4GB, free",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/unit tests/integration",
+    "test:unit": "node --test tests/unit",
+    "serve": "python3 -m http.server 8080",
+    "check": "node tools/check.js"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Project",
+  "type": "object",
+  "required": ["id", "name", "schemaVersion", "width", "height", "frameRate", "scenes"],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string", "maxLength": 80 },
+    "schemaVersion": { "type": "integer", "minimum": 1 },
+    "width": { "type": "integer", "minimum": 64, "maximum": 4096 },
+    "height": { "type": "integer", "minimum": 64, "maximum": 4096 },
+    "frameRate": { "type": "integer", "minimum": 1, "maximum": 60 },
+    "createdAt": { "type": "integer" },
+    "updatedAt": { "type": "integer" },
+    "scenes": { "type": "array", "items": { "type": "string" } },
+    "characters": { "type": "array" },
+    "meta": { "type": "object" }
+  }
+}
