@@ -1,0 +1,533 @@
+{
+ "title": "PLUS2 demo — असली जानवर, smooth इंसान, नई दुनिया",
+ "shots": [
+  {
+   "id": 1,
+   "dur": 9,
+   "world": "shehar2",
+   "time": "day",
+   "desc": "भीड़ वाला शहर — राजू चाय की टपरी तक जाता है, बेंच पर बैठता है",
+   "camera": {
+    "follow": "राजू"
+   },
+   "crowd": 14,
+   "traffic": 6,
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 300,
+     "y": 665,
+     "actions": [
+      {
+       "do": "walk",
+       "toX": 1050
+      },
+      {
+       "do": "sit_down",
+       "seat": "bench"
+      },
+      {
+       "do": "sit",
+       "dur": 3,
+       "talk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "dur": 8,
+   "world": "gaon2",
+   "time": "day",
+   "desc": "गाँव — गाय चरती, भैंस बैठी, कुत्ता बैठा, मीरा ज़मीन पर बैठती है",
+   "crowd": 2,
+   "animals": [
+    {
+     "type": "cow",
+     "x": 930,
+     "y": 610,
+     "action": "graze",
+     "dir": -1
+    },
+    {
+     "type": "buffalo",
+     "x": 200,
+     "y": 600,
+     "action": "lie"
+    },
+    {
+     "type": "dog",
+     "x": 760,
+     "y": 695,
+     "action": "sit",
+     "dir": -1
+    },
+    {
+     "type": "goat",
+     "x": 1150,
+     "y": 640,
+     "action": "walk",
+     "dir": -1,
+     "toX": 800
+    },
+    {
+     "type": "pig",
+     "x": 120,
+     "y": 708,
+     "action": "walk",
+     "dir": 1,
+     "toX": 300
+    }
+   ],
+   "cast": [
+    {
+     "name": "मीरा",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#e2523b",
+     "bottom": "#f2efe6",
+     "extra": "#f5d33b",
+     "skin": "#e2a982",
+     "hairStyle": "ponytail",
+     "glasses": false,
+     "x": 380,
+     "y": 668,
+     "actions": [
+      {
+       "do": "walk",
+       "toX": 560
+      },
+      {
+       "do": "sit_down",
+       "seat": "ground"
+      },
+      {
+       "do": "sit",
+       "dur": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "dur": 9,
+   "world": "ghana_jungle",
+   "time": "day",
+   "desc": "घना जंगल — हाथी चलता, बाघ घूमता, हिरन चरता; राजू रुककर इशारा करता है, फिर भागता है",
+   "animals": [
+    {
+     "type": "elephant",
+     "x": 1250,
+     "y": 590,
+     "action": "walk",
+     "dir": -1,
+     "toX": 900
+    },
+    {
+     "type": "deer",
+     "x": 160,
+     "y": 615,
+     "action": "graze"
+    },
+    {
+     "type": "tiger",
+     "x": -150,
+     "y": 690,
+     "action": "walk",
+     "dir": 1,
+     "toX": 250
+    },
+    {
+     "type": "monkey",
+     "x": 700,
+     "y": 605,
+     "action": "sit"
+    },
+    {
+     "type": "leopard",
+     "x": 1100,
+     "y": 700,
+     "action": "lie",
+     "dir": -1
+    }
+   ],
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 420,
+     "y": 660,
+     "dir": 1,
+     "actions": [
+      {
+       "do": "stand",
+       "dur": 1.2
+      },
+      {
+       "do": "point",
+       "dur": 2.6
+      },
+      {
+       "do": "run",
+       "toX": -300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "dur": 8,
+   "world": "parvat",
+   "time": "day",
+   "desc": "पहाड़ — घोड़ा दौड़ता, गधा और बकरियाँ, चील चक्कर काटती",
+   "camera": {
+    "pan": 40
+   },
+   "animals": [
+    {
+     "type": "horse",
+     "y": 585,
+     "action": "run",
+     "dir": 1
+    },
+    {
+     "type": "donkey",
+     "x": 900,
+     "y": 640,
+     "action": "walk",
+     "dir": -1
+    },
+    {
+     "type": "goat",
+     "x": 300,
+     "y": 690,
+     "action": "graze"
+    },
+    {
+     "type": "goat",
+     "x": 420,
+     "y": 700,
+     "action": "walk",
+     "dir": 1
+    }
+   ],
+   "cast": [
+    {
+     "name": "मीरा",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#e2523b",
+     "bottom": "#f2efe6",
+     "extra": "#f5d33b",
+     "skin": "#e2a982",
+     "hairStyle": "ponytail",
+     "glasses": false,
+     "x": 650,
+     "y": 668,
+     "actions": [
+      {
+       "do": "walk",
+       "dur": 2
+      },
+      {
+       "do": "wave",
+       "dur": 3
+      },
+      {
+       "do": "walk",
+       "dur": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "dur": 9,
+   "world": "jharna",
+   "time": "day",
+   "desc": "झरना — हिरन पानी पीता, मीरा लेटकर सो जाती है",
+   "animals": [
+    {
+     "type": "deer",
+     "x": 1000,
+     "y": 640,
+     "action": "drink",
+     "dir": -1
+    },
+    {
+     "type": "monkey",
+     "x": 640,
+     "y": 705,
+     "action": "walk",
+     "dir": 1,
+     "toX": 830
+    }
+   ],
+   "cast": [
+    {
+     "name": "मीरा",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#e2523b",
+     "bottom": "#f2efe6",
+     "extra": "#f5d33b",
+     "skin": "#e2a982",
+     "hairStyle": "ponytail",
+     "glasses": false,
+     "x": 520,
+     "y": 680,
+     "actions": [
+      {
+       "do": "stand",
+       "dur": 1
+      },
+      {
+       "do": "lie_down"
+      },
+      {
+       "do": "sleep",
+       "dur": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "dur": 7,
+   "world": "jheel",
+   "time": "day",
+   "desc": "तालाब — बगुले, बत्तख़ें, कमल, नाव",
+   "crowd": 0,
+   "animals": [
+    {
+     "type": "buffalo",
+     "x": 900,
+     "y": 700,
+     "action": "walk",
+     "dir": -1,
+     "toX": 700
+    }
+   ],
+   "cast": [
+    {
+     "name": "दादी",
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#f2efe6",
+     "bottom": "#e0a526",
+     "extra": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "bun",
+     "glasses": true,
+     "x": 300,
+     "y": 690,
+     "actions": [
+      {
+       "do": "sit_down",
+       "seat": "ground"
+      },
+      {
+       "do": "sit",
+       "dur": 6,
+       "talk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "dur": 7,
+   "world": "gufa",
+   "time": "evening",
+   "desc": "गुफ़ा — भालू बाहर निकलता है, चमगादड़",
+   "animals": [
+    {
+     "type": "bear",
+     "x": 700,
+     "y": 610,
+     "action": "walk",
+     "dir": 1,
+     "toX": 1000
+    }
+   ],
+   "birds2": {
+    "bats": 5
+   },
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 200,
+     "y": 680,
+     "actions": [
+      {
+       "do": "walk",
+       "toX": 330
+      },
+      {
+       "do": "shiver",
+       "dur": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "dur": 7,
+   "world": "gufa_andar",
+   "time": "day",
+   "desc": "गुफ़ा के अंदर — मशाल, टपकता पानी, चमकते क्रिस्टल",
+   "camera": {
+    "follow": "राजू"
+   },
+   "effects": [
+    {
+     "type": "torch",
+     "x": 380,
+     "y": 660
+    }
+   ],
+   "birds2": {
+    "bats": 4
+   },
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 300,
+     "y": 665,
+     "actions": [
+      {
+       "do": "walk",
+       "dur": 7,
+       "speed": 0.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "dur": 8,
+   "world": "nadi_ghat",
+   "time": "evening",
+   "desc": "शाम का घाट — दीये, नावें, सारस का झुंड",
+   "crowd": 5,
+   "effects": [
+    {
+     "type": "diyas",
+     "x": 640,
+     "y": 690,
+     "count": 9,
+     "size": 0.9
+    }
+   ],
+   "cast": [
+    {
+     "name": "मीरा",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#e2523b",
+     "bottom": "#f2efe6",
+     "extra": "#f5d33b",
+     "skin": "#e2a982",
+     "hairStyle": "ponytail",
+     "glasses": false,
+     "x": 520,
+     "y": 668,
+     "actions": [
+      {
+       "do": "walk",
+       "toX": 600
+      },
+      {
+       "do": "namaste",
+       "dur": 3
+      },
+      {
+       "do": "sit_down",
+       "seat": "ground"
+      },
+      {
+       "do": "sit",
+       "dur": 3
+      }
+     ]
+    },
+    {
+     "name": "दादी",
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#f2efe6",
+     "bottom": "#e0a526",
+     "extra": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "bun",
+     "glasses": true,
+     "x": 800,
+     "y": 660,
+     "actions": [
+      {
+       "do": "pray",
+       "dur": 8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

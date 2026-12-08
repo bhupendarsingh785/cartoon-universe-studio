@@ -1,0 +1,13 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+</head><body>
+<canvas id="stage" width="1280" height="720"></canvas>
+<script type="module">
+// PLUS2 render page — naye janwar, smooth insaan, nayi duniyaayein (plus aur base files nahi badli)
+import { buildScenePlus2, drawSceneFramePlus2 } from "./core/scene-plus2.js";
+const ctx = document.getElementById("stage").getContext("2d", { alpha: false });
+let scene = null;
+window.setupShot = (shot) => { scene = buildScenePlus2(shot); return scene.ents.length || 1; };
+window.renderFrame = (t) => { if (!scene) return false; drawSceneFramePlus2(ctx, scene, t); return true; };
+window.READY = true;
+</script></body></html>

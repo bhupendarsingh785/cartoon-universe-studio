@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLUS Preview — mausam, effects, actions, jaanwar</title>
+<style>
+body{margin:0;background:#14161c;color:#eee;font:15px system-ui,sans-serif}
+canvas{width:100%;max-width:1280px;display:block;margin:auto;background:#000}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:10px;justify-content:center}
+select,button{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid #444;background:#222;color:#eee}
+</style></head><body>
+<div class="bar">
+  <select id="world"></select>
+  <select id="time"><option value="day">दिन</option><option value="evening">शाम</option><option value="night">रात</option></select>
+  <select id="weather"><option value="">साफ़</option><option>cloudy</option><option>drizzle</option><option selected>rain</option><option>storm</option><option>snow</option><option>blizzard</option><option>wind</option><option>dust</option><option>fog</option></select>
+  <select id="effect"><option value="">कोई इफ़ेक्ट नहीं</option><option>campfire</option><option>fire</option><option>smoke</option><option>explosion</option><option>fireworks</option><option>diyas</option><option>torch</option><option>sparks</option><option>steam</option><option>splash</option><option>dust</option></select>
+  <select id="action"></select>
+  <select id="animal"></select>
+  <select id="amode"><option>walk</option><option>trot</option><option>run</option><option>stand</option><option>graze</option><option>sit</option><option>lie</option><option>sleep</option><option>roar</option><option>bark</option><option>display</option></select>
+  <button id="go">▶ फिर से</button>
+</div>
+<canvas id="c" width="1280" height="720"></canvas>
+<script type="module">
+import { buildScenePlus, drawSceneFramePlus, WORLDS_PLUS } from "./core/scene-plus.js";
+import { ACTIONS } from "./core/actions.js";
+import { SPECIES } from "./core/animals-plus.js";
+const $ = (id) => document.getElementById(id);
+for (const [k, v] of Object.entries(WORLDS_PLUS)) $("world").add(new Option(v.label, k));
+for (const a of ["walk", "stand", "talk", ...ACTIONS]) $("action").add(new Option(a, a));
+$("action").value = "wave";
+for (const a of [...Object.keys(SPECIES), "crocodile", "tortoise", "peacock"]) $("animal").add(new Option(a, a));
+$("animal").value = "elephant";
+const ctx = $("c").getContext("2d", { alpha: false });
+let S, t0;
+function make() {
+  const act = $("action").value;
+  const shot = {
+    world: $("world").value, time: $("time").value, dur: 60, crowd: 8, traffic: 4,
+    weather: $("weather").value || undefined,
+    effects: $("effect").value ? [{ type: $("effect").value, x: 900, y: 640, size: 1, at: 0.5 }] : [],
+    animals: [{ type: $("animal").value, x: 1050, y: 600, action: $("amode").value, dir: -1 }],
+    cast: [{ name: "राजू", gender: "m", outfit: "shirt_pants", top: "#2e6fb5", x: 420, y: 660,
+             actions: act === "walk" ? [{ do: "walk", dur: 60 }] : [{ do: "walk", toX: 520 }, { do: act, dur: 60 }] }],
+  };
+  S = buildScenePlus(shot); t0 = performance.now();
+}
+document.querySelectorAll("select").forEach((s) => (s.onchange = make));
+$("go").onclick = make;
+make();
+(function loop() { drawSceneFramePlus(ctx, S, (performance.now() - t0) / 1000); requestAnimationFrame(loop); })();
+</script></body></html>

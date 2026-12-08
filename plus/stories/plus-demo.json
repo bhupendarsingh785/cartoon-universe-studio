@@ -1,0 +1,611 @@
+{
+ "title": "PLUS demo — मौसम, इफ़ेक्ट्स, नए एक्शन, बेहतर जानवर",
+ "shots": [
+  {
+   "id": 1,
+   "dur": 8,
+   "world": "mumbai",
+   "time": "day",
+   "weather": {
+    "type": "rain",
+    "intensity": 0.9,
+    "wind": 3
+   },
+   "desc": "मुंबई की बारिश — लोग छाते लिए, राजू रुककर हाथ हिलाता है",
+   "camera": {
+    "follow": "राजू"
+   },
+   "crowd": 16,
+   "traffic": 7,
+   "birds": 0,
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 420,
+     "y": 660,
+     "actions": [
+      {
+       "do": "walk",
+       "dur": 4.5
+      },
+      {
+       "do": "wave",
+       "dur": 3.5,
+       "expression": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "dur": 7,
+   "world": "village",
+   "time": "evening",
+   "weather": "storm",
+   "desc": "गाँव में तूफ़ान — बिजली, मीरा भागती है फिर काँपती है",
+   "crowd": 0,
+   "animals": [
+    {
+     "type": "cow",
+     "x": 1050,
+     "y": 600,
+     "action": "lie"
+    },
+    {
+     "type": "dog",
+     "x": 250,
+     "y": 690,
+     "action": "sit"
+    }
+   ],
+   "cast": [
+    {
+     "name": "मीरा",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#e2523b",
+     "bottom": "#f2efe6",
+     "extra": "#f5d33b",
+     "skin": "#e2a982",
+     "hairStyle": "ponytail",
+     "glasses": false,
+     "x": 150,
+     "y": 665,
+     "actions": [
+      {
+       "do": "run",
+       "toX": 700
+      },
+      {
+       "do": "shiver",
+       "dur": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "dur": 7,
+   "world": "shimla",
+   "time": "day",
+   "weather": "snow",
+   "desc": "शिमला की बर्फ़ — राजू ख़ुशी से कूदता है",
+   "crowd": 4,
+   "traffic": 0,
+   "animals": [
+    {
+     "type": "dog",
+     "x": 820,
+     "y": 680,
+     "action": "run",
+     "dir": -1
+    }
+   ],
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 250,
+     "y": 660,
+     "actions": [
+      {
+       "do": "walk",
+       "toX": 560
+      },
+      {
+       "do": "jump",
+       "dur": 1.4
+      },
+      {
+       "do": "cheer",
+       "dur": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "dur": 8,
+   "world": "jungle",
+   "time": "day",
+   "weather": {
+    "type": "wind",
+    "intensity": 0.6
+   },
+   "desc": "जंगल — हाथी, चरता हिरन, सोता बाघ, नाचता मोर",
+   "crowd": 0,
+   "birds": 6,
+   "animals": [
+    {
+     "type": "elephant",
+     "x": 1250,
+     "y": 590,
+     "action": "walk",
+     "dir": -1,
+     "toX": 930
+    },
+    {
+     "type": "deer",
+     "x": 250,
+     "y": 600,
+     "action": "graze"
+    },
+    {
+     "type": "tiger",
+     "x": 1090,
+     "y": 690,
+     "action": "sleep",
+     "dir": -1
+    },
+    {
+     "type": "peacock",
+     "x": 120,
+     "y": 700,
+     "action": "display"
+    },
+    {
+     "type": "monkey",
+     "x": 640,
+     "y": 605,
+     "action": "sit"
+    }
+   ],
+   "cast": [
+    {
+     "name": "मीरा",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#e2523b",
+     "bottom": "#f2efe6",
+     "extra": "#f5d33b",
+     "skin": "#e2a982",
+     "hairStyle": "ponytail",
+     "glasses": false,
+     "x": 470,
+     "y": 668,
+     "actions": [
+      {
+       "do": "point",
+       "dur": 3
+      },
+      {
+       "do": "clap",
+       "dur": 5
+      }
+     ]
+    },
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 760,
+     "y": 655,
+     "face": -1,
+     "dir": -1,
+     "actions": [
+      {
+       "do": "think",
+       "dur": 3,
+       "face": -1
+      },
+      {
+       "do": "laugh",
+       "dur": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "dur": 7,
+   "world": "village",
+   "time": "night",
+   "desc": "रात — अलाव, दीये, दादी कहानी सुनाती है",
+   "crowd": 0,
+   "animals": [
+    {
+     "type": "dog",
+     "x": 1180,
+     "y": 695,
+     "action": "sleep",
+     "dir": -1
+    }
+   ],
+   "birds": 0,
+   "effects": [
+    {
+     "type": "campfire",
+     "x": 640,
+     "y": 655,
+     "size": 1.1
+    },
+    {
+     "type": "diyas",
+     "x": 640,
+     "y": 712,
+     "count": 7,
+     "size": 0.9
+    },
+    {
+     "type": "torch",
+     "x": 180,
+     "y": 630
+    }
+   ],
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 430,
+     "y": 660,
+     "action": "sit_ground"
+    },
+    {
+     "name": "मीरा",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#e2523b",
+     "bottom": "#f2efe6",
+     "extra": "#f5d33b",
+     "skin": "#e2a982",
+     "hairStyle": "ponytail",
+     "glasses": false,
+     "x": 850,
+     "y": 662,
+     "action": "sit_ground"
+    },
+    {
+     "name": "दादी",
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#f2efe6",
+     "bottom": "#e0a526",
+     "extra": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "bun",
+     "glasses": true,
+     "x": 1010,
+     "y": 650,
+     "action": "talk",
+     "dir": -1
+    }
+   ],
+   "traffic": 0
+  },
+  {
+   "id": 6,
+   "dur": 6,
+   "world": "desert",
+   "time": "day",
+   "weather": "dust",
+   "desc": "रेगिस्तान में आँधी — ऊँट, राजू झुककर बचता है",
+   "crowd": 0,
+   "birds": 0,
+   "animals": [
+    {
+     "type": "camel",
+     "x": 1100,
+     "y": 610,
+     "action": "walk",
+     "dir": -1
+    }
+   ],
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 380,
+     "y": 665,
+     "actions": [
+      {
+       "do": "walk",
+       "toX": 560
+      },
+      {
+       "do": "bend",
+       "dur": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "dur": 6,
+   "world": "town",
+   "time": "day",
+   "desc": "क़स्बे में धमाका — राजू गिरता है, मीरा रोती है",
+   "crowd": 0,
+   "traffic": 0,
+   "animals": [],
+   "effects": [
+    {
+     "type": "explosion",
+     "x": 900,
+     "y": 600,
+     "size": 1.2,
+     "at": 1.0
+    },
+    {
+     "type": "fire",
+     "x": 900,
+     "y": 600,
+     "size": 0.9,
+     "at": 1.4
+    },
+    {
+     "type": "smoke",
+     "x": 760,
+     "y": 560,
+     "at": 1.2
+    }
+   ],
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 560,
+     "y": 665,
+     "actions": [
+      {
+       "do": "stand",
+       "dur": 1.15
+      },
+      {
+       "do": "fall",
+       "dur": 5
+      }
+     ],
+     "dir": -1
+    },
+    {
+     "name": "मीरा",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#e2523b",
+     "bottom": "#f2efe6",
+     "extra": "#f5d33b",
+     "skin": "#e2a982",
+     "hairStyle": "ponytail",
+     "glasses": false,
+     "x": 170,
+     "y": 670,
+     "actions": [
+      {
+       "do": "stand",
+       "dur": 1.4
+      },
+      {
+       "do": "cry",
+       "dur": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "dur": 8,
+   "world": "goa",
+   "time": "night",
+   "desc": "गोवा — आतिशबाज़ी, नमस्ते, भांगड़ा",
+   "crowd": 6,
+   "birds": 0,
+   "effects": [
+    {
+     "type": "fireworks",
+     "x": 640,
+     "y": 700
+    }
+   ],
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 480,
+     "y": 665,
+     "actions": [
+      {
+       "do": "namaste",
+       "dur": 2
+      },
+      {
+       "do": "bhangra",
+       "dur": 6
+      }
+     ]
+    },
+    {
+     "name": "मीरा",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#e2523b",
+     "bottom": "#f2efe6",
+     "extra": "#f5d33b",
+     "skin": "#e2a982",
+     "hairStyle": "ponytail",
+     "glasses": false,
+     "x": 800,
+     "y": 668,
+     "actions": [
+      {
+       "do": "namaste",
+       "dur": 2
+      },
+      {
+       "do": "dance",
+       "dur": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "dur": 7,
+   "world": "farm",
+   "time": "day",
+   "desc": "खेत — गाय चरती, घोड़ा दौड़ता, राजू गेंद फेंकता",
+   "crowd": 0,
+   "birds": 4,
+   "animals": [
+    {
+     "type": "cow",
+     "x": 950,
+     "y": 600,
+     "action": "graze",
+     "dir": -1
+    },
+    {
+     "type": "horse",
+     "y": 575,
+     "action": "run",
+     "dir": 1
+    },
+    {
+     "type": "dog",
+     "x": 700,
+     "y": 690,
+     "action": "bark",
+     "dir": -1
+    }
+   ],
+   "effects": [
+    {
+     "type": "chimney",
+     "x": 200,
+     "y": 420
+    }
+   ],
+   "cast": [
+    {
+     "name": "राजू",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#cf9068",
+     "hairStyle": "side",
+     "mustache": false,
+     "beard": false,
+     "glasses": false,
+     "turban": null,
+     "x": 420,
+     "y": 665,
+     "actions": [
+      {
+       "do": "throw",
+       "dur": 2.2
+      },
+      {
+       "do": "cheer",
+       "dur": 5
+      }
+     ]
+    }
+   ],
+   "traffic": 0
+  }
+ ]
+}

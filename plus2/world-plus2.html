@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PLUS2 Preview — nayi duniya, asli jaanwar, smooth insaan</title>
+<style>
+body{margin:0;background:#14161c;color:#eee;font:15px system-ui,sans-serif}
+canvas{width:100%;max-width:1280px;display:block;margin:auto;background:#000}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:10px;justify-content:center}
+select,button{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid #444;background:#222;color:#eee}
+</style></head><body>
+<div class="bar">
+  <select id="world"></select>
+  <select id="time"><option value="day">दिन</option><option value="evening">शाम</option><option value="night">रात</option></select>
+  <select id="seq">
+    <option value="bench">चलना → बेंच पर बैठना → उठना → वापस</option>
+    <option value="ground">ज़मीन पर बैठना → उठना</option>
+    <option value="lie">लेटना → सोना → उठना</option>
+    <option value="run">रुकना → भागना</option>
+    <option value="wave">चलना → हाथ हिलाना → चलना</option>
+  </select>
+  <select id="animal"></select>
+  <select id="amode"><option>walk</option><option>trot</option><option>run</option><option>stand</option><option>graze</option><option>drink</option><option>look</option><option>sit</option><option>lie</option><option>sleep</option><option>roar</option><option>bark</option></select>
+  <button id="go">▶ फिर से</button>
+</div>
+<canvas id="c" width="1280" height="720"></canvas>
+<script type="module">
+import { buildScenePlus2, drawSceneFramePlus2, WORLDS2, WORLDS_BASE } from "./core/scene-plus2.js";
+import { SPECIES2 } from "./core/animals2.js";
+const $ = (id) => document.getElementById(id);
+for (const [k, v] of Object.entries(WORLDS2)) $("world").add(new Option("★ " + v.label, k));
+for (const [k, v] of Object.entries(WORLDS_BASE)) $("world").add(new Option(v.label || k, k));
+for (const a of Object.keys(SPECIES2)) $("animal").add(new Option(a, a));
+$("animal").value = "horse";
+const SEQ = {
+  bench: [{ do: "walk", toX: 640 }, { do: "sit_down", seat: "bench" }, { do: "sit", dur: 3, talk: true }, { do: "stand_up" }, { do: "walk", toX: 250 }],
+  ground: [{ do: "walk", toX: 560 }, { do: "sit_down", seat: "ground" }, { do: "sit", dur: 3 }, { do: "stand_up" }, { do: "walk", toX: 800 }],
+  lie: [{ do: "walk", toX: 560 }, { do: "lie_down" }, { do: "sleep", dur: 3 }, { do: "get_up" }, { do: "wave", dur: 3 }],
+  run: [{ do: "stand", dur: 1.5 }, { do: "run", toX: 1500 }],
+  wave: [{ do: "walk", toX: 600 }, { do: "wave", dur: 3 }, { do: "walk", toX: 1100 }],
+};
+const ctx = $("c").getContext("2d", { alpha: false });
+let S, t0;
+function make() {
+  S = buildScenePlus2({
+    world: $("world").value, time: $("time").value, dur: 60, crowd: 6, traffic: 3,
+    animals: [{ type: $("animal").value, x: 1000, y: 610, action: $("amode").value, dir: -1 }],
+    cast: [{ name: "राजू", gender: "m", outfit: "shirt_pants", top: "#2e6fb5", x: 380, y: 668, actions: SEQ[$("seq").value] }],
+  });
+  t0 = performance.now();
+}
+document.querySelectorAll("select").forEach((s) => (s.onchange = make));
+$("go").onclick = make;
+make();
+(function loop() { drawSceneFramePlus2(ctx, S, (performance.now() - t0) / 1000); requestAnimationFrame(loop); })();
+</script></body></html>
