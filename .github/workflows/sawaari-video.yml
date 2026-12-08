@@ -25,13 +25,24 @@ jobs:
           ls -la sawaari.mp4
           # mausam + effects ki awaaz
           python tools/audio_fx.py stories/sawaari-shots.json 589 /tmp/fx.wav
-          python -c "import sys; sys.path.insert(0,'tools'); import audio_fx as A; A.mix_with_narration('/tmp/fx_fx.wav','stories/audio/aakhiri-sawaari.mp3','/tmp/mixed.mp3')"
+          ls -la /tmp/fx*.wav
+          python -c "
+import sys, glob; sys.path.insert(0,'tools')
+import audio_fx as A
+fx = sorted(glob.glob('/tmp/fx*.wav'))[-1]
+print('fx file:', fx)
+A.mix_with_narration(fx, 'stories/audio/aakhiri-sawaari.mp3', '/tmp/mixed.mp3')
+print('mixed ok')
+"
           ffmpeg -v error -y -i sawaari.mp4 -i /tmp/mixed.mp3 \
             -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest \
             -movflags +faststart aakhiri-sawaari-final.mp4
           ls -la aakhiri-sawaari-final.mp4
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: sawaari-video
-          path: aakhiri-sawaari-final.mp4
-          if-no-files-found: error
+          path: |
+            aakhiri-sawaari-final.mp4
+            sawaari.mp4
+          if-no-files-found: warn
