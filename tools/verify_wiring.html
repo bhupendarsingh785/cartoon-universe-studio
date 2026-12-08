@@ -1,36 +1,45 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"></head><body>
 <canvas id="c" width="1280" height="720"></canvas>
 <script type="module">
-let buildScene, drawSceneFrame, RD;
-try {
-  const sp = await import("../plus2/core/scene-plus2.js");
-  buildScene = sp.buildScene; drawSceneFrame = sp.drawSceneFrame;
-  RD = await import("../src/core/toon/realdata.js");
-} catch (e) {
-  window.IMPORT_ERROR = String(e && e.message || e);
+window.RESULT = [];
+window.DONE = false;
+window.IMPORT_ERROR = "";
+const out = window.RESULT;
+const push = (check, value) => out.push({ check, value });
+
+async function run() {
+  let sp, RD;
+  try {
+    sp = await import("../plus2/core/scene-plus2.js");
+    push("scene-plus2 load", "ok");
+  } catch (e) { window.IMPORT_ERROR = "scene: " + (e && e.message || e); window.DONE = true; return; }
+  try {
+    RD = await import("../src/core/toon/realdata.js");
+    push("realdata load", "ok");
+  } catch (e) { window.IMPORT_ERROR = "realdata: " + (e && e.message || e); window.DONE = true; return; }
+
+  try {
+    const ctx = document.getElementById("c").getContext("2d", { alpha: false });
+    const t0 = performance.now();
+    const S = sp.buildScene({ id: 1, dur: 5, world: "gaon2", time: "day", crowd: 12 });
+    sp.drawSceneFrame(ctx, S, 1.0);
+    push("draw time ms", Math.round(performance.now() - t0));
+
+    const people = S.ents.filter((e) => e.kind === "person");
+    push("crowd bana", people.length);
+    const named = people.filter((e) => e.look && e.look.name && e.look.name.length > 1);
+    push("naam mile (asli pool)", named.length + "/" + people.length);
+    const realH = people.filter((e) => e.look && e.look.heightM > 1.4 && e.look.heightM < 1.95);
+    push("asli unchai (1.4-1.95m)", realH.length + "/" + people.length);
+    push("data keys", Object.keys(RD.REAL).length);
+    push("density gaon", JSON.stringify(RD.densityFor("village", "day", "clear")));
+    push("skin tones", RD.REAL.palettes.skin.length);
+    push("outfits", Object.keys(RD.REAL.outfits).filter((k) => !k.startsWith("_")).length);
+    push("data errors", RD.validateData().length);
+  } catch (e) {
+    window.IMPORT_ERROR = "run: " + (e && e.message || e);
+  }
   window.DONE = true;
-  throw e;
 }
-const ctx = document.getElementById("c").getContext("2d", { alpha: false });
-const out = [];
-const t0 = performance.now();
-const S = buildScene({ id: 1, dur: 5, world: "gaon2", time: "day", crowd: 12 });
-drawSceneFrame(ctx, S, 1.0);
-const ms = performance.now() - t0;
-
-// engine asli data use kar raha hai?
-const people = S.ents.filter((e) => e.kind === "person");
-const named = people.filter((e) => e.look && e.look.name && e.look.name.length > 1);
-const realHeights = people.filter((e) => e.look && Math.abs(e.look.heightM - 1.70) < 0.25);
-
-out.push({ check: "crowd bana", value: people.length });
-out.push({ check: "naam mile (asli pool se)", value: named.length + "/" + people.length });
-out.push({ check: "asli unchai (1.45-1.95m)", value: realHeights.length + "/" + people.length });
-out.push({ check: "draw time ms", value: Math.round(ms) });
-out.push({ check: "data files load", value: Object.keys(RD.REAL).length });
-out.push({ check: "density gaon", value: JSON.stringify(RD.densityFor("village", "day", "clear")) });
-out.push({ check: "skin tones", value: RD.REAL.palettes.skin.length });
-out.push({ check: "outfits", value: Object.keys(RD.REAL.outfits).filter(k=>!k.startsWith("_")).length });
-window.RESULT = out;
-window.DONE = true;
+run();
 </script></body></html>
