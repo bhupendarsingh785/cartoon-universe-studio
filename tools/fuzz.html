@@ -1,12 +1,12 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"></head><body>
 <canvas id="c" width="1280" height="720"></canvas>
 <script type="module">
-import { buildScene, drawSceneFrame } from "./src/core/toon/scene.js";
-import { WORLDS } from "./src/core/toon/worlds.js";
-import { ANIMAL_TYPES, FLYERS } from "./src/core/toon/animals.js";
-import { PLANTS } from "./src/core/toon/nature.js";
-import { BUILDING_TYPES, VEHICLES } from "./src/core/toon/structures.js";
-import { drawPerson, makePerson, walkSpeed } from "./src/core/toon/people.js";
+import { buildScene, drawSceneFrame } from "../src/core/toon/scene.js";
+import { WORLDS } from "../src/core/toon/worlds.js";
+import { ANIMAL_TYPES, FLYERS } from "../src/core/toon/animals.js";
+import { PLANTS } from "../src/core/toon/nature.js";
+import { BUILDING_TYPES, VEHICLES } from "../src/core/toon/structures.js";
+import { drawPerson, makePerson, walkSpeed } from "../src/core/toon/people.js";
 
 const ctx = document.getElementById("c").getContext("2d", { alpha: false });
 const fails = [];
