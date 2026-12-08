@@ -1,64 +1,53 @@
 {
- "total": 635.0,
+ "total": 860.0,
  "shots": [
   {
    "id": 1,
    "start": 0.0,
-   "dur": 60,
+   "dur": 12,
    "world": "night_village",
-   "desc": "देवगढ़ गाँव, रात, बारह बजे की आवाज़",
+   "desc": "रात में देवगढ़ गाँव, कोहरे में डूबी झोपड़ियाँ",
    "objects": [
     {
      "kind": "building",
      "preset": "hut",
-     "x": 760,
+     "x": 900,
      "y": 640,
-     "scale": 1.1
-    },
-    {
-     "kind": "building",
-     "preset": "hut",
-     "x": 1050,
-     "y": 640,
-     "scale": 0.9
+     "scale": 1.0,
+     "walking": false
     },
     {
      "kind": "prop",
      "preset": "tree_big",
-     "x": 140,
+     "x": 150,
      "y": 640,
-     "scale": 1.2
-    },
-    {
-     "kind": "prop",
-     "preset": "tree_small",
-     "x": 420,
-     "y": 640,
-     "scale": 0.9
+     "scale": 1.0,
+     "walking": false
     },
     {
      "kind": "prop",
      "preset": "lamp",
-     "x": 620,
+     "x": 1080,
      "y": 620,
-     "scale": 0.9
+     "scale": 1.0,
+     "walking": false
     },
     {
-     "kind": "animal",
-     "preset": "dog",
-     "x": 520,
+     "kind": "prop",
+     "preset": "fence",
+     "x": 420,
      "y": 650,
-     "scale": 0.8,
-     "walking": true
+     "scale": 1.0,
+     "walking": false
     }
    ]
   },
   {
    "id": 2,
-   "start": 60.0,
-   "dur": 55,
-   "world": "night_village",
-   "desc": "नैना खिड़की के पास, दादी चेताती हैं",
+   "start": 12.0,
+   "dur": 13,
+   "world": "room",
+   "desc": "नैना खिड़की के पास जागकर बैठी है",
    "objects": [
     {
      "kind": "character",
@@ -66,14 +55,47 @@
       "name": "नैना",
       "body": "adult_standard",
       "skin": "skin_02",
-      "hair": "hair_02",
+      "hair": "hair_03",
       "expression": "scared"
      },
      "x": 430,
      "y": 640,
      "scale": 1.1,
-     "walking": true
+     "walking": false
     },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 820,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 980,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 25.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "दादी चारपाई पर सोई, दीया टिमटिमाता है",
+   "objects": [
     {
      "kind": "character",
      "preset": {
@@ -81,35 +103,45 @@
       "body": "elder_standard",
       "skin": "skin_03",
       "hair": "hair_04",
-      "expression": "angry"
+      "expression": "neutral"
      },
-     "x": 640,
+     "x": 300,
      "y": 640,
-     "scale": 1.0,
-     "walking": true
-    },
-    {
-     "kind": "building",
-     "preset": "hut",
-     "x": 900,
-     "y": 640,
-     "scale": 1.0
+     "scale": 1.1,
+     "walking": false
     },
     {
      "kind": "prop",
-     "preset": "tree_big",
-     "x": 150,
+     "preset": "lamp",
+     "x": 900,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 760,
      "y": 640,
-     "scale": 1.1
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 1100,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
     }
    ]
   },
   {
-   "id": 3,
-   "start": 115.0,
-   "dur": 60,
-   "world": "night_village",
-   "desc": "दरवाज़े पर दस्तक — टक टक टक",
+   "id": 4,
+   "start": 37.0,
+   "dur": 13,
+   "world": "room",
+   "desc": "खिड़की पर पहली दस्तक, नैना सहम जाती है",
    "objects": [
     {
      "kind": "character",
@@ -117,43 +149,322 @@
       "name": "नैना",
       "body": "adult_standard",
       "skin": "skin_02",
-      "hair": "hair_02",
+      "hair": "hair_03",
       "expression": "scared"
      },
-     "x": 520,
+     "x": 400,
      "y": 640,
-     "scale": 1.2,
-     "walking": true
+     "scale": 1.1,
+     "walking": false
     },
     {
-     "kind": "building",
-     "preset": "house",
-     "x": 880,
+     "kind": "prop",
+     "preset": "chair",
+     "x": 160,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 860,
      "y": 640,
-     "scale": 1.1
+     "scale": 1.0,
+     "walking": false
     },
     {
      "kind": "prop",
      "preset": "lamp",
-     "x": 380,
+     "x": 1010,
      "y": 620,
-     "scale": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "fence",
-     "x": 250,
-     "y": 650,
-     "scale": 1.0
+     "scale": 1.0,
+     "walking": false
     }
    ]
   },
   {
-   "id": 4,
-   "start": 175.0,
-   "dur": 55,
+   "id": 5,
+   "start": 50.0,
+   "dur": 12,
+   "world": "night_village",
+   "desc": "बाहर कोई नहीं, सिर्फ़ कोहरा और झूलती डालियाँ",
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 220,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "building",
+     "preset": "hut",
+     "x": 880,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bush",
+     "x": 560,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "fence",
+     "x": 1080,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 62.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "दादी कहती हैं — दरवाज़ा मत खोलना, बेटी",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "scared"
+     },
+     "x": 330,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 700,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 960,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 830,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 74.0,
+   "dur": 13,
+   "world": "room",
+   "desc": "दूसरी दस्तक, इस बार ज़ोर से",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 880,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 170,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1040,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "start": 87.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "नैना दरवाज़े तक जाती है, हाथ काँपते हैं",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 520,
+     "y": 640,
+     "scale": 1.1,
+     "walking": true
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 200,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 980,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 820,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "start": 99.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "दादी माथे पर हाथ रखकर प्रार्थना करती हैं",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "neutral"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 760,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 940,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 1080,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "start": 111.0,
+   "dur": 12,
+   "world": "night_village",
+   "desc": "गाँव में चुप्पी, दूर एक कुत्ता भौंकता है",
+   "objects": [
+    {
+     "kind": "animal",
+     "preset": "dog",
+     "x": 520,
+     "y": 650,
+     "scale": 1.0,
+     "walking": true
+    },
+    {
+     "kind": "building",
+     "preset": "hut",
+     "x": 860,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 180,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "fence",
+     "x": 1080,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "start": 123.0,
+   "dur": 12,
    "world": "river",
-   "desc": "सुबह नदी किनारे, नैना पानी भरने आई",
+   "desc": "सुबह नदी किनारे, नैना पानी भरने आई है",
    "objects": [
     {
      "kind": "character",
@@ -164,48 +475,43 @@
       "hair": "hair_03",
       "expression": "neutral"
      },
-     "x": 380,
-     "y": 650,
-     "scale": 1.2,
-     "walking": true
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
     },
     {
      "kind": "prop",
-     "preset": "boat",
-     "x": 900,
-     "y": 660,
-     "scale": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "bush",
-     "x": 180,
+     "preset": "grass",
+     "x": 200,
      "y": 650,
-     "scale": 1.0
+     "scale": 1.0,
+     "walking": false
     },
     {
      "kind": "prop",
      "preset": "tree_big",
-     "x": 1120,
+     "x": 980,
      "y": 640,
-     "scale": 1.0
+     "scale": 1.0,
+     "walking": false
     },
     {
-     "kind": "animal",
-     "preset": "bird",
+     "kind": "prop",
+     "preset": "bush",
      "x": 700,
-     "y": 300,
-     "scale": 0.8,
-     "walking": true
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
     }
    ]
   },
   {
-   "id": 5,
-   "start": 230.0,
-   "dur": 55,
-   "world": "room",
-   "desc": "रात, कमरे में चमगादड़ — खिड़की खुली",
+   "id": 12,
+   "start": 135.0,
+   "dur": 12,
+   "world": "river",
+   "desc": "पानी में कोई परछाई तैरती है, लहरें उठती हैं",
    "objects": [
     {
      "kind": "character",
@@ -213,162 +519,287 @@
       "name": "नैना",
       "body": "adult_standard",
       "skin": "skin_02",
-      "hair": "hair_02",
-      "expression": "scared"
+      "hair": "hair_03",
+      "expression": "surprise"
      },
-     "x": 420,
-     "y": 650,
-     "scale": 1.2,
-     "walking": true
-    },
-    {
-     "kind": "animal",
-     "preset": "bat",
-     "x": 760,
-     "y": 300,
-     "scale": 1.2,
-     "walking": true
-    },
-    {
-     "kind": "animal",
-     "preset": "bat",
-     "x": 900,
-     "y": 220,
-     "scale": 0.9,
-     "walking": true
-    },
-    {
-     "kind": "prop",
-     "preset": "chair",
-     "x": 250,
-     "y": 650,
-     "scale": 0.9
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1000,
-     "y": 650,
-     "scale": 1.0
-    }
-   ]
-  },
-  {
-   "id": 6,
-   "start": 285.0,
-   "dur": 60,
-   "world": "station",
-   "desc": "रेलवे स्टेशन, स्टेशन मास्टर और खाली प्लेटफॉर्म",
-   "objects": [
-    {
-     "kind": "building",
-     "preset": "station",
-     "x": 640,
+     "x": 400,
      "y": 640,
-     "scale": 1.2
+     "scale": 1.1,
+     "walking": false
     },
     {
      "kind": "prop",
-     "preset": "train",
-     "x": 980,
-     "y": 650,
-     "scale": 1.0
-    },
-    {
-     "kind": "character",
-     "preset": {
-      "name": "स्टेशन मास्टर",
-      "body": "adult_standard",
-      "skin": "skin_04",
-      "hair": "hair_04",
-      "expression": "neutral"
-     },
-     "x": 380,
+     "preset": "grass",
+     "x": 180,
      "y": 650,
      "scale": 1.0,
-     "walking": true
-    },
-    {
-     "kind": "prop",
-     "preset": "bench",
-     "x": 560,
-     "y": 650,
-     "scale": 0.9
-    },
-    {
-     "kind": "prop",
-     "preset": "lamp",
-     "x": 820,
-     "y": 620,
-     "scale": 1.0
-    }
-   ]
-  },
-  {
-   "id": 7,
-   "start": 345.0,
-   "dur": 60,
-   "world": "forest",
-   "desc": "घना जंगल, भेड़िये की आवाज़",
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "tree_big",
-     "x": 120,
-     "y": 640,
-     "scale": 1.4
-    },
-    {
-     "kind": "prop",
-     "preset": "tree_big",
-     "x": 1050,
-     "y": 640,
-     "scale": 1.3
+     "walking": false
     },
     {
      "kind": "prop",
      "preset": "tree_small",
-     "x": 400,
+     "x": 940,
      "y": 640,
-     "scale": 1.0
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "animal",
+     "preset": "bird",
+     "x": 760,
+     "y": 300,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "start": 147.0,
+   "dur": 13,
+   "world": "river",
+   "desc": "नैना पलटकर देखती है — किनारे कोई नहीं",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 450,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "grass",
+     "x": 220,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_small",
+     "x": 900,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
     },
     {
      "kind": "prop",
      "preset": "bush",
      "x": 720,
      "y": 650,
-     "scale": 1.1
-    },
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "start": 160.0,
+   "dur": 12,
+   "world": "river",
+   "desc": "घाट पर गाँव की औरतें, धीमी बातें",
+   "objects": [
     {
-     "kind": "animal",
-     "preset": "wolf",
-     "x": 880,
-     "y": 650,
+     "kind": "character",
+     "preset": {
+      "name": "गाँव की औरत",
+      "body": "adult_standard",
+      "skin": "skin_03",
+      "hair": "hair_02",
+      "expression": "neutral"
+     },
+     "x": 320,
+     "y": 640,
      "scale": 1.1,
-     "walking": true
+     "walking": false
     },
     {
      "kind": "character",
      "preset": {
-      "name": "वीरेंद्र",
+      "name": "नैना",
       "body": "adult_standard",
-      "skin": "skin_05",
-      "hair": "hair_01",
-      "expression": "angry"
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "neutral"
      },
-     "x": 300,
-     "y": 650,
+     "x": 720,
+     "y": 640,
      "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "grass",
+     "x": 150,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_small",
+     "x": 980,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "start": 172.0,
+   "dur": 12,
+   "world": "river",
+   "desc": "दादी कहती हैं — पिछली रात की बात भूल जा",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "neutral"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "sad"
+     },
+     "x": 780,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_small",
+     "x": 980,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "grass",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "start": 184.0,
+   "dur": 12,
+   "world": "village",
+   "desc": "धूप में गाँव जागता है, चूल्हों का धुआँ",
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "hut",
+     "x": 300,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "building",
+     "preset": "house",
+     "x": 900,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 620,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "animal",
+     "preset": "dog",
+     "x": 1080,
+     "y": 650,
+     "scale": 1.0,
      "walking": true
     }
    ]
   },
   {
-   "id": 8,
-   "start": 405.0,
-   "dur": 55,
-   "world": "night_village",
-   "desc": "डायरी के पन्ने — पुराना राज़",
+   "id": 17,
+   "start": 196.0,
+   "dur": 12,
+   "world": "village",
+   "desc": "मंदिर की घंटी बजती है, लोग निकलते हैं",
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "temple",
+     "x": 840,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "neutral"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 140,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "animal",
+     "preset": "bird",
+     "x": 600,
+     "y": 280,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "start": 208.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "दोपहर, नैना कमरे में कपड़े समेटती है",
    "objects": [
     {
      "kind": "character",
@@ -376,55 +807,2699 @@
       "name": "नैना",
       "body": "adult_standard",
       "skin": "skin_02",
-      "hair": "hair_02",
-      "expression": "surprise"
+      "hair": "hair_03",
+      "expression": "neutral"
      },
-     "x": 460,
-     "y": 650,
-     "scale": 1.2,
-     "walking": true
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 820,
+     "x": 830,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 180,
      "y": 650,
-     "scale": 1.1
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1000,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "start": 220.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "छत से एक चमगादड़ उड़कर नीचे आता है",
+   "objects": [
+    {
+     "kind": "animal",
+     "preset": "bat",
+     "x": 600,
+     "y": 260,
+     "scale": 1.2,
+     "walking": true
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 880,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1030,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "start": 232.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "चमगादड़ नैना के सिर के ऊपर चक्कर काटता है",
+   "objects": [
+    {
+     "kind": "animal",
+     "preset": "bat",
+     "x": 520,
+     "y": 240,
+     "scale": 1.2,
+     "walking": true
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 430,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 170,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 990,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "start": 244.0,
+   "dur": 13,
+   "world": "room",
+   "desc": "नैना चीखती है, दादी दौड़कर आती हैं",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "surprise"
+     },
+     "x": 820,
+     "y": 640,
+     "scale": 1.1,
+     "walking": true
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1040,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "start": 257.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "चमगादड़ दीवार पर टिका, आँखें लाल",
+   "objects": [
+    {
+     "kind": "animal",
+     "preset": "bat",
+     "x": 700,
+     "y": 300,
+     "scale": 1.2,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 980,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 840,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "start": 269.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "दादी कहती हैं — ये आम चमगादड़ नहीं है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "scared"
+     },
+     "x": 350,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 780,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1000,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 860,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "start": 281.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "खिड़की खुली रह जाती है, चमगादड़ रात में गुम",
+   "objects": [
+    {
+     "kind": "animal",
+     "preset": "bat",
+     "x": 640,
+     "y": 270,
+     "scale": 1.2,
+     "walking": true
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "surprise"
+     },
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 880,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "start": 293.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "रात भर नैना सो नहीं पाती, दीया बुझता है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "sad"
+     },
+     "x": 450,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
     },
     {
      "kind": "prop",
      "preset": "lamp",
      "x": 940,
      "y": 620,
-     "scale": 1.0
+     "scale": 1.0,
+     "walking": false
     },
     {
-     "kind": "building",
-     "preset": "hut",
-     "x": 180,
+     "kind": "prop",
+     "preset": "table",
+     "x": 800,
      "y": 640,
-     "scale": 1.0
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
     }
    ]
   },
   {
-   "id": 9,
-   "start": 460.0,
-   "dur": 60,
-   "world": "night_village",
-   "desc": "दरवाज़ा खुलता है — अंधेरा",
+   "id": 26,
+   "start": 305.0,
+   "dur": 13,
+   "world": "city",
+   "desc": "सुनसान स्टेशन, रात, एक अकेला प्लेटफ़ॉर्म",
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "station",
+     "x": 760,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 420,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bench",
+     "x": 980,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "स्टेशन मास्टर",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_05",
+      "expression": "neutral"
+     },
+     "x": 200,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "start": 318.0,
+   "dur": 12,
+   "world": "city",
+   "desc": "नैना बेंच पर बैठी, ट्रेन का इंतज़ार",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "sad"
+     },
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bench",
+     "x": 700,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "building",
+     "preset": "station",
+     "x": 980,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 180,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "start": 330.0,
+   "dur": 13,
+   "world": "city",
+   "desc": "स्टेशन मास्टर कहता है — इस वक़्त कोई ट्रेन नहीं",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "स्टेशन मास्टर",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_05",
+      "expression": "neutral"
+     },
+     "x": 340,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "surprise"
+     },
+     "x": 820,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bench",
+     "x": 600,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1040,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "start": 343.0,
+   "dur": 12,
+   "world": "city",
+   "desc": "दूर से सीटी की आवाज़, पटरी काँपती है",
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "train",
+     "x": 560,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "building",
+     "preset": "station",
+     "x": 940,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 200,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "fence",
+     "x": 1180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "start": 355.0,
+   "dur": 12,
+   "world": "city",
+   "desc": "ट्रेन रुकती है, भाप और धुआँ उड़ता है",
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "train",
+     "x": 700,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "building",
+     "preset": "station",
+     "x": 300,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "surprise"
+     },
+     "x": 180,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1060,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "start": 367.0,
+   "dur": 13,
+   "world": "city",
+   "desc": "एक अजनबी उतरता है — काला कोट, आर्यन",
    "objects": [
     {
      "kind": "character",
      "preset": {
       "name": "आर्यन",
       "body": "adult_standard",
-      "skin": "skin_01",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "neutral"
+     },
+     "x": 500,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "train",
+     "x": 880,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "building",
+     "preset": "station",
+     "x": 200,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1080,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "start": 380.0,
+   "dur": 12,
+   "world": "city",
+   "desc": "आर्यन नैना को देखकर हल्की मुस्कान देता है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "smile"
+     },
+     "x": 620,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 330,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bench",
+     "x": 880,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 150,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "start": 392.0,
+   "dur": 12,
+   "world": "city",
+   "desc": "आर्यन पूछता है — देवगढ़ किधर है?",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "neutral"
+     },
+     "x": 560,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 300,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "building",
+     "preset": "station",
+     "x": 900,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bench",
+     "x": 1080,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "start": 404.0,
+   "dur": 12,
+   "world": "city",
+   "desc": "ट्रेन चली जाती है, प्लेटफ़ॉर्म फिर सुनसान",
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "train",
+     "x": 460,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "स्टेशन मास्टर",
+      "body": "elder_standard",
+      "skin": "skin_03",
       "hair": "hair_05",
+      "expression": "neutral"
+     },
+     "x": 760,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 980,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bench",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "start": 416.0,
+   "dur": 13,
+   "world": "forest",
+   "desc": "रात का जंगल, नैना और आर्यन रास्ते पर चलते",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 520,
+     "y": 640,
+     "scale": 1.1,
+     "walking": true
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "neutral"
+     },
+     "x": 820,
+     "y": 640,
+     "scale": 1.1,
+     "walking": true
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 180,
+     "y": 640,
+     "scale": 1.2,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bush",
+     "x": 680,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "start": 429.0,
+   "dur": 12,
+   "world": "forest",
+   "desc": "पेड़ों के बीच कोहरा, झींगुरों की आवाज़",
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 240,
+     "y": 640,
+     "scale": 1.3,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_small",
+     "x": 760,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bush",
+     "x": 520,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "grass",
+     "x": 1020,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "start": 441.0,
+   "dur": 12,
+   "world": "forest",
+   "desc": "आर्यन आगे-आगे, नैना पीछे-पीछे",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "neutral"
+     },
+     "x": 640,
+     "y": 640,
+     "scale": 1.1,
+     "walking": true
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 340,
+     "y": 640,
+     "scale": 1.1,
+     "walking": true
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_small",
+     "x": 960,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bush",
+     "x": 160,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "start": 453.0,
+   "dur": 12,
+   "world": "forest",
+   "desc": "झाड़ी में दो आँखें चमकती हैं",
+   "objects": [
+    {
+     "kind": "animal",
+     "preset": "wolf",
+     "x": 620,
+     "y": 380,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bush",
+     "x": 560,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 180,
+     "y": 640,
+     "scale": 1.2,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 980,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "start": 465.0,
+   "dur": 13,
+   "world": "forest",
+   "desc": "भेड़िया सामने आता है और गुर्राता है",
+   "objects": [
+    {
+     "kind": "animal",
+     "preset": "wolf",
+     "x": 560,
+     "y": 650,
+     "scale": 1.2,
+     "walking": true
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 940,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 160,
+     "y": 640,
+     "scale": 1.3,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bush",
+     "x": 760,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "start": 478.0,
+   "dur": 12,
+   "world": "forest",
+   "desc": "आर्यन भेड़िये के आगे बिना डरे खड़ा हो जाता है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "angry"
+     },
+     "x": 640,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "animal",
+     "preset": "wolf",
+     "x": 360,
+     "y": 650,
+     "scale": 1.2,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 980,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_small",
+     "x": 140,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "start": 490.0,
+   "dur": 12,
+   "world": "forest",
+   "desc": "भेड़िया पीछे हटता है और जंगल में गुम हो जाता है",
+   "objects": [
+    {
+     "kind": "animal",
+     "preset": "wolf",
+     "x": 300,
+     "y": 650,
+     "scale": 1.1,
+     "walking": true
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "neutral"
+     },
+     "x": 700,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "surprise"
+     },
+     "x": 980,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bush",
+     "x": 520,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "start": 502.0,
+   "dur": 13,
+   "world": "forest",
+   "desc": "नैना डरकर पूछती है — तुम आख़िर कौन हो?",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "neutral"
+     },
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 160,
+     "y": 640,
+     "scale": 1.2,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bush",
+     "x": 600,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "start": 515.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "लौटकर नैना दादी के संदूक में पुरानी डायरी ढूँढती है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "neutral"
+     },
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 840,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1000,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "start": 527.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "डायरी के पीले पन्ने, उलझी हुई पुरानी लिखाई",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "surprise"
+     },
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 820,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 960,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 170,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "start": 538.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "डायरी में लिखा है — सन् 1947, देवगढ़ का कुआँ",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "surprise"
+     },
+     "x": 460,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 840,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1010,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "start": 550.0,
+   "dur": 11,
+   "world": "night_village",
+   "desc": "फ़्लैशबैक: मशालों के साथ गाँव वाले कुएँ पर जुटे हैं",
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 640,
+     "y": 650,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "गाँव वाला",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "angry"
+     },
+     "x": 300,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "मुखिया",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "angry"
+     },
+     "x": 940,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1020,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "start": 561.0,
+   "dur": 12,
+   "world": "night_village",
+   "desc": "फ़्लैशबैक: आर्यन जैसे एक शख़्स को कुएँ में गिराया जाता है",
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 620,
+     "y": 650,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "scared"
+     },
+     "x": 460,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "मुखिया",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "angry"
+     },
+     "x": 880,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1050,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "start": 573.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "डायरी का आख़िरी पन्ना — वो लौटकर आएगा",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 450,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 830,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 980,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "start": 584.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "दादी कहती हैं — वो श्रापित है, उसकी प्यास नहीं बुझती",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "scared"
+     },
+     "x": 340,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1010,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 170,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "start": 596.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "खिड़की के बाहर बारिश में आर्यन खड़ा है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "neutral"
+     },
+     "x": 700,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 960,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 830,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "start": 607.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "दरवाज़े पर ज़ोरदार दस्तक, नैना काँप उठती है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 170,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 990,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 840,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "start": 618.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "दादी दरवाज़े के सामने हाथ जोड़े खड़ी हैं",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "scared"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 760,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1000,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 170,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "start": 629.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "बिजली गुल, पूरा कमरा अंधेरे में डूब जाता है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "scared"
+     },
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 170,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 900,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "start": 640.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "अंधेरे में आर्यन की आवाज़ — नैना, दरवाज़ा खोलो",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 860,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "chair",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1000,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "start": 652.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "नैना मोमबत्ती जलाती है, आँचल में काँपती लौ",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 430,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 950,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 800,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "start": 663.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "दरवाज़े की दरार से दो लाल आँखें झाँकती हैं",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
       "expression": "angry"
      },
      "x": 700,
      "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 990,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 840,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "start": 675.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "दादी तुलसी की माला लेकर मंत्र पढ़ती हैं",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "neutral"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 780,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1000,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 860,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "start": 686.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "दरवाज़ा टूटता है, आर्यन अंदर आता है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "angry"
+     },
+     "x": 620,
+     "y": 640,
+     "scale": 1.1,
+     "walking": true
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "scared"
+     },
+     "x": 900,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1060,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "start": 698.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "आर्यन के दाँत चमकते हैं, कमरा ठंडा पड़ जाता है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "angry"
+     },
+     "x": 620,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "scared"
+     },
+     "x": 900,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1060,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "start": 709.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "दरवाज़े पर दूसरा आर्यन — शिकारी विरेंद्र",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "विरेंद्र",
+      "body": "adult_standard",
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "neutral"
+     },
+     "x": 880,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "surprise"
+     },
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1020,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 620,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "start": 721.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "दोनों आमने-सामने, चेहरा एक जैसा",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "angry"
+     },
+     "x": 500,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "विरेंद्र",
+      "body": "adult_standard",
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "angry"
+     },
+     "x": 820,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 200,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1060,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "start": 732.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "विरेंद्र कहता है — ये मेरा ही शरीर है, जिसे वो चला रहा है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "विरेंद्र",
+      "body": "adult_standard",
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "neutral"
+     },
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "surprise"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1020,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "start": 744.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "विरेंद्र चाँदी की कील निकालता है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "विरेंद्र",
+      "body": "adult_standard",
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "angry"
+     },
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "scared"
+     },
+     "x": 480,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 200,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1060,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "start": 755.0,
+   "dur": 11,
+   "world": "room",
+   "desc": "टकराव — आर्यन दीवार से जा टकराता है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "आर्यन",
+      "body": "adult_standard",
+      "skin": "skin_04",
+      "hair": "hair_01",
+      "expression": "scared"
+     },
+     "x": 640,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "विरेंद्र",
+      "body": "adult_standard",
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "angry"
+     },
+     "x": 880,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "दादी",
+      "body": "elder_standard",
+      "skin": "skin_03",
+      "hair": "hair_04",
+      "expression": "scared"
+     },
+     "x": 320,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1080,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "start": 766.0,
+   "dur": 12,
+   "world": "room",
+   "desc": "आर्यन खिड़की से चमगादड़ बनकर भागता है",
+   "objects": [
+    {
+     "kind": "animal",
+     "preset": "bat",
+     "x": 760,
+     "y": 260,
+     "scale": 1.3,
+     "walking": true
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "विरेंद्र",
+      "body": "adult_standard",
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "angry"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 560,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1020,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "start": 778.0,
+   "dur": 11,
+   "world": "village",
+   "desc": "सुबह गाँव सुनसान, सब दरवाज़े बंद",
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "hut",
+     "x": 260,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "building",
+     "preset": "house",
+     "x": 860,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 600,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "animal",
+     "preset": "crow",
+     "x": 1020,
+     "y": 420,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "start": 789.0,
+   "dur": 12,
+   "world": "village",
+   "desc": "नैना गलियों में भागती है, कोई नज़र नहीं आता",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 460,
+     "y": 640,
+     "scale": 1.1,
+     "walking": true
+    },
+    {
+     "kind": "building",
+     "preset": "hut",
+     "x": 900,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 160,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "fence",
+     "x": 1080,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "start": 801.0,
+   "dur": 11,
+   "world": "market",
+   "desc": "बाज़ार खाली, सामान बिखरा पड़ा है",
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "shop",
+     "x": 760,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bench",
+     "x": 420,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "animal",
+     "preset": "crow",
+     "x": 980,
+     "y": 400,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "bush",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "start": 812.0,
+   "dur": 11,
+   "world": "village",
+   "desc": "विरेंद्र जीप लेकर आता है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "विरेंद्र",
+      "body": "adult_standard",
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "neutral"
+     },
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "car",
+     "x": 760,
+     "y": 650,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "surprise"
+     },
+     "x": 1020,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "building",
+     "preset": "hut",
+     "x": 180,
+     "y": 640,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "start": 823.0,
+   "dur": 12,
+   "world": "village",
+   "desc": "विरेंद्र कहता है — गाँव खाली नहीं, सब कुएँ के नीचे है",
+   "objects": [
+    {
+     "kind": "character",
+     "preset": {
+      "name": "विरेंद्र",
+      "body": "adult_standard",
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "neutral"
+     },
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 880,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "car",
+     "x": 180,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 1060,
+     "y": 650,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "start": 835.0,
+   "dur": 12,
+   "world": "night_village",
+   "desc": "कुएँ के पास अंधेरा, विरेंद्र और नैना मशाल लेकर",
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 640,
+     "y": 650,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "विरेंद्र",
+      "body": "adult_standard",
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "neutral"
+     },
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "character",
+     "preset": {
+      "name": "नैना",
+      "body": "adult_standard",
+      "skin": "skin_02",
+      "hair": "hair_03",
+      "expression": "scared"
+     },
+     "x": 860,
+     "y": 640,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "lamp",
+     "x": 1080,
+     "y": 620,
+     "scale": 1.0,
+     "walking": false
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "start": 847.0,
+   "dur": 13,
+   "world": "night_village",
+   "desc": "कुएँ से आवाज़ आती है, चमगादड़ों का झुंड उड़ता है",
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 620,
+     "y": 650,
+     "scale": 1.1,
+     "walking": false
+    },
+    {
+     "kind": "animal",
+     "preset": "bat",
+     "x": 700,
+     "y": 240,
      "scale": 1.3,
      "walking": true
     },
@@ -434,136 +3509,35 @@
       "name": "नैना",
       "body": "adult_standard",
       "skin": "skin_02",
-      "hair": "hair_02",
+      "hair": "hair_03",
       "expression": "scared"
-     },
-     "x": 420,
-     "y": 640,
-     "scale": 1.1,
-     "walking": true
-    },
-    {
-     "kind": "building",
-     "preset": "house",
-     "x": 1000,
-     "y": 640,
-     "scale": 1.1
-    },
-    {
-     "kind": "prop",
-     "preset": "lamp",
-     "x": 300,
-     "y": 620,
-     "scale": 0.9
-    }
-   ]
-  },
-  {
-   "id": 10,
-   "start": 520.0,
-   "dur": 55,
-   "world": "night_village",
-   "desc": "दो आर्यन — एक सामने, एक पीछे",
-   "objects": [
-    {
-     "kind": "character",
-     "preset": {
-      "name": "आर्यन",
-      "body": "adult_standard",
-      "skin": "skin_01",
-      "hair": "hair_05",
-      "expression": "angry"
      },
      "x": 340,
      "y": 640,
-     "scale": 1.2,
-     "walking": true
+     "scale": 1.1,
+     "walking": false
     },
     {
      "kind": "character",
      "preset": {
-      "name": "आर्यन",
+      "name": "विरेंद्र",
       "body": "adult_standard",
-      "skin": "skin_06",
-      "hair": "hair_05",
-      "expression": "surprise"
+      "skin": "skin_05",
+      "hair": "hair_02",
+      "expression": "angry"
      },
      "x": 900,
      "y": 640,
-     "scale": 1.2,
-     "walking": true
-    },
-    {
-     "kind": "character",
-     "preset": {
-      "name": "नैना",
-      "body": "adult_standard",
-      "skin": "skin_02",
-      "hair": "hair_02",
-      "expression": "scared"
-     },
-     "x": 620,
-     "y": 650,
-     "scale": 1.0,
-     "walking": true
-    },
-    {
-     "kind": "prop",
-     "preset": "tree_big",
-     "x": 150,
-     "y": 640,
-     "scale": 1.2
-    }
-   ]
-  },
-  {
-   "id": 11,
-   "start": 575.0,
-   "dur": 60,
-   "world": "night_village",
-   "desc": "सुनसान गाँव, जीप की रोशनी",
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "car",
-     "x": 980,
-     "y": 655,
-     "scale": 1.1
-    },
-    {
-     "kind": "building",
-     "preset": "hut",
-     "x": 300,
-     "y": 640,
-     "scale": 1.0
-    },
-    {
-     "kind": "building",
-     "preset": "hut",
-     "x": 620,
-     "y": 640,
-     "scale": 0.9
-    },
-    {
-     "kind": "prop",
-     "preset": "tree_big",
-     "x": 1180,
-     "y": 640,
-     "scale": 1.0
-    },
-    {
-     "kind": "character",
-     "preset": {
-      "name": "नैना",
-      "body": "adult_standard",
-      "skin": "skin_02",
-      "hair": "hair_02",
-      "expression": "sad"
-     },
-     "x": 500,
-     "y": 650,
      "scale": 1.1,
-     "walking": true
+     "walking": false
+    },
+    {
+     "kind": "prop",
+     "preset": "tree_big",
+     "x": 120,
+     "y": 640,
+     "scale": 1.2,
+     "walking": false
     }
    ]
   }

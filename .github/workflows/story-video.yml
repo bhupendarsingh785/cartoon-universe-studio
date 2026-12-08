@@ -25,9 +25,15 @@ jobs:
           sleep 2
           SHOTS_JSON=stories/kali-raat-shots.json FPS=12 OUT=story.mp4 python tools/render_story.py
           ls -la story.mp4
+          ffmpeg -v error -y -i story.mp4 -i stories/audio/kali-raat.mp3 \
+            -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest \
+            -movflags +faststart story-final.mp4
+          ls -la story-final.mp4
       - uses: actions/upload-artifact@v4
         with:
           name: story-video
-          path: story.mp4
+          path: |
+            story.mp4
+            story-final.mp4
           if-no-files-found: error
           retention-days: 14
