@@ -1,0 +1,24 @@
+{
+  "_source": "Animation timing research (Thomas & Johnston 'Illusion of Life', Williams 'Animator's Survival Kit', eye-tracking studies)",
+  "_note": "seconds me. Blink rate 15-20/min (avg 4s), expression hold, gesture duration",
+  "blink": { "interval_s": 4.0, "duration_s": 0.14, "doubleBlinkChance": 0.12 },
+  "breath": { "cycle_s": 3.6, "amplitude": 0.012 },
+  "head": { "nod_s": 0.42, "shake_s": 0.55, "tiltMax_deg": 12, "idleDrift_s": 7 },
+  "gesture": {
+    "wave_s": 1.4, "point_s": 1.1, "namaste_s": 1.6, "pray_s": 2.5,
+    "clap_s": 0.8, "think_s": 1.8, "salute_s": 0.9
+  },
+  "expression": {
+    "change_s": 0.18, "hold_s": 2.2,
+    "scared_brow": 0.35, "angry_brow": 0.45, "sad_brow": -0.30, "surprise_brow": -0.40
+  },
+  "walk": {
+    "anticipation_s": 0.20, "startup_s": 0.50, "stop_s": 0.60,
+    "turn_s": 0.30, "sit_s": 1.30, "stand_s": 1.35, "lie_down_s": 1.6, "get_up_s": 1.9
+  },
+  "animal": { "head_bob_s": 0.9, "tail_wag_s": 0.55, "ear_flick_s": 1.7, "graze_cycle_s": 2.4 },
+  "speech": {
+    "words_per_sec": 4.2, "mouth_open_max": 0.85,
+    "syllable_s": 0.24, "pause_comma_s": 0.18, "pause_full_s": 0.35
+  }
+}

@@ -70,5 +70,119 @@
    "rhythm": 0.3,
    "dur": 8.0
   }
+ },
+ "thunder": {
+  "file": "thunder.ogg",
+  "bytes": 143493,
+  "source": "https://commons.wikimedia.org/wiki/File%3AThunder.ogg",
+  "license": "cc by 3.0",
+  "title": "File:Thunder.ogg",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Bidgee\" title=\"User:Bidgee\">Bidgee</a",
+  "analysis": {
+   "bands": {
+    "low": 0.856,
+    "mid": 0.092,
+    "high": 0.005,
+    "top": 0.002
+   },
+   "peak": 0.402,
+   "rhythm": 0.46,
+   "dur": 8.0
+  }
+ },
+ "wind": {
+  "file": "wind.wav",
+  "bytes": 3938518,
+  "source": "https://commons.wikimedia.org/wiki/File%3AWind_outside_atmosphere_%28Gravity_Sound%29.wav",
+  "license": "cc by 4.0",
+  "title": "File:Wind outside atmosphere (Gravity Sound).wav",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.gravitysound.studio/\">",
+  "analysis": {
+   "bands": {
+    "low": 0.42,
+    "mid": 0.509,
+    "high": 0.07,
+    "top": 0.001
+   },
+   "peak": 0.327,
+   "rhythm": 1.18,
+   "dur": 8.0
+  }
+ },
+ "river": {
+  "file": "river.mp3",
+  "bytes": 187958,
+  "source": "https://commons.wikimedia.org/wiki/File%3ARiver_flowing_%28Gravity_Sound%29.mp3",
+  "license": "cc by 4.0",
+  "title": "File:River flowing (Gravity Sound).mp3",
+  "artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.gravitysound.studio/\">",
+  "analysis": {
+   "bands": {
+    "low": 0.05,
+    "mid": 0.666,
+    "high": 0.225,
+    "top": 0.055
+   },
+   "peak": 0.809,
+   "rhythm": 0.18,
+   "dur": 8.0
+  }
+ },
+ "rain": {
+  "file": "rain.ogg",
+  "bytes": 226945,
+  "source": "https://commons.wikimedia.org/wiki/File%3ARain_and_thunder.ogg",
+  "license": "public domain",
+  "title": "File:Rain and thunder.ogg",
+  "artist": "<a href=\"//commons.wikimedia.org/wiki/User:Caesar\" title=\"User:Caesar\">User:Caes",
+  "analysis": {
+   "bands": {
+    "low": 0.836,
+    "mid": 0.149,
+    "high": 0.005,
+    "top": 0.002
+   },
+   "peak": 0.414,
+   "rhythm": 0.82,
+   "dur": 8.0
+  }
+ },
+ "footsteps": {
+  "file": "footsteps.wav",
+  "bytes": 100652,
+  "source": "https://commons.wikimedia.org/wiki/File%3ALL-Q1860_%28eng%29-Grendelkhan-footsteps.wav",
+  "license": "cc0",
+  "title": "File:LL-Q1860 (eng)-Grendelkhan-footsteps.wav",
+  "artist": "<ul><li>Speaker: <a href=\"//lingualibre.org/wiki/Q929501\" class=\"extiw\" title=\"l",
+  "analysis": {
+   "bands": {
+    "low": 0.095,
+    "mid": 0.889,
+    "high": 0.007,
+    "top": 0.009
+   },
+   "peak": 0.437,
+   "rhythm": 1.94,
+   "dur": 1.0
+  }
+ },
+ "bell": {
+  "file": "bell.ogg",
+  "bytes": 61149,
+  "source": "https://commons.wikimedia.org/wiki/File%3AGlockenSMarco.ogg",
+  "license": "public domain",
+  "title": "File:GlockenSMarco.ogg",
+  "artist": "Mafs",
+  "analysis": {
+   "bands": {
+    "low": 0.321,
+    "mid": 0.651,
+    "high": 0.019,
+    "top": 0.0
+   },
+   "peak": 0.338,
+   "rhythm": 0.3,
+   "dur": 8.0
+  }
  }
 }

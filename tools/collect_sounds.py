@@ -12,17 +12,17 @@ OUT.mkdir(parents=True, exist_ok=True)
 MAN = OUT / "manifest.json"
 
 WANTED = {
-    "rain":       ["rain sounds", "rainfall ambience"],
-    "rain_heavy": ["heavy rain sounds", "thunderstorm rain"],
-    "thunder":    ["thunder sound", "thunder rumble"],
+    "rain":       ["rainfall", "rain recording", "rain noise"],
+    "rain_heavy": ["downpour", "monsoon rain"],
+    "thunder":    ["thunderclap", "thunder rumble"],
     "wind":       ["wind ambience", "howling wind", "wind blowing trees"],
     "fire":       ["fire crackling", "campfire sound"],
     "crickets":   ["crickets chirping", "cricket insect sound", "night insects"],
     "birds":      ["birds chirping", "bird song forest", "sparrows chirping"],
-    "river":      ["river flowing", "stream water"],
+    "river":      ["river ambience", "stream recording", "water flowing"],
     "village":    ["village ambience india", "market crowd"],
-    "footsteps":  ["footsteps gravel", "walking footsteps"],
-    "bell":       ["temple bell", "church bell"],
+    "footsteps":  ["footsteps", "walking on gravel"],
+    "bell":       ["temple bell", "ghanta", "singing bowl"],
 }
 
 def api(url):

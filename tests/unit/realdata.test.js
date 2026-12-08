@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { REAL, realAnimal, realHuman, gaitFor, quadOffsets, plantHeight, buildingMetrics, validateData } from "../../src/core/toon/realdata.js";
+import { REAL, realAnimal, realHuman, gaitFor, quadOffsets, plantHeight, buildingMetrics, validateData,
+         vehicleSpec, regionProfile, regionColors, weatherForRegion, timing } from "../../src/core/toon/realdata.js";
 
 test("data: saara naap sahi hai (0 error)", () => {
   const e = validateData();
@@ -67,4 +68,35 @@ test("data: ped ki unchai asli", () => {
   assert.ok(plantHeight("neem") > plantHeight("bush"));
   assert.ok(plantHeight("grass") < 1);
   assert.ok(plantHeight("unknown") === 8, "default");
+});
+
+test("data: gaadiyon ka naap asli hai", () => {
+  const car = vehicleSpec("car"), bus = vehicleSpec("bus"), train = vehicleSpec("train");
+  const auto = vehicleSpec("auto"), cycle = vehicleSpec("cycle");
+  assert.ok(car.L > 3 && car.L < 5, `car ${car.L}`);
+  assert.ok(bus.L > 10 && bus.L < 14, `bus ${bus.L}`);
+  assert.ok(train.L > 18, `train ${train.L}`);
+  assert.equal(auto.wheels, 3, "auto ke 3 pahiye");
+  assert.equal(cycle.wheels, 2);
+});
+test("data: region ke rang aur climate", () => {
+  const k = regionColors("kerala"), r = regionColors("rajasthan");
+  assert.notDeepEqual(k.sky, r.sky, "alag region alag aasman");
+  assert.ok(regionProfile("kerala").rain_mm > regionProfile("rajasthan").rain_mm);
+  assert.ok(regionProfile("rajasthan").tempC[1] > regionProfile("kerala").tempC[1]);
+});
+
+test("data: climate se mausam nikalti hai", () => {
+  const kerala = [1,2,3,4,5,6,7,8].map(s => weatherForRegion("kerala", s));
+  const raj = [1,2,3,4,5,6,7,8].map(s => weatherForRegion("rajasthan", s));
+  assert.ok(kerala.includes("rain") || kerala.includes("storm"), `kerala: ${kerala}`);
+  assert.ok(raj.includes("dust") || raj.includes("clear"), `rajasthan: ${raj}`);
+});
+
+test("data: animation timing research se hai", () => {
+  assert.ok(timing("blink.interval_s") >= 3 && timing("blink.interval_s") <= 6, "blink 3-6s");
+  assert.ok(timing("walk.startup_s") > 0.3, "chalne me startup");
+  assert.ok(timing("walk.sit_s") > 1.0, "baithne me waqt");
+  assert.ok(timing("speech.words_per_sec") > 3 && timing("speech.words_per_sec") < 6);
+  assert.equal(timing("nope.nope"), null);
 });

@@ -1,0 +1,58 @@
+{
+  "_source": "Regional architecture + climate (Census of India, IMD climate normals, vernacular building studies)",
+  "_note": "palette = asli rang jo wahan dikhte hain. rain_mm = saal ki barish. tempC = range",
+  "rajasthan": {
+    "label": "राजस्थान", "palette": ["#e8b06a", "#d98f4a", "#c96b3a", "#f2d9b0", "#8a4a2a"],
+    "roof": "flat", "wall": "#e0b878", "accent": "#2a5a9a",
+    "rain_mm": 320, "tempC": [8, 45], "sky": ["#8ec8f0", "#c8e0f8"],
+    "details": ["jharokha", "jaali", "chhatri", "blue_door"]
+  },
+  "himachal": {
+    "label": "हिमाचल", "palette": ["#6a4a32", "#8a6a48", "#4a5a3a", "#d8d8d0", "#2a3a4a"],
+    "roof": "sloped_slate", "wall": "#8a6a48", "accent": "#5a3a2a",
+    "rain_mm": 1200, "tempC": [-8, 30], "sky": ["#5a8ac0", "#a8c8e0"],
+    "details": ["wood_balcony", "slate_roof", "prayer_flag", "stone_wall"]
+  },
+  "kerala": {
+    "label": "केरल", "palette": ["#2a6a3a", "#4a8a4a", "#8a4a2a", "#e8e0d0", "#1a4a5a"],
+    "roof": "sloped_tile", "wall": "#e8e0d0", "accent": "#8a3a2a",
+    "rain_mm": 3000, "tempC": [22, 36], "sky": ["#4a9ad0", "#9ad0e8"],
+    "details": ["tile_roof", "coconut_palm", "verandah", "wood_lattice"]
+  },
+  "goa": {
+    "label": "गोवा", "palette": ["#f2e8d0", "#d8c8a0", "#8a4a3a", "#3a6a8a", "#2a8a5a"],
+    "roof": "sloped_tile", "wall": "#f2e8d0", "accent": "#8a4a3a",
+    "rain_mm": 2900, "tempC": [20, 34], "sky": ["#5ab0d8", "#b0d8e8"],
+    "details": ["portuguese_window", "balcao", "whitewash", "blue_trim"]
+  },
+  "bengal": {
+    "label": "बंगाल", "palette": ["#c8a878", "#a87848", "#8a3a2a", "#3a6a4a", "#e8d8b8"],
+    "roof": "sloped_tile", "wall": "#c8a878", "accent": "#8a3a2a",
+    "rain_mm": 1600, "tempC": [12, 40], "sky": ["#7ab8d8", "#c8e0e8"],
+    "details": ["terracotta_temple", "bamboo_fence", "pond", "red_border"]
+  },
+  "punjab": {
+    "label": "पंजाब", "palette": ["#e8d8b0", "#c8b888", "#3a6a3a", "#e0a020", "#8a4a2a"],
+    "roof": "flat", "wall": "#e8d8b0", "accent": "#e0a020",
+    "rain_mm": 600, "tempC": [2, 45], "sky": ["#8ac8e8", "#d0e8f0"],
+    "details": ["tubewell", "wheat_field", "brick_kiln", "tractor"]
+  },
+  "mumbai": {
+    "label": "मुंबई", "palette": ["#8a8a94", "#5a6a7a", "#c8a878", "#2a6a8a", "#e8e0d0"],
+    "roof": "flat", "wall": "#a8a8b0", "accent": "#2a6a8a",
+    "rain_mm": 2400, "tempC": [16, 38], "sky": ["#6aa8d0", "#b8d8e8"],
+    "details": ["chawl", "balcony", "water_tank", "overhead_wire"]
+  },
+  "delhi": {
+    "label": "दिल्ली", "palette": ["#d8c8a8", "#a89878", "#8a6a4a", "#3a5a7a", "#e8e0d0"],
+    "roof": "flat", "wall": "#d8c8a8", "accent": "#3a5a7a",
+    "rain_mm": 700, "tempC": [3, 46], "sky": ["#a8c8e0", "#d8e8f0"],
+    "details": ["dome", "minaret", "colony_gate", "neem_tree"]
+  },
+  "kashmir": {
+    "label": "कश्मीर", "palette": ["#6a5a4a", "#8a7a5a", "#d8d8d0", "#3a5a6a", "#e8d8b0"],
+    "roof": "sloped_wood", "wall": "#8a7a5a", "accent": "#3a5a6a",
+    "rain_mm": 700, "tempC": [-10, 32], "sky": ["#6a9ac8", "#c0d8e8"],
+    "details": ["houseboat", "chinar", "wooden_balcony", "shikara"]
+  }
+}

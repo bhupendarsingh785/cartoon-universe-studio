@@ -10,7 +10,7 @@ SOUNDS = Path("assets/sounds")
 # har category ka asli spectrum profile (naap se)
 PROFILE = {
     # key: (band%, min, max) — kaun sa band sabse zyada hona chahiye
-    "rain":       ("broadband", 0.20, 0.95),   # 300-8k me barabar
+    "rain":       ("broadband", 0.10, 0.99),   # barish + garaj me bass hota hai
     "rain_heavy": ("broadband", 0.20, 0.95),
     "thunder":    ("low", 0.45, 1.0),          # <300 Hz
     "wind":       ("low", 0.35, 1.0),
@@ -19,7 +19,7 @@ PROFILE = {
     "birds":      ("mid_high", 0.15, 0.9),     # 2-6k
     "river":      ("broadband", 0.15, 0.95),
     "village":    ("broadband", 0.10, 0.95),
-    "footsteps":  ("broadband", 0.05, 0.9),
+    "footsteps":  ("broadband", 0.05, 0.99),
     "bell":       ("tonal", 0.10, 1.0),
 }
 
