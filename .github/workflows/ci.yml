@@ -16,6 +16,10 @@ jobs:
           node-version: "20"
       - name: check (files, syntax, imports)
         run: node tools/check.js
+      - name: edge cases
+        run: node tools/edge_test.js
+      - name: runtime bug hunt
+        run: node tools/bug_hunt.js
       - name: tests
         run: npm test
       - name: smoke (headless browser)

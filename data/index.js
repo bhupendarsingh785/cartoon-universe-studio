@@ -1,4 +1,5 @@
 // AUTO-GENERATED from data/*.json — JSON import assertion ki zaroorat nahi
+// badlav karna ho to JSON file badlo, phir: node tools/gen_data.js
 export const ANIMALS = {
  "_source": "Asli jaanwaron ke naap (zoology). body_m = sir-se-poonchh, shoulder_m = kandhe ki unchai, kg = wazan",
  "_note": "legF = taang ki lambai / kandhe ki unchai — engine isi se pair banata hai",

@@ -60,6 +60,20 @@ for (const f of files) {
   }
 }
 
+// data/index.js JSON se sync hai?
+try {
+  const idx = await readFile(join(ROOT, "data/index.js"), "utf8");
+  const names = ["animals","humans","gait","world","vehicles","regions","animation",
+                 "props","expressions","sky","physics","names","outfits","palettes","density"];
+  for (const n of names) {
+    const raw = await readFile(join(ROOT, `data/${n}.json`), "utf8");
+    const sample = JSON.stringify(JSON.parse(raw), null, 1).slice(0, 120);
+    if (!idx.includes(sample)) problems.push(`data/index.js purana: ${n}.json badla hai — "node tools/gen_data.js" chalao`);
+  }
+} catch (e) {
+  problems.push("data/index.js check fail: " + e.message);
+}
+
 console.log(`files: ${files.length} | js: ${jsCount}`);
 if (problems.length) {
   console.log(`\n❌ ${problems.length} problem:`);

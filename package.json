@@ -8,7 +8,11 @@
     "test": "node --test tests/unit tests/integration",
     "test:unit": "node --test tests/unit",
     "serve": "python3 -m http.server 8080",
-    "check": "node tools/check.js"
+    "check": "node tools/check.js",
+    "test:edge": "node tools/edge_test.js",
+    "test:bugs": "node tools/bug_hunt.js",
+    "data": "node tools/gen_data.js",
+    "all": "node tools/check.js && node tools/edge_test.js && node tools/bug_hunt.js && npm test"
   },
   "license": "MIT"
 }

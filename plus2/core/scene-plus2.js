@@ -267,8 +267,17 @@ export function buildScenePlus2(shot) {
   // bheed asli density data se (Census + traffic surveys)
   const settle = shot.settlement || (Wd.label && /गाँव/.test(Wd.label) ? "village"
     : /शहर|मुंबई|दिल्ली/.test(Wd.label || "") ? "city" : "town");
-  const dens = densityFor(settle, time, (shot.weather && shot.weather.type) || "clear");
-  const crowdN = shot.crowd ?? (legacy ? 0 : (Wd.crowd || dens.crowd));
+  // weather string bhi ho sakta hai ("rain") ya object ({type:"rain"}) — dono chalein
+  const wKind = typeof shot.weather === "string" ? shot.weather
+    : (shot.weather && shot.weather.type) || "clear";
+  const dens = densityFor(settle, time, wKind);
+  // suraksha seema — 60 se zyada log frame ko dheema kar dete hain
+  const CROWD_MAX = 60;
+  const rawCrowd = shot.crowd;
+  const wantCrowd = (typeof rawCrowd === "number" && Number.isFinite(rawCrowd))
+    ? rawCrowd
+    : (legacy ? 0 : (Wd.crowd ?? dens.crowd));
+  const crowdN = Math.max(0, Math.min(CROWD_MAX, Math.round(wantCrowd)));
   for (let i = 0; i < crowdN; i++) {
     const [y0, y1] = r.pick(bands);
     const y = r.range(y0, y1);
