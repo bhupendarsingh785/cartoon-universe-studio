@@ -1,0 +1,21 @@
+{
+  "_source": "Biomechanics (Winter, Human Locomotion; Hildebrand 1966 gait diagrams)",
+  "_note": "duty = zameen par pair ka hissa; cadence = steps/min; stride = kadam ki lambai / unchai",
+  "human": {
+    "walk": { "speed_mps": 1.4, "cadence": 110, "strideF": 0.75, "duty": 0.62, "bobF": 0.018 },
+    "slow_walk": { "speed_mps": 0.8, "cadence": 88, "strideF": 0.62, "duty": 0.68, "bobF": 0.012 },
+    "fast_walk": { "speed_mps": 1.9, "cadence": 128, "strideF": 0.85, "duty": 0.58, "bobF": 0.022 },
+    "run": { "speed_mps": 3.5, "cadence": 160, "strideF": 1.30, "duty": 0.35, "bobF": 0.045 },
+    "sprint": { "speed_mps": 6.5, "cadence": 190, "strideF": 1.75, "duty": 0.25, "bobF": 0.060 },
+    "old_walk": { "speed_mps": 0.9, "cadence": 95, "strideF": 0.60, "duty": 0.70, "bobF": 0.014 },
+    "child_walk": { "speed_mps": 1.0, "cadence": 130, "strideF": 0.70, "duty": 0.62, "bobF": 0.020 }
+  },
+  "quadruped": {
+    "_note": "walk = lateral sequence LH-LF-RH-RF; trot = tirchhe pair; gallop = hawa me pal",
+    "walk":    { "seq": ["LH", "LF", "RH", "RF"], "offsets": [0, 0.25, 0.5, 0.75], "duty": 0.65, "suspension": 0.0 },
+    "trot":    { "seq": ["LH", "RF", "RH", "LF"], "offsets": [0, 0, 0.5, 0.5], "duty": 0.45, "suspension": 0.0 },
+    "canter":  { "seq": ["RH", "LH", "LF", "RF"], "offsets": [0, 0.17, 0.42, 0.67], "duty": 0.40, "suspension": 0.08 },
+    "gallop":  { "seq": ["RH", "LH", "LF", "RF"], "offsets": [0, 0.10, 0.30, 0.55], "duty": 0.30, "suspension": 0.22 },
+    "hop":     { "seq": ["LH", "RH"], "offsets": [0, 0], "duty": 0.30, "suspension": 0.40 }
+  }
+}
