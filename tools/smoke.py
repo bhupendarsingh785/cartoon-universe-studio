@@ -1,19 +1,34 @@
 #!/usr/bin/env python3
 """Headless smoke test: app khulta hai, canvas par kuch dikhta hai."""
-import asyncio, sys, subprocess
+import asyncio, sys, subprocess, threading, functools, http.server, socketserver
 from pathlib import Path
 from playwright.async_api import async_playwright
 
 ROOT = Path(__file__).resolve().parent.parent
+PORT = 8731
+
+
+class Quiet(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, *a):
+        pass
+
+
+def serve():
+    handler = functools.partial(Quiet, directory=str(ROOT))
+    socketserver.TCPServer.allow_reuse_address = True
+    httpd = socketserver.TCPServer(("127.0.0.1", PORT), handler)
+    threading.Thread(target=httpd.serve_forever, daemon=True).start()
+    return httpd
 
 async def main():
+    serve()
     errors = []
     async with async_playwright() as p:
         b = await p.chromium.launch(args=["--no-sandbox"])
         pg = await b.new_page(viewport={"width": 1280, "height": 800})
         pg.on("pageerror", lambda e: errors.append(str(e)))
         pg.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
-        await pg.goto(f"file://{ROOT}/index.html")
+        await pg.goto(f"http://127.0.0.1:{PORT}/index.html")
         await pg.wait_for_timeout(2500)
         # canvas par kuch draw hua?
         stats = await pg.evaluate("""() => {
