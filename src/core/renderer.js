@@ -24,7 +24,7 @@ export function createRenderer({ bus } = {}) {
   // --- character: ek hi jagah se poori drawing ---
   function drawCharacter(c, obj, t = 0, moving = false) {
     const body = BODY_TEMPLATES[c.body.template] || BODY_TEMPLATES.adult_standard;
-    const H = 240 * (c.body.height || 1) * (obj.scale || 1);   // pixel height
+    const H = 300 * (c.body.height || 1) * (obj.scale || 1);   // pixel height
     const headH = H / body.headUnits;
     const skin = SKINS[c.appearance.skin] || "#e8b48c";
     const hair = HAIRS[c.appearance.hair] || HAIRS.hair_01;
@@ -39,8 +39,8 @@ export function createRenderer({ bus } = {}) {
     const hipY = -H * 0.42;
     const shoulderY = -H * 0.72;
     const headY = -H * 0.84;
-    const shoulderW = headH * body.shoulderW * 0.55;
-    const hipW = headH * body.hipW * 0.5;
+    const shoulderW = headH * body.shoulderW * 0.95;
+    const hipW = headH * body.hipW * 0.82;
 
     // parchhai
     ctx.save();
