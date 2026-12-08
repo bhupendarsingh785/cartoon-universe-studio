@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body>
+<canvas id="c" width="1280" height="720"></canvas>
+<script type="module">
+import { buildScene, drawSceneFrame } from "../src/core/toon/scene.js";
+const ctx = document.getElementById("c").getContext("2d", { alpha: false });
+const out = [];
+
+function bench(name, shot, frames = 30) {
+  const t0 = performance.now();
+  const S = buildScene(shot);
+  const tBuild = performance.now() - t0;
+  const t1 = performance.now();
+  for (let i = 0; i < frames; i++) drawSceneFrame(ctx, S, i / 24);
+  const tDraw = (performance.now() - t1) / frames;
+  // brightness
+  const d = ctx.getImageData(0, 0, 1280, 720).data;
+  let sum = 0, n = 0;
+  for (let i = 0; i < d.length; i += 4 * 37) { sum += (d[i] + d[i + 1] + d[i + 2]) / 3; n++; }
+  out.push({ name, build: +tBuild.toFixed(1), msPerFrame: +tDraw.toFixed(2), fps: +(1000 / tDraw).toFixed(1), brightness: +(sum / n).toFixed(1) });
+}
+
+bench("gaon2 din", { id: 1, dur: 4, world: "gaon2", time: "day", crowd: 12, traffic: 6 });
+bench("shehar2 din", { id: 1, dur: 4, world: "shehar2", time: "day", crowd: 20, traffic: 10 });
+bench("ghana_jungle raat", { id: 1, dur: 4, world: "ghana_jungle", time: "night", crowd: 6 });
+bench("room raat", { id: 1, dur: 4, world: "room", time: "night" });
+bench("station raat", { id: 1, dur: 4, world: "station", time: "night", crowd: 10, traffic: 4 });
+bench("jheel din barish", { id: 1, dur: 4, world: "jheel", time: "day", weather: "rain", crowd: 8 });
+bench("parvat din barf", { id: 1, dur: 4, world: "parvat", time: "day", weather: "snow", crowd: 6 });
+bench("gufa_andar raat", { id: 1, dur: 4, world: "gufa_andar", time: "night" });
+
+window.RESULT = out;
+window.DONE = true;
+</script></body></html>
