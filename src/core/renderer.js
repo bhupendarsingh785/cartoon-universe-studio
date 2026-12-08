@@ -56,21 +56,20 @@ export function createRenderer({ bus } = {}) {
     const stride = c.gait ? c.gait.stride : 0.72;
     const ph = moving ? PH.walkPhase(t, spd, stride) : 0;
     const bob = moving ? PH.hipBob(ph, H * 0.012) : 0;
-    const legA = moving ? PH.legSwing(ph) : 0;
+    const legA = moving ? PH.legSwing(ph, 0.38) : 0;
     const armA = moving ? PH.armSwing(ph) : 0;
     const twist = moving ? PH.torsoTwist(ph) : 0;
     ctx.translate(0, -bob);
 
-    // taang — physics ke kon se (aage/peeche)
-    ctx.fillStyle = shade(skin, -0.22);
+    // taang — peeche wali pehle (depth sahi)
+    ctx.fillStyle = shade(skin, -0.30);
     const legW = headH * 0.17;
-    for (const side of [-1, 1]) {
+    const drawLeg = (side) => {
       const ang = side === 1 ? legA : -legA;
       ctx.save();
       ctx.translate(side * hipW * 0.5, hipY);
       ctx.rotate(ang);
       roundRect(-legW / 2, 0, legW, H * 0.42, legW * 0.4);
-      // ghutna
       const kn = moving ? PH.kneeBend(ph + (side === 1 ? 0 : 0.5)) : 0;
       if (kn > 0.02) {
         ctx.translate(0, H * 0.24);
@@ -78,7 +77,8 @@ export function createRenderer({ bus } = {}) {
         roundRect(-legW / 2, 0, legW, H * 0.18, legW * 0.4);
       }
       ctx.restore();
-    }
+    };
+    drawLeg(-1);
 
     // dhad (torso)
     ctx.fillStyle = obj.props && obj.props.color ? obj.props.color : "#c0392b";
@@ -91,17 +91,24 @@ export function createRenderer({ bus } = {}) {
     ctx.closePath();
     ctx.fill();
 
-    // baazu — physics se ulta jhoolta
-    ctx.fillStyle = shade(obj.props && obj.props.color ? obj.props.color : "#c0392b", -0.12);
+    // baazu — kandhe ke BAHAR, peeche wala pehle
     const armW = headH * 0.15;
-    for (const side of [-1, 1]) {
+    const sleeve = shade(obj.props && obj.props.color ? obj.props.color : "#c0392b", -0.12);
+    const drawArm = (side) => {
       const ang = side === 1 ? armA : -armA;
+      ctx.fillStyle = sleeve;
       ctx.save();
-      ctx.translate(side * (shoulderW - armW * 0.5), shoulderY);
+      ctx.translate(side * shoulderW, shoulderY + headH * 0.04);
       ctx.rotate(ang);
-      roundRect(-armW / 2, 0, armW, H * 0.30, armW * 0.5);
+      roundRect(-armW / 2, 0, armW, H * 0.26, armW * 0.5);
+      ctx.fillStyle = skin;
+      roundRect(-armW * 0.42, H * 0.26, armW * 0.84, H * 0.09, armW * 0.42);
       ctx.restore();
-    }
+    };
+    drawArm(-1);
+    drawLeg(1);
+
+    drawArm(1);
 
     // gardan
     ctx.fillStyle = shade(skin, -0.15);
