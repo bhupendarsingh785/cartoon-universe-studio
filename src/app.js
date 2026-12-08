@@ -19,7 +19,8 @@ async function main() {
     el.className = `status ${kind}`;
   };
 
-  function draw() {
+  let clock = 0;
+  function draw(t = clock) {
     if (!scene) {
       renderer.clear(stage.width, stage.height, CONFIG.colors.background);
       return;
@@ -29,7 +30,7 @@ async function main() {
       animals: new Map(animals.list().map((a) => [a.id, a])),
       buildings: new Map(buildings.list().map((b) => [b.id, b])),
       props: new Map(props.list().map((p) => [p.id, p])),
-    });
+    }, t);
   }
 
   async function newProject() {
@@ -46,14 +47,14 @@ async function main() {
     const car = props.createObject({ preset: "car" });
     scenes.addObject(scene.id, { kind: "prop", ref: car.id, x: 980, y: 660, z: 2 });
     const dg = animals.createAnimal({ preset: "dog" });
-    scenes.addObject(scene.id, { kind: "animal", ref: dg.id, x: 560, y: 655, z: 3 });
+    scenes.addObject(scene.id, { kind: "animal", ref: dg.id, x: 560, y: 655, z: 3, props: { walking: true } });
     timeline.configure({ frameRate: project.frameRate, totalFrames: scene.duration });
     const c = characters.createCharacter({
       name: "नैना",
       body: { template: "adult_standard" },
       appearance: { skin: "skin_02", hair: "hair_02", eyes: "eyes_01", expression: "neutral" },
     });
-    const obj = scenes.addObject(scene.id, { kind: "character", ref: c.id, x: 320, y: 600, scale: 1.2 });
+    const obj = scenes.addObject(scene.id, { kind: "character", ref: c.id, x: 320, y: 600, scale: 1.2, props: { walking: true, talking: true } });
     keyframes.setKey(obj.id, "x", 0, 320);
     keyframes.setKey(obj.id, "x", scene.duration - 1, 980);
     selected = obj.id;
@@ -143,8 +144,21 @@ async function main() {
   bus.on("anim:frame", ({ frame }) => {
     scrub.value = frame;
     $("#frameLabel").textContent = `${frame} / ${scene ? scene.duration : 0}`;
-    draw();
+    clock = frame / 12;
+    draw(clock);
   });
+
+  // hamesha chalta render loop — ped jhoolte rahein, kadam chalte rahein
+  let rafId = null, last = 0;
+  function loop(ts) {
+    if (!last) last = ts;
+    const dt = (ts - last) / 1000; last = ts;
+    if (!timeline.state().playing) clock += dt;
+    draw(clock);
+    rafId = requestAnimationFrame(loop);
+  }
+  rafId = requestAnimationFrame(loop);
+  app.lifecycle.register(() => { if (rafId) cancelAnimationFrame(rafId); });
 
   // canvas par tap = kirdaar chuno
   stage.addEventListener("pointerdown", (ev) => {

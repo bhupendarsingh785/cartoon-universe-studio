@@ -3,6 +3,7 @@ import { ANIMALS } from "../modules/animals/animal-presets.js";
 import { BUILDINGS } from "../modules/buildings/building-presets.js";
 import { PROPS } from "../modules/objects/object-presets.js";
 import { WORLDS } from "../modules/worlds/world-presets.js";
+import * as PH from "./physics.js";
 
 // Canvas 2D renderer — data se drawing, koi hardcoded art nahi.
 export function createRenderer({ bus } = {}) {
@@ -21,7 +22,7 @@ export function createRenderer({ bus } = {}) {
   }
 
   // --- character: ek hi jagah se poori drawing ---
-  function drawCharacter(c, obj, t = 0) {
+  function drawCharacter(c, obj, t = 0, moving = false) {
     const body = BODY_TEMPLATES[c.body.template] || BODY_TEMPLATES.adult_standard;
     const H = 240 * (c.body.height || 1) * (obj.scale || 1);   // pixel height
     const headH = H / body.headUnits;
@@ -50,27 +51,57 @@ export function createRenderer({ bus } = {}) {
     ctx.fill();
     ctx.restore();
 
-    // taang
+    // --- PHYSICS: chaal ---
+    const spd = c.gait ? c.gait.speed : PH.speedFromHeight((c.body.height || 1) * 1.65);
+    const stride = c.gait ? c.gait.stride : 0.72;
+    const ph = moving ? PH.walkPhase(t, spd, stride) : 0;
+    const bob = moving ? PH.hipBob(ph, H * 0.012) : 0;
+    const legA = moving ? PH.legSwing(ph) : 0;
+    const armA = moving ? PH.armSwing(ph) : 0;
+    const twist = moving ? PH.torsoTwist(ph) : 0;
+    ctx.translate(0, -bob);
+
+    // taang — physics ke kon se (aage/peeche)
     ctx.fillStyle = shade(skin, -0.22);
     const legW = headH * 0.17;
-    roundRect(-hipW * 0.55 - legW / 2, hipY, legW, H * 0.42, legW * 0.4);
-    roundRect(hipW * 0.55 - legW / 2, hipY, legW, H * 0.42, legW * 0.4);
+    for (const side of [-1, 1]) {
+      const ang = side === 1 ? legA : -legA;
+      ctx.save();
+      ctx.translate(side * hipW * 0.5, hipY);
+      ctx.rotate(ang);
+      roundRect(-legW / 2, 0, legW, H * 0.42, legW * 0.4);
+      // ghutna
+      const kn = moving ? PH.kneeBend(ph + (side === 1 ? 0 : 0.5)) : 0;
+      if (kn > 0.02) {
+        ctx.translate(0, H * 0.24);
+        ctx.rotate(kn);
+        roundRect(-legW / 2, 0, legW, H * 0.18, legW * 0.4);
+      }
+      ctx.restore();
+    }
 
     // dhad (torso)
     ctx.fillStyle = obj.props && obj.props.color ? obj.props.color : "#c0392b";
     ctx.beginPath();
-    ctx.moveTo(-shoulderW, shoulderY);
-    ctx.lineTo(shoulderW, shoulderY);
+    const tW = twist * headH;
+    ctx.moveTo(-shoulderW + tW, shoulderY);
+    ctx.lineTo(shoulderW + tW, shoulderY);
     ctx.lineTo(hipW, hipY + headH * 0.1);
     ctx.lineTo(-hipW, hipY + headH * 0.1);
     ctx.closePath();
     ctx.fill();
 
-    // baazu
+    // baazu — physics se ulta jhoolta
     ctx.fillStyle = shade(obj.props && obj.props.color ? obj.props.color : "#c0392b", -0.12);
     const armW = headH * 0.15;
-    roundRect(-shoulderW - armW * 0.3, shoulderY, armW, H * 0.3, armW * 0.5);
-    roundRect(shoulderW - armW * 0.7, shoulderY, armW, H * 0.3, armW * 0.5);
+    for (const side of [-1, 1]) {
+      const ang = side === 1 ? armA : -armA;
+      ctx.save();
+      ctx.translate(side * (shoulderW - armW * 0.5), shoulderY);
+      ctx.rotate(ang);
+      roundRect(-armW / 2, 0, armW, H * 0.30, armW * 0.5);
+      ctx.restore();
+    }
 
     // gardan
     ctx.fillStyle = shade(skin, -0.15);
@@ -135,7 +166,11 @@ export function createRenderer({ bus } = {}) {
     ctx.beginPath();
     if (ex.mouth === "smile") ctx.arc(0, mY - headH * 0.03, mW, 0.15 * Math.PI, 0.85 * Math.PI);
     else if (ex.mouth === "frown") ctx.arc(0, mY + headH * 0.05, mW, 1.15 * Math.PI, 1.85 * Math.PI);
-    else if (ex.mouth === "open") { ctx.ellipse(0, mY, mW * 0.6, mW * 0.85, 0, 0, Math.PI * 2); ctx.fillStyle = "#5a2420"; ctx.fill(); }
+    else if (ex.mouth === "open" || (obj.props && obj.props.talking)) {
+      const mo = obj.props && obj.props.talking ? PH.mouthOpen(t, 4.2) : 1;
+      ctx.ellipse(0, mY, mW * 0.6, mW * (0.3 + 0.7 * mo), 0, 0, Math.PI * 2);
+      ctx.fillStyle = "#5a2420"; ctx.fill();
+    }
     else { ctx.moveTo(-mW, mY); ctx.lineTo(mW, mY); }
     ctx.stroke();
 
@@ -168,7 +203,7 @@ export function createRenderer({ bus } = {}) {
 
 
   // ---------------- jaanwar ----------------
-  function drawAnimal(a, obj) {
+  function drawAnimal(a, obj, t = 0, moving = false) {
     const p = ANIMALS[a.preset] || ANIMALS.dog;
     const S = 300 * p.size * (a.scale || 1) * (obj.scale || 1);
     const col = a.color || p.color;
@@ -181,20 +216,41 @@ export function createRenderer({ bus } = {}) {
     ctx.beginPath(); ctx.ellipse(0, 0, S * 0.42, S * 0.09, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
 
     const bodyH = S * 0.30, bodyW = S * 0.62, legH = S * 0.30;
-    // taang
+    // --- PHYSICS: jaanwar ki chaal ---
+    const aspd = PH.animalSpeed(p.size);
+    const aphase = moving ? PH.walkPhase(t, aspd, 0.5 * p.size + 0.25) : 0;
+    const hop = p.legs === 2 && moving ? PH.birdHop(aphase) * S * 0.10 : 0;
+    ctx.translate(0, -hop);
+
+    // taang — chaar-pair wale 4-beat gait (LH, LF, RH, RF)
     if (p.legs >= 2) {
       ctx.fillStyle = shade(col, -0.25);
       const lw = S * 0.055;
-      for (const dx of [-bodyW * 0.32, -bodyW * 0.12, bodyW * 0.12, bodyW * 0.32]) {
+      const legs4 = [["LH", -bodyW * 0.32], ["LF", -bodyW * 0.12], ["RH", bodyW * 0.12], ["RF", bodyW * 0.32]];
+      for (const [name, dx] of legs4) {
         if (p.legs === 2 && Math.abs(dx) > bodyW * 0.2) continue;
-        ctx.fillRect(dx - lw / 2, -legH, lw, legH);
+        const ang = moving ? PH.quadLegAngle(aphase, name, 0.42) : 0;
+        ctx.save();
+        ctx.translate(dx, -legH);
+        ctx.rotate(ang);
+        ctx.fillRect(-lw / 2, 0, lw, legH);
+        ctx.restore();
       }
     }
-    // dhad
+    // dhad (saanp ke liye lehar)
     ctx.fillStyle = col;
-    ctx.beginPath();
-    ctx.ellipse(0, -legH - bodyH * 0.45, bodyW * 0.5, bodyH * 0.5, 0, 0, Math.PI * 2);
-    ctx.fill();
+    if (p.legs === 0 && a.preset === "snake") {
+      const w = moving ? PH.snakeWave(t, 0.22, 1.6) : 0;
+      ctx.beginPath();
+      ctx.moveTo(-bodyW * 0.5, -bodyH * 0.5);
+      ctx.quadraticCurveTo(0, -bodyH * (0.9 + w), bodyW * 0.5, -bodyH * 0.5);
+      ctx.quadraticCurveTo(0, -bodyH * (0.1 - w), -bodyW * 0.5, -bodyH * 0.5);
+      ctx.fill();
+    } else {
+      ctx.beginPath();
+      ctx.ellipse(0, -legH - bodyH * 0.45, bodyW * 0.5, bodyH * 0.5, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
     // pet
     ctx.fillStyle = p.belly;
     ctx.beginPath();
@@ -221,8 +277,9 @@ export function createRenderer({ bus } = {}) {
     ctx.beginPath(); ctx.arc(hx + bodyH * 0.18, hy - bodyH * 0.08, bodyH * 0.075, 0, Math.PI * 2); ctx.fill();
     // puchh
     ctx.strokeStyle = shade(col, -0.2); ctx.lineWidth = Math.max(2, S * 0.035); ctx.lineCap = "round";
+    const sway = moving ? PH.tailSway(t, 0.18, 0.18) : 0;
     ctx.beginPath(); ctx.moveTo(-bodyW * 0.48, -legH - bodyH * 0.5);
-    if (p.tail === "up") ctx.quadraticCurveTo(-bodyW * 0.75, -legH - bodyH * 1.2, -bodyW * 0.55, -legH - bodyH * 1.5);
+    if (p.tail === "up") ctx.quadraticCurveTo(-bodyW * (0.75 + sway), -legH - bodyH * 1.2, -bodyW * (0.55 + sway), -legH - bodyH * 1.5);
     else if (p.tail === "curl") ctx.quadraticCurveTo(-bodyW * 0.85, -legH - bodyH * 0.9, -bodyW * 0.6, -legH - bodyH * 0.2);
     else if (p.tail === "fan") ctx.lineTo(-bodyW * 0.85, -legH - bodyH * 0.3);
     else ctx.quadraticCurveTo(-bodyW * 0.7, -legH - bodyH * 0.2, -bodyW * 0.62, -legH - bodyH * 0.05);
@@ -308,7 +365,7 @@ export function createRenderer({ bus } = {}) {
   }
 
   // ---------------- props ----------------
-  function drawProp(pr, obj) {
+  function drawProp(pr, obj, t = 0) {
     const p = PROPS[pr.preset] || PROPS.tree_small;
     const w = p.w * (pr.scale || 1) * (obj.scale || 1);
     const h = p.h * (pr.scale || 1) * (obj.scale || 1);
@@ -318,6 +375,9 @@ export function createRenderer({ bus } = {}) {
     if (obj.flip) ctx.scale(-1, 1);
 
     if (p.group === "plant") {
+      // PHYSICS: hawa se jhoolna (pendulum)
+      const swayA = PH.swayAngle(t, 2.0, Math.max(1, h / 60));
+      ctx.rotate(swayA);
       ctx.save(); ctx.globalAlpha = 0.34; ctx.fillStyle = "#000";
       ctx.beginPath(); ctx.ellipse(0, 0, w * 0.34, h * 0.05, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
       if (p.trunk) {
@@ -331,6 +391,7 @@ export function createRenderer({ bus } = {}) {
       ctx.beginPath(); ctx.ellipse(0, cy, rx, ry, 0, 0, Math.PI * 2); ctx.fill();
       ctx.fillStyle = shade(col, 0.18);
       ctx.beginPath(); ctx.ellipse(-rx * 0.22, cy - ry * 0.28, rx * 0.55, ry * 0.5, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.rotate(-swayA);
     } else if (p.group === "vehicle") {
       ctx.save(); ctx.globalAlpha = 0.4; ctx.fillStyle = "#000";
       ctx.beginPath(); ctx.ellipse(0, 0, w * 0.5, h * 0.09, 0, 0, Math.PI * 2); ctx.fill(); ctx.restore();
@@ -365,7 +426,7 @@ export function createRenderer({ bus } = {}) {
   }
 
   // ---------------- duniya (background) ----------------
-  function drawWorld(worldPreset) {
+  function drawWorld(worldPreset, t = 0) {
     const w = WORLDS[worldPreset] || WORLDS.village;
     const { width, height } = canvas;
     const g = ctx.createLinearGradient(0, 0, 0, height);
@@ -384,9 +445,11 @@ export function createRenderer({ bus } = {}) {
     if (w.water) {
       ctx.fillStyle = w.mid;
       ctx.fillRect(0, height * 0.66, width, height * 0.12);
-      ctx.fillStyle = "rgba(255,255,255,0.10)";
-      for (let i = 0; i < 14; i++) {
-        ctx.fillRect((i * width) / 14, height * 0.68 + (i % 3) * 12, width / 22, 3);
+      for (let i = 0; i < 26; i++) {
+        const rx = (i * width) / 26;
+        const ry = height * 0.68 + PH.waterRipple(t, rx, 220, 9) + (i % 3) * 12;
+        ctx.fillStyle = `rgba(255,255,255,${0.07 + 0.05 * Math.sin(t * 2 + i)})`;
+        ctx.fillRect(rx, ry, width / 26, 3);
       }
     }
 
@@ -402,22 +465,22 @@ export function createRenderer({ bus } = {}) {
     ctx.fillStyle = fg; ctx.fillRect(0, height * 0.55, width, height * 0.30);
   }
 
-  function drawScene(scene, characters, others = {}) {
-    if (scene.world) drawWorld(scene.world);
+  function drawScene(scene, characters, others = {}, t = 0) {
+    if (scene.world) drawWorld(scene.world, t);
     else clear(scene.width, scene.height, scene.background);
     for (const o of scene.objects) {
       if (o.kind === "character") {
         const c = characters.get(o.ref);
-        if (c) drawCharacter(c, o);
+        if (c) drawCharacter(c, o, t, !!o.props.walking);
       } else if (o.kind === "animal") {
         const a = others.animals && others.animals.get(o.ref);
-        if (a) drawAnimal(a, o);
+        if (a) drawAnimal(a, o, t, !!o.props.walking);
       } else if (o.kind === "building") {
         const b = others.buildings && others.buildings.get(o.ref);
         if (b) drawBuilding(b, o);
       } else if (o.kind === "prop") {
         const pr = others.props && others.props.get(o.ref);
-        if (pr) drawProp(pr, o);
+        if (pr) drawProp(pr, o, t);
       }
     }
     if (bus) bus.emit("renderer:drawn", { objects: scene.objects.length });
