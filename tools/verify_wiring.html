@@ -21,8 +21,8 @@ async function run() {
   try {
     const ctx = document.getElementById("c").getContext("2d", { alpha: false });
     const t0 = performance.now();
-    const S = sp.buildScene({ id: 1, dur: 5, world: "gaon2", time: "day", crowd: 12 });
-    sp.drawSceneFrame(ctx, S, 1.0);
+    const S = sp.buildScenePlus2({ id: 1, dur: 5, world: "gaon2", time: "day", crowd: 12 });
+    sp.drawSceneFramePlus2(ctx, S, 1.0);
     push("draw time ms", Math.round(performance.now() - t0));
 
     const people = S.ents.filter((e) => e.kind === "person");
