@@ -1,7 +1,9 @@
 // Insaan — normal 2D cartoon style: outline, kapde, chehra, asli chaal (IK + paanv zameen par)
 import { OUTLINE, paint, ellipse, rrect, limb, ik2, shade, clamp, smooth, softShadow } from "./util.js";
+import { realHuman, randomName, skinHex, outfitSpec } from "./realdata.js";
 
-export const SKIN_TONES = ["#f6d2b4", "#eec09a", "#e2a982", "#cf9068", "#b0744e", "#8c5838", "#6a4128"];
+// asli skin tones — data/palettes.json se
+export const SKIN_TONES = [0, 1, 2, 3, 4, 5, 6].map(skinHex);
 const HAIR_COLORS = ["#1a1310", "#24170f", "#2f1d12", "#3b2414", "#151515"];
 const CLOTH = ["#d9483b", "#2e6fb5", "#3c9a5f", "#e0a526", "#8e4fb3", "#e07b39", "#2aa198", "#c2185b",
   "#5d6d7e", "#f2efe6", "#1f3a5f", "#a0522d", "#7cb342", "#ff8a65", "#4dd0e1", "#6d4c41"];
@@ -13,7 +15,13 @@ const BODY = {
   child: { hr: 0.165, sh: 0.63, L: 0.33, sw: 0.25, tw: 0.17, lean: 0.02, spd: 1.25 },
   elder: { hr: 0.128, sh: 0.69, L: 0.35, sw: 0.26, tw: 0.18, lean: 0.10, spd: 0.85 },
 };
-export const HEIGHT_M = { adult: 1.66, teen: 1.55, child: 1.12, elder: 1.58 };
+// asli unchai — data/humans.json se (purush ka average)
+export const HEIGHT_M = {
+  adult: realHuman("adult", "m").height_m,
+  teen: realHuman("teen", "m").height_m,
+  child: realHuman("child", "m").height_m,
+  elder: realHuman("elder", "m").height_m,
+};
 
 const EXPR = {
   neutral:  { brow: 0,     mouth: "line",  open: 1 },
@@ -39,7 +47,8 @@ export function makePerson(r, o = {}) {
     if (gender === "f") outfit = age === "child" ? r.pick(["frock", "school_f"]) : age === "elder" ? "saree" : r.pick(["saree", "salwar", "kurti_jeans", "salwar", "dress"]);
     else outfit = age === "child" ? r.pick(["tshirt_shorts", "school_m"]) : age === "elder" ? r.pick(["kurta", "dhoti"]) : r.pick(["shirt_pants", "shirt_pants", "tshirt_jeans", "kurta"]);
   }
-  const top = o.top || r.pick(CLOTH);
+  const outfitData = outfitSpec(outfit);
+  const top = o.top || (outfitData ? r.pick(outfitData.colors) : r.pick(CLOTH));
   let bottom = o.bottom || r.pick(PANTS);
   if (outfit === "saree") bottom = o.bottom || top;
   if (outfit === "kurta" || outfit === "dhoti") bottom = o.bottom || "#f1ede3";
@@ -56,7 +65,7 @@ export function makePerson(r, o = {}) {
     bindi: o.bindi ?? (gender === "f" && age !== "child" && r.chance(0.6)),
     turban: o.turban ?? (gender === "m" && age !== "child" && r.chance(0.07) ? r.pick(["#e0a526", "#c0392b", "#f2efe6", "#e07b39"]) : null),
     expression: o.expression || "neutral",
-    name: o.name || "",
+    name: o.name || randomName(r, gender, o.region || "north"),
     heightM: o.heightM || HEIGHT_M[age] * (gender === "f" ? 0.95 : 1) * (0.94 + r() * 0.1),
     blink: r() * 10,
   };

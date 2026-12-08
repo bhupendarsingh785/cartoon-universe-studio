@@ -1,0 +1,32 @@
+{
+  "_source": "Skin tone (Fitzpatrick scale + Indian anthropometric survey), hair (natural), textile dyes",
+  "_note": "Asli rang — engine inhe use karega, apne nahi banayega",
+  "skin": [
+    { "id": "skin_01", "hex": "#f6d2b4", "fitz": 2, "label": "बहुत गोरा" },
+    { "id": "skin_02", "hex": "#eec09a", "fitz": 3, "label": "गोरा" },
+    { "id": "skin_03", "hex": "#e2a982", "fitz": 3, "label": "गेहुआँ" },
+    { "id": "skin_04", "hex": "#cf9068", "fitz": 4, "label": "साँवला" },
+    { "id": "skin_05", "hex": "#b0744e", "fitz": 4, "label": "गहरा साँवला" },
+    { "id": "skin_06", "hex": "#8c5838", "fitz": 5, "label": "काला" },
+    { "id": "skin_07", "hex": "#6a4128", "fitz": 6, "label": "बहुत काला" }
+  ],
+  "hair": [
+    { "id": "hair_black",  "hex": "#1a1310", "label": "काला" },
+    { "id": "hair_dblack", "hex": "#24170f", "label": "गहरा काला" },
+    { "id": "hair_brown",  "hex": "#3b2414", "label": "भूरा" },
+    { "id": "hair_grey",   "hex": "#9a958c", "label": "सफ़ेद" },
+    { "id": "hair_white",  "hex": "#dcd8d0", "label": "सफ़ेद" }
+  ],
+  "textile": {
+    "red":    ["#c0392b", "#d9483b", "#a93226"],
+    "blue":   ["#2e6fb5", "#1f3a5f", "#2471a3"],
+    "green":  ["#3c9a5f", "#1e8449", "#28b463"],
+    "yellow": ["#e0a526", "#f5d33b", "#d4ac0d"],
+    "purple": ["#8e4fb3", "#6c3483", "#a569bd"],
+    "orange": ["#e07b39", "#d35400", "#e67e22"],
+    "pink":   ["#c2185b", "#e2523b", "#f06292"],
+    "white":  ["#f1ede3", "#f4f4f0", "#e8e0c8"],
+    "dark":   ["#2c3e50", "#1f2d3d", "#22313f"]
+  },
+  "metal": { "gold": "#d4af37", "silver": "#c0c0c0", "brass": "#b5a642", "copper": "#b87333" }
+}

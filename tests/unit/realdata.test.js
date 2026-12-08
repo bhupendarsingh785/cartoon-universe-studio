@@ -2,7 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { REAL, realAnimal, realHuman, gaitFor, quadOffsets, plantHeight, buildingMetrics, validateData,
          vehicleSpec, regionProfile, regionColors, weatherForRegion, timing,
-         propSpec, expressionSpec, skyFor, reverbFor, physicsConst } from "../../src/core/toon/realdata.js";
+         propSpec, expressionSpec, skyFor, reverbFor, physicsConst,
+         randomName, outfitSpec, palette, skinHex, densityFor } from "../../src/core/toon/realdata.js";
 
 test("data: saara naap sahi hai (0 error)", () => {
   const e = validateData();
@@ -138,4 +139,51 @@ test("data: physics constants sahi", () => {
   assert.ok(physicsConst("water.rain_terminal_mps") > physicsConst("water.snow_terminal_mps"));
   assert.ok(physicsConst("sound.thunder_dba") > physicsConst("sound.human_voice_dba"));
   assert.equal(physicsConst("nope.nope"), null);
+});
+
+test("data: naam asli pool se aate hain", () => {
+  let s = 7; const r = () => { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; };
+  const names = new Set();
+  for (let i = 0; i < 30; i++) names.add(randomName(r, i % 2 ? "m" : "f", "north"));
+  assert.ok(names.size > 10, `sirf ${names.size} unique naam`);
+  for (const n of names) assert.ok(n.length > 1, `naam: ${n}`);
+});
+
+test("data: outfit catalog poora hai", () => {
+  for (const k of ["saree", "salwar", "kurta", "dhoti", "shirt_pants", "frock", "school_f"]) {
+    const o = outfitSpec(k);
+    assert.ok(o, `${k} missing`);
+    assert.ok(o.layers.length >= 2, `${k} layers`);
+    assert.ok(o.colors.length >= 1, `${k} colors`);
+    for (const c of o.colors) assert.match(c, /^#[0-9a-f]{6}$/i, `${k} ${c}`);
+  }
+  assert.equal(outfitSpec("nope"), null);
+});
+
+test("data: skin tone Fitzpatrick scale par hai", () => {
+  const p = REAL.palettes.skin;
+  assert.equal(p.length, 7, "7 tone");
+  assert.equal(p[0].fitz, 2, "sabse gora");
+  assert.equal(p[6].fitz, 6, "sabse kaala");
+  assert.match(skinHex(0), /^#[0-9a-f]{6}$/i);
+});
+
+test("data: bheed samay aur mausam se kam hoti hai", () => {
+  const day = densityFor("village", "noon", "clear");
+  const night = densityFor("village", "night", "clear");
+  const rain = densityFor("village", "noon", "rain");
+  assert.ok(day.crowd > night.crowd, `din ${day.crowd} vs raat ${night.crowd}`);
+  assert.ok(day.crowd > rain.crowd, `saaf ${day.crowd} vs barish ${rain.crowd}`);
+  assert.ok(day.noise_db > night.noise_db, "raat me shor kam");
+});
+
+test("data: pakshi raat ko nahi dikhte", () => {
+  const day = densityFor("village", "noon", "clear");
+  const night = densityFor("village", "night", "clear");
+  assert.ok(day.birds > night.birds, `din ${day.birds} vs raat ${night.birds}`);
+});
+
+test("data: metro me gaon se zyada bheed", () => {
+  assert.ok(densityFor("metro").crowd > densityFor("village").crowd);
+  assert.ok(densityFor("market").crowd > densityFor("hamlet").crowd);
 });

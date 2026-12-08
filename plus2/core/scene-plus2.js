@@ -2,6 +2,7 @@
 // Joda: naye janwar (asli dhancha), insaan ka smooth rig + timeline, nayi duniyaayein, imaratein, ped, khambe-taar, panchhi.
 // Joda: mausam, effects, naye actions + timeline, behtar jaanwar, hawa me ped jhukte, baarish me chhatri, bijli, kamera-hilna.
 import { rng, hashStr, ellipse, rrect, poly, paint, limb, shade, softShadow, clamp } from "../../src/core/toon/util.js";
+import { densityFor } from "../../src/core/toon/realdata.js";
 import { drawPerson, makePerson, walkSpeed, cycleLength, SKIN_TONES } from "../../src/core/toon/people.js";
 import { drawAnimal, ANIMAL_TYPES, FLYERS } from "../../src/core/toon/animals.js";
 import { drawPlant, isPlant } from "../../src/core/toon/nature.js";
@@ -263,7 +264,11 @@ export function buildScenePlus2(shot) {
   const bands = isNew ? Wd.bands : { road: [[474, 500], [628, 712]], road_old: [[474, 500], [628, 712]], dirt: [[588, 672], [600, 712]], farm: [[588, 672]], forest: [[606, 664]],
     hill_path: [[606, 688]], beach: [[520, 712]], sand: [[520, 712]], river: [[620, 712]], park: [[604, 712]], platform: [[585, 712]], floor: [[600, 700]] }[Wd.ground] || [[600, 700]];
   const crowdBands = bands;
-  const crowdN = shot.crowd ?? (legacy ? 0 : Wd.crowd || 0);
+  // bheed asli density data se (Census + traffic surveys)
+  const settle = shot.settlement || (Wd.label && /गाँव/.test(Wd.label) ? "village"
+    : /शहर|मुंबई|दिल्ली/.test(Wd.label || "") ? "city" : "town");
+  const dens = densityFor(settle, time, (shot.weather && shot.weather.type) || "clear");
+  const crowdN = shot.crowd ?? (legacy ? 0 : (Wd.crowd || dens.crowd));
   for (let i = 0; i < crowdN; i++) {
     const [y0, y1] = r.pick(bands);
     const y = r.range(y0, y1);

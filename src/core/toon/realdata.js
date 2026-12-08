@@ -1,19 +1,13 @@
 // Asli naap ka data — engine isi se proportion leta hai (andaaze se nahi)
-import ANIMALS from "../../../data/animals.json" with { type: "json" };
-import HUMANS from "../../../data/humans.json" with { type: "json" };
-import GAIT from "../../../data/gait.json" with { type: "json" };
-import WORLD from "../../../data/world.json" with { type: "json" };
-import VEHICLES from "../../../data/vehicles.json" with { type: "json" };
-import REGIONS from "../../../data/regions.json" with { type: "json" };
-import ANIM from "../../../data/animation.json" with { type: "json" };
-import PROPS from "../../../data/props.json" with { type: "json" };
-import EXPR from "../../../data/expressions.json" with { type: "json" };
-import SKY from "../../../data/sky.json" with { type: "json" };
-import PHYS from "../../../data/physics.json" with { type: "json" };
 
-export const REAL = { animals: ANIMALS, humans: HUMANS, gait: GAIT, world: WORLD,
-                      vehicles: VEHICLES, regions: REGIONS, animation: ANIM,
-                      props: PROPS, expressions: EXPR, sky: SKY, physics: PHYS };
+import { ALL } from "../../../data/index.js";
+
+export const REAL = {
+  animals: ALL.animals, humans: ALL.humans, gait: ALL.gait, world: ALL.world,
+  vehicles: ALL.vehicles, regions: ALL.regions, animation: ALL.animation,
+  props: ALL.props, expressions: ALL.expressions, sky: ALL.sky, physics: ALL.physics,
+  names: ALL.names, outfits: ALL.outfits, palettes: ALL.palettes, density: ALL.density,
+};
 
 // jaanwar ka asli anupaat (legF, headF, neckF) — engine ke preset se milao
 export function realAnimal(type) {
@@ -128,6 +122,51 @@ export function physicsConst(path) {
   return v;
 }
 
+// asli naam — region + gender se
+export function randomName(r, gender = "m", region = "north") {
+  const pool = REAL.names[gender === "f" ? "female" : "male"][region] || REAL.names.male.north;
+  const first = pool[Math.floor(r() * pool.length)];
+  const sur = (REAL.names.surname[region] || REAL.names.surname.north);
+  return r() < 0.55 ? `${first} ${sur[Math.floor(r() * sur.length)]}` : first;
+}
+
+// outfit ka catalog entry
+export function outfitSpec(kind) {
+  return REAL.outfits[kind] || null;
+}
+
+// asli rang — skin/hair/textile
+export function palette(kind, idx = 0) {
+  const p = REAL.palettes[kind];
+  if (!p) return null;
+  if (Array.isArray(p)) return p[idx % p.length];
+  return p;
+}
+
+export function skinHex(i) {
+  const list = REAL.palettes.skin;
+  return list[Math.abs(i) % list.length].hex;
+}
+
+// jagah + samay + mausam se bheed/gaadi
+export function densityFor(settlement = "village", time = "day", weather = "clear") {
+  const d = REAL.density.settlement[settlement] || REAL.density.settlement.village;
+  const tm = REAL.density.time_multiplier[time] ?? 1;
+  const wm = REAL.density.weather_multiplier[weather] ?? 1;
+  const k = tm * wm;
+  return {
+    crowd: Math.max(0, Math.round(d.crowd * k)),
+    traffic: Math.max(0, Math.round(d.traffic * k)),
+    animal: Math.max(0, Math.round(d.animal * (weather === "storm" || weather === "rain" ? 0.3 : 1))),
+    // pakshi raat ko sote hain — asli baat
+    birds: Math.max(0, Math.round(d.birds
+      * (weather === "storm" ? 0.2 : weather === "rain" ? 0.4 : 1)
+      * (time === "night" ? 0.05 : time === "dusk" ? 0.4 : time === "dawn" ? 0.8 : 1))),
+    noise_db: Math.round(d.noise_db * (0.6 + 0.4 * k)),
+    label: d.label,
+  };
+}
+
 // jaanch: data sahi hai?
 export function validateData() {
   const errs = [];
@@ -178,6 +217,21 @@ export function validateData() {
     }
   }
   if (!(REAL.physics.air.c_mps > 300 && REAL.physics.air.c_mps < 400)) errs.push("physics: air c");
+  for (const g of ["male", "female"]) {
+    for (const [reg, list] of Object.entries(REAL.names[g])) {
+      if (!Array.isArray(list) || list.length < 5) errs.push(`names ${g}.${reg}: kam`);
+    }
+  }
+  for (const [k, o] of Object.entries(REAL.outfits)) {
+    if (k.startsWith("_")) continue;
+    if (!Array.isArray(o.layers) || !o.layers.length) errs.push(`outfit ${k}: layers`);
+    if (!Array.isArray(o.colors) || !o.colors.length) errs.push(`outfit ${k}: colors`);
+    for (const c of o.colors) if (!/^#[0-9a-f]{6}$/i.test(c)) errs.push(`outfit ${k}: color ${c}`);
+  }
+  for (const s of REAL.palettes.skin) if (!/^#[0-9a-f]{6}$/i.test(s.hex)) errs.push(`skin ${s.id}`);
+  for (const [k, v] of Object.entries(REAL.density.settlement)) {
+    if (!(v.crowd >= 0 && v.crowd < 60)) errs.push(`density ${k}: crowd`);
+  }
   for (const [k, r] of Object.entries(REAL.physics.reverb)) {
     if (k.startsWith("_")) continue;
     if (!(r.rt60_s >= 0 && r.rt60_s < 6)) errs.push(`reverb ${k}: rt60`);

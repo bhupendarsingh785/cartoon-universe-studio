@@ -1,0 +1,19 @@
+{
+  "_source": "Indian textile traditions + regional dress codes (Census ethnographic tables, craft surveys)",
+  "_note": "layers = kaun sa hissa pehle draw ho. colors = asli rangeen jo pehna jaata hai",
+  "saree":       { "label": "साड़ी",      "layers": ["bottom", "pleats", "pallu", "blouse"], "regions": ["west", "south", "east", "north"], "colors": ["#c0392b", "#8e44ad", "#16a085", "#d35400", "#2c3e50", "#c2185b"], "accent": "#d4af37" },
+  "salwar":      { "label": "सलवार",     "layers": ["bottom", "torso", "dupatta"], "regions": ["north", "west"], "colors": ["#e2523b", "#2aa198", "#e0a526", "#8e4fb3", "#3c9a5f"], "accent": "#f5d33b" },
+  "kurta":       { "label": "कुर्ता",     "layers": ["bottom", "torso"], "regions": ["north", "west", "east"], "colors": ["#f1ede3", "#e07b39", "#5d6d7e", "#a0522d"], "accent": "#2c3e50" },
+  "dhoti":       { "label": "धोती",      "layers": ["bottom", "torso"], "regions": ["south", "east", "west"], "colors": ["#f1ede3", "#f5f0e0", "#e8e0c8"], "accent": "#8a4a2a" },
+  "shirt_pants": { "label": "शर्ट-पैंट",  "layers": ["bottom", "torso", "collar"], "regions": ["all"], "colors": ["#2e6fb5", "#3c9a5f", "#e0a526", "#c0392b", "#5d6d7e"], "accent": "#22313f" },
+  "tshirt_jeans":{ "label": "टीशर्ट-जींस","layers": ["bottom", "torso"], "regions": ["all"], "colors": ["#2c3e50", "#c0392b", "#3c9a5f", "#e0a526"], "accent": "#1f2d3d" },
+  "kurti_jeans": { "label": "कुर्ती-जींस","layers": ["bottom", "torso"], "regions": ["north", "west"], "colors": ["#e2523b", "#8e4fb3", "#2aa198"], "accent": "#1f2d3d" },
+  "dress":       { "label": "ड्रेस",      "layers": ["bottom", "torso"], "regions": ["all"], "colors": ["#c2185b", "#8e44ad", "#16a085"], "accent": "#f5d33b" },
+  "frock":       { "label": "फ्रॉक",      "layers": ["bottom", "torso"], "regions": ["all"], "colors": ["#c2185b", "#e0a526", "#2aa198", "#8e44ad"], "accent": "#ffffff" },
+  "school_f":    { "label": "स्कूल (लड़की)", "layers": ["bottom", "torso", "collar"], "regions": ["all"], "colors": ["#f4f4f0"], "accent": "#22314f" },
+  "school_m":    { "label": "स्कूल (लड़का)", "layers": ["bottom", "torso", "collar"], "regions": ["all"], "colors": ["#f4f4f0"], "accent": "#22314f" },
+  "tshirt_shorts":{ "label": "टीशर्ट-शॉर्ट्स", "layers": ["bottom", "torso"], "regions": ["all"], "colors": ["#3c9a5f", "#e0a526", "#c0392b", "#2e6fb5"], "accent": "#2c3e50" },
+  "uniform_police": { "label": "पुलिस वर्दी", "layers": ["bottom", "torso", "collar", "badge"], "regions": ["all"], "colors": ["#1f3a5f"], "accent": "#d4af37" },
+  "uniform_nurse":  { "label": "नर्स",     "layers": ["bottom", "torso"], "regions": ["all"], "colors": ["#f4f4f0"], "accent": "#2aa198" },
+  "sadhu":       { "label": "साधु",      "layers": ["bottom", "torso", "shawl"], "regions": ["north", "east"], "colors": ["#e07b39", "#d35400"], "accent": "#f1ede3" }
+}
