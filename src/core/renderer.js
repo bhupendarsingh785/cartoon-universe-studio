@@ -102,7 +102,7 @@ export function createRenderer({ bus } = {}) {
       const ang = side === 1 ? armA : -armA;
       ctx.fillStyle = sleeve;
       ctx.save();
-      ctx.translate(side * shoulderW * 0.98, shoulderY + headH * 0.02);
+      ctx.translate(side * shoulderW * 1.16, shoulderY + headH * 0.02);
       ctx.rotate(ang);
       roundRect(-armW / 2, 0, armW, H * 0.30, armW * 0.5);
       ctx.fillStyle = skin;
