@@ -12,9 +12,11 @@ async def main():
         pg.on("pageerror", lambda e: errs.append(str(e)))
         await pg.goto("http://127.0.0.1:8735/tools/fuzz.html")
         try:
-            await pg.wait_for_function("window.DONE === true", timeout=540000)
+            await pg.wait_for_function("window.DONE === true", timeout=120000)
         except Exception as e:
-            print("TIMEOUT:", e)
+            prog = await pg.evaluate("window.PROGRESS || 0")
+            last = await pg.evaluate("window.LAST || ''")
+            print(f"TIMEOUT at step {prog} | last: {last}")
         fails = await pg.evaluate("window.FAILS || []")
         await b.close()
     print(f"page errors: {len(errs)}")
