@@ -23,7 +23,7 @@ jobs:
           set -e
           python tools/serve.py 8732 &
           sleep 2
-          SHOTS_JSON=stories/kali-raat-shots.json FPS=12 OUT=story.mp4 python tools/render_story.py
+          SHOTS_JSON=stories/kali-raat-shots.json FPS=24 OUT=story.mp4 python tools/render_story.py
           ls -la story.mp4
           ffmpeg -v error -y -i story.mp4 -i stories/audio/kali-raat.mp3 \
             -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest \

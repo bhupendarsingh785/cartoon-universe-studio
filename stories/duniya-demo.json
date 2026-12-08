@@ -1,0 +1,69 @@
+{
+  "title": "राजू और मीरा की सैर — कई शहर, जंगल, जानवर",
+  "cast_note": "Ek hi naam = har shot me wahi chehra/kapde. Kapde-rang yahan tay karo.",
+  "shots": [
+    { "id": 1, "dur": 7, "world": "village", "time": "day", "desc": "सुबह गाँव, राजू और मीरा सफ़र पर निकलते हैं",
+      "camera": { "follow": "राजू" },
+      "cast": [
+        { "name": "राजू", "gender": "m", "age": "adult", "outfit": "shirt_pants", "top": "#2e6fb5", "bottom": "#3e4a61", "skin": "#cf9068", "hairStyle": "side", "mustache": false, "beard": false, "glasses": false, "turban": null, "x": 420, "y": 650, "action": "walk", "dir": 1, "speed": 1.2, "expression": "smile" },
+        { "name": "मीरा", "gender": "f", "age": "adult", "outfit": "salwar", "top": "#e2523b", "bottom": "#f2efe6", "extra": "#f5d33b", "skin": "#e2a982", "hairStyle": "ponytail", "glasses": false, "x": 330, "y": 668, "action": "walk", "dir": 1, "speed": 1.2, "expression": "happy" }
+      ],
+      "animals": ["cow", "goat", "chicken", "chicken", "dog"], "crowd": 4, "birds": 4 },
+
+    { "id": 2, "dur": 8, "world": "jungle", "time": "day", "desc": "घना जंगल — हाथी, हिरण, बंदर, तोते",
+      "camera": { "follow": "राजू" },
+      "cast": [
+        { "name": "राजू", "gender": "m", "age": "adult", "outfit": "shirt_pants", "top": "#2e6fb5", "bottom": "#3e4a61", "skin": "#cf9068", "hairStyle": "side", "mustache": false, "beard": false, "glasses": false, "turban": null, "x": 420, "y": 640, "action": "walk", "dir": 1, "speed": 1.1, "expression": "surprise" },
+        { "name": "मीरा", "gender": "f", "age": "adult", "outfit": "salwar", "top": "#e2523b", "bottom": "#f2efe6", "extra": "#f5d33b", "skin": "#e2a982", "hairStyle": "ponytail", "glasses": false, "x": 320, "y": 655, "action": "walk", "dir": 1, "speed": 1.1, "expression": "smile" }
+      ],
+      "animals": [ { "type": "elephant", "x": 1100, "y": 600, "action": "walk", "dir": -1 }, { "type": "deer", "x": 900, "y": 615, "action": "stand" }, { "type": "monkey", "x": 700, "y": 690, "action": "walk", "dir": 1 }, { "type": "rabbit", "x": 1300, "y": 700, "action": "walk", "dir": -1 } ],
+      "birds": 6 },
+
+    { "id": 3, "dur": 8, "world": "mumbai", "time": "day", "desc": "मुंबई — भीड़, ट्रैफ़िक, ऑटो, बसें",
+      "camera": { "follow": "राजू" },
+      "cast": [
+        { "name": "राजू", "gender": "m", "age": "adult", "outfit": "shirt_pants", "top": "#2e6fb5", "bottom": "#3e4a61", "skin": "#cf9068", "hairStyle": "side", "mustache": false, "beard": false, "glasses": false, "turban": null, "x": 420, "y": 660, "action": "walk", "dir": 1, "speed": 1.2, "expression": "smile" },
+        { "name": "मीरा", "gender": "f", "age": "adult", "outfit": "salwar", "top": "#e2523b", "bottom": "#f2efe6", "extra": "#f5d33b", "skin": "#e2a982", "hairStyle": "ponytail", "glasses": false, "x": 330, "y": 678, "action": "walk", "dir": 1, "speed": 1.2, "expression": "happy" }
+      ],
+      "crowd": 16, "traffic": 9, "birds": 3 },
+
+    { "id": 4, "dur": 7, "world": "delhi", "time": "day", "desc": "पुरानी दिल्ली का बाज़ार, गायें सड़क पर",
+      "camera": { "pan": 70 },
+      "cast": [
+        { "name": "राजू", "gender": "m", "age": "adult", "outfit": "shirt_pants", "top": "#2e6fb5", "bottom": "#3e4a61", "skin": "#cf9068", "hairStyle": "side", "mustache": false, "beard": false, "glasses": false, "turban": null, "x": 520, "y": 660, "action": "talk", "dir": 1 },
+        { "name": "मीरा", "gender": "f", "age": "adult", "outfit": "salwar", "top": "#e2523b", "bottom": "#f2efe6", "extra": "#f5d33b", "skin": "#e2a982", "hairStyle": "ponytail", "glasses": false, "x": 720, "y": 665, "action": "stand", "expression": "smile" }
+      ],
+      "crowd": 16, "traffic": 6, "animals": ["cow", "cow", "dog"], "birds": 5 },
+
+    { "id": 5, "dur": 7, "world": "jaipur", "time": "day", "desc": "जयपुर — गुलाबी हवेलियाँ, ऊँट, पहाड़ पर क़िला",
+      "camera": { "follow": "मीरा" },
+      "cast": [
+        { "name": "मीरा", "gender": "f", "age": "adult", "outfit": "salwar", "top": "#e2523b", "bottom": "#f2efe6", "extra": "#f5d33b", "skin": "#e2a982", "hairStyle": "ponytail", "glasses": false, "x": 400, "y": 662, "action": "walk", "dir": 1, "speed": 1.15, "expression": "happy" },
+        { "name": "राजू", "gender": "m", "age": "adult", "outfit": "shirt_pants", "top": "#2e6fb5", "bottom": "#3e4a61", "skin": "#cf9068", "hairStyle": "side", "mustache": false, "beard": false, "glasses": false, "turban": null, "x": 300, "y": 645, "action": "walk", "dir": 1, "speed": 1.15, "expression": "smile" }
+      ],
+      "crowd": 10, "traffic": 3, "animals": [ { "type": "camel", "x": 900, "y": 600, "action": "walk", "dir": 1 } ], "birds": 3 },
+
+    { "id": 6, "dur": 7, "world": "shimla", "time": "day", "desc": "शिमला — बर्फ़ वाले पहाड़, देवदार, रंगीन घर",
+      "camera": { "follow": "राजू" },
+      "cast": [
+        { "name": "राजू", "gender": "m", "age": "adult", "outfit": "shirt_pants", "top": "#2e6fb5", "bottom": "#3e4a61", "skin": "#cf9068", "hairStyle": "side", "mustache": false, "beard": false, "glasses": false, "turban": null, "x": 420, "y": 648, "action": "walk", "dir": 1, "speed": 1.1 },
+        { "name": "मीरा", "gender": "f", "age": "adult", "outfit": "salwar", "top": "#e2523b", "bottom": "#f2efe6", "extra": "#f5d33b", "skin": "#e2a982", "hairStyle": "ponytail", "glasses": false, "x": 330, "y": 664, "action": "walk", "dir": 1, "speed": 1.1 }
+      ],
+      "crowd": 6, "traffic": 1, "animals": [ { "type": "dog", "x": 560, "y": 680, "action": "walk", "dir": 1, "speed": 1.1 }, "goat" ], "birds": 3 },
+
+    { "id": 7, "dur": 7, "world": "goa", "time": "evening", "desc": "गोवा — शाम, समुद्र, नारियल के पेड़",
+      "cast": [
+        { "name": "राजू", "gender": "m", "age": "adult", "outfit": "shirt_pants", "top": "#2e6fb5", "bottom": "#3e4a61", "skin": "#cf9068", "hairStyle": "side", "mustache": false, "beard": false, "glasses": false, "turban": null, "x": 160, "y": 660, "action": "walk", "dir": 1, "toX": 560, "then": "talk", "face": 1 },
+        { "name": "मीरा", "gender": "f", "age": "adult", "outfit": "salwar", "top": "#e2523b", "bottom": "#f2efe6", "extra": "#f5d33b", "skin": "#e2a982", "hairStyle": "ponytail", "glasses": false, "x": 760, "y": 664, "action": "stand", "expression": "happy" }
+      ],
+      "crowd": 8, "animals": ["dog"], "birds": 4 },
+
+    { "id": 8, "dur": 7, "world": "mumbai", "time": "night", "desc": "रात की मुंबई — जलती खिड़कियाँ, स्ट्रीट लाइट",
+      "camera": { "follow": "मीरा" },
+      "cast": [
+        { "name": "मीरा", "gender": "f", "age": "adult", "outfit": "salwar", "top": "#e2523b", "bottom": "#f2efe6", "extra": "#f5d33b", "skin": "#e2a982", "hairStyle": "ponytail", "glasses": false, "x": 420, "y": 668, "action": "walk", "dir": 1, "speed": 1.2 },
+        { "name": "राजू", "gender": "m", "age": "adult", "outfit": "shirt_pants", "top": "#2e6fb5", "bottom": "#3e4a61", "skin": "#cf9068", "hairStyle": "side", "mustache": false, "beard": false, "glasses": false, "turban": null, "x": 330, "y": 652, "action": "walk", "dir": 1, "speed": 1.2 }
+      ],
+      "crowd": 10, "traffic": 8, "birds": 0 }
+  ]
+}

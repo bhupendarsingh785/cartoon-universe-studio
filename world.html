@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Duniya Preview — Cartoon Universe Studio</title>
+<style>
+body{margin:0;background:#14161c;color:#eee;font:15px system-ui,sans-serif}
+canvas{width:100%;max-width:1280px;display:block;margin:auto;background:#000}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:10px;justify-content:center}
+select,button,input{font:inherit;padding:6px 10px;border-radius:8px;border:1px solid #444;background:#222;color:#eee}
+label{display:flex;gap:6px;align-items:center}
+</style></head><body>
+<div class="bar">
+  <select id="world"></select>
+  <select id="time"><option value="day">दिन</option><option value="evening">शाम</option><option value="night">रात</option></select>
+  <label>भीड़ <input id="crowd" type="number" min="0" max="40" value="12" style="width:60px"></label>
+  <label>गाड़ियाँ <input id="traffic" type="number" min="0" max="20" value="6" style="width:60px"></label>
+  <label><input id="follow" type="checkbox" checked> कैमरा साथ चले</label>
+  <button id="new">नया सीन</button><button id="play">⏸</button>
+</div>
+<canvas id="c" width="1280" height="720"></canvas>
+<script type="module">
+import { buildScene, drawSceneFrame, WORLDS } from "./src/core/toon/scene.js";
+const $ = (id) => document.getElementById(id);
+for (const [k, v] of Object.entries(WORLDS)) $("world").add(new Option(v.label, k));
+const ctx = $("c").getContext("2d", { alpha: false });
+let S = null, t0 = performance.now(), playing = true, seed = 1, paused = 0;
+function make() {
+  const shot = { world: $("world").value, time: $("time").value, dur: 60, seed: seed++,
+    crowd: +$("crowd").value, traffic: +$("traffic").value,
+    camera: $("follow").checked ? { follow: "राजू" } : {},
+    cast: [{ name: "राजू", gender: "m", outfit: "shirt_pants", top: "#2e6fb5", x: 420, y: 655, action: "walk", dir: 1, speed: 1.2 },
+           { name: "मीरा", gender: "f", outfit: "salwar", top: "#e2523b", extra: "#f5d33b", x: 330, y: 672, action: "walk", dir: 1, speed: 1.2 }] };
+  S = buildScene(shot); t0 = performance.now();
+}
+["world", "time", "crowd", "traffic", "follow"].forEach((id) => $(id).onchange = make);
+$("new").onclick = make;
+$("play").onclick = () => { playing = !playing; $("play").textContent = playing ? "⏸" : "▶"; if (playing) t0 = performance.now() - paused * 1000; };
+make();
+(function loop() {
+  if (playing) { paused = (performance.now() - t0) / 1000; drawSceneFrame(ctx, S, paused); }
+  requestAnimationFrame(loop);
+})();
+</script></body></html>
