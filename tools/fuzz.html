@@ -82,7 +82,8 @@ for (const age of ages) {
     for (const outfit of outfits) {
       for (const act of pacts) {
         tryIt(`person ${age}/${gender}/${outfit}/${act}`, () => {
-          const P = makePerson({ chance: (p) => p > 0.5, pick: (a) => a[0], range: (a, b) => a, int: (a, b) => a }, { age, gender, outfit, expression: "neutral" });
+          const mkR = () => { const f = () => 0.5; f.chance = (p) => p > 0.5; f.pick = (a) => a[0]; f.range = (a, b) => a; f.int = (a, b) => a; return f; };
+          const P = makePerson(mkR(), { age, gender, outfit, expression: "neutral" });
           drawPerson(ctx, P, 300, 620, 240, { mode: act, dir: 1, phase: 0.3, t: 1.2 });
         });
       }
