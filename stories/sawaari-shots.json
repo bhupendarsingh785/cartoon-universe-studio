@@ -1,0 +1,1703 @@
+{
+ "total": 582.0,
+ "shots": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "dur": 12,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रात के ग्यारह बजे, बस स्टैंड खाली",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 420,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 2,
+   "start": 12.0,
+   "dur": 11,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश मीटर बंद करता है, कमाई गिनता है",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 500,
+     "y": 660,
+     "scale": 1.0,
+     "action": "sit",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 3,
+   "start": 23.0,
+   "dur": 11,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "स्कूल की फीस का हिसाब",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 480,
+     "y": 660,
+     "scale": 1.0,
+     "action": "think",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 4,
+   "start": 34.0,
+   "dur": 11,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "बंद दुकान के साये में सफ़ेद साड़ी",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 760,
+     "y": 655,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 5,
+   "start": 45.0,
+   "dur": 11,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "औरत बिना चप्पल, नंगे पाँव",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 700,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 380,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 6,
+   "start": 56.0,
+   "dur": 12,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश पूछता है — कहाँ जाना है?",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 360,
+     "y": 660,
+     "scale": 1.0,
+     "action": "point",
+     "dir": 1
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 720,
+     "y": 655,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 7,
+   "start": 68.0,
+   "dur": 11,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "औरत बोलती है — पुरानी बस्ती, मकान सत्तावन",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 640,
+     "y": 655,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 8,
+   "start": 79.0,
+   "dur": 11,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "औरत अंदर बैठती है, ऑटो हिला भी नहीं",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 560,
+     "y": 660,
+     "scale": 1.0,
+     "action": "sit",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 300,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 9,
+   "start": 90.0,
+   "dur": 13,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कस्बे से निकलते ही सड़क काली",
+   "cast": [],
+   "animals": [
+    {
+     "type": "car",
+     "x": 640,
+     "y": 660,
+     "action": "stand",
+     "dir": -1
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": 10,
+   "start": 103.0,
+   "dur": 11,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "खेत, टूटा डामर, तारे",
+   "cast": [],
+   "animals": [
+    {
+     "type": "cow",
+     "x": 200,
+     "y": 640,
+     "action": "graze"
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": 11,
+   "start": 114.0,
+   "dur": 11,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "शीशे में औरत — हिल नहीं रही",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 620,
+     "y": 655,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 12,
+   "start": 125.0,
+   "dur": 12,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश बात करने की कोशिश करता है",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 380,
+     "y": 660,
+     "scale": 1.0,
+     "action": "talk",
+     "dir": 1
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 760,
+     "y": 655,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 13,
+   "start": 137.0,
+   "dur": 11,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "औरत कहती है — मुझे देर हो गई",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 640,
+     "y": 655,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 14,
+   "start": 148.0,
+   "dur": 11,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रेडियो पर भजन, औरत सिर हिलाती है — ना",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 600,
+     "y": 655,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 320,
+     "y": 660,
+     "scale": 1.0,
+     "action": "sit",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 15,
+   "start": 159.0,
+   "dur": 12,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "पुरानी बस्ती का मोड़, टूटे खंभे",
+   "cast": [],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 16,
+   "start": 171.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "सड़क किनारे बंद कुआँ, ताले के साथ",
+   "cast": [],
+   "animals": [],
+   "effects": [
+    {
+     "type": "torch",
+     "x": 420,
+     "y": 600
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "start": 182.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आधी दीवार, जली खिड़की, सूखा पीपल",
+   "cast": [],
+   "animals": [
+    {
+     "type": "crow",
+     "x": 900,
+     "y": 380
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": 18,
+   "start": 193.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "औरत उतरती है — किराया माँगता है रमेश",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 620,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 340,
+     "y": 660,
+     "scale": 1.0,
+     "action": "reach",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 19,
+   "start": 204.0,
+   "dur": 12,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "हथेली में चाँदी के पुराने सिक्के",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 600,
+     "y": 660,
+     "scale": 1.0,
+     "action": "reach",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": [
+    {
+     "type": "torch",
+     "x": 480,
+     "y": 600
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "start": 216.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "औरत कहती है — माँ की तस्वीर ले आऊँ",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 660,
+     "y": 660,
+     "scale": 1.0,
+     "action": "walk",
+     "dir": -1,
+     "toX": 1000
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 21,
+   "start": 227.0,
+   "dur": 12,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "एक मिनट, दो मिनट, पाँच मिनट",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 420,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 22,
+   "start": 239.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "हॉर्न की आवाज़ दूर तक जाती है, लौटती नहीं",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 420,
+     "y": 660,
+     "scale": 1.0,
+     "action": "shiver",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 23,
+   "start": 250.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "जली हुई दीवार, खुला आँगन, जला पलंग",
+   "cast": [],
+   "animals": [],
+   "effects": [
+    {
+     "type": "torch",
+     "x": 380,
+     "y": 600
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "start": 261.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "ज़मीन पर ईंटें, कोई पैरों के निशान नहीं",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 500,
+     "y": 660,
+     "scale": 1.0,
+     "action": "walk",
+     "dir": 1,
+     "toX": 800
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 25,
+   "start": 272.0,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "दीवार पर टँगी शादी की तस्वीर",
+   "cast": [],
+   "animals": [],
+   "effects": [
+    {
+     "type": "diyas",
+     "x": 640,
+     "y": 650,
+     "count": 3
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "start": 284.0,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "दुल्हन सफ़ेद साड़ी में — वही चेहरा",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 640,
+     "y": 655,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 27,
+   "start": 295.0,
+   "dur": 13,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "तारीख़ — 14 दिसंबर 1998",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 400,
+     "y": 660,
+     "scale": 1.0,
+     "action": "surprise",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 28,
+   "start": 308.0,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "जेब के सिक्कों पर वही साल",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 440,
+     "y": 660,
+     "scale": 1.0,
+     "action": "reach",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 29,
+   "start": 319.0,
+   "dur": 11,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "storm",
+   "desc": "रमेश भागता है, ऑटो स्टार्ट नहीं होता",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 520,
+     "y": 660,
+     "scale": 1.0,
+     "action": "run",
+     "dir": -1,
+     "toX": 200
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 30,
+   "start": 330.0,
+   "dur": 11,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "storm",
+   "desc": "तीसरी बार, चौथी बार में गाड़ी चलती है",
+   "cast": [],
+   "animals": [
+    {
+     "type": "car",
+     "x": 640,
+     "y": 660,
+     "action": "stand"
+    }
+   ],
+   "effects": []
+  },
+  {
+   "id": 31,
+   "start": 341.0,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "घर पहुँचकर बेटी के पास बैठ जाता है",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 460,
+     "y": 660,
+     "scale": 1.0,
+     "action": "sit_ground",
+     "dir": 1
+    },
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails",
+     "expression": "smile",
+     "x": 700,
+     "y": 655,
+     "scale": 1.0,
+     "action": "sleep",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 32,
+   "start": 353.0,
+   "dur": 11,
+   "world": "room",
+   "time": "day",
+   "weather": "clear",
+   "desc": "सुबह ऑटो साफ़ करता है",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 480,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 33,
+   "start": 364.0,
+   "dur": 11,
+   "world": "room",
+   "time": "day",
+   "weather": "clear",
+   "desc": "पिछली सीट पर बारीक सफ़ेद राख",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 560,
+     "y": 660,
+     "scale": 1.0,
+     "action": "reach",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 34,
+   "start": 375.0,
+   "dur": 12,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "अगली रात फिर देर हो गई",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 460,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 35,
+   "start": 387.0,
+   "dur": 11,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "सफ़ेद कुर्ता, हाथ में बैग — अजनबी",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 720,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 360,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 36,
+   "start": 398.0,
+   "dur": 11,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "वही आवाज़ का धीमापन",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 660,
+     "y": 660,
+     "scale": 1.0,
+     "action": "talk",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 37,
+   "start": 409.0,
+   "dur": 12,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आदमी कहता है — मैं उसका पति हूँ",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 640,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 340,
+     "y": 660,
+     "scale": 1.0,
+     "action": "surprise",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 38,
+   "start": 421.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "वही मोड़, वही कुआँ, वही जली दीवार",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 620,
+     "y": 660,
+     "scale": 1.0,
+     "action": "walk",
+     "dir": -1,
+     "toX": 950
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 340,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 39,
+   "start": 432.0,
+   "dur": 12,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आदमी कहता है — वो बाहर निकलने की कोशिश कर रही थी",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 600,
+     "y": 660,
+     "scale": 1.0,
+     "action": "cry",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": [
+    {
+     "type": "torch",
+     "x": 400,
+     "y": 600
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "start": 444.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "दस मिनट बाद लौटता है — हाथ में जली तस्वीर",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 640,
+     "y": 660,
+     "scale": 1.0,
+     "action": "reach",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 360,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 41,
+   "start": 455.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश पहली बार झूठ बोलता है — नहीं देखा",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 480,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 42,
+   "start": 466.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "किराया नहीं लेता — आज गाड़ी खाली है",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 420,
+     "y": 660,
+     "scale": 1.0,
+     "action": "wave",
+     "dir": 1
+    },
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 760,
+     "y": 660,
+     "scale": 1.0,
+     "action": "walk",
+     "dir": -1,
+     "toX": 1150
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 43,
+   "start": 477.0,
+   "dur": 12,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "शीशे में पिछली सीट पर सफ़ेद राख",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 500,
+     "y": 660,
+     "scale": 1.0,
+     "action": "surprise",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 44,
+   "start": 489.0,
+   "dur": 11,
+   "world": "nala",
+   "time": "night",
+   "weather": "fog",
+   "desc": "छत पर जला काग़ज़ — धन्यवाद",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 520,
+     "y": 660,
+     "scale": 1.0,
+     "action": "surprise",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 45,
+   "start": 500.0,
+   "dur": 12,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "सुबह ऑटो धोता है, बेटी को स्कूल छोड़ता है",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 420,
+     "y": 660,
+     "scale": 1.0,
+     "action": "walk",
+     "dir": 1,
+     "toX": 800
+    },
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails",
+     "expression": "smile",
+     "x": 760,
+     "y": 655,
+     "scale": 1.0,
+     "action": "walk",
+     "dir": 1,
+     "toX": 1050
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 46,
+   "start": 512.0,
+   "dur": 11,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "चाचा से कहता है — रात की ड्यूटी नहीं चाहिए",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 400,
+     "y": 660,
+     "scale": 1.0,
+     "action": "talk",
+     "dir": 1
+    },
+    {
+     "name": "चाचा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#e07b39",
+     "skin": "#b0744e",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "expression": "neutral",
+     "x": 760,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 47,
+   "start": 523.0,
+   "dur": 12,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "कमाई कम, पर घर वक़्त पर",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 500,
+     "y": 660,
+     "scale": 1.0,
+     "action": "walk",
+     "dir": -1,
+     "toX": 250
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 48,
+   "start": 535.0,
+   "dur": 13,
+   "world": "gaon2",
+   "time": "evening",
+   "weather": "clear",
+   "desc": "कभी-कभी सड़क किनारे कोई औरत दिखती है",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 820,
+     "y": 655,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 400,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 49,
+   "start": 548.0,
+   "dur": 11,
+   "world": "room",
+   "time": "evening",
+   "weather": "clear",
+   "desc": "बेटी पूछती है — रात में गाड़ी क्यों नहीं चलाते?",
+   "cast": [
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails",
+     "expression": "smile",
+     "x": 600,
+     "y": 655,
+     "scale": 1.0,
+     "action": "point",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 380,
+     "y": 660,
+     "scale": 1.0,
+     "action": "sit",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 50,
+   "start": 559.0,
+   "dur": 12,
+   "world": "room",
+   "time": "evening",
+   "weather": "clear",
+   "desc": "रमेश कहता है — कुछ लोग सिर्फ़ एक बार छोड़ने चाहिए",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 460,
+     "y": 660,
+     "scale": 1.0,
+     "action": "talk",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  },
+  {
+   "id": 51,
+   "start": 571.0,
+   "dur": 11,
+   "world": "room",
+   "time": "evening",
+   "weather": "clear",
+   "desc": "बेटी हँसती है, और यही काफ़ी है",
+   "cast": [
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails",
+     "expression": "smile",
+     "x": 640,
+     "y": 655,
+     "scale": 1.0,
+     "action": "laugh",
+     "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 380,
+     "y": 660,
+     "scale": 1.0,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "animals": [],
+   "effects": []
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+name: sawaari video (audio ke saath)
+on:
+  workflow_dispatch:
+  push:
+    paths: [".sv-trigger"]
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q playwright numpy
+          python -m playwright install --with-deps chromium
+      - name: render
+        run: |
+          set -e
+          python tools/serve.py 8732 &
+          sleep 2
+          SHOTS_JSON=stories/sawaari-shots.json FPS=24 OUT=sawaari.mp4 \
+            python plus2/tools/render_plus2.py
+          ls -la sawaari.mp4
+          # mausam + effects ki awaaz
+          python tools/audio_fx.py stories/sawaari-shots.json 589 /tmp/fx.wav
+          python -c "import sys; sys.path.insert(0,'tools'); import audio_fx as A; A.mix_with_narration('/tmp/fx_fx.wav','stories/audio/aakhiri-sawaari.mp3','/tmp/mixed.mp3')"
+          ffmpeg -v error -y -i sawaari.mp4 -i /tmp/mixed.mp3 \
+            -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest \
+            -movflags +faststart aakhiri-sawaari-final.mp4
+          ls -la aakhiri-sawaari-final.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sawaari-video
+          path: aakhiri-sawaari-final.mp4
+          if-no-files-found: error
