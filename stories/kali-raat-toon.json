@@ -254,7 +254,7 @@
   {
    "id": 6,
    "dur": 12,
-   "world": "room",
+   "world": "village",
    "time": "night",
    "weather": "clear",
    "desc": "दादी कहती हैं — दरवाज़ा मत खोलना, बेटी",
@@ -272,8 +272,9 @@
      "x": 330,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 570
     },
     {
      "gender": "f",
@@ -287,8 +288,9 @@
      "x": 700,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 460
     }
    ],
    "extras": [
@@ -383,7 +385,8 @@
      "y": 640,
      "scale": 1.1,
      "action": "walk",
-     "dir": 1
+     "dir": 1,
+     "toX": 780
     }
    ],
    "extras": [
@@ -534,8 +537,9 @@
      "x": 420,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 660
     }
    ],
    "extras": [
@@ -589,8 +593,9 @@
      "x": 400,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 640
     }
    ],
    "extras": [
@@ -643,8 +648,9 @@
      "x": 450,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 690
     }
    ],
    "extras": [
@@ -697,9 +703,10 @@
      "x": 320,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
+     "action": "walk",
      "dir": 1,
-     "expression": "neutral"
+     "expression": "neutral",
+     "toX": 560
     },
     {
      "gender": "f",
@@ -713,8 +720,9 @@
      "x": 720,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 480
     }
    ],
    "extras": [
@@ -760,8 +768,9 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 620
     },
     {
      "gender": "f",
@@ -775,8 +784,9 @@
      "x": 780,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 540
     }
    ],
    "extras": [
@@ -868,8 +878,9 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 620
     }
    ],
    "extras": [
@@ -1093,7 +1104,8 @@
      "y": 640,
      "scale": 1.1,
      "action": "walk",
-     "dir": 1
+     "dir": -1,
+     "toX": 560
     }
    ],
    "extras": [
@@ -1203,7 +1215,7 @@
      "y": 640,
      "scale": 1.1,
      "action": "stand",
-     "dir": 1
+     "dir": -1
     }
    ],
    "extras": [
@@ -1228,7 +1240,7 @@
   {
    "id": 24,
    "dur": 12,
-   "world": "room",
+   "world": "village",
    "time": "night",
    "weather": "clear",
    "desc": "खिड़की खुली रह जाती है, चमगादड़ रात में गुम",
@@ -1245,8 +1257,9 @@
      "x": 400,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 640
     }
    ],
    "extras": [
@@ -1352,9 +1365,10 @@
      "x": 200,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
+     "action": "walk",
      "dir": 1,
-     "expression": "neutral"
+     "expression": "neutral",
+     "toX": 440
     }
    ],
    "extras": [
@@ -1405,8 +1419,9 @@
      "x": 440,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 680
     }
    ],
    "extras": [
@@ -1458,9 +1473,10 @@
      "x": 340,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
+     "action": "walk",
      "dir": 1,
-     "expression": "neutral"
+     "expression": "neutral",
+     "toX": 580
     },
     {
      "gender": "f",
@@ -1474,8 +1490,9 @@
      "x": 820,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 580
     }
    ],
    "extras": [
@@ -1562,8 +1579,9 @@
      "x": 180,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 420
     }
    ],
    "extras": [
@@ -1615,8 +1633,9 @@
      "x": 500,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 740
     }
    ],
    "extras": [
@@ -1668,8 +1687,9 @@
      "x": 620,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 860
     },
     {
      "gender": "f",
@@ -1683,8 +1703,9 @@
      "x": 330,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 570
     }
    ],
    "extras": [
@@ -1727,8 +1748,9 @@
      "x": 560,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 800
     },
     {
      "gender": "f",
@@ -1742,8 +1764,9 @@
      "x": 300,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 540
     }
    ],
    "extras": [
@@ -1789,9 +1812,10 @@
      "x": 760,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1,
-     "expression": "neutral"
+     "action": "walk",
+     "dir": -1,
+     "expression": "neutral",
+     "toX": 520
     }
    ],
    "extras": [
@@ -1843,7 +1867,8 @@
      "y": 640,
      "scale": 1.1,
      "action": "walk",
-     "dir": 1
+     "dir": 1,
+     "toX": 780
     },
     {
      "gender": "m",
@@ -1859,7 +1884,8 @@
      "y": 640,
      "scale": 1.1,
      "action": "walk",
-     "dir": 1
+     "dir": -1,
+     "toX": 560
     }
    ],
    "extras": [
@@ -1954,7 +1980,8 @@
      "y": 640,
      "scale": 1.1,
      "action": "walk",
-     "dir": 1
+     "dir": 1,
+     "toX": 900
     },
     {
      "gender": "f",
@@ -1969,7 +1996,8 @@
      "y": 640,
      "scale": 1.1,
      "action": "walk",
-     "dir": 1
+     "dir": 1,
+     "toX": 600
     }
    ],
    "extras": [
@@ -2014,8 +2042,9 @@
      "x": 980,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 740
     }
    ],
    "extras": [
@@ -2068,8 +2097,9 @@
      "x": 940,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 700
     }
    ],
    "extras": [
@@ -2123,8 +2153,9 @@
      "x": 640,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 880
     },
     {
      "gender": "f",
@@ -2138,8 +2169,9 @@
      "x": 980,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 740
     }
    ],
    "extras": [
@@ -2184,8 +2216,9 @@
      "x": 700,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 460
     },
     {
      "gender": "f",
@@ -2199,8 +2232,9 @@
      "x": 980,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 740
     }
    ],
    "extras": [
@@ -2244,8 +2278,9 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 620
     },
     {
      "gender": "m",
@@ -2260,8 +2295,9 @@
      "x": 800,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 560
     }
    ],
    "extras": [
@@ -2290,7 +2326,7 @@
    "id": 43,
    "dur": 12,
    "world": "room",
-   "time": "night",
+   "time": "evening",
    "weather": "clear",
    "desc": "लौटकर नैना दादी के संदूक में पुरानी डायरी ढूँढती है",
    "cast": [
@@ -2341,7 +2377,7 @@
   {
    "id": 44,
    "dur": 11,
-   "world": "room",
+   "world": "village",
    "time": "night",
    "weather": "clear",
    "desc": "डायरी के पीले पन्ने, उलझी हुई पुरानी लिखाई",
@@ -2358,8 +2394,9 @@
      "x": 420,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 660
     }
    ],
    "extras": [
@@ -2393,7 +2430,7 @@
   {
    "id": 45,
    "dur": 12,
-   "world": "room",
+   "world": "village",
    "time": "night",
    "weather": "clear",
    "desc": "डायरी में लिखा है — सन् 1947, देवगढ़ का कुआँ",
@@ -2410,8 +2447,9 @@
      "x": 460,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 700
     }
    ],
    "extras": [
@@ -2452,9 +2490,10 @@
      "x": 300,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
+     "action": "walk",
      "dir": 1,
-     "expression": "angry"
+     "expression": "angry",
+     "toX": 540
     },
     {
      "gender": "m",
@@ -2469,8 +2508,9 @@
      "x": 940,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 700
     }
    ],
    "extras": [
@@ -2513,8 +2553,9 @@
      "x": 460,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 700
     },
     {
      "gender": "m",
@@ -2529,8 +2570,9 @@
      "x": 880,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 640
     }
    ],
    "extras": [
@@ -2555,8 +2597,8 @@
   {
    "id": 48,
    "dur": 11,
-   "world": "room",
-   "time": "night",
+   "world": "market",
+   "time": "day",
    "weather": "clear",
    "desc": "डायरी का आख़िरी पन्ना — वो लौटकर आएगा",
    "cast": [
@@ -2572,8 +2614,9 @@
      "x": 450,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 690
     }
    ],
    "extras": [
@@ -2598,7 +2641,7 @@
   {
    "id": 49,
    "dur": 12,
-   "world": "room",
+   "world": "station",
    "time": "night",
    "weather": "clear",
    "desc": "दादी कहती हैं — वो श्रापित है, उसकी प्यास नहीं बुझती",
@@ -2616,8 +2659,9 @@
      "x": 340,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 580
     },
     {
      "gender": "f",
@@ -2631,8 +2675,9 @@
      "x": 800,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 560
     }
    ],
    "extras": [
@@ -2657,7 +2702,7 @@
   {
    "id": 50,
    "dur": 11,
-   "world": "room",
+   "world": "jungle",
    "time": "night",
    "weather": "rain",
    "desc": "खिड़की के बाहर बारिश में आर्यन खड़ा है",
@@ -2675,8 +2720,9 @@
      "x": 700,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 460
     },
     {
      "gender": "f",
@@ -2690,8 +2736,9 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 620
     }
    ],
    "extras": [
@@ -2716,7 +2763,7 @@
   {
    "id": 51,
    "dur": 11,
-   "world": "room",
+   "world": "village",
    "time": "night",
    "weather": "rain",
    "desc": "दरवाज़े पर ज़ोरदार दस्तक, नैना काँप उठती है",
@@ -2733,8 +2780,9 @@
      "x": 440,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 680
     }
    ],
    "extras": [
@@ -2768,8 +2816,8 @@
   {
    "id": 52,
    "dur": 11,
-   "world": "room",
-   "time": "night",
+   "world": "village",
+   "time": "day",
    "weather": "rain",
    "desc": "दादी दरवाज़े के सामने हाथ जोड़े खड़ी हैं",
    "cast": [
@@ -2786,8 +2834,9 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 620
     },
     {
      "gender": "f",
@@ -2801,8 +2850,9 @@
      "x": 760,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 520
     }
    ],
    "extras": [
@@ -2827,8 +2877,8 @@
   {
    "id": 53,
    "dur": 11,
-   "world": "room",
-   "time": "night",
+   "world": "river",
+   "time": "day",
    "weather": "storm",
    "desc": "बिजली गुल, पूरा कमरा अंधेरे में डूब जाता है",
    "cast": [
@@ -2844,8 +2894,9 @@
      "x": 420,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 660
     },
     {
      "gender": "f",
@@ -2860,8 +2911,9 @@
      "x": 800,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 560
     }
    ],
    "extras": [
@@ -2889,7 +2941,7 @@
   {
    "id": 54,
    "dur": 12,
-   "world": "room",
+   "world": "village",
    "time": "night",
    "weather": "storm",
    "desc": "अंधेरे में आर्यन की आवाज़ — नैना, दरवाज़ा खोलो",
@@ -2906,8 +2958,9 @@
      "x": 440,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 680
     }
    ],
    "extras": [
@@ -2941,7 +2994,7 @@
   {
    "id": 55,
    "dur": 11,
-   "world": "room",
+   "world": "village",
    "time": "night",
    "weather": "storm",
    "desc": "नैना मोमबत्ती जलाती है, आँचल में काँपती लौ",
@@ -2958,8 +3011,9 @@
      "x": 430,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 670
     }
    ],
    "extras": [
@@ -2984,8 +3038,8 @@
   {
    "id": 56,
    "dur": 12,
-   "world": "room",
-   "time": "night",
+   "world": "market",
+   "time": "day",
    "weather": "storm",
    "desc": "दरवाज़े की दरार से दो लाल आँखें झाँकती हैं",
    "cast": [
@@ -3002,8 +3056,9 @@
      "x": 700,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 460
     },
     {
      "gender": "f",
@@ -3017,8 +3072,9 @@
      "x": 400,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 640
     }
    ],
    "extras": [
@@ -3043,7 +3099,7 @@
   {
    "id": 57,
    "dur": 11,
-   "world": "room",
+   "world": "station",
    "time": "night",
    "weather": "storm",
    "desc": "दादी तुलसी की माला लेकर मंत्र पढ़ती हैं",
@@ -3061,8 +3117,9 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 620
     },
     {
      "gender": "f",
@@ -3076,8 +3133,9 @@
      "x": 780,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 540
     }
    ],
    "extras": [
@@ -3102,7 +3160,7 @@
   {
    "id": 58,
    "dur": 12,
-   "world": "room",
+   "world": "jungle",
    "time": "night",
    "weather": "storm",
    "desc": "दरवाज़ा टूटता है, आर्यन अंदर आता है",
@@ -3121,7 +3179,8 @@
      "y": 640,
      "scale": 1.1,
      "action": "walk",
-     "dir": 1
+     "dir": 1,
+     "toX": 880
     },
     {
      "gender": "f",
@@ -3135,8 +3194,9 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 620
     },
     {
      "gender": "f",
@@ -3151,8 +3211,9 @@
      "x": 900,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 660
     }
    ],
    "extras": [],
@@ -3167,8 +3228,8 @@
   {
    "id": 59,
    "dur": 11,
-   "world": "room",
-   "time": "night",
+   "world": "village",
+   "time": "day",
    "weather": "storm",
    "desc": "आर्यन के दाँत चमकते हैं, कमरा ठंडा पड़ जाता है",
    "cast": [
@@ -3185,8 +3246,9 @@
      "x": 620,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 860
     },
     {
      "gender": "f",
@@ -3200,8 +3262,9 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 620
     },
     {
      "gender": "f",
@@ -3216,8 +3279,9 @@
      "x": 900,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 660
     }
    ],
    "extras": [],
@@ -3232,7 +3296,7 @@
   {
    "id": 60,
    "dur": 12,
-   "world": "room",
+   "world": "jungle",
    "time": "night",
    "weather": "storm",
    "desc": "दरवाज़े पर दूसरा आर्यन — शिकारी विरेंद्र",
@@ -3250,9 +3314,10 @@
      "x": 880,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1,
-     "expression": "neutral"
+     "action": "walk",
+     "dir": -1,
+     "expression": "neutral",
+     "toX": 640
     },
     {
      "gender": "f",
@@ -3266,8 +3331,9 @@
      "x": 400,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 640
     }
    ],
    "extras": [
@@ -3292,8 +3358,8 @@
   {
    "id": 61,
    "dur": 11,
-   "world": "room",
-   "time": "night",
+   "world": "river",
+   "time": "day",
    "weather": "storm",
    "desc": "दोनों आमने-सामने, चेहरा एक जैसा",
    "cast": [
@@ -3310,8 +3376,9 @@
      "x": 500,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 740
     },
     {
      "gender": "m",
@@ -3326,9 +3393,10 @@
      "x": 820,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1,
-     "expression": "angry"
+     "action": "walk",
+     "dir": -1,
+     "expression": "angry",
+     "toX": 580
     },
     {
      "gender": "f",
@@ -3342,8 +3410,9 @@
      "x": 200,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 440
     }
    ],
    "extras": [],
@@ -3358,7 +3427,7 @@
   {
    "id": 62,
    "dur": 12,
-   "world": "room",
+   "world": "village",
    "time": "night",
    "weather": "storm",
    "desc": "विरेंद्र कहता है — ये मेरा ही शरीर है, जिसे वो चला रहा है",
@@ -3376,9 +3445,10 @@
      "x": 800,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1,
-     "expression": "neutral"
+     "action": "walk",
+     "dir": -1,
+     "expression": "neutral",
+     "toX": 560
     },
     {
      "gender": "f",
@@ -3392,8 +3462,9 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 620
     }
    ],
    "extras": [],
@@ -3408,8 +3479,8 @@
   {
    "id": 63,
    "dur": 11,
-   "world": "room",
-   "time": "night",
+   "world": "market",
+   "time": "day",
    "weather": "storm",
    "desc": "विरेंद्र चाँदी की कील निकालता है",
    "cast": [
@@ -3426,9 +3497,10 @@
      "x": 800,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1,
-     "expression": "angry"
+     "action": "walk",
+     "dir": -1,
+     "expression": "angry",
+     "toX": 560
     },
     {
      "gender": "m",
@@ -3443,8 +3515,9 @@
      "x": 480,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 720
     },
     {
      "gender": "f",
@@ -3458,8 +3531,9 @@
      "x": 200,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 440
     }
    ],
    "extras": [],
@@ -3474,7 +3548,7 @@
   {
    "id": 64,
    "dur": 11,
-   "world": "room",
+   "world": "station",
    "time": "night",
    "weather": "storm",
    "desc": "टकराव — आर्यन दीवार से जा टकराता है",
@@ -3492,8 +3566,9 @@
      "x": 640,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 880
     },
     {
      "gender": "m",
@@ -3508,9 +3583,10 @@
      "x": 880,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1,
-     "expression": "angry"
+     "action": "walk",
+     "dir": -1,
+     "expression": "angry",
+     "toX": 640
     },
     {
      "gender": "f",
@@ -3525,8 +3601,9 @@
      "x": 320,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 560
     }
    ],
    "extras": [],
@@ -3541,7 +3618,7 @@
   {
    "id": 65,
    "dur": 12,
-   "world": "room",
+   "world": "jungle",
    "time": "night",
    "weather": "storm",
    "desc": "आर्यन खिड़की से चमगादड़ बनकर भागता है",
@@ -3559,9 +3636,10 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
+     "action": "walk",
      "dir": 1,
-     "expression": "angry"
+     "expression": "angry",
+     "toX": 620
     },
     {
      "gender": "f",
@@ -3575,8 +3653,9 @@
      "x": 560,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 800
     }
    ],
    "extras": [
@@ -3600,7 +3679,7 @@
   {
    "id": 66,
    "dur": 11,
-   "world": "village",
+   "world": "town",
    "time": "day",
    "weather": "clear",
    "desc": "सुबह गाँव सुनसान, सब दरवाज़े बंद",
@@ -3665,7 +3744,8 @@
      "y": 640,
      "scale": 1.1,
      "action": "walk",
-     "dir": 1
+     "dir": 1,
+     "toX": 720
     }
    ],
    "extras": [
@@ -3767,9 +3847,10 @@
      "x": 380,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
+     "action": "walk",
      "dir": 1,
-     "expression": "neutral"
+     "expression": "neutral",
+     "toX": 620
     },
     {
      "gender": "f",
@@ -3783,8 +3864,9 @@
      "x": 1020,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 780
     }
    ],
    "extras": [
@@ -3812,7 +3894,7 @@
   {
    "id": 70,
    "dur": 12,
-   "world": "village",
+   "world": "town",
    "time": "day",
    "weather": "clear",
    "desc": "विरेंद्र कहता है — गाँव खाली नहीं, सब कुएँ के नीचे है",
@@ -3830,9 +3912,10 @@
      "x": 420,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
+     "action": "walk",
      "dir": 1,
-     "expression": "neutral"
+     "expression": "neutral",
+     "toX": 660
     },
     {
      "gender": "f",
@@ -3846,8 +3929,9 @@
      "x": 880,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 640
     }
    ],
    "extras": [
@@ -3893,9 +3977,10 @@
      "x": 420,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
+     "action": "walk",
      "dir": 1,
-     "expression": "neutral"
+     "expression": "neutral",
+     "toX": 660
     },
     {
      "gender": "f",
@@ -3909,8 +3994,9 @@
      "x": 860,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": -1,
+     "toX": 620
     }
    ],
    "extras": [
@@ -3952,8 +4038,9 @@
      "x": 340,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1
+     "action": "walk",
+     "dir": 1,
+     "toX": 580
     },
     {
      "gender": "m",
@@ -3968,9 +4055,10 @@
      "x": 900,
      "y": 640,
      "scale": 1.1,
-     "action": "stand",
-     "dir": 1,
-     "expression": "angry"
+     "action": "walk",
+     "dir": -1,
+     "expression": "angry",
+     "toX": 660
     }
    ],
    "extras": [
