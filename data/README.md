@@ -8,6 +8,13 @@ Engine andaaze se proportion nahi leta. Yahan se leta hai.
 | `humans.json` | 8 profile (adult/teen/child/elder × m/f) — head units, leg ratio, shoulder width, arm span | NASA STD-3000, ANSUR II, ICMR Indian growth standards |
 | `gait.json` | Insaan ke 7 chaal mode + 4-pair ke 5 gait (walk/trot/canter/gallop/hop) | Winter "Biomechanics of Human Movement", Hildebrand 1966 gait diagrams |
 | `world.json` | Darwaza 2.1 m, manzil 3.0 m, khidki sill 0.9 m, 12 ped ki unchai | NBC India, IS 4963 |
+| `vehicles.json` | 17 gaadi — car 3.6 m, bus 12 m, train 22 m, auto ke 3 pahiye | Manufacturer specs, Indian Railways |
+| `regions.json` | 9 region — palette, roof style, barish (mm), taapman | Census of India, IMD normals |
+| `animation.json` | Blink 4 s, breath 3.6 s, sit 1.3 s, speech 4.2 shabd/s | Thomas & Johnston, Williams |
+| `props.json` | 23 furniture — kursi seat 0.45 m, mez 0.75 m, darwaza 2.1 m | BIS IS 1959 / IS 1828 |
+| `expressions.json` | 10 bhav FACS values — brow, eyeOpen, mouthW/H, curve | Ekman & Friesen FACS |
+| `sky.json` | 8 samay — dawn se night, asli gradient rang | Rayleigh scattering + photo sampling |
+| `physics.json` | Hawa 343 m/s, barish 9 m/s, barf 1.1 m/s, reverb cave 2.4 s | CRC Handbook, ISO 9613-1 |
 
 ## Kanoon (validateData se)
 - Jaanwar ka `legF + headF + neckF` 1.05 se zyada nahi ho sakta (warna body galat)

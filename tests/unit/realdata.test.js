@@ -1,7 +1,8 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { REAL, realAnimal, realHuman, gaitFor, quadOffsets, plantHeight, buildingMetrics, validateData,
-         vehicleSpec, regionProfile, regionColors, weatherForRegion, timing } from "../../src/core/toon/realdata.js";
+         vehicleSpec, regionProfile, regionColors, weatherForRegion, timing,
+         propSpec, expressionSpec, skyFor, reverbFor, physicsConst } from "../../src/core/toon/realdata.js";
 
 test("data: saara naap sahi hai (0 error)", () => {
   const e = validateData();
@@ -99,4 +100,42 @@ test("data: animation timing research se hai", () => {
   assert.ok(timing("walk.sit_s") > 1.0, "baithne me waqt");
   assert.ok(timing("speech.words_per_sec") > 3 && timing("speech.words_per_sec") < 6);
   assert.equal(timing("nope.nope"), null);
+});
+
+test("data: furniture ka naap asli hai (BIS)", () => {
+  const chair = propSpec("chair"), table = propSpec("table"), door = propSpec("door");
+  assert.ok(chair.seatH >= 0.42 && chair.seatH <= 0.48, `kursi seat ${chair.seatH}`);
+  assert.ok(table.topH >= 0.72 && table.topH <= 0.78, `mez ${table.topH}`);
+  assert.ok(door.H >= 2.0 && door.H <= 2.2, `darwaza ${door.H}`);
+  assert.ok(door.handleH > 0.9 && door.handleH < 1.2, "handle ki unchai");
+});
+
+test("data: bhav FACS se hain aur sahi hain", () => {
+  const s = expressionSpec("scared"), a = expressionSpec("angry"), sm = expressionSpec("smile");
+  assert.ok(s.eyeOpen > 1.1, "dar me aankh badi");
+  assert.ok(s.brow < 0, "dar me bhaunh upar");
+  assert.ok(a.brow > 0, "gusse me bhaunh neeche");
+  assert.ok(sm.curve > 0, "hansi me munh upar");
+  assert.ok(expressionSpec("nope").brow === 0, "unknown = neutral");
+});
+
+test("data: aasman ke rang samay se badalte hain", () => {
+  const n = skyFor("night"), d = skyFor("noon"), e = skyFor("evening");
+  assert.notEqual(n.top, d.top);
+  assert.ok(n.stars > d.stars, "raat me tare");
+  assert.equal(skyFor("noon", "storm").top, REAL.sky.overcast.top, "barish me dhusar");
+});
+
+test("data: goonj (reverb) jagah se badalti hai", () => {
+  assert.equal(reverbFor("open_field").rt60_s, 0);
+  assert.ok(reverbFor("cave").rt60_s > reverbFor("room_small").rt60_s);
+  assert.ok(reverbFor("hall").rt60_s > 1);
+});
+
+test("data: physics constants sahi", () => {
+  assert.equal(physicsConst("air.c_mps"), 343);
+  assert.ok(physicsConst("gravity_mps2") > 9 && physicsConst("gravity_mps2") < 10);
+  assert.ok(physicsConst("water.rain_terminal_mps") > physicsConst("water.snow_terminal_mps"));
+  assert.ok(physicsConst("sound.thunder_dba") > physicsConst("sound.human_voice_dba"));
+  assert.equal(physicsConst("nope.nope"), null);
 });

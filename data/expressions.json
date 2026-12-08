@@ -1,0 +1,14 @@
+{
+  "_source": "FACS (Ekman & Friesen) + cartoon exaggeration studies. Har value -1..+1",
+  "_note": "brow = -1 (upar/dar) .. +1 (neeche/gussa). eyeOpen = 1 normal. mouthW = chaudai, mouthH = khulai",
+  "neutral":  { "brow": 0.00, "browTilt": 0.0, "eyeOpen": 1.00, "mouthW": 1.00, "mouthH": 0.10, "curve": 0.00, "cheek": 0.0 },
+  "smile":    { "brow": 0.05, "browTilt": 0.0, "eyeOpen": 0.88, "mouthW": 1.25, "mouthH": 0.22, "curve": 0.45, "cheek": 0.4 },
+  "happy":    { "brow": 0.10, "browTilt": 0.0, "eyeOpen": 0.78, "mouthW": 1.40, "mouthH": 0.42, "curve": 0.60, "cheek": 0.6 },
+  "sad":      { "brow": -0.30, "browTilt": 0.35, "eyeOpen": 0.75, "mouthW": 0.90, "mouthH": 0.08, "curve": -0.40, "cheek": -0.2 },
+  "angry":    { "brow": 0.45, "browTilt": -0.30, "eyeOpen": 1.00, "mouthW": 0.95, "mouthH": 0.14, "curve": -0.25, "cheek": 0.1 },
+  "scared":   { "brow": -0.35, "browTilt": 0.20, "eyeOpen": 1.28, "mouthW": 0.85, "mouthH": 0.55, "curve": -0.15, "cheek": -0.3 },
+  "surprise": { "brow": -0.40, "browTilt": 0.0, "eyeOpen": 1.32, "mouthW": 0.80, "mouthH": 0.65, "curve": 0.00, "cheek": -0.2 },
+  "disgust":  { "brow": 0.30, "browTilt": -0.20, "eyeOpen": 0.70, "mouthW": 0.85, "mouthH": 0.16, "curve": -0.30, "cheek": 0.2 },
+  "thinking": { "brow": 0.15, "browTilt": -0.15, "eyeOpen": 0.90, "mouthW": 0.95, "mouthH": 0.10, "curve": -0.05, "cheek": 0.0 },
+  "cry":      { "brow": -0.45, "browTilt": 0.45, "eyeOpen": 0.55, "mouthW": 1.05, "mouthH": 0.45, "curve": -0.55, "cheek": -0.4 }
+}

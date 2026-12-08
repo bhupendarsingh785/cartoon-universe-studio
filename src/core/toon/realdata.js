@@ -6,9 +6,14 @@ import WORLD from "../../../data/world.json" with { type: "json" };
 import VEHICLES from "../../../data/vehicles.json" with { type: "json" };
 import REGIONS from "../../../data/regions.json" with { type: "json" };
 import ANIM from "../../../data/animation.json" with { type: "json" };
+import PROPS from "../../../data/props.json" with { type: "json" };
+import EXPR from "../../../data/expressions.json" with { type: "json" };
+import SKY from "../../../data/sky.json" with { type: "json" };
+import PHYS from "../../../data/physics.json" with { type: "json" };
 
 export const REAL = { animals: ANIMALS, humans: HUMANS, gait: GAIT, world: WORLD,
-                      vehicles: VEHICLES, regions: REGIONS, animation: ANIM };
+                      vehicles: VEHICLES, regions: REGIONS, animation: ANIM,
+                      props: PROPS, expressions: EXPR, sky: SKY, physics: PHYS };
 
 // jaanwar ka asli anupaat (legF, headF, neckF) — engine ke preset se milao
 export function realAnimal(type) {
@@ -94,6 +99,35 @@ export function timing(path) {
   return v;
 }
 
+// furniture ka asli naap
+export function propSpec(kind) {
+  return REAL.props[kind] || null;
+}
+
+// chehre ka bhav — FACS values
+export function expressionSpec(name) {
+  return REAL.expressions[name] || REAL.expressions.neutral;
+}
+
+// samay se aasman ka rang
+export function skyFor(time = "noon", weather = "clear") {
+  if (weather && /rain|storm|heavy|cloudy/.test(weather)) return REAL.sky.overcast;
+  return REAL.sky[time] || REAL.sky.noon;
+}
+
+// jagah se goonj (reverb)
+export function reverbFor(space = "open_field") {
+  return REAL.physics.reverb[space] || REAL.physics.reverb.open_field;
+}
+
+// physics constants
+export function physicsConst(path) {
+  const parts = path.split(".");
+  let v = REAL.physics;
+  for (const p of parts) { if (v == null) return null; v = v[p]; }
+  return v;
+}
+
 // jaanch: data sahi hai?
 export function validateData() {
   const errs = [];
@@ -124,6 +158,29 @@ export function validateData() {
   }
   if (!(REAL.animation.blink.interval_s > 2 && REAL.animation.blink.interval_s < 8)) {
     errs.push("animation: blink interval");
+  }
+  for (const [k, p] of Object.entries(REAL.props)) {
+    if (k.startsWith("_")) continue;
+    if (!(p.H > 0 && p.H < 12)) errs.push(`prop ${k}: H ${p.H}`);
+    if (p.seatH !== undefined && !(p.seatH > 0.2 && p.seatH < 0.8)) errs.push(`prop ${k}: seatH`);
+  }
+  for (const [k, e] of Object.entries(REAL.expressions)) {
+    if (k.startsWith("_")) continue;
+    for (const f of ["brow", "eyeOpen", "mouthW", "mouthH", "curve"]) {
+      if (typeof e[f] !== "number") errs.push(`expr ${k}: ${f}`);
+    }
+    if (!(e.eyeOpen > 0.3 && e.eyeOpen < 2)) errs.push(`expr ${k}: eyeOpen ${e.eyeOpen}`);
+  }
+  for (const [k, v] of Object.entries(REAL.sky)) {
+    if (k.startsWith("_")) continue;
+    for (const f of ["top", "mid", "bottom", "sun", "amb"]) {
+      if (!/^#[0-9a-f]{6}$/i.test(v[f] || "")) errs.push(`sky ${k}: ${f}`);
+    }
+  }
+  if (!(REAL.physics.air.c_mps > 300 && REAL.physics.air.c_mps < 400)) errs.push("physics: air c");
+  for (const [k, r] of Object.entries(REAL.physics.reverb)) {
+    if (k.startsWith("_")) continue;
+    if (!(r.rt60_s >= 0 && r.rt60_s < 6)) errs.push(`reverb ${k}: rt60`);
   }
   for (const [k, g] of Object.entries(REAL.gait.human)) {
     if (k.startsWith("_")) continue;

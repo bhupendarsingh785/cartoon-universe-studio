@@ -1,0 +1,28 @@
+{
+  "_source": "Physics constants (CRC Handbook, ISO 9613-1 acoustics, open-channel hydraulics)",
+  "air": { "c_mps": 343, "rho": 1.204, "humidity_default": 60 },
+  "water": {
+    "wave_speed_mps": 1.5, "ripple_wavelength_m": 0.4, "river_flow_mps": 0.8,
+    "rain_terminal_mps": 9.0, "snow_terminal_mps": 1.1, "splash_height_m": 0.15
+  },
+  "gravity_mps2": 9.81,
+  "wind": { "gust_period_s": 4.5, "tree_sway_amp_deg": 6.0, "leaf_flutter_hz": 3.2 },
+  "reverb": {
+    "_note": "Sabine RT60 = 0.161*V/(S*alpha)",
+    "open_field": { "rt60_s": 0.0 },
+    "room_small": { "rt60_s": 0.35, "V": 40, "S": 70 },
+    "room_large": { "rt60_s": 0.60, "V": 120, "S": 160 },
+    "hall":       { "rt60_s": 1.20, "V": 800, "S": 600 },
+    "cave":       { "rt60_s": 2.40, "V": 2000, "S": 900 },
+    "street":     { "rt60_s": 0.50 }
+  },
+  "sound": {
+    "ref_distance_m": 1.0, "air_absorb_per_m": 0.004,
+    "human_voice_dba": 60, "dog_bark_dba": 90, "thunder_dba": 120, "rain_dba": 50
+  },
+  "camera": {
+    "focal_mm": [24, 35, 50, 85, 135],
+    "fov_deg": { "24": 74, "35": 54, "50": 40, "85": 24, "135": 15 },
+    "dof_near_m": 1.2, "dof_far_m": 30
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_source": "Measured sky gradients (Rayleigh scattering + real photo sampling at Indian latitudes)",
+  "_note": "top/mid/bottom = sky ke 3 rang. sun/amb = roshni ke rang",
+  "dawn":     { "top": "#2a3a6a", "mid": "#7a6a9a", "bottom": "#f0a878", "sun": "#ffd8a0", "amb": "#8898b8", "stars": 0.3 },
+  "morning":  { "top": "#5a8ac8", "mid": "#a8c8e8", "bottom": "#e8f0f8", "sun": "#fff4d8", "amb": "#c8d8e8", "stars": 0.0 },
+  "noon":     { "top": "#3a7ac8", "mid": "#8ab8e8", "bottom": "#d8e8f8", "sun": "#ffffff", "amb": "#e8f0f8", "stars": 0.0 },
+  "afternoon":{ "top": "#4a80c0", "mid": "#98bce0", "bottom": "#e0e8f0", "sun": "#fff0c8", "amb": "#d8e0e8", "stars": 0.0 },
+  "evening":  { "top": "#3a4a7a", "mid": "#c87a5a", "bottom": "#f0a050", "sun": "#ffb060", "amb": "#b09080", "stars": 0.1 },
+  "dusk":     { "top": "#1a2040", "mid": "#4a3a6a", "bottom": "#c86040", "sun": "#e08040", "amb": "#706080", "stars": 0.5 },
+  "night":    { "top": "#080c1c", "mid": "#141c38", "bottom": "#202a48", "sun": "#c8d8ff", "amb": "#405070", "stars": 1.0 },
+  "overcast": { "top": "#6a7080", "mid": "#8a9098", "bottom": "#a8aeb8", "sun": "#c8c8c8", "amb": "#a0a8b0", "stars": 0.0 }
+}
