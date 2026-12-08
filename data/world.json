@@ -1,0 +1,24 @@
+{
+  "_source": "Building standards (NBC India, IS 4963) aur pedon ki asli unchai",
+  "building": {
+    "doorH_m": 2.1, "doorW_m": 0.9, "floorH_m": 3.0, "windowSill_m": 0.9,
+    "windowH_m": 1.2, "windowW_m": 1.1, "plinth_m": 0.45, "parapet_m": 0.9,
+    "hutWallH_m": 2.2, "hutRoofPitch": 0.45, "houseRoofPitch": 0.38,
+    "shopSign_m": 0.6, "streetLight_m": 8.0, "roadWidth_m": 7.0, "footpath_m": 1.8
+  },
+  "plants": {
+    "neem":     { "h_m": 15, "crownF": 0.55, "trunkF": 0.30 },
+    "mango":    { "h_m": 12, "crownF": 0.62, "trunkF": 0.28 },
+    "banyan":   { "h_m": 20, "crownF": 0.78, "trunkF": 0.22 },
+    "peepal":   { "h_m": 18, "crownF": 0.60, "trunkF": 0.30 },
+    "palm":     { "h_m": 14, "crownF": 0.18, "trunkF": 0.90 },
+    "coconut":  { "h_m": 18, "crownF": 0.16, "trunkF": 0.92 },
+    "bamboo":   { "h_m": 12, "crownF": 0.25, "trunkF": 0.85 },
+    "pine":     { "h_m": 20, "crownF": 0.30, "trunkF": 0.55 },
+    "banana":   { "h_m": 3.5, "crownF": 0.45, "trunkF": 0.55 },
+    "bush":     { "h_m": 1.2, "crownF": 0.95, "trunkF": 0.05 },
+    "grass":    { "h_m": 0.3, "crownF": 1.0, "trunkF": 0.0 },
+    "flower":   { "h_m": 0.4, "crownF": 0.8, "trunkF": 0.2 }
+  },
+  "animals_scale_note": "gaadi ki unchai: car 1.5 m, bus 3.2 m, truck 3.6 m, train 4.2 m, auto 1.8 m, cycle 1.1 m"
+}
