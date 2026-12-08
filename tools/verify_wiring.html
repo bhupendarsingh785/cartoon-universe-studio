@@ -1,8 +1,16 @@
 <!DOCTYPE html><html><head><meta charset="utf-8"></head><body>
 <canvas id="c" width="1280" height="720"></canvas>
 <script type="module">
-import { buildScene, drawSceneFrame } from "../plus2/core/scene-plus2.js";
-import * as RD from "../src/core/toon/realdata.js";
+let buildScene, drawSceneFrame, RD;
+try {
+  const sp = await import("../plus2/core/scene-plus2.js");
+  buildScene = sp.buildScene; drawSceneFrame = sp.drawSceneFrame;
+  RD = await import("../src/core/toon/realdata.js");
+} catch (e) {
+  window.IMPORT_ERROR = String(e && e.message || e);
+  window.DONE = true;
+  throw e;
+}
 const ctx = document.getElementById("c").getContext("2d", { alpha: false });
 const out = [];
 const t0 = performance.now();
