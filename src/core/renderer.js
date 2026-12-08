@@ -97,16 +97,16 @@ export function createRenderer({ bus } = {}) {
 
     // baazu — kandhe ke BAHAR, peeche wala pehle
     const armW = headH * 0.20;
-    const sleeve = shade(obj.props && obj.props.color ? obj.props.color : "#c0392b", -0.12);
+    const sleeve = shade(obj.props && obj.props.color ? obj.props.color : "#c0392b", -0.28);
     const drawArm = (side) => {
       const ang = side === 1 ? armA : -armA;
       ctx.fillStyle = sleeve;
       ctx.save();
-      ctx.translate(side * shoulderW, shoulderY + headH * 0.04);
+      ctx.translate(side * shoulderW * 0.98, shoulderY + headH * 0.02);
       ctx.rotate(ang);
-      roundRect(-armW / 2, 0, armW, H * 0.26, armW * 0.5);
+      roundRect(-armW / 2, 0, armW, H * 0.30, armW * 0.5);
       ctx.fillStyle = skin;
-      roundRect(-armW * 0.42, H * 0.26, armW * 0.84, H * 0.09, armW * 0.42);
+      roundRect(-armW * 0.42, H * 0.30, armW * 0.84, H * 0.10, armW * 0.42);
       ctx.restore();
     };
     drawArm(-1);
