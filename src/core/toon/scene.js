@@ -379,7 +379,7 @@ export function drawSceneFrame(ctx, S, t) {
   // --- roshni ---
   if (S.time !== "day") {
     ctx.globalCompositeOperation = "multiply";
-    ctx.fillStyle = S.night ? "#4d5a99" : "#f3c4a8";
+    ctx.fillStyle = S.night ? "#6b79b4" : "#f3c4a8";
     ctx.fillRect(0, 0, W, HGT);
     ctx.globalCompositeOperation = "lighter";
     for (const L of lights) {
