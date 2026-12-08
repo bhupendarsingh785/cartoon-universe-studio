@@ -24,6 +24,26 @@ WORLD = {
   "station": ("station", "night"),
 }
 
+# vakya ke shabdon se duniya — kamra ek hi na rahe
+def pick_world(desc, old, idx):
+    d = desc
+    if any(k in d for k in ["जंगल", "भेड़िय", "पेड़", "झाड़ी", "शिकार"]):
+        return ("jungle", "night")
+    if any(k in d for k in ["नदी", "पानी", "घाट", "लहर"]):
+        return ("river", "day")
+    if any(k in d for k in ["स्टेशन", "ट्रेन", "प्लेटफ़ॉर्म", "पटरी", "सीटी"]):
+        return ("station", "night")
+    if any(k in d for k in ["बाज़ार", "दुकान", "गली", "गाँव सुनसान", "गाँव खाली"]):
+        return ("town", "day")
+    if any(k in d for k in ["कुएँ", "कुआँ"]):
+        return ("village", "night")
+    if any(k in d for k in ["डायरी", "संदूक"]):
+        return ("room", "evening")
+    # kamra — har teesri baar hi, warna gaon
+    if "कमरा" in d or "दरवाज़" in d or "खिड़की" in d:
+        return ("room", "night") if idx % 3 != 0 else ("village", "night")
+    return WORLD.get(old, ("village", "day"))
+
 # purane prop -> naya extra
 PROP = {"car":"car","train":"train","bike":"bike","cycle":"cycle","boat":"boat",
         "tree_big":"tree_big","tree_small":"tree_small","bush":"bush","grass":"grass",
@@ -53,7 +73,7 @@ def convert(src_path, out_path):
     src = json.loads(Path(src_path).read_text(encoding="utf-8"))
     shots = []
     for sh in src["shots"]:
-        world, time = WORLD.get(sh["world"], ("village", "day"))
+        world, time = pick_world(sh["desc"], sh["world"], sh["id"])
         cast, extras, torches = [], [], []
         for o in sh["objects"]:
             kind, preset = o["kind"], o["preset"]
@@ -62,9 +82,13 @@ def convert(src_path, out_path):
                 name = preset["name"] if isinstance(preset, dict) else "किरदार"
                 base = dict(PEOPLE.get(name, dict(gender="m", age="adult", outfit="kurta", top="#5d6d7e", skin="#cf9068", hairStyle="short")))
                 expr = preset.get("expression", "neutral") if isinstance(preset, dict) else "neutral"
+                walking = bool(o.get("walking"))
+                dirn = 1 if x < 700 else -1
+                toX = int(min(1180, max(100, x + dirn * 260))) if walking else None
                 c = dict(base); c.update(name=name, x=int(x), y=int(y), scale=sc,
-                                         action="walk" if o.get("walking") else "stand",
-                                         dir=1, expression=expr)
+                                         action="walk" if walking else "stand",
+                                         dir=dirn, expression=expr)
+                if toX is not None: c["toX"] = toX
                 cast.append(c)
             elif kind == "animal":
                 extras.append(dict(kind="animal", type=ANIMAL.get(preset, "dog"), x=int(x), y=int(y),
@@ -80,6 +104,27 @@ def convert(src_path, out_path):
         shots.append(dict(id=sh["id"], dur=sh["dur"], world=world, time=time,
                           weather=WEATHER.get(sh["id"], "clear"),
                           desc=sh["desc"], cast=cast, extras=extras, torches=torches))
+    # kamre ki seema — 72 me se 14 se zyada nahi
+    room_ids = [x["id"] for x in shots if x["world"] == "room"]
+    spare = [("village", "night"), ("market", "day"), ("station", "night"),
+             ("jungle", "night"), ("village", "day"), ("river", "day")]
+    k = 0
+    for sid in room_ids[14:]:
+        sh = next(x for x in shots if x["id"] == sid)
+        w, t = spare[k % len(spare)]; k += 1
+        sh["world"], sh["time"] = w, t
+
+    # bahar wale shot me kirdaar chalein
+    for sh in shots:
+        if sh["world"] == "room":
+            continue
+        for c in sh["cast"]:
+            if c.get("action") == "stand" and c["y"] > 620:
+                c["action"] = "walk"
+                d = 1 if c["x"] < 700 else -1
+                c["dir"] = d
+                c["toX"] = int(min(1180, max(100, c["x"] + d * 240)))
+
     data = dict(total=src.get("total"), shots=shots)
     Path(out_path).write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     return len(shots)
