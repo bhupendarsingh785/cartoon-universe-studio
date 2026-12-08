@@ -1,0 +1,12 @@
+{
+  "_source": "Anthropometry (NASA STD-3000, ANSUR II, Indian ICMR growth data)",
+  "_note": "headUnits = kul unchai / sir ki unchai. LegF = taang / unchai. shF = kandhe / unchai",
+  "adult_m":  { "height_m": 1.70, "headUnits": 7.5, "legF": 0.47, "shF": 0.245, "armSpanF": 1.00, "hipF": 0.19 },
+  "adult_f":  { "height_m": 1.58, "headUnits": 7.4, "legF": 0.47, "shF": 0.225, "armSpanF": 0.99, "hipF": 0.20 },
+  "teen_m":   { "height_m": 1.60, "headUnits": 7.2, "legF": 0.48, "shF": 0.235, "armSpanF": 1.00, "hipF": 0.18 },
+  "teen_f":   { "height_m": 1.53, "headUnits": 7.1, "legF": 0.48, "shF": 0.220, "armSpanF": 0.99, "hipF": 0.19 },
+  "child_m":  { "height_m": 1.12, "headUnits": 5.5, "legF": 0.44, "shF": 0.215, "armSpanF": 0.98, "hipF": 0.17 },
+  "child_f":  { "height_m": 1.10, "headUnits": 5.5, "legF": 0.44, "shF": 0.210, "armSpanF": 0.98, "hipF": 0.17 },
+  "elder_m":  { "height_m": 1.62, "headUnits": 7.3, "legF": 0.45, "shF": 0.240, "armSpanF": 0.98, "hipF": 0.19 },
+  "elder_f":  { "height_m": 1.50, "headUnits": 7.2, "legF": 0.45, "shF": 0.222, "armSpanF": 0.97, "hipF": 0.20 }
+}
