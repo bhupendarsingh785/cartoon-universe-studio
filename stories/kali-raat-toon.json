@@ -1,0 +1,4007 @@
+{
+ "total": 860.0,
+ "shots": [
+  {
+   "id": 1,
+   "dur": 12,
+   "world": "village",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रात में देवगढ़ गाँव, कोहरे में डूबी झोपड़ियाँ",
+   "cast": [],
+   "extras": [
+    {
+     "kind": "building",
+     "type": "hut",
+     "x": 900,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 150,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "fence",
+     "x": 420,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1080,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "dur": 13,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "नैना खिड़की के पास जागकर बैठी है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 430,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 820,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 980,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "दादी चारपाई पर सोई, दीया टिमटिमाता है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "neutral",
+     "name": "दादी",
+     "x": 300,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 760,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 1100,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 900,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "dur": 13,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "खिड़की पर पहली दस्तक, नैना सहम जाती है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 160,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 860,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1010,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "dur": 12,
+   "world": "village",
+   "time": "night",
+   "weather": "clear",
+   "desc": "बाहर कोई नहीं, सिर्फ़ कोहरा और झूलती डालियाँ",
+   "cast": [],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 220,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "building",
+     "type": "hut",
+     "x": 880,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 560,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "fence",
+     "x": 1080,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 6,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "दादी कहती हैं — दरवाज़ा मत खोलना, बेटी",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "scared",
+     "name": "दादी",
+     "x": 330,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 700,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 830,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 960,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "dur": 13,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "दूसरी दस्तक, इस बार ज़ोर से",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 880,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 170,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1040,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "नैना दरवाज़े तक जाती है, हाथ काँपते हैं",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 520,
+     "y": 640,
+     "scale": 1.1,
+     "action": "walk",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 200,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 820,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 980,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "दादी माथे पर हाथ रखकर प्रार्थना करती हैं",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "neutral",
+     "name": "दादी",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 760,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 1080,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 940,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "dur": 12,
+   "world": "village",
+   "time": "night",
+   "weather": "clear",
+   "desc": "गाँव में चुप्पी, दूर एक कुत्ता भौंकता है",
+   "cast": [],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "dog",
+     "x": 520,
+     "y": 650,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "kind": "building",
+     "type": "hut",
+     "x": 860,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 180,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "fence",
+     "x": 1080,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 11,
+   "dur": 12,
+   "world": "river",
+   "time": "day",
+   "weather": "clear",
+   "desc": "सुबह नदी किनारे, नैना पानी भरने आई है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "name": "नैना",
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "grass",
+     "x": 200,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 980,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 700,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 12,
+   "dur": 12,
+   "world": "river",
+   "time": "day",
+   "weather": "clear",
+   "desc": "पानी में कोई परछाई तैरती है, लहरें उठती हैं",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "grass",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_small",
+     "x": 940,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "animal",
+     "type": "bird",
+     "x": 760,
+     "y": 300,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 13,
+   "dur": 13,
+   "world": "river",
+   "time": "day",
+   "weather": "clear",
+   "desc": "नैना पलटकर देखती है — किनारे कोई नहीं",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 450,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "grass",
+     "x": 220,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_small",
+     "x": 900,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 720,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 14,
+   "dur": 12,
+   "world": "river",
+   "time": "day",
+   "weather": "clear",
+   "desc": "घाट पर गाँव की औरतें, धीमी बातें",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "salwar",
+     "top": "#2aa198",
+     "skin": "#cf9068",
+     "hairStyle": "bun",
+     "name": "गाँव की औरत",
+     "x": 320,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "neutral"
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "name": "नैना",
+     "x": 720,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "grass",
+     "x": 150,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_small",
+     "x": 980,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 15,
+   "dur": 12,
+   "world": "river",
+   "time": "day",
+   "weather": "clear",
+   "desc": "दादी कहती हैं — पिछली रात की बात भूल जा",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "neutral",
+     "name": "दादी",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "sad",
+     "name": "नैना",
+     "x": 780,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "tree_small",
+     "x": 980,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "grass",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 16,
+   "dur": 12,
+   "world": "village",
+   "time": "day",
+   "weather": "clear",
+   "desc": "धूप में गाँव जागता है, चूल्हों का धुआँ",
+   "cast": [],
+   "extras": [
+    {
+     "kind": "building",
+     "type": "hut",
+     "x": 300,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "building",
+     "type": "house",
+     "x": 900,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 620,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "animal",
+     "type": "dog",
+     "x": 1080,
+     "y": 650,
+     "action": "walk",
+     "dir": 1
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 17,
+   "dur": 12,
+   "world": "village",
+   "time": "day",
+   "weather": "clear",
+   "desc": "मंदिर की घंटी बजती है, लोग निकलते हैं",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "name": "नैना",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "building",
+     "type": "temple",
+     "x": 840,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 140,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "animal",
+     "type": "bird",
+     "x": 600,
+     "y": 280,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 18,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "दोपहर, नैना कमरे में कपड़े समेटती है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "name": "नैना",
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 830,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1000,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "छत से एक चमगादड़ उड़कर नीचे आता है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "bat",
+     "x": 600,
+     "y": 260,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 880,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1030,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "चमगादड़ नैना के सिर के ऊपर चक्कर काटता है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 430,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "bat",
+     "x": 520,
+     "y": 240,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 170,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 990,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "dur": 13,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "नैना चीखती है, दादी दौड़कर आती हैं",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "surprise",
+     "name": "दादी",
+     "x": 820,
+     "y": 640,
+     "scale": 1.1,
+     "action": "walk",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1040,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "चमगादड़ दीवार पर टिका, आँखें लाल",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "bat",
+     "x": 700,
+     "y": 300,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 840,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 980,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "दादी कहती हैं — ये आम चमगादड़ नहीं है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "scared",
+     "name": "दादी",
+     "x": 350,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 780,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 860,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1000,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "खिड़की खुली रह जाती है, चमगादड़ रात में गुम",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "bat",
+     "x": 640,
+     "y": 270,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 880,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 25,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "रात भर नैना सो नहीं पाती, दीया बुझता है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "sad",
+     "name": "नैना",
+     "x": 450,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 800,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 940,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "dur": 13,
+   "world": "station",
+   "time": "night",
+   "weather": "fog",
+   "desc": "सुनसान स्टेशन, रात, एक अकेला प्लेटफ़ॉर्म",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "mustache": true,
+     "name": "स्टेशन मास्टर",
+     "x": 200,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "neutral"
+    }
+   ],
+   "extras": [
+    {
+     "kind": "building",
+     "type": "station",
+     "x": 760,
+     "y": 640,
+     "o": {
+      "scale": 1.1
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bench",
+     "x": 980,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 420,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "dur": 12,
+   "world": "station",
+   "time": "night",
+   "weather": "fog",
+   "desc": "नैना बेंच पर बैठी, ट्रेन का इंतज़ार",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "sad",
+     "name": "नैना",
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "bench",
+     "x": 700,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "building",
+     "type": "station",
+     "x": 980,
+     "y": 640,
+     "o": {
+      "scale": 1.1
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 180,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "dur": 13,
+   "world": "station",
+   "time": "night",
+   "weather": "fog",
+   "desc": "स्टेशन मास्टर कहता है — इस वक़्त कोई ट्रेन नहीं",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "mustache": true,
+     "name": "स्टेशन मास्टर",
+     "x": 340,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "neutral"
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 820,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "bench",
+     "x": 600,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1040,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "dur": 12,
+   "world": "station",
+   "time": "night",
+   "weather": "fog",
+   "desc": "दूर से सीटी की आवाज़, पटरी काँपती है",
+   "cast": [],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "train",
+     "x": 560,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "building",
+     "type": "station",
+     "x": 940,
+     "y": 640,
+     "o": {
+      "scale": 1.1
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "fence",
+     "x": 1180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 200,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "dur": 12,
+   "world": "station",
+   "time": "night",
+   "weather": "fog",
+   "desc": "ट्रेन रुकती है, भाप और धुआँ उड़ता है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 180,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "train",
+     "x": 700,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "building",
+     "type": "station",
+     "x": 300,
+     "y": 640,
+     "o": {
+      "scale": 1.1
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1060,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "dur": 13,
+   "world": "station",
+   "time": "night",
+   "weather": "fog",
+   "desc": "एक अजनबी उतरता है — काला कोट, आर्यन",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "neutral",
+     "name": "आर्यन",
+     "x": 500,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "train",
+     "x": 880,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "building",
+     "type": "station",
+     "x": 200,
+     "y": 640,
+     "o": {
+      "scale": 1.1
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1080,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "dur": 12,
+   "world": "station",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आर्यन नैना को देखकर हल्की मुस्कान देता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "smile",
+     "name": "आर्यन",
+     "x": 620,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 330,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "bench",
+     "x": 880,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 150,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "dur": 12,
+   "world": "station",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आर्यन पूछता है — देवगढ़ किधर है?",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "neutral",
+     "name": "आर्यन",
+     "x": 560,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 300,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "building",
+     "type": "station",
+     "x": 900,
+     "y": 640,
+     "o": {
+      "scale": 1.1
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bench",
+     "x": 1080,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 34,
+   "dur": 12,
+   "world": "station",
+   "time": "night",
+   "weather": "fog",
+   "desc": "ट्रेन चली जाती है, प्लेटफ़ॉर्म फिर सुनसान",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "mustache": true,
+     "name": "स्टेशन मास्टर",
+     "x": 760,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "neutral"
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "train",
+     "x": 460,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bench",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 980,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "dur": 13,
+   "world": "jungle",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रात का जंगल, नैना और आर्यन रास्ते पर चलते",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 520,
+     "y": 640,
+     "scale": 1.1,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "neutral",
+     "name": "आर्यन",
+     "x": 820,
+     "y": 640,
+     "scale": 1.1,
+     "action": "walk",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 180,
+     "y": 640,
+     "o": {
+      "scale": 1.2
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 680,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 36,
+   "dur": 12,
+   "world": "jungle",
+   "time": "night",
+   "weather": "fog",
+   "desc": "पेड़ों के बीच कोहरा, झींगुरों की आवाज़",
+   "cast": [],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 240,
+     "y": 640,
+     "o": {
+      "scale": 1.3
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_small",
+     "x": 760,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 520,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "grass",
+     "x": 1020,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 37,
+   "dur": 12,
+   "world": "jungle",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आर्यन आगे-आगे, नैना पीछे-पीछे",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "neutral",
+     "name": "आर्यन",
+     "x": 640,
+     "y": 640,
+     "scale": 1.1,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 340,
+     "y": 640,
+     "scale": 1.1,
+     "action": "walk",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "tree_small",
+     "x": 960,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 160,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 38,
+   "dur": 12,
+   "world": "jungle",
+   "time": "night",
+   "weather": "fog",
+   "desc": "झाड़ी में दो आँखें चमकती हैं",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 980,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "wolf",
+     "x": 620,
+     "y": 380,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 560,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 180,
+     "y": 640,
+     "o": {
+      "scale": 1.2
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 39,
+   "dur": 13,
+   "world": "jungle",
+   "time": "night",
+   "weather": "fog",
+   "desc": "भेड़िया सामने आता है और गुर्राता है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 940,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "wolf",
+     "x": 560,
+     "y": 650,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 160,
+     "y": 640,
+     "o": {
+      "scale": 1.3
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 760,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 40,
+   "dur": 12,
+   "world": "jungle",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आर्यन भेड़िये के आगे बिना डरे खड़ा हो जाता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "angry",
+     "name": "आर्यन",
+     "x": 640,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 980,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "wolf",
+     "x": 360,
+     "y": 650,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "tree_small",
+     "x": 140,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 41,
+   "dur": 12,
+   "world": "jungle",
+   "time": "night",
+   "weather": "fog",
+   "desc": "भेड़िया पीछे हटता है और जंगल में गुम हो जाता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "neutral",
+     "name": "आर्यन",
+     "x": 700,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 980,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "wolf",
+     "x": 300,
+     "y": 650,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 520,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 42,
+   "dur": 13,
+   "world": "jungle",
+   "time": "night",
+   "weather": "fog",
+   "desc": "नैना डरकर पूछती है — तुम आख़िर कौन हो?",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "neutral",
+     "name": "आर्यन",
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 160,
+     "y": 640,
+     "o": {
+      "scale": 1.2
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 600,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 43,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "लौटकर नैना दादी के संदूक में पुरानी डायरी ढूँढती है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "name": "नैना",
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 840,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1000,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "डायरी के पीले पन्ने, उलझी हुई पुरानी लिखाई",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 820,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 170,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 960,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "डायरी में लिखा है — सन् 1947, देवगढ़ का कुआँ",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 460,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 840,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1010,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "dur": 11,
+   "world": "village",
+   "time": "night",
+   "weather": "clear",
+   "desc": "फ़्लैशबैक: मशालों के साथ गाँव वाले कुएँ पर जुटे हैं",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#e07b39",
+     "skin": "#b0744e",
+     "hairStyle": "short",
+     "name": "गाँव वाला",
+     "x": 300,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "angry"
+    },
+    {
+     "gender": "m",
+     "age": "elder",
+     "outfit": "dhoti",
+     "top": "#f1ede3",
+     "skin": "#b0744e",
+     "hairStyle": "bald_edge",
+     "mustache": true,
+     "expression": "angry",
+     "name": "मुखिया",
+     "x": 940,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "well",
+     "x": 640,
+     "y": 650,
+     "o": {
+      "scale": 1.1
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1020,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "dur": 12,
+   "world": "village",
+   "time": "night",
+   "weather": "clear",
+   "desc": "फ़्लैशबैक: आर्यन जैसे एक शख़्स को कुएँ में गिराया जाता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "scared",
+     "name": "आर्यन",
+     "x": 460,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "m",
+     "age": "elder",
+     "outfit": "dhoti",
+     "top": "#f1ede3",
+     "skin": "#b0744e",
+     "hairStyle": "bald_edge",
+     "mustache": true,
+     "expression": "angry",
+     "name": "मुखिया",
+     "x": 880,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "well",
+     "x": 620,
+     "y": 650,
+     "o": {
+      "scale": 1.1
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1050,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "डायरी का आख़िरी पन्ना — वो लौटकर आएगा",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 450,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 830,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 980,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "दादी कहती हैं — वो श्रापित है, उसकी प्यास नहीं बुझती",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "scared",
+     "name": "दादी",
+     "x": 340,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 170,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1010,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "खिड़की के बाहर बारिश में आर्यन खड़ा है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "neutral",
+     "name": "आर्यन",
+     "x": 700,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 830,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 960,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "दरवाज़े पर ज़ोरदार दस्तक, नैना काँप उठती है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 170,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 840,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 990,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "दादी दरवाज़े के सामने हाथ जोड़े खड़ी हैं",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "scared",
+     "name": "दादी",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 760,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 170,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1000,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "बिजली गुल, पूरा कमरा अंधेरे में डूब जाता है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "scared",
+     "name": "दादी",
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 170,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 900,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 54,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "अंधेरे में आर्यन की आवाज़ — नैना, दरवाज़ा खोलो",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 440,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 860,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "chair",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1000,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "नैना मोमबत्ती जलाती है, आँचल में काँपती लौ",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 430,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 800,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 950,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "दरवाज़े की दरार से दो लाल आँखें झाँकती हैं",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "angry",
+     "name": "आर्यन",
+     "x": 700,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 840,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 990,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "दादी तुलसी की माला लेकर मंत्र पढ़ती हैं",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "neutral",
+     "name": "दादी",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 780,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 860,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1000,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "दरवाज़ा टूटता है, आर्यन अंदर आता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "angry",
+     "name": "आर्यन",
+     "x": 620,
+     "y": 640,
+     "scale": 1.1,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "scared",
+     "name": "दादी",
+     "x": 900,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [],
+   "torches": [
+    {
+     "x": 1060,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "आर्यन के दाँत चमकते हैं, कमरा ठंडा पड़ जाता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "angry",
+     "name": "आर्यन",
+     "x": 620,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "scared",
+     "name": "दादी",
+     "x": 900,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [],
+   "torches": [
+    {
+     "x": 1060,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "दरवाज़े पर दूसरा आर्यन — शिकारी विरेंद्र",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 880,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "neutral"
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 400,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "table",
+     "x": 620,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1020,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "दोनों आमने-सामने, चेहरा एक जैसा",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "angry",
+     "name": "आर्यन",
+     "x": 500,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 820,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "angry"
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 200,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [],
+   "torches": [
+    {
+     "x": 1060,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "विरेंद्र कहता है — ये मेरा ही शरीर है, जिसे वो चला रहा है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "neutral"
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [],
+   "torches": [
+    {
+     "x": 1020,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "विरेंद्र चाँदी की कील निकालता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 800,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "angry"
+    },
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "scared",
+     "name": "आर्यन",
+     "x": 480,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 200,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [],
+   "torches": [
+    {
+     "x": 1060,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "dur": 11,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "टकराव — आर्यन दीवार से जा टकराता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#1f3a5f",
+     "bottom": "#1a1a22",
+     "skin": "#f6d2b4",
+     "hairStyle": "side",
+     "expression": "scared",
+     "name": "आर्यन",
+     "x": 640,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 880,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "angry"
+    },
+    {
+     "gender": "f",
+     "age": "elder",
+     "outfit": "saree",
+     "top": "#8e4fb3",
+     "skin": "#b0744e",
+     "hairStyle": "bun",
+     "glasses": true,
+     "expression": "scared",
+     "name": "दादी",
+     "x": 320,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [],
+   "torches": [
+    {
+     "x": 1080,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "dur": 12,
+   "world": "room",
+   "time": "night",
+   "weather": "storm",
+   "desc": "आर्यन खिड़की से चमगादड़ बनकर भागता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "angry"
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 560,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "animal",
+     "type": "bat",
+     "x": 760,
+     "y": 260,
+     "action": "walk",
+     "dir": 1
+    }
+   ],
+   "torches": [
+    {
+     "x": 1020,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "dur": 11,
+   "world": "village",
+   "time": "day",
+   "weather": "clear",
+   "desc": "सुबह गाँव सुनसान, सब दरवाज़े बंद",
+   "cast": [],
+   "extras": [
+    {
+     "kind": "building",
+     "type": "hut",
+     "x": 260,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "building",
+     "type": "house",
+     "x": 860,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 600,
+     "y": 640,
+     "o": {
+      "scale": 1.1
+     }
+    },
+    {
+     "kind": "animal",
+     "type": "crow",
+     "x": 1020,
+     "y": 420,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 67,
+   "dur": 12,
+   "world": "village",
+   "time": "day",
+   "weather": "clear",
+   "desc": "नैना गलियों में भागती है, कोई नज़र नहीं आता",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 460,
+     "y": 640,
+     "scale": 1.1,
+     "action": "walk",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "building",
+     "type": "hut",
+     "x": 900,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 160,
+     "y": 640,
+     "o": {
+      "scale": 1.1
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "fence",
+     "x": 1080,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 68,
+   "dur": 11,
+   "world": "town",
+   "time": "day",
+   "weather": "clear",
+   "desc": "बाज़ार खाली, सामान बिखरा पड़ा है",
+   "cast": [],
+   "extras": [
+    {
+     "kind": "building",
+     "type": "shop",
+     "x": 760,
+     "y": 640,
+     "o": {
+      "scale": 1.1
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "bench",
+     "x": 420,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "animal",
+     "type": "crow",
+     "x": 980,
+     "y": 400,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "bush",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 69,
+   "dur": 11,
+   "world": "village",
+   "time": "day",
+   "weather": "clear",
+   "desc": "विरेंद्र जीप लेकर आता है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 380,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "neutral"
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "surprise",
+     "name": "नैना",
+     "x": 1020,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "car",
+     "x": 760,
+     "y": 650,
+     "o": {
+      "scale": 1.1
+     }
+    },
+    {
+     "kind": "building",
+     "type": "hut",
+     "x": 180,
+     "y": 640,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 70,
+   "dur": 12,
+   "world": "village",
+   "time": "day",
+   "weather": "clear",
+   "desc": "विरेंद्र कहता है — गाँव खाली नहीं, सब कुएँ के नीचे है",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "neutral"
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 880,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "car",
+     "x": 180,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    },
+    {
+     "kind": "prop",
+     "type": "well",
+     "x": 1060,
+     "y": 650,
+     "o": {
+      "scale": 1.0
+     }
+    }
+   ],
+   "torches": []
+  },
+  {
+   "id": 71,
+   "dur": 12,
+   "world": "village",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कुएँ के पास अंधेरा, विरेंद्र और नैना मशाल लेकर",
+   "cast": [
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 420,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "neutral"
+    },
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 860,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "well",
+     "x": 640,
+     "y": 650,
+     "o": {
+      "scale": 1.1
+     }
+    }
+   ],
+   "torches": [
+    {
+     "x": 1080,
+     "y": 580,
+     "scale": 1.0
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "dur": 13,
+   "world": "village",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कुएँ से आवाज़ आती है, चमगादड़ों का झुंड उड़ता है",
+   "cast": [
+    {
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#c0392b",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "scared",
+     "name": "नैना",
+     "x": 340,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1
+    },
+    {
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "name": "विरेंद्र",
+     "x": 900,
+     "y": 640,
+     "scale": 1.1,
+     "action": "stand",
+     "dir": 1,
+     "expression": "angry"
+    }
+   ],
+   "extras": [
+    {
+     "kind": "prop",
+     "type": "well",
+     "x": 620,
+     "y": 650,
+     "o": {
+      "scale": 1.1
+     }
+    },
+    {
+     "kind": "animal",
+     "type": "bat",
+     "x": 700,
+     "y": 240,
+     "action": "walk",
+     "dir": 1
+    },
+    {
+     "kind": "prop",
+     "type": "tree_big",
+     "x": 120,
+     "y": 640,
+     "o": {
+      "scale": 1.2
+     }
+    }
+   ],
+   "torches": []
+  }
+ ]
+}

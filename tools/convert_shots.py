@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+"""Purani shot list -> naye toon engine ka format."""
+import json
+from pathlib import Path
+
+# kirdaar -> naya look
+PEOPLE = {
+  "नैना":        dict(gender="f", age="adult", outfit="saree", top="#c0392b", skin="#cf9068", hairStyle="long", expression="scared"),
+  "दादी":        dict(gender="f", age="elder", outfit="saree", top="#8e4fb3", skin="#b0744e", hairStyle="bun", glasses=True, expression="neutral"),
+  "आर्यन":       dict(gender="m", age="adult", outfit="shirt_pants", top="#1f3a5f", bottom="#1a1a22", skin="#f6d2b4", hairStyle="side", expression="neutral"),
+  "स्टेशन मास्टर": dict(gender="m", age="elder", outfit="kurta", top="#f1ede3", skin="#cf9068", hairStyle="bald_edge", glasses=True, mustache=True),
+  "विरेंद्र":     dict(gender="m", age="adult", outfit="shirt_pants", top="#2e6fb5", bottom="#3e4a61", skin="#8c5838", hairStyle="short", mustache=True),
+  "मुखिया":      dict(gender="m", age="elder", outfit="dhoti", top="#f1ede3", skin="#b0744e", hairStyle="bald_edge", mustache=True, expression="angry"),
+  "गाँव वाला":    dict(gender="m", age="adult", outfit="kurta", top="#e07b39", skin="#b0744e", hairStyle="short"),
+  "गाँव की औरत":  dict(gender="f", age="adult", outfit="salwar", top="#2aa198", skin="#cf9068", hairStyle="bun"),
+}
+
+# purani duniya -> nayi duniya + samay
+WORLD = {
+  "night_village": ("village", "night"), "village": ("village", "day"),
+  "room": ("room", "night"), "river": ("river", "day"),
+  "forest": ("jungle", "night"), "city": ("station", "night"),
+  "market": ("town", "day"), "hospital": ("room", "day"),
+  "station": ("station", "night"),
+}
+
+# purane prop -> naya extra
+PROP = {"car":"car","train":"train","bike":"bike","cycle":"cycle","boat":"boat",
+        "tree_big":"tree_big","tree_small":"tree_small","bush":"bush","grass":"grass",
+        "lamp":"lamp","well":"well","fence":"fence","bench":"bench","table":"table",
+        "chair":"chair","flower":"flowers","palm":"palm"}
+ANIMAL = {"dog":"dog","cat":"cat","cow":"cow","buffalo":"buffalo","goat":"goat","horse":"horse",
+          "wolf":"wolf","elephant":"elephant","monkey":"monkey","bird":"bird","crow":"crow",
+          "bat":"bat","snake":"snake","fish":"fish"}
+BUILD = {"hut":"hut","house":"house","shop":"shop","school":"school","hospital":"hospital",
+         "temple":"temple","tower":"tower","apartment":"apartment","factory":"factory","station":"station"}
+
+# mausam: kahani ke hisaab se
+WEATHER = {
+  1:"fog", 2:"fog", 3:"clear", 4:"clear", 5:"clear", 6:"clear", 7:"clear", 8:"clear",
+  9:"clear", 10:"clear", 11:"clear", 12:"clear", 13:"clear", 14:"clear", 15:"clear",
+  16:"clear", 17:"clear", 18:"clear", 19:"clear", 20:"clear", 21:"clear", 22:"clear",
+  23:"clear", 24:"clear", 25:"clear", 26:"fog", 27:"fog", 28:"fog", 29:"fog", 30:"fog",
+  31:"fog", 32:"fog", 33:"fog", 34:"fog", 35:"fog", 36:"fog", 37:"fog", 38:"fog",
+  39:"fog", 40:"fog", 41:"fog", 42:"fog", 43:"clear", 44:"clear", 45:"clear",
+  46:"clear", 47:"clear", 48:"clear", 49:"clear", 50:"rain", 51:"rain", 52:"rain",
+  53:"storm", 54:"storm", 55:"storm", 56:"storm", 57:"storm", 58:"storm", 59:"storm",
+  60:"storm", 61:"storm", 62:"storm", 63:"storm", 64:"storm", 65:"storm",
+  66:"clear", 67:"clear", 68:"clear", 69:"clear", 70:"clear", 71:"fog", 72:"fog",
+}
+
+def convert(src_path, out_path):
+    src = json.loads(Path(src_path).read_text(encoding="utf-8"))
+    shots = []
+    for sh in src["shots"]:
+        world, time = WORLD.get(sh["world"], ("village", "day"))
+        cast, extras, torches = [], [], []
+        for o in sh["objects"]:
+            kind, preset = o["kind"], o["preset"]
+            x, y, sc = o["x"], o["y"], o.get("scale", 1)
+            if kind == "character":
+                name = preset["name"] if isinstance(preset, dict) else "किरदार"
+                base = dict(PEOPLE.get(name, dict(gender="m", age="adult", outfit="kurta", top="#5d6d7e", skin="#cf9068", hairStyle="short")))
+                expr = preset.get("expression", "neutral") if isinstance(preset, dict) else "neutral"
+                c = dict(base); c.update(name=name, x=int(x), y=int(y), scale=sc,
+                                         action="walk" if o.get("walking") else "stand",
+                                         dir=1, expression=expr)
+                cast.append(c)
+            elif kind == "animal":
+                extras.append(dict(kind="animal", type=ANIMAL.get(preset, "dog"), x=int(x), y=int(y),
+                                   action="walk" if o.get("walking") else "stand", dir=1))
+            elif kind == "building":
+                extras.append(dict(kind="building", type=BUILD.get(preset, "house"), x=int(x), y=int(y), o=dict(scale=sc)))
+            elif kind == "prop":
+                t = PROP.get(preset)
+                if preset == "lamp":
+                    torches.append(dict(x=int(x), y=int(y) - 40, scale=sc))
+                elif t:
+                    extras.append(dict(kind="prop", type=t, x=int(x), y=int(y), o=dict(scale=sc)))
+        shots.append(dict(id=sh["id"], dur=sh["dur"], world=world, time=time,
+                          weather=WEATHER.get(sh["id"], "clear"),
+                          desc=sh["desc"], cast=cast, extras=extras, torches=torches))
+    data = dict(total=src.get("total"), shots=shots)
+    Path(out_path).write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    return len(shots)
+
+if __name__ == "__main__":
+    n = convert("stories/kali-raat-shots.json", "stories/kali-raat-toon.json")
+    print(f"{n} shot convert ho gaye -> stories/kali-raat-toon.json")
