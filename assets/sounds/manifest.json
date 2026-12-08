@@ -1,0 +1,74 @@
+{
+ "fire": {
+  "file": "fire.mp3",
+  "bytes": 1457738,
+  "source": "https://archive.org/details/nps-yell-sounds-fire",
+  "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+  "title": "Wildfire - Sound Library, Yellowstone National Park",
+  "analysis": {
+   "bands": {
+    "low": 0.817,
+    "mid": 0.041,
+    "high": 0.057,
+    "top": 0.006
+   },
+   "peak": 0.554,
+   "rhythm": 0.5,
+   "dur": 8.0
+  }
+ },
+ "village": {
+  "file": "village.mp3",
+  "bytes": 1031659,
+  "source": "https://archive.org/details/Designers-Choice-Collection-Ambiences",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "title": "The Designer's Choice UCS Collection - AMBIENCES",
+  "analysis": {
+   "bands": {
+    "low": 0.278,
+    "mid": 0.42,
+    "high": 0.265,
+    "top": 0.037
+   },
+   "peak": 0.289,
+   "rhythm": 0.23,
+   "dur": 8.0
+  }
+ },
+ "crickets": {
+  "file": "crickets.ogg",
+  "bytes": 1300039,
+  "source": "https://archive.org/details/aporee_38593_44106",
+  "license": "http://creativecommons.org/licenses/by/3.0/",
+  "title": "Valonsadero, Soria, Spain - Grilos em Valonsadero - Crickets chirping in Valonsadero",
+  "analysis": {
+   "bands": {
+    "low": 0.039,
+    "mid": 0.011,
+    "high": 0.941,
+    "top": 0.005
+   },
+   "peak": 0.628,
+   "rhythm": 1.25,
+   "dur": 8.0
+  }
+ },
+ "birds": {
+  "file": "birds.mp3",
+  "bytes": 210265,
+  "source": "https://archive.org/details/SparrowsChirping_757",
+  "license": "http://creativecommons.org/licenses/publicdomain/",
+  "title": "Sparrows Chirping",
+  "analysis": {
+   "bands": {
+    "low": 0.166,
+    "mid": 0.148,
+    "high": 0.677,
+    "top": 0.003
+   },
+   "peak": 0.11,
+   "rhythm": 0.3,
+   "dur": 8.0
+  }
+ }
+}
