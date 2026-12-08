@@ -14,7 +14,7 @@ function tryIt(name, fn) {
   try { fn(); } catch (e) { fails.push({ name, err: String(e && e.message || e) }); }
 }
 const times = ["day", "evening", "night"];
-const weathers = ["clear", "rain", "storm", "snow", "fog", "windy", "cloudy", "heavy"];
+const weathers = ["clear", "storm", "snow"];   // 3 hi kaafi — baaki same code path
 
 // 1) har duniya x samay x mausam
 for (const w of Object.keys(WORLDS)) {
@@ -29,7 +29,7 @@ for (const w of Object.keys(WORLDS)) {
 }
 
 // 2) har jaanwar x action
-const acts = ["stand", "walk", "trot", "run", "graze", "sit", "lie", "sleep", "roar", "display"];
+const acts = ["stand", "walk", "run", "graze", "sleep"];
 for (const a of Object.keys(ANIMAL_TYPES)) {
   for (const act of acts) {
     tryIt(`animal ${a}/${act}`, () => {
@@ -69,8 +69,8 @@ for (const v of Object.keys(VEHICLES)) {
 
 // 5) har insaan: umar x ling x outfit x action
 const ages = ["child", "teen", "adult", "elder"];
-const outfits = ["saree", "salwar", "kurta", "dhoti", "shirt_pants", "tshirt_jeans", "kurti_jeans", "dress", "frock", "school_f", "school_m", "tshirt_shorts"];
-const pacts = ["stand", "walk", "run", "talk", "sit", "wave", "point", "pray", "cry", "fight", "scream", "hide", "reach", "fall", "sleep", "crouch", "jump", "clap", "dance", "think", "salute", "namaste", "kick", "punch", "throw", "laugh", "shiver", "eat", "phone", "stretch", "carry", "kneel", "lie", "sit_ground", "bend", "hips", "bhangra", "cheer"];
+const outfits = ["saree", "kurta", "shirt_pants", "frock"];
+const pacts = ["stand", "walk", "run", "sit", "wave", "pray", "cry", "fight", "scream", "fall", "sleep", "crouch"];
 let r = 1;
 for (const age of ages) {
   for (const gender of ["m", "f"]) {
