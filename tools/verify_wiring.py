@@ -9,6 +9,11 @@ async def main():
         pg.on("pageerror", lambda e: errs.append(str(e)))
         await pg.goto("http://127.0.0.1:8737/tools/verify_wiring.html")
         await pg.wait_for_function("window.DONE === true", timeout=60000)
+        err = await pg.evaluate("window.IMPORT_ERROR || ''")
+        if err:
+            print("IMPORT ERROR:", err)
+            await b.close()
+            return
         res = await pg.evaluate("window.RESULT")
         await b.close()
     for r in res: print(f"  {r['check']:34} {r['value']}")
