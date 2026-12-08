@@ -57,17 +57,17 @@ export function createRenderer({ bus } = {}) {
     const ph = moving ? PH.walkPhase(t, spd, stride) : 0;
     const bob = moving ? PH.hipBob(ph, H * 0.012) : 0;
     const legA = moving ? PH.legSwing(ph, 0.38) : 0;
-    const armA = moving ? PH.armSwing(ph) : 0;
+    const armA = moving ? PH.armSwing(ph, 0.26) : 0;
     const twist = moving ? PH.torsoTwist(ph) : 0;
     ctx.translate(0, -bob);
 
     // taang — peeche wali pehle (depth sahi)
     ctx.fillStyle = shade(skin, -0.30);
-    const legW = headH * 0.17;
+    const legW = headH * 0.26;
     const drawLeg = (side) => {
       const ang = side === 1 ? legA : -legA;
       ctx.save();
-      ctx.translate(side * hipW * 0.5, hipY);
+      ctx.translate(side * hipW * 0.34, hipY);
       ctx.rotate(ang);
       roundRect(-legW / 2, 0, legW, H * 0.42, legW * 0.4);
       const kn = moving ? PH.kneeBend(ph + (side === 1 ? 0 : 0.5)) : 0;
@@ -80,19 +80,23 @@ export function createRenderer({ bus } = {}) {
     };
     drawLeg(-1);
 
+    // gardan — sir ko dhad se jodta hai
+    ctx.fillStyle = shade(skin, -0.15);
+    roundRect(-headH * 0.12, headY + headH * 0.30, headH * 0.24, headH * 0.24, headH * 0.06);
+
     // dhad (torso)
     ctx.fillStyle = obj.props && obj.props.color ? obj.props.color : "#c0392b";
     ctx.beginPath();
     const tW = twist * headH;
-    ctx.moveTo(-shoulderW + tW, shoulderY);
-    ctx.lineTo(shoulderW + tW, shoulderY);
+    ctx.moveTo(-shoulderW * 0.88 + tW, shoulderY);
+    ctx.lineTo(shoulderW * 0.88 + tW, shoulderY);
     ctx.lineTo(hipW, hipY + headH * 0.1);
     ctx.lineTo(-hipW, hipY + headH * 0.1);
     ctx.closePath();
     ctx.fill();
 
     // baazu — kandhe ke BAHAR, peeche wala pehle
-    const armW = headH * 0.15;
+    const armW = headH * 0.20;
     const sleeve = shade(obj.props && obj.props.color ? obj.props.color : "#c0392b", -0.12);
     const drawArm = (side) => {
       const ang = side === 1 ? armA : -armA;
@@ -109,10 +113,6 @@ export function createRenderer({ bus } = {}) {
     drawLeg(1);
 
     drawArm(1);
-
-    // gardan
-    ctx.fillStyle = shade(skin, -0.15);
-    roundRect(-headH * 0.09, headY + headH * 0.34, headH * 0.18, headH * 0.16, headH * 0.05);
 
     // sir
     ctx.fillStyle = skin;
