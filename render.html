@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+</head><body>
+<canvas id="stage" width="1280" height="720"></canvas>
+<script type="module">
+import { createRenderer } from "./src/core/renderer.js";
+import { createCharacterService } from "./src/modules/characters/character-service.js";
+import { createAnimalService } from "./src/modules/animals/animal-service.js";
+import { createBuildingService } from "./src/modules/buildings/building-service.js";
+import { createObjectService } from "./src/modules/objects/object-service.js";
+import { createEventBus } from "./src/core/event-bus.js";
+
+const bus = createEventBus();
+const renderer = createRenderer({ bus });
+const stage = document.getElementById("stage");
+renderer.attach(stage);
+
+const chars = createCharacterService({ bus });
+const animals = createAnimalService({ bus });
+const buildings = createBuildingService({ bus });
+const props = createObjectService({ bus });
+
+let scene = null;
+
+// shot JSON se scene banao
+window.setupShot = (shot) => {
+  chars.clear(); animals.clear(); buildings.clear(); props.clear();
+  scene = { width: 1280, height: 720, background: "#0b1024", world: shot.world, objects: [] };
+  let z = 0;
+  for (const o of shot.objects || []) {
+    let ref = null;
+    if (o.kind === "character") {
+      ref = chars.createCharacter({
+        name: o.preset.name, body: { template: o.preset.body || "adult_standard" },
+        appearance: { skin: o.preset.skin || "skin_02", hair: o.preset.hair || "hair_01",
+                      eyes: "eyes_01", expression: o.preset.expression || "neutral" },
+      }).id;
+    } else if (o.kind === "animal") ref = animals.createAnimal({ preset: o.preset }).id;
+    else if (o.kind === "building") ref = buildings.createBuilding({ preset: o.preset }).id;
+    else if (o.kind === "prop") ref = props.createObject({ preset: o.preset }).id;
+    if (!ref) continue;
+    scene.objects.push({
+      id: `o${z}`, kind: o.kind, ref, x: o.x ?? 640, y: o.y ?? 640,
+      scale: o.scale ?? 1, flip: !!o.flip, z: z++,
+      props: { walking: !!o.walking, talking: !!o.talking },
+    });
+  }
+  scene.objects.sort((a, b) => a.z - b.z);
+  return scene.objects.length;
+};
+
+window.renderFrame = (t) => {
+  if (!scene) return false;
+  renderer.drawScene(scene, new Map(chars.list().map((c) => [c.id, c])), {
+    animals: new Map(animals.list().map((a) => [a.id, a])),
+    buildings: new Map(buildings.list().map((b) => [b.id, b])),
+    props: new Map(props.list().map((p) => [p.id, p])),
+  }, t);
+  return true;
+};
+window.READY = true;
+</script></body></html>

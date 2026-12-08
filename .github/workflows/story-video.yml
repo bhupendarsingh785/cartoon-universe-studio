@@ -1,0 +1,33 @@
+name: story video
+
+on:
+  workflow_dispatch:
+  push:
+    paths: [".video-trigger"]
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q playwright
+          python -m playwright install --with-deps chromium
+      - name: render
+        run: |
+          set -e
+          python tools/serve.py 8732 &
+          sleep 2
+          SHOTS_JSON=stories/kali-raat-shots.json FPS=12 OUT=story.mp4 python tools/render_story.py
+          ls -la story.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: story-video
+          path: story.mp4
+          if-no-files-found: error
+          retention-days: 14
