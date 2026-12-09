@@ -427,10 +427,11 @@ export function drawSceneFramePlus2(ctx, S, t) {
   const [shx, shy] = shakeFor(S.effects, t);
   if (shx || shy) ctx.translate(shx, shy);
   // zoom — bolte waqt chehra paas (NIYAM 3: hoth dikhne chahiye)
-  const zoom = S.shot && S.shot.zoom;
-  if (zoom && zoom > 1) {
-    const fx = (zoom.x ?? W / 2), fy = (zoom.y ?? HGT * 0.55);
-    ctx.translate(fx, fy); ctx.scale(zoom, zoom); ctx.translate(-fx, -fy);
+  const zc = S.shot && S.shot.zoom;
+  const zf = typeof zc === "number" ? zc : (zc && zc.z) || 1;   // object {x,y,z} ya seedha number
+  if (zf > 1) {
+    const fx = (zc && zc.x) ?? W / 2, fy = (zc && zc.y) ?? HGT * 0.55;
+    ctx.translate(fx, fy); ctx.scale(zf, zf); ctx.translate(-fx, -fy);
   }
   const wind = windAt(S.weather, t);
   drawSky(ctx, S.backdrop, camX, t);
