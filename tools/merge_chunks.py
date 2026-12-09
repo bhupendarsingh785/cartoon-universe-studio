@@ -19,12 +19,12 @@ def dur_of(f):
 
 def main():
     # khaali/missing chunk chhod do (0 shot wale)
-    CHUNKS = [c for c in CHUNKS if c.stat().st_size > 5000]
-    if not CHUNKS:
+    valid = [c for c in CHUNKS if c.stat().st_size > 5000]
+    if not valid:
         print("koi chunk nahi mila"); sys.exit(1)
-    print("chunks:", [c.name for c in CHUNKS])
+    print("chunks:", [c.name for c in valid])
     lst = Path("/tmp/list.txt")
-    lst.write_text("\n".join(f"file '{c.resolve()}'" for c in CHUNKS))
+    lst.write_text("\n".join(f"file '{c.resolve()}'" for c in valid))
     silent = "/tmp/video_all.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0",
                     "-i", str(lst), "-c", "copy", silent], check=True)
