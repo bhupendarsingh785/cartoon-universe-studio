@@ -29,7 +29,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 3,
+   "traffic": 1
   },
   {
    "id": 2,
@@ -59,7 +61,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 3,
+   "traffic": 1
   },
   {
    "id": 3,
@@ -89,7 +93,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 3,
+   "traffic": 1
   },
   {
    "id": 4,
@@ -117,7 +123,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 3,
+   "traffic": 1
   },
   {
    "id": 5,
@@ -162,7 +170,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 3,
+   "traffic": 1
   },
   {
    "id": 6,
@@ -207,7 +217,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 3,
+   "traffic": 1
   },
   {
    "id": 7,
@@ -235,7 +247,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 3,
+   "traffic": 1
   },
   {
    "id": 8,
@@ -280,7 +294,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 3,
+   "traffic": 1
   },
   {
    "id": 9,
@@ -300,7 +316,9 @@
      "dir": -1
     }
    ],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 10,
@@ -319,7 +337,9 @@
      "action": "graze"
     }
    ],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 11,
@@ -347,7 +367,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 12,
@@ -392,7 +414,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 13,
@@ -420,7 +444,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 14,
@@ -465,7 +491,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 15,
@@ -477,7 +505,9 @@
    "desc": "पुरानी बस्ती का मोड़, टूटे खंभे",
    "cast": [],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 16,
@@ -495,7 +525,9 @@
      "x": 420,
      "y": 600
     }
-   ]
+   ],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 17,
@@ -513,7 +545,9 @@
      "y": 380
     }
    ],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 18,
@@ -558,7 +592,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 19,
@@ -592,7 +628,9 @@
      "x": 480,
      "y": 600
     }
-   ]
+   ],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 20,
@@ -621,7 +659,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 21,
@@ -651,7 +691,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 22,
@@ -681,7 +723,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 23,
@@ -699,7 +743,9 @@
      "x": 380,
      "y": 600
     }
-   ]
+   ],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 24,
@@ -730,7 +776,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 25,
@@ -749,7 +797,9 @@
      "y": 650,
      "count": 3
     }
-   ]
+   ],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 26,
@@ -777,7 +827,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 27,
@@ -807,7 +859,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 28,
@@ -837,7 +891,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 29,
@@ -868,7 +924,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 30,
@@ -887,7 +945,9 @@
      "action": "stand"
     }
    ],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 31,
@@ -932,7 +992,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 32,
@@ -962,7 +1024,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 33,
@@ -992,7 +1056,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 34,
@@ -1022,7 +1088,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 1,
+   "traffic": 1
   },
   {
    "id": 35,
@@ -1068,7 +1136,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 1,
+   "traffic": 1
   },
   {
    "id": 36,
@@ -1097,7 +1167,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 1,
+   "traffic": 1
   },
   {
    "id": 37,
@@ -1143,7 +1215,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 1,
+   "traffic": 1
   },
   {
    "id": 38,
@@ -1190,7 +1264,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 39,
@@ -1225,7 +1301,9 @@
      "x": 400,
      "y": 600
     }
-   ]
+   ],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 40,
@@ -1271,7 +1349,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 41,
@@ -1301,7 +1381,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 42,
@@ -1348,7 +1430,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 43,
@@ -1378,7 +1462,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 44,
@@ -1408,7 +1494,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 45,
@@ -1455,7 +1543,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 1,
+   "traffic": 1
   },
   {
    "id": 46,
@@ -1501,7 +1591,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 1,
+   "traffic": 1
   },
   {
    "id": 47,
@@ -1532,7 +1624,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 1,
+   "traffic": 1
   },
   {
    "id": 48,
@@ -1577,7 +1671,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 49,
@@ -1622,7 +1718,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 50,
@@ -1652,7 +1750,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   },
   {
    "id": 51,
@@ -1697,7 +1797,9 @@
     }
    ],
    "animals": [],
-   "effects": []
+   "effects": [],
+   "crowd": 0,
+   "traffic": 0
   }
  ]
 }

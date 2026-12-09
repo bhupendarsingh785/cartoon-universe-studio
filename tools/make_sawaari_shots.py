@@ -85,8 +85,11 @@ SH = [
 def build():
     shots, t = [], 0.0
     for i, (dur, world, time, wx, desc, cast, animals, effects) in enumerate(SH):
+        # bheed: kahani me sirf 2-3 log — bus stand par thodi, kahin nahi
+        crowd = 3 if world == "shehar2" and i < 8 else (1 if world == "shehar2" else 0)
         shots.append(dict(id=i + 1, start=round(t, 1), dur=dur, world=world, time=time,
-                          weather=wx, desc=desc, cast=cast, animals=animals, effects=effects))
+                          weather=wx, desc=desc, cast=cast, animals=animals,
+                          effects=effects, crowd=crowd, traffic=(1 if world == "shehar2" else 0)))
         t += dur
     return {"total": round(t, 1), "shots": shots}
 
