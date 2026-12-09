@@ -73,6 +73,10 @@ def main(src, out):
         res = opening + res
         print(f"lead-in: {len(opening)} shot ({lead:.1f}s)")
 
+    # unique ids (warna chunk me duplicate dikhte hain)
+    for i, s in enumerate(res, 1):
+        s["id"] = i
+
     total = sum(s["dur"] for s in res)
     longest = max(s["dur"] for s in res)
     Path(out).write_text(json.dumps({"total": round(total, 1), "shots": res},

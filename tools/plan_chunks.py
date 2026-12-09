@@ -10,10 +10,15 @@ out_dir = Path(os.environ.get("CHUNK_DIR", "/tmp/chunks")); out_dir.mkdir(parent
 d = json.loads(src.read_text(encoding="utf-8"))
 shots = d["shots"]
 # barabar baanto, par shot ko todna nahi
-# barabar baanto (round-robin) — khaali chunk nahi banega
-buckets = [[] for _ in range(n)]
-for idx, sh in enumerate(shots):
-    buckets[idx % n].append(sh)
+# CONTIGUOUS slices — order kabhi na toote (round-robin se scenes ulte-pulte ho gaye the)
+total = len(shots)
+size = total // n
+extra = total % n
+buckets, pos = [], 0
+for i in range(n):
+    take = size + (1 if i < extra else 0)
+    buckets.append(shots[pos:pos + take])
+    pos += take
 for i in range(n):
     part = buckets[i]
     if not part:
