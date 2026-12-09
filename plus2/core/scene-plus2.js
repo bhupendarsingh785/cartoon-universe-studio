@@ -426,6 +426,12 @@ export function drawSceneFramePlus2(ctx, S, t) {
   ctx.save();
   const [shx, shy] = shakeFor(S.effects, t);
   if (shx || shy) ctx.translate(shx, shy);
+  // zoom — bolte waqt chehra paas (NIYAM 3: hoth dikhne chahiye)
+  const zoom = S.shot && S.shot.zoom;
+  if (zoom && zoom > 1) {
+    const fx = (zoom.x ?? W / 2), fy = (zoom.y ?? HGT * 0.55);
+    ctx.translate(fx, fy); ctx.scale(zoom, zoom); ctx.translate(-fx, -fy);
+  }
   const wind = windAt(S.weather, t);
   drawSky(ctx, S.backdrop, camX, t);
   if (S.isNew) drawBack2(ctx, S.world, S.time, camX, t, S.seed); else drawFar(ctx, S.backdrop, camX, t);
