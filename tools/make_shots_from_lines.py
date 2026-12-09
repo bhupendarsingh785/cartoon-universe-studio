@@ -95,7 +95,13 @@ def build(timeline_json, story_json, out_json):
             for o in shots[-1]["objects"]:
                 if (o["kind"], o["preset"]) not in seen:
                     objs.append(dict(o)); seen.add((o["kind"], o["preset"]))
-        dur = max(2.0, t["dur"] + 0.4)
+        # shot agle line ke shuru tak chale — gap bhi cover ho (NIYAM 1)
+        nxt = None
+        for t2 in tl["timeline"][i + 1:]:
+            nxt = t2["start"]; break
+        if nxt is None:
+            nxt = tl["duration"]
+        dur = max(1.0, nxt - t["start"])
         shots.append({
             "id": len(shots) + 1,
             "line": i,
