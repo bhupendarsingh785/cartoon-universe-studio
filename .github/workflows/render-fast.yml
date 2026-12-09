@@ -11,7 +11,7 @@ on:
         default: "stories/audio/aakhiri-sawaari.mp3"
       chunks:
         description: "kitne parallel job"
-        default: "4"
+        default: "12"
       fps:
         description: "fps (12 preview / 24 standard / 30 high)"
         default: "24"
@@ -30,7 +30,7 @@ jobs:
       - uses: actions/checkout@v4
       - id: p
         run: |
-          N="${{ github.event.inputs.chunks || '4' }}"
+          N="${{ github.event.inputs.chunks || '12' }}"
           python tools/plan_chunks.py "${{ github.event.inputs.shots || 'stories/sawaari-shots.json' }}" "$N"
           echo "n=$N" >> $GITHUB_OUTPUT
       - uses: actions/upload-artifact@v4
@@ -45,7 +45,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        i: [0, 1, 2, 3]
+        i: [0,1,2,3,4,5,6,7,8,9,10,11]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
