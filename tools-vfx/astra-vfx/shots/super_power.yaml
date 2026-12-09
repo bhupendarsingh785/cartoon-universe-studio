@@ -1,0 +1,25 @@
+# Superhero power blast: green screen kirdaar -> raat ka shehar, aura, urja jama, beam, dhamaka
+output: output/super_power.mp4
+plate: assets/plates/hero_greenscreen.mp4
+duration: 4.0
+matte: {model: chroma, key: "#00b140"}      # green screen = insaan ka matte (aura ke liye)
+points:
+  hand: [0.4135, 0.6426]                     # pehle frame mein haath kahan hai (tracker follow karega)
+layers:
+  - {fx: chroma_key, background: assets/plates/city_night.png, light_wrap: 0.35}
+  - {fx: aura, start: 0.4, color: "#4fc3ff", size: 0.035, fade_in: 0.5}
+  - {fx: charge_up, start: 0.6, end: 1.5, pos: "point:hand", color: "#7ad7ff", radius: 0.3}
+  - {fx: energy_beam, start: 1.5, end: 3.3, from: "point:hand", to: [0.93, 0.5], color: "#45b8ff", width: 0.03, fade_out: 0.2}
+  - {fx: speed_lines, start: 1.5, end: 1.9, pos: "point:hand", count: 70, fade_out: 0.2}
+  - {fx: explosion, start: 1.85, pos: [0.93, 0.5], size: 0.32}
+  - {fx: dust, start: 1.9, pos: [0.9, 0.92], width: 0.4}
+  - {fx: shake, start: 1.5, end: 2.6, amount: 16}
+  - {fx: text_pop, start: 2.0, end: 3.2, text: "धड़ाम!", pos: [0.72, 0.22], size: 0.14, fade_out: 0.25}
+  - {fx: glow, amount: 0.5}
+  - {fx: grade, preset: teal_orange, amount: 0.7}
+  - {fx: vignette, amount: 0.35}
+sfx:
+  - {name: charge, at: 0.6, duration: 0.95, vol: -6}
+  - {name: zap, at: 1.5, vol: -4}
+  - {name: beam, at: 1.5, duration: 1.85, vol: -6}
+  - {name: boom, at: 1.85, vol: 0}

@@ -104,6 +104,17 @@
    "entry": "tests/unit/realdata.test.js",
    "kind": "tests",
    "healthy": true
+  },
+  "astra-vfx": {
+   "path": "tools-vfx/astra-vfx/",
+   "entry": "tools-vfx/astra-vfx/vfx/render.py",
+   "kind": "vfx",
+   "checks": [
+    "cd tools-vfx/astra-vfx && python3 tests/test_vfx.py"
+   ],
+   "healthy": true,
+   "tests": "72/72 PASS",
+   "note": "alag tool — 57 effects, 28 SFX, CPU only, bina GPU"
   }
  },
  "checker": {

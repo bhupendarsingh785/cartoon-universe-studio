@@ -1,0 +1,21 @@
+# Jaadu: haath se jaadui dhool, peeche portal, kirdaar chamak kar gayab
+output: output/magic_teleport.mp4
+plate: assets/plates/hero_greenscreen.mp4
+duration: 4.0
+matte: {model: chroma, key: "#00b140"}
+points:
+  hand: [0.4135, 0.6426]
+layers:
+  - {fx: chroma_key, background: assets/plates/haveli_night.png}
+  - {fx: portal, start: 0.2, pos: [0.72, 0.6], size: 0.2, color: "#ff8a1e", color2: "#ffe08a"}
+  - {fx: magic_dust, start: 0.3, end: 2.4, pos: "point:hand", color: "#ffd76a", color2: "#7ad7ff"}
+  - {fx: magic_circle, start: 1.0, pos: [0.32, 0.94], size: 0.18, color: "#ffb347"}
+  - {fx: teleport, start: 2.4, mode: out, duration: 1.1, color: "#ffd76a"}
+  - {fx: glow, amount: 0.5}
+  - {fx: grade, preset: warm, amount: 0.5}
+  - {fx: vignette, amount: 0.4}
+sfx:
+  - {name: portal, at: 0.2, duration: 3.6, vol: -9}
+  - {name: sparkle, at: 0.4, vol: -6}
+  - {name: sparkle, at: 1.3, vol: -8, seed: 9}
+  - {name: teleport, at: 2.4, vol: -2}

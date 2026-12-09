@@ -1,0 +1,26 @@
+# Comedy: dramatic zoom, 'deal with it' chashma, hamshakal, freeze frame, ba-dum-tss
+output: output/comedy_scene.mp4
+plate: assets/plates/hero_greenscreen.mp4
+duration: 4.0
+matte: {model: chroma, key: "#00b140"}
+points:
+  eyes: [0.32, 0.374]
+layers:
+  - {fx: chroma_key, background: ["#ffcf8a", "#ff7a59"], light_wrap: 0.2}
+  - {fx: clone, start: 0.3, end: 1.0, offset: [0.36, 0.0], flip: true, fade_in: 0.15, fade_out: 0.15}
+  - {fx: meme_circle, start: 0.4, end: 0.95, pos: "point:eyes", radius: 0.09}
+  - {fx: meme_zoom, start: 1.0, end: 2.0, pos: "point:eyes", zoom: 2.0}
+  - {fx: text_pop, start: 1.05, end: 2.0, text: "ये क्या था?", pos: [0.5, 0.2], size: 0.11, color: "#ffffff", burst: false}
+  - {fx: cool_glasses, start: 2.0, pos: "point:eyes", width: 0.72, drop: 0.5}
+  - {fx: confetti, start: 2.55, count: 300}
+  - {fx: text_pop, start: 2.6, end: 3.9, text: "DEAL WITH IT", pos: [0.68, 0.4], size: 0.09, rotate: 6, burst_color: "#3a7bff"}
+  - {fx: freeze, start: 3.3, desaturate: 0.0, zoom: 1.04}
+  - {fx: subtitle, start: 3.3, text: "ये मैं हूँ।", pos: [0.5, 0.9]}
+  - {fx: grade, preset: comedy, amount: 0.6}
+sfx:
+  - {name: pop, at: 0.3}
+  - {name: dramatic, at: 1.0, vol: -2}
+  - {name: slide_down, at: 2.0, vol: -6}
+  - {name: ding, at: 2.5, vol: -6}
+  - {name: record_scratch, at: 3.3, vol: -3}
+  - {name: rimshot, at: 3.4, vol: -2}

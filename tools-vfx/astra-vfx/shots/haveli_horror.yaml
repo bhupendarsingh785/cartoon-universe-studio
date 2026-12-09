@@ -1,0 +1,24 @@
+# Horror: haveli, kohra, chamgadad, bijli, darwaze par portal khulna, glitch
+output: output/haveli_horror.mp4
+plate: assets/plates/haveli_night.png
+resolution: [1280, 720]
+fps: 24
+duration: 5.0
+layers:
+  - {fx: fog, density: 0.55, height: 0.4}
+  - {fx: bats, start: 0.3, count: 22, from: [-0.05, 0.6], to: [1.1, 0.1], duration: 2.8}
+  - {fx: lightning, start: 1.4, end: 1.9, from: [0.82, -0.05], to: [0.74, 0.4], color: "#b8d4ff", rate: 12}
+  - {fx: flash, start: 1.4, amount: 0.6, color: "#c8dcff"}
+  - {fx: portal, start: 2.2, pos: [0.5, 0.8], size: 0.12, aspect: 0.55, color: "#7a2aff", color2: "#c99aff", open: 0.8}
+  - {fx: magic_circle, start: 2.6, pos: [0.5, 0.92], size: 0.22, color: "#9a5aff", tilt: 0.25}
+  - {fx: embers, start: 2.4, area: [0.3, 0.6, 0.7, 1.0], color: "#b07aff", rate: 20}
+  - {fx: glitch, start: 4.1, end: 4.5, amount: 0.8}
+  - {fx: grade, preset: horror, amount: 0.7, exposure: 0.25}
+  - {fx: vignette, amount: 0.45}
+  - {fx: grain, amount: 0.025}
+sfx:
+  - {name: wind, at: 0, duration: 5.0, vol: -10}
+  - {name: bats, at: 0.3, duration: 2.5, vol: -8}
+  - {name: thunder, at: 1.4, vol: -1}
+  - {name: portal, at: 2.2, duration: 2.8, vol: -6}
+  - {name: glitch, at: 4.1, vol: -8}

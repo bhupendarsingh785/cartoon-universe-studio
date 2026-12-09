@@ -1,0 +1,72 @@
+# Phone se: GitHub app/website -> Actions -> "ASTRA VFX render" -> Run workflow -> shot ka path do.
+# Bana hua mp4 "Artifacts" mein milega (zip). Sab free: GitHub ka CPU runner, koi GPU nahi.
+name: ASTRA VFX render
+
+on:
+  workflow_dispatch:
+    inputs:
+      shot:
+        description: "Shot YAML (jaise shots/super_power.yaml). 'all' = shots/ ke saare"
+        required: true
+        default: "shots/super_power.yaml"
+      scale:
+        description: "Size: 1 = poora, 0.5 = aadha (4x tez)"
+        required: false
+        default: "1"
+      preview:
+        description: "Sirf N frames ki tasveer (0 = poori video)"
+        required: false
+        default: "0"
+      run_tests:
+        description: "Pehle saare tests chalao?"
+        type: boolean
+        default: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: AI models cache (ek baar download, phir yahin se)
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: astra-vfx-models-v1
+
+      - name: Tests
+        if: ${{ inputs.run_tests }}
+        run: python tests/test_vfx.py
+
+      - name: Render
+        env:
+          SHOT: ${{ inputs.shot }}
+          SCALE: ${{ inputs.scale }}
+          PREVIEW: ${{ inputs.preview }}
+        run: |
+          set -e
+          if [ ! -f assets/plates/hero_greenscreen.mp4 ]; then python scripts/make_test_plates.py; fi
+          if [ "$SHOT" = "all" ]; then SHOTS=$(ls shots/*.yaml); else SHOTS="$SHOT"; fi
+          for s in $SHOTS; do
+            python -m vfx.render "$s" --scale "$SCALE" --preview "$PREVIEW"
+          done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: astra-vfx-output
+          path: |
+            output/*.mp4
+            output/*.png
+          if-no-files-found: error

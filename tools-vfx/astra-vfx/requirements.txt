@@ -1,0 +1,7 @@
+numpy>=1.24
+scipy>=1.10
+pillow>=10.0
+pyyaml>=6.0
+pyloudnorm>=0.1.1
+opencv-python-headless>=4.8   # optional: tracking + tez blur. Na ho to bhi effects chalte hain
+onnxruntime>=1.16             # optional: AI matte (rvm/u2netp). Green screen (chroma) ke liye zaroori nahi
