@@ -33,8 +33,11 @@ def main():
     lst = Path("/tmp/list.txt")
     lst.write_text("\n".join(f"file '{c.resolve()}'" for c in valid))
     silent = "/tmp/video_all.mp4"
+    # -c copy se chunk boundaries par frame gir jaate hain (30 chunk = ~4.7s loss)
+    # re-encode se exact duration milti hai
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0",
-                    "-i", str(lst), "-c", "copy", silent], check=True)
+                    "-i", str(lst), "-c:v", "libx264", "-preset", "veryfast",
+                    "-crf", "20", "-pix_fmt", "yuv420p", "-r", "24", silent], check=True)
     total = dur_of(silent)
     print(f"video: {total:.1f}s")
 
