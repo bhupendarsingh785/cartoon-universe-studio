@@ -180,7 +180,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 4,
    "motion": "slow"
@@ -665,7 +665,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 3,
    "subof": 4,
    "motion": "settle"
@@ -840,7 +840,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -1353,7 +1353,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 5,
    "motion": "slow"
@@ -1902,7 +1902,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 3,
    "subof": 5,
    "motion": "drift"
@@ -2208,7 +2208,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -2477,7 +2477,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 6,
    "motion": "slow"
@@ -2905,7 +2905,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 6,
    "motion": "drift"
@@ -3333,7 +3333,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 6,
    "motion": "slow"
@@ -3816,7 +3816,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 6,
    "motion": "drift"
@@ -4238,7 +4238,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -4327,7 +4327,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -4790,7 +4790,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 2,
    "subof": 3,
    "motion": "settle"
@@ -4896,7 +4896,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -5120,7 +5120,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 6,
    "motion": "slow"
@@ -5519,7 +5519,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 6,
    "motion": "drift"
@@ -5888,7 +5888,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -5970,7 +5970,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -6107,7 +6107,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -6398,7 +6398,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 5,
    "motion": "slow"
@@ -6912,7 +6912,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 5,
    "motion": "drift"
@@ -7580,7 +7580,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 2,
    "subof": 7,
    "motion": "drift"
@@ -8095,7 +8095,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 5,
    "subof": 7,
    "motion": "drift"
@@ -8355,7 +8355,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -8495,7 +8495,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -8863,7 +8863,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -8963,7 +8963,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -9122,7 +9122,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 5,
    "motion": "slow"
@@ -9607,7 +9607,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 5,
    "motion": "drift"
@@ -9907,7 +9907,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -10074,7 +10074,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 6,
    "motion": "slow"
@@ -10593,7 +10593,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 3,
    "subof": 6,
    "motion": "drift"
@@ -11032,7 +11032,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -11099,7 +11099,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -11221,7 +11221,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -11389,7 +11389,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 4,
    "motion": "slow"
@@ -11891,7 +11891,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 3,
    "subof": 4,
    "motion": "settle"
@@ -12020,7 +12020,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -12233,7 +12233,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -12391,7 +12391,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -12557,7 +12557,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 6,
    "motion": "slow"
@@ -13058,7 +13058,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 6,
    "motion": "drift"
@@ -13541,7 +13541,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -14260,7 +14260,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -14510,7 +14510,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -14775,7 +14775,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -15055,7 +15055,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -15396,7 +15396,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 4,
    "motion": "slow"
@@ -15944,7 +15944,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 3,
    "subof": 4,
    "motion": "settle"
@@ -16075,7 +16075,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -16255,7 +16255,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 4,
    "motion": "slow"
@@ -16788,7 +16788,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 4,
    "motion": "settle"
@@ -16919,7 +16919,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -18443,7 +18443,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -18953,7 +18953,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 5,
    "motion": "slow"
@@ -19548,7 +19548,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 5,
    "motion": "drift"
@@ -19878,7 +19878,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -20304,7 +20304,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 6,
    "motion": "slow"
@@ -20712,7 +20712,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 3,
    "subof": 6,
    "motion": "drift"
@@ -21095,7 +21095,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -21237,7 +21237,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 4,
    "motion": "slow"
@@ -21661,7 +21661,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 4,
    "motion": "settle"
@@ -21814,7 +21814,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -22065,7 +22065,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -22566,7 +22566,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 2,
    "subof": 4,
    "motion": "drift"
@@ -22819,7 +22819,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -23048,7 +23048,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -23484,7 +23484,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 2,
    "subof": 3,
    "motion": "settle"
@@ -23592,7 +23592,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -23669,7 +23669,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -23813,7 +23813,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -24238,7 +24238,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -24384,7 +24384,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 5,
    "motion": "slow"
@@ -24830,7 +24830,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 5,
    "motion": "drift"
@@ -25124,7 +25124,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -25359,7 +25359,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -25503,7 +25503,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 4,
    "motion": "slow"
@@ -25938,7 +25938,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 4,
    "motion": "settle"
@@ -26055,7 +26055,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -26177,7 +26177,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -26348,7 +26348,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -26490,7 +26490,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -26676,7 +26676,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -26832,7 +26832,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -26898,7 +26898,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -27009,7 +27009,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -27110,7 +27110,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -27347,7 +27347,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 4,
    "motion": "slow"
@@ -27777,7 +27777,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 3,
    "subof": 4,
    "motion": "settle"
@@ -27890,7 +27890,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -28071,7 +28071,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -28215,7 +28215,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 4,
    "motion": "slow"
@@ -28640,7 +28640,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 3,
    "subof": 4,
    "motion": "settle"
@@ -28839,7 +28839,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -29346,7 +29346,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -29554,7 +29554,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -29672,7 +29672,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -29793,7 +29793,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -30200,7 +30200,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 4,
    "motion": "slow"
@@ -30694,7 +30694,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 4,
    "motion": "settle"
@@ -30817,7 +30817,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow"
@@ -31043,7 +31043,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 1
   },
@@ -31195,7 +31195,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -31615,7 +31615,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -32012,7 +32012,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 5,
    "motion": "slow"
@@ -32489,7 +32489,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide_low",
+   "cam": "close",
    "sub": 3,
    "subof": 5,
    "motion": "drift"
@@ -32792,7 +32792,7 @@
    "animals": [],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 3,
    "motion": "slow"
@@ -33256,7 +33256,7 @@
    ],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 0,
    "subof": 5,
    "motion": "slow"
@@ -33709,7 +33709,7 @@
    ],
    "effects": [],
    "crowd": 0,
-   "cam": "wide",
+   "cam": "close",
    "sub": 3,
    "subof": 5,
    "motion": "drift"

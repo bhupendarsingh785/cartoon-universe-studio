@@ -50,6 +50,9 @@ def main(shots_json, visemes_json, out_json):
         if target is None:
             continue
         target["visemes"] = cues
+        # bolte waqt close-up — warna hoth itne chhote ki dikhte hi nahi
+        if sh.get("cam") in (None, "wide", "wide_low"):
+            sh["cam"] = "close"
         attached += 1
 
     Path(out_json).write_text(json.dumps(shots, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -319,6 +319,8 @@ function drawHeadSide(ctx, P, D, c, ow, st, fem) {
   if (P.bindi) { ellipse(ctx, hx + r * 0.83, hy - r * 0.32, r * 0.05, r * 0.05); ctx.fillStyle = "#c0262d"; ctx.fill(); }
   if (fem || P.age === "child") { ellipse(ctx, hx + r * 0.45, hy + r * 0.35, r * 0.13, r * 0.08); ctx.fillStyle = "rgba(230,110,110,0.35)"; ctx.fill(); }
   if (P.beard) { ctx.beginPath(); ctx.arc(hx + r * 0.1, hy + r * 0.1, r * 0.98, Math.PI * 0.05, Math.PI * 0.62); ctx.quadraticCurveTo(hx + r * 0.2, hy + r * 0.55, hx + r * 0.95, hy + r * 0.35); ctx.closePath(); paint(ctx, P.hair.color, ow * 0.8); }
+  // mooch — munh se PEHLE, warna hoth chhup jaate hain
+  if (P.mustache) { ellipse(ctx, hx + r * 0.78, hy + r * 0.30, r * 0.18, r * 0.055, -0.1); paint(ctx, P.hair.color, 0); }
   // munh
   const talking = st.mode === "talk" || st.talking;
   const mx = hx + r * 0.7, my = hy + r * 0.5;
@@ -339,7 +341,6 @@ function drawHeadSide(ctx, P, D, c, ow, st, fem) {
   else if (E.mouth === "frown") { ctx.beginPath(); ctx.arc(mx - r * 0.05, my + r * 0.1, r * 0.13, 1.25 * Math.PI, 1.75 * Math.PI); ctx.stroke(); }
   else if (E.mouth === "o") { ellipse(ctx, mx, my, r * 0.07, r * 0.1); paint(ctx, "#5a1e1a", ow * 0.6); }
   else { ctx.beginPath(); ctx.moveTo(mx - r * 0.12, my); ctx.lineTo(mx + r * 0.08, my - r * 0.01); ctx.stroke(); }
-  if (P.mustache) { ellipse(ctx, hx + r * 0.78, hy + r * 0.34, r * 0.18, r * 0.06, -0.1); paint(ctx, P.hair.color, 0); }
 }
 
 // ====================== FRONT (khade / baat) ======================
