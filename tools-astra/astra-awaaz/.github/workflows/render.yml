@@ -1,0 +1,122 @@
+# GitHub Actions — free CPU computer par kaam. Phone se: Actions -> "ASTRA Awaaz" -> Run workflow.
+#
+# mode:
+#   render  : episode banao (+ apne aap sun kar report)
+#   improve : banao -> suno -> sudhaaro, kai round (best version + best params)
+#   cast    : voice factory, ek jhatke mein n aawazein
+#   verify  : poora system jaancho (49 number wale tests + 20 unit tests), report artifact mein
+#
+# Parler / gated models ke liye: repo Settings -> Secrets -> Actions -> HF_TOKEN
+# (Kokoro aur Pocket ke liye token zaroori nahi.)
+
+name: ASTRA Awaaz
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "render / improve / cast / verify"
+        default: "render"
+        required: true
+      story:
+        description: "Story file"
+        default: "stories/kaali_raat_ep1.story"
+      engine:
+        description: "kokoro / pocket / parler / dummy"
+        default: "kokoro"
+      candidates:
+        description: "Har line ke kitne version (best-of-N)"
+        default: "2"
+      n_voices:
+        description: "cast mode: kitni aawazein"
+        default: "30"
+  push:
+    paths:
+      - "stories/**.story"
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      MODE: ${{ github.event.inputs.mode || 'render' }}
+      ENGINE: ${{ github.event.inputs.engine || 'kokoro' }}
+      CANDS: ${{ github.event.inputs.candidates || '2' }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      OMP_NUM_THREADS: "4"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: ffmpeg + espeak-ng
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg espeak-ng
+
+      - name: Model cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-models-v2
+
+      - name: Lines cache
+        uses: actions/cache@v4
+        with:
+          path: cache/tts
+          key: tts-${{ hashFiles('stories/**', 'config/voices.yaml') }}
+          restore-keys: tts-
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          if [ "$ENGINE" != "dummy" ]; then
+            pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            pip install -r requirements-tts.txt || echo "kuch TTS package nahi bane, log dekho"
+            pip install -r requirements-judge.txt || echo "judge packages nahi bane, numpy judge chalega"
+            if [ "$ENGINE" = "parler" ]; then
+              pip install git+https://github.com/huggingface/parler-tts.git sentencepiece
+            fi
+          fi
+
+      - name: Kaun si story?
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.story }}" ]; then
+            echo "files=${{ github.event.inputs.story }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "files=$(git diff --name-only HEAD~1 HEAD -- 'stories/*.story' | tr '\n' ' ')" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Chalao
+        run: |
+          case "$MODE" in
+            verify)
+              python tests/test_all.py
+              python -m tests.verify ;;
+            cast)
+              python -m astra.cast --n "${{ github.event.inputs.n_voices || '30' }}" --engine "$ENGINE" ;;
+            improve)
+              for f in ${{ steps.pick.outputs.files }}; do
+                python -m astra.improve "$f" --engine "$ENGINE" --rounds 6 --mp3
+              done ;;
+            *)
+              for f in ${{ steps.pick.outputs.files }}; do
+                python -m astra.render "$f" --engine "$ENGINE" --candidates "$CANDS" --mp3 --stems --listen
+              done ;;
+          esac
+
+      - name: Download ke liye
+        uses: actions/upload-artifact@v4
+        with:
+          name: astra-output
+          path: |
+            output/
+            config/voices_cast.yaml
+            memory/experience.json
+            voices_ref/
+            recordings/*_lines.txt
+          retention-days: 14

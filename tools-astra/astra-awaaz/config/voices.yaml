@@ -1,0 +1,210 @@
+# voices.yaml — har kirdaar ki aawaz ka 'card'
+#
+# engine : kokoro (tez, CPU) | pocket (clone, CPU) | parler (design, bhaari) | espeak | dummy
+#
+# --- kokoro ---
+# kokoro_voice : 4 Hindi voicepacks ka mel: hf_alpha, hf_beta (aurat), hm_omega, hm_psi (aadmi)
+#                jaise "hm_omega*0.7+hm_psi*0.3". Weights apne aap normalize.
+# speed        : 0.85-1.15
+# --- pocket ---
+# ref          : voices_ref/NAAM.wav (6-10 sec saaf clip; apni/ijazat wali, ya cast --design-refs se)
+# refs         : {scared: voices_ref/MEERA_dar.wav, ...}  emotion ke hisaab se alag clip
+# --- parler ---
+# speaker      : Rohit, Divya (best), Aman, Rani ;  description: "is deep and slow"
+# --- sab engines par (voice_fx) ---
+# pitch        : semitones (-5..+4)
+# formant      : gale ka size. 0.86 = bhaari/bada, 1.15 = chhota/bachcha jaisa
+# bass, treble, presence : dB
+# creature     : 0..0.5 vampire parat (ASR jaanch: 0.75+ par shabd bigadte hain) ; saturate: 1.0-3.0 kharash
+# level_db     : loudness (-20 normal) ; seed: tay rakho to har episode same aawaz
+# candidates   : sirf is kirdaar ke liye best-of-N (zaroori kirdaaron ke liye 3-4)
+#
+# 25-35 kirdaar ek jhatke mein:  python -m astra.cast --n 30 --engine kokoro
+
+DEFAULT:
+  engine: kokoro
+  kokoro_voice: "hm_omega"
+  dummy_f0: 130
+
+NARRATOR:
+  engine: kokoro
+  kokoro_voice: "hm_omega*0.7+hm_psi*0.3"
+  speed: 0.95
+  pitch: -1
+  formant: 0.96
+  bass: 2.5
+  presence: 2
+  level_db: -19
+  seed: 11
+  candidates: 2
+  dummy_f0: 110
+  espeak_pitch: 35
+  # parler alternative:
+  speaker: Rohit
+  description: "is deep, warm and steady like a storyteller, speaking slowly"
+
+MEERA:
+  engine: kokoro
+  kokoro_voice: "hf_alpha*0.6+hf_beta*0.4"
+  pitch: 0.5
+  formant: 1.03
+  treble: 1
+  seed: 21
+  dummy_f0: 230
+  espeak_pitch: 70
+  speaker: Divya
+  description: "is young, soft and slightly high-pitched"
+
+KABIR:
+  engine: kokoro
+  kokoro_voice: "hm_psi*0.8+hm_omega*0.2"
+  speed: 1.03
+  pitch: 0.5
+  formant: 1.02
+  bass: 1.5
+  seed: 31
+  dummy_f0: 135
+  espeak_pitch: 45
+  speaker: Aman
+  description: "is young, confident and slightly husky"
+
+BABA:
+  engine: kokoro
+  kokoro_voice: "hm_omega*0.5+hm_psi*0.5"
+  speed: 0.88
+  pitch: 1.5
+  formant: 0.93
+  bass: -3
+  treble: -2
+  saturate: 1.4
+  seed: 41
+  dummy_f0: 150
+  espeak_pitch: 55
+  speaker: Rohit
+  description: "is old, cracked and shaky, like a frail elderly man"
+
+RAKTESH:          # vampire: insaani aawaz + bhaari gala + creature parat
+  engine: kokoro
+  kokoro_voice: "hm_omega*0.85+hf_beta*0.15"
+  speed: 0.9
+  pitch: -3.5
+  formant: 0.88
+  bass: 4
+  presence: 3
+  creature: 0.45
+  saturate: 1.3
+  level_db: -19
+  seed: 51
+  candidates: 3
+  dummy_f0: 90
+  espeak_pitch: 20
+  speaker: Rohit
+  description: "is very deep, slow and cold, almost whispering"
+
+# ---------------- Kahani: Kaali Haveli ----------------
+VIKRAM:           # jawaan, himmat wala
+  engine: kokoro
+  kokoro_voice: "hm_psi*0.7+hm_omega*0.3"
+  pitch: 0.5
+  formant: 1.02
+  bass: 1
+  seed: 61
+  dummy_f0: 140
+
+SUNAINA:          # jawaan ladki
+  engine: kokoro
+  kokoro_voice: "hf_alpha*0.7+hf_beta*0.3"
+  pitch: 0.8
+  formant: 1.04
+  treble: 1
+  seed: 71
+  dummy_f0: 225
+
+DADI:             # boodhi aurat, kaanpti aawaz
+  engine: kokoro
+  kokoro_voice: "hf_beta*0.8+hf_alpha*0.2"
+  speed: 0.86
+  pitch: -1.2
+  formant: 0.96
+  bass: -2
+  treble: -2
+  saturate: 1.35
+  seed: 81
+  dummy_f0: 190
+
+RAKTPAL:          # haveli ka pishaach
+  engine: kokoro
+  kokoro_voice: "hm_omega*0.9+hm_psi*0.1"
+  speed: 0.86
+  pitch: -4.5
+  formant: 0.86
+  bass: 4
+  presence: 3
+  creature: 0.45
+  saturate: 1.25
+  level_db: -19
+  seed: 91
+  candidates: 3
+  dummy_f0: 85
+
+# ---------------- Kahani: Aakhri Train 2:40 ----------------
+SUTRADHARI:       # is kahani ki sutradhaar (aurat)
+  engine: kokoro
+  kokoro_voice: "hf_beta*0.6+hf_alpha*0.4"
+  speed: 0.94
+  pitch: -1.5
+  formant: 0.97
+  bass: 2
+  presence: 2
+  level_db: -19
+  seed: 101
+  candidates: 2
+  dummy_f0: 185
+
+AMAN:             # akela musafir
+  engine: kokoro
+  kokoro_voice: "hm_psi*0.6+hm_omega*0.4"
+  pitch: -1
+  formant: 0.95
+  seed: 111
+  dummy_f0: 125
+
+TT:               # boodha ticket checker
+  engine: kokoro
+  kokoro_voice: "hm_omega"
+  speed: 0.92
+  pitch: -2
+  formant: 0.92
+  bass: 3
+  saturate: 1.2
+  seed: 121
+  dummy_f0: 105
+
+CHANDA:           # dibbe wali rahasyamayi aurat
+  engine: kokoro
+  kokoro_voice: "hf_alpha*0.85+hf_beta*0.15"
+  speed: 0.9
+  pitch: 1.2
+  formant: 1.06
+  creature: 0.2
+  seed: 131
+  candidates: 3
+  dummy_f0: 240
+
+ANNOUNCER:        # station ka elaan (style: phone)
+  engine: kokoro
+  kokoro_voice: "hf_beta"
+  speed: 0.95
+  pitch: 0.3
+  seed: 141
+  dummy_f0: 210
+
+BACHCHA:          # chhota bachcha
+  engine: kokoro
+  kokoro_voice: "hf_alpha"
+  speed: 1.05
+  pitch: 3.5
+  formant: 1.15
+  treble: 1
+  seed: 151
+  dummy_f0: 300

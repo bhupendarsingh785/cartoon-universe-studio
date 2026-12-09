@@ -1,0 +1,12 @@
+# GitHub Actions (ya PC) ke liye AI engines. Phone par install mat karna.
+# Pehle CPU wala torch:
+#   pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+kokoro>=0.9.4          # Kokoro-82M (Hindi voices, tez)
+huggingface_hub
+soundfile
+# Pocket-TTS (Hindi clone). Model card ke mutabik naya checkout chahiye:
+git+https://github.com/kyutai-labs/pocket-tts.git
+# Parler (voice design) — sirf jab cast --design-refs ya parler engine chahiye:
+# git+https://github.com/huggingface/parler-tts.git
+# sentencepiece
+kokoro-onnx            # Kokoro bina torch (GitHub se model, HF token nahi)

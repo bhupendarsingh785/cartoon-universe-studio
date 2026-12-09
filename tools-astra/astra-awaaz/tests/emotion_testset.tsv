@@ -1,0 +1,33 @@
+speaker	text	expected
+MEERA	बचाओ! कोई है?!	scared
+MEERA	मुझे डर लग रहा है, कबीर।	scared
+KABIR	भागो! वो आ रहा है!	scared
+MEERA	कौन है वहाँ? सामने आओ...	scared
+KABIR	मत मारो, छोड़ दो मुझे!	scared
+BABA	भूत है वहाँ, मैंने अपनी आँखों से देखा।	scared
+KABIR	चुप! एक शब्द और नहीं।	angry
+KABIR	खबरदार जो उसे हाथ लगाया!	angry
+MEERA	दफा हो जाओ यहाँ से!	angry
+KABIR	मैं बदला लूँगा, कसम से।	angry
+KABIR	तेरी हिम्मत कैसे हुई?	angry
+MEERA	कबीर, आँखें खोलो... प्लीज़।	sad
+MEERA	उसने मुझे अकेला छोड़ दिया।	sad
+BABA	मेरा बेटा मर गया, सब खो दिया।	sad
+MEERA	आँसू नहीं रुक रहे...	sad
+KABIR	माफ कर दो मुझे, माँ।	sad
+RAKTESH	सदियों बाद... कोई मेहमान आया है।	mysterious
+RAKTESH	अमावस की रात, सब बदल जाएगा।	mysterious
+BABA	इस हवेली में एक राज़ दफ़न है।	mysterious
+RAKTESH	मैं तो बस... प्यासा हूँ।	mysterious
+BABA	ये एक पुराना श्राप है, बेटा।	mysterious
+KABIR	वाह! हम जीत गए!	happy
+MEERA	बधाई हो, बहुत खुश हूँ मैं।	happy
+BABA	शाबाश बेटा, शाबाश!	happy
+RAKTESH	हा हा हा! कोई नहीं बचेगा!	evil_laugh
+RAKTESH	अगली अमावस तक, वो मेरे जैसा बन जाएगा।	evil_laugh
+KABIR	पानी... थोड़ा पानी...	weak
+BABA	साँस... नहीं आ रही...	weak
+NARRATOR	सुबह हुई, और गाँव में सब कुछ शांत था।	normal
+KABIR	चलो, खाना खाते हैं।	normal
+MEERA	आज बाज़ार चलें?	normal
+NARRATOR	हवेली के पीछे एक पुराना कुआँ था।	normal

@@ -1,0 +1,6 @@
+# pronounce.yaml — jo shabd TTS galat bolta hai, uski 'bolne wali' spelling.
+# Sirf TTS ko jaata hai; script, recording list aur ASR jaanch mein asli shabd hi rehta hai.
+# Kaise pata chale kaunsa shabd galat hai: python -m astra.wordcheck <story>  (har line ka CER)
+#
+# shabd: bolne wali spelling
+शेरगढ़: शेरगड़            # espeak 'ढ़' ko 'r.h' bana deta hai (phoneme jaanch se pakda)

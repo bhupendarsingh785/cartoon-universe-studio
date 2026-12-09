@@ -1,0 +1,298 @@
+{
+ "params_best": {
+  "default": {
+   "params": {
+    "lufs": -16.0,
+    "dialogue_gain_db": 0.0,
+    "sfx_gain_db": -5.125,
+    "bg_gain_db": 1.163,
+    "duck_amb": 6.418,
+    "duck_music": 9.0,
+    "gap_scale": 1.0,
+    "speed_scale": 1.078,
+    "reverb_wet_db": -5.591,
+    "rt_scale": 0.375,
+    "presence_db": 6.052,
+    "treble_db": 5.151,
+    "pan_spread": 0.781,
+    "candidates": 2,
+    "expressive_bias": 0.301,
+    "fade_ms": 10.0,
+    "use_deep_judge": true,
+    "realism": 0.819
+   },
+   "score": 89.7
+  }
+ },
+ "jitter_wins": {
+  "NARRATOR|normal": {
+   "1": 16,
+   "0": 12
+  },
+  "RAKTPAL|mysterious": {
+   "1": 7,
+   "0": 1
+  },
+  "RAKTPAL|evil_laugh": {
+   "0": 6,
+   "1": 5,
+   "2": 5
+  },
+  "NARRATOR|scared": {
+   "1": 4,
+   "0": 4
+  },
+  "NARRATOR|sad": {
+   "0": 18,
+   "2": 2
+  },
+  "SUNAINA|shout": {
+   "2": 1
+  },
+  "DADI|weak": {
+   "2": 3,
+   "0": 3
+  },
+  "VIKRAM|mysterious": {
+   "2": 1
+  },
+  "VIKRAM|scared": {
+   "1": 2,
+   "2": 3
+  },
+  "DADI|sad": {
+   "0": 2,
+   "2": 3
+  },
+  "SUNAINA|sad": {
+   "0": 1
+  },
+  "VIKRAM|angry": {
+   "0": 1
+  },
+  "VIKRAM|shout": {
+   "0": 1
+  },
+  "VIKRAM|weak": {
+   "2": 1
+  },
+  "SUTRADHARI|normal": {
+   "0": 23,
+   "1": 15,
+   "2": 2
+  },
+  "CHANDA|normal": {
+   "2": 7,
+   "0": 1
+  },
+  "CHANDA|mysterious": {
+   "2": 11,
+   "1": 3,
+   "0": 2
+  },
+  "SUTRADHARI|scared": {
+   "1": 4,
+   "0": 4
+  },
+  "CHANDA|evil_laugh": {
+   "0": 6,
+   "2": 1,
+   "1": 1
+  },
+  "AMAN|normal": {
+   "2": 1,
+   "0": 1,
+   "1": 1
+  },
+  "TT|normal": {
+   "0": 1
+  },
+  "AMAN|scared": {
+   "1": 2,
+   "0": 1
+  },
+  "NARRATOR|mysterious": {
+   "0": 24,
+   "1": 12
+  },
+  "RAKTESH|mysterious": {
+   "1": 12
+  },
+  "RAKTESH|evil_laugh": {
+   "0": 22,
+   "1": 2
+  },
+  "MEERA|scared": {
+   "1": 7
+  },
+  "KABIR|scared": {
+   "1": 7
+  },
+  "MEERA|shout": {
+   "1": 5,
+   "0": 7,
+   "2": 2
+  },
+  "KABIR|normal": {
+   "0": 2,
+   "3": 8,
+   "2": 3,
+   "5": 1
+  },
+  "BABA|weak": {
+   "1": 14
+  },
+  "KABIR|mysterious": {
+   "0": 7
+  },
+  "MEERA|normal": {
+   "1": 7
+  },
+  "KABIR|shout": {
+   "1": 4,
+   "5": 3
+  },
+  "KABIR|weak": {
+   "1": 5,
+   "2": 2
+  },
+  "MEERA|sad": {
+   "0": 7
+  }
+ },
+ "line_scores": {
+  "NARRATOR": [
+   6477.199999999997,
+   92
+  ],
+  "RAKTPAL": [
+   1488.9,
+   24
+  ],
+  "SUNAINA": [
+   89.7,
+   2
+  ],
+  "DADI": [
+   793.9999999999999,
+   11
+  ],
+  "VIKRAM": [
+   516.2,
+   9
+  ],
+  "SUTRADHARI": [
+   3085.1000000000004,
+   48
+  ],
+  "CHANDA": [
+   1939.1,
+   32
+  ],
+  "AMAN": [
+   419.7,
+   6
+  ],
+  "TT": [
+   33.9,
+   1
+  ],
+  "RAKTESH": [
+   2827.2,
+   36
+  ],
+  "MEERA": [
+   2338.2999999999993,
+   35
+  ],
+  "KABIR": [
+   2756.5999999999985,
+   42
+  ],
+  "BABA": [
+   1155.3999999999999,
+   14
+  ]
+ },
+ "emotion_seen": {
+  "NARRATOR": {
+   "normal": 28,
+   "scared": 8,
+   "sad": 20,
+   "mysterious": 36
+  },
+  "RAKTPAL": {
+   "mysterious": 8,
+   "evil_laugh": 16
+  },
+  "SUNAINA": {
+   "shout": 1,
+   "sad": 1
+  },
+  "DADI": {
+   "weak": 6,
+   "sad": 5
+  },
+  "VIKRAM": {
+   "mysterious": 1,
+   "scared": 5,
+   "angry": 1,
+   "shout": 1,
+   "weak": 1
+  },
+  "SUTRADHARI": {
+   "normal": 40,
+   "scared": 8
+  },
+  "CHANDA": {
+   "normal": 8,
+   "mysterious": 16,
+   "evil_laugh": 8
+  },
+  "AMAN": {
+   "normal": 3,
+   "scared": 3
+  },
+  "TT": {
+   "normal": 1
+  },
+  "RAKTESH": {
+   "mysterious": 12,
+   "evil_laugh": 24
+  },
+  "MEERA": {
+   "scared": 7,
+   "shout": 14,
+   "normal": 7,
+   "sad": 7
+  },
+  "KABIR": {
+   "scared": 7,
+   "normal": 14,
+   "mysterious": 7,
+   "shout": 7,
+   "weak": 7
+  },
+  "BABA": {
+   "weak": 14
+  }
+ },
+ "fixes": {
+  "rt60_est": [
+   1,
+   0
+  ],
+  "f0_var_st": [
+   2,
+   0
+  ],
+  "speech_to_bg_db": [
+   1,
+   0
+  ],
+  "tilt_db": [
+   0,
+   1
+  ]
+ }
+}

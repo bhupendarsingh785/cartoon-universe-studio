@@ -1,0 +1,4 @@
+# Deep 'kaan' (judge). CPU par chalte hain. torch/torchaudio pehle (upar dekho).
+utmos-pytorch          # MOS 1-5 (synthetic speech quality)
+onnx-asr[cpu,hub]      # IndicConformer Hindi ASR (int8 ONNX) -> sahi shabd jaanch
+sherpa-onnx            # Whisper-small Hindi ASR (GitHub se model) — 'sahi shabd' jaanch

@@ -1,0 +1,6 @@
+# Mixing engine — phone (Termux) aur GitHub dono par
+numpy
+scipy
+pyyaml
+pyloudnorm
+pyworld                # WORLD vocoder: saaf pitch/formant (na bane to purana tareeka)

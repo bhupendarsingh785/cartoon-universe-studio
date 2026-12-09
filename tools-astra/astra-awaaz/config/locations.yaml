@@ -1,0 +1,49 @@
+# locations.yaml — har jagah ki 'gunj' aur background
+#
+# reverb.rt60     : gunj kitni der (sec). Khula maidan 0.3, kamra 0.5, haveli hall 1.8, gufa 3+
+# reverb.predelay : pehli deewar tak (sec). Badi jagah = zyada (0.03-0.06)
+# reverb.damping  : 0..1. Pathar = 0.2 (chamakti gunj), kapde/lakdi = 0.7 (dabi gunj)
+# reverb.wet_db   : gunj ka volume (-20 halki, -10 bhaari)
+# reverb.width    : stereo chaudaai 0..1
+# ambience        : is jagah par aate hi apne aap chalne wale beds
+# ambience_vol    : bed ka volume dB
+# amb_lowpass     : andar ki jagah mein bahar ki aawaz dabi hui (Hz)
+
+default:
+  reverb: {rt60: 0.6, predelay: 0.01, damping: 0.5, wet_db: -16, width: 0.8}
+
+haveli_aangan:            # khula aangan, pathar ki deewarein, raat
+  reverb: {rt60: 1.1, predelay: 0.025, damping: 0.3, wet_db: -15, width: 1.0}
+  ambience: [hawa, jhingur]
+  ambience_vol: -24
+
+haveli_hall:              # bada band hall, pathar — lambi gunj
+  reverb: {rt60: 2.2, predelay: 0.04, damping: 0.25, wet_db: -12, width: 1.0}
+  ambience: [hawa]
+  ambience_vol: -30
+  amb_lowpass: 900
+
+chhota_kamra:             # chhota kamra, kapde/lakdi
+  reverb: {rt60: 0.45, predelay: 0.006, damping: 0.75, wet_db: -19, width: 0.6}
+  ambience: [sannata, ghadi]
+  ambience_vol: -32
+
+jungle_raat:              # khula jungle — lagbhag koi deewar nahi
+  reverb: {rt60: 0.35, predelay: 0.03, damping: 0.6, wet_db: -21, width: 1.0}
+  ambience: [hawa, jhingur]
+  ambience_vol: -21
+
+gufa:                     # gufa / tehkhana
+  reverb: {rt60: 3.5, predelay: 0.05, damping: 0.2, wet_db: -10, width: 1.0}
+  ambience: [sannata]
+  ambience_vol: -28
+
+train_dibba:              # chalti train ka dibba: lohe ki deewarein, chhoti tight gunj
+  reverb: {rt60: 0.5, predelay: 0.006, damping: 0.35, wet_db: -17, width: 0.7}
+  ambience: [train]
+  ambience_vol: -20
+
+platform_raat:            # khaali station, raat: lambi khuli gunj
+  reverb: {rt60: 1.6, predelay: 0.045, damping: 0.4, wet_db: -15, width: 1.0}
+  ambience: [hawa, jhingur]
+  ambience_vol: -27

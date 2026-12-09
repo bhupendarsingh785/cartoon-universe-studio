@@ -1,0 +1,42 @@
+{
+  "lufs": -16.0,
+  "dialogue_gain_db": 0.0,
+  "sfx_gain_db": -5.125,
+  "bg_gain_db": 1.163,
+  "duck_amb": 6.418,
+  "duck_music": 9.0,
+  "gap_scale": 1.0,
+  "speed_scale": 1.0,
+  "reverb_wet_db": -3.7,
+  "rt_scale": 0.506,
+  "presence_db": 5.778,
+  "treble_db": 4.352,
+  "pan_spread": 0.781,
+  "candidates": 1,
+  "expressive_bias": -0.011,
+  "fade_ms": 10.0,
+  "use_deep_judge": true,
+  "realism": 0.632,
+  "line_overrides": {
+    "L006": {
+      "candidates": 3,
+      "seed_shift": 1
+    },
+    "L010": {
+      "candidates": 3,
+      "seed_shift": 1
+    },
+    "L011": {
+      "candidates": 3,
+      "seed_shift": 1
+    },
+    "L019": {
+      "candidates": 3,
+      "seed_shift": 1
+    },
+    "L023": {
+      "candidates": 3,
+      "seed_shift": 1
+    }
+  }
+}

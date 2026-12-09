@@ -1,0 +1,7 @@
+# Edge — recording list
+# File ka naam = ID. Jaise recordings/MEERA/L004.wav ya recordings/L004.wav
+
+L001  NARRATOR                    छोटी।
+L002  UNKNOWN_GUY (angry)          ये कौन है?!
+L003  MEERA      (scared)         रुको...
+L004  NARRATOR                    एक बहुत लंबी लाइन जो बाईस शब्दों से ज़्यादा है, ताकि टूटने की जाँच हो सके, और देखें कि सिस्टम इसे सही तरह से जोड़ता है या नहीं, बिना किसी गड़बड़ के अंत तक।

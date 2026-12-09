@@ -1,0 +1,20 @@
+# mix.yaml — mixing ke knob. astra.improve inhe apne aap ghumata hai;
+# jo best mile woh output/<naam>_best_params.json mein. Use --params se dobara chalao.
+
+lufs: -16.0            # final loudness (phone/YouTube ke liye -16)
+dialogue_gain_db: 0.0
+sfx_gain_db: -1.0
+bg_gain_db: 0.0        # hawa/jhingur/music sab
+duck_amb: 7.0          # jab koi bole, background kitna dabe (dB)
+duck_music: 9.0
+gap_scale: 1.0         # lines ke beech gap ka guna
+speed_scale: 1.0       # TTS speed ka guna (badla to lines dobara banengi)
+reverb_wet_db: 0.0     # har jagah ki gunj ka volume +/-
+rt_scale: 1.0          # gunj ki lambaai ka guna
+presence_db: 0.0       # aawaz 'saamne' (2-4 kHz)
+treble_db: 0.0
+pan_spread: 1.0        # baayein-daayein phailaav
+candidates: 1          # har line ke kitne version bana ke best chunein (2-4 achha)
+expressive_bias: 0.5   # judge 'zindagi' wali aawaz ko kitna pasand kare (0-1)
+fade_ms: 10
+use_deep_judge: true   # ASR/MOS install ho to judge unhe bhi use kare

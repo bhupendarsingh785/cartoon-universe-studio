@@ -1,0 +1,4 @@
+# Untitled — recording list
+# File ka naam = ID. Jaise recordings/MEERA/L004.wav ya recordings/L004.wav
+
+L001  MEERA      (scared)         text
