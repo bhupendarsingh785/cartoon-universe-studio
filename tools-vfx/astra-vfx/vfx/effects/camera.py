@@ -12,19 +12,45 @@ from .base import Effect, register, px
 
 @register("shake")
 class Shake(Effect):
-    """Camera ka jhatka (dhamaka, bhookamp, takkar). amount = pixels (720p par), decay = dheere shaant"""
-    defaults = {"amount": 14, "speed": 18, "rotate": 0.6, "decay": True}
+    """Camera ka jhatka. mode noise (bhookamp) / spring (takkar: camera jhool kar rukta, asli damped spring). amount = px @720p"""
+    defaults = {"amount": 14, "speed": 18, "rotate": 0.6, "decay": True, "mode": "noise", "freq": 7.0,
+                "damping": 0.2, "hits": [0.0]}
+    choices = {"mode": ["noise", "spring"]}
+
+    def setup(self):
+        h = self.p["hits"]
+        if not (isinstance(h, list) and h and all(isinstance(q, (int, float)) and not isinstance(q, bool)
+                                                  for q in h)):
+            raise ValueError("hits: [0, 0.8] (layer ke shuru se sec) ya [\"gend.impact\", ...] chahiye")
 
     def apply(self, frame, ctx, t):
         e = self.env(t)
         if e <= 0:
             return frame
-        dur = max(1e-3, self.end - self.start)
-        k = (1 - np.clip(t / dur, 0, 1)) ** 2 if self.p["decay"] else 1.0
-        amt = float(self.v("amount", t)) * ctx.H / 720 * k * e
-        sp = float(self.v("speed", t))
-        n = lambda s: (value_noise(1, 4, 1.0, t * sp, self.seed + s)[0, 1] - 0.5) * 2
-        dx, dy, rot = n(1) * amt, n(2) * amt, n(3) * float(self.v("rotate", t)) * k * e
+        if self.p["mode"] == "spring":
+            # har takkar ek 'dhakka': x = A·e^(-ζωt)·sin(ω_d t), alag disha mein; kai takkar jud jaati hain
+            from ..physics import spring
+            amt = float(self.v("amount", t)) * ctx.H / 720 * e
+            f, z = float(self.v("freq", t)), float(self.v("damping", t))
+            dx = dy = rot = 0.0
+            for j, h in enumerate(self.p["hits"]):
+                if t < float(h):
+                    continue
+                rng = np.random.default_rng(self.seed * 31 + j)
+                ang = rng.uniform(0, 2 * np.pi)
+                s1 = float(spring(t - float(h), f, z))
+                s2 = float(spring(t - float(h) + 0.25 / f, f * 1.13, z))       # doosri disha thodi alag lay mein
+                dx += np.cos(ang) * s1 * amt
+                dy += np.sin(ang) * s2 * amt
+                rot += s1 * float(self.v("rotate", t)) * e * rng.choice([-1, 1])
+            amt = max(abs(dx), abs(dy))
+        else:
+            dur = max(1e-3, self.end - self.start)
+            k = (1 - np.clip(t / dur, 0, 1)) ** 2 if self.p["decay"] else 1.0
+            amt = float(self.v("amount", t)) * ctx.H / 720 * k * e
+            sp = float(self.v("speed", t))
+            n = lambda s: (value_noise(1, 4, 1.0, t * sp, self.seed + s)[0, 1] - 0.5) * 2
+            dx, dy, rot = n(1) * amt, n(2) * amt, n(3) * float(self.v("rotate", t)) * k * e
         z = 1 + amt * 2.2 / ctx.H                      # thoda zoom: kinaare khaali na dikhein
         c = np.cos(np.deg2rad(rot)) * z
         s = np.sin(np.deg2rad(rot)) * z
@@ -273,6 +299,7 @@ GRADES = {
 class Grade(Effect):
     """Film jaisa rang (color grade). preset: horror, teal_orange, warm, cold, night, vintage, comedy, noir, matrix, sunset"""
     defaults = {"preset": "teal_orange", "amount": 1.0, "contrast": 1.0, "exposure": 0.0}
+    choices = {"preset": list(GRADES)}
 
     def apply(self, frame, ctx, t):
         e = self.env(t) * float(self.v("amount", t))
@@ -295,6 +322,7 @@ class Grade(Effect):
 class Blur(Effect):
     """Dhundhla (poora ya kinaare = tilt-shift/sapna). mode: all / edges"""
     defaults = {"amount": 0.01, "mode": "all"}
+    choices = {"mode": ["all", "edges"]}
 
     def apply(self, frame, ctx, t):
         e = self.env(t)

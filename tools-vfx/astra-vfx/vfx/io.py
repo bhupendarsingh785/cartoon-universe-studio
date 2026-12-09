@@ -9,6 +9,7 @@ io.py — video/photo padhna-likhna ffmpeg ke zariye (phone par Termux mein bhi 
 """
 import json
 import os
+import os
 import shutil
 import subprocess
 
@@ -17,7 +18,7 @@ import numpy as np
 from .img import from_u8, to_u8, hex_rgb, resize
 
 def _find_ffmpeg():
-    """PATH -> imageio_ffmpeg -> system paths. Warna phone/GitHub par fail."""
+    """PATH -> imageio_ffmpeg -> system paths (phone/GitHub par ffmpeg PATH me nahi hota)."""
     p = shutil.which("ffmpeg")
     if p:
         return p
@@ -54,43 +55,70 @@ FFPROBE = _find_ffprobe()
 IMAGE_EXT = (".png", ".jpg", ".jpeg", ".webp", ".bmp")
 
 
-def probe(path):
-    """ffprobe se; na mile/na chale to ffmpeg -i se. Phone par ffprobe nahi hota."""
+def _rate(s):
     try:
-        r = subprocess.run([FFPROBE, "-v", "error", "-show_streams", "-show_format",
-                            "-of", "json", path], capture_output=True, text=True, timeout=60)
-        if r.returncode == 0 and r.stdout.strip():
-            d = json.loads(r.stdout)
-            v = next((x for x in d["streams"] if x["codec_type"] == "video"), None)
-            if v is None:
-                raise ValueError(f"{path}: video stream nahi mila")
-            num, den = (v.get("r_frame_rate") or "25/1").split("/")
-            fps = float(num) / max(1.0, float(den))
-            dur = float(d["format"].get("duration", v.get("duration", 0)) or 0)
-            rot = 0
-            for sd in v.get("side_data_list", []) or []:
-                if "rotation" in sd:
-                    rot = int(sd["rotation"])
-            w, h = int(v["width"]), int(v["height"])
-            if abs(rot) in (90, 270):
-                w, h = h, w
-            return {"w": w, "h": h, "fps": fps, "duration": dur,
-                    "has_audio": any(x["codec_type"] == "audio" for x in d["streams"])}
-    except (FileNotFoundError, subprocess.SubprocessError, ValueError, KeyError):
-        pass
+        num, den = str(s).split("/")
+        return float(num) / float(den) if float(den) else 0.0
+    except (ValueError, ZeroDivisionError):
+        return 0.0
 
-    # fallback — ffmpeg -i ki stderr se padho
-    r = subprocess.run([FFMPEG, "-i", path], capture_output=True, text=True, timeout=60)
-    import re as _re
-    if "No such file" in r.stderr or not r.stderr.strip():
-        raise FileNotFoundError(f"{path}: nahi mila")
-    d = _re.search(r"Duration:\s*(\d+):(\d+):(\d+\.\d+)", r.stderr)
-    dur = (int(d.group(1)) * 3600 + int(d.group(2)) * 60 + float(d.group(3))) if d else 0.0
-    v = _re.search(r"Video:.*?[ ,](\d{2,5})x(\d{2,5})", r.stderr)
-    w, h = (int(v.group(1)), int(v.group(2))) if v else (0, 0)
-    f = _re.search(r"(\d+(?:\.\d+)?)\s*fps", r.stderr)
-    fps = float(f.group(1)) if f else 25.0
-    return {"w": w, "h": h, "fps": fps, "duration": dur, "has_audio": "Audio:" in r.stderr}
+
+def probe(path):
+    r = None
+    try:
+        r = subprocess.run([FFPROBE, "-v", "error", "-show_streams", "-show_format", "-of", "json", path],
+                           capture_output=True, text=True, timeout=60)
+    except (FileNotFoundError, subprocess.SubprocessError):
+        r = None
+    if r is None or r.returncode != 0 or not r.stdout.strip():
+        # ffprobe na mile/chale — ffmpeg -i se padho (phone par ffprobe nahi hota)
+        rr = subprocess.run([FFMPEG, "-i", path], capture_output=True, text=True, timeout=60)
+        import re as _re
+        if "No such file" in rr.stderr:
+            raise FileNotFoundError(f"{path}: nahi mila")
+        d = _re.search(r"Duration:\s*(\d+):(\d+):(\d+\.\d+)", rr.stderr)
+        dur = (int(d.group(1)) * 3600 + int(d.group(2)) * 60 + float(d.group(3))) if d else 0.0
+        v = _re.search(r"Video:.*?[ ,](\d{2,5})x(\d{2,5})", rr.stderr)
+        if not v:
+            raise ValueError(f"{path}: video stream nahi mila")
+        w, h = int(v.group(1)), int(v.group(2))
+        f = _re.search(r"(\d+(?:\.\d+)?)\s*fps", rr.stderr)
+        return {"w": w, "h": h, "fps": float(f.group(1)) if f else 25.0,
+                "duration": dur, "has_audio": "Audio:" in rr.stderr}
+    d = json.loads(r.stdout or "{}")
+    v = next((s for s in d.get("streams", []) if s.get("codec_type") == "video"), None)
+    if v is None:
+        raise ValueError(f"{path}: video stream nahi mila")
+    # phone ki video aksar VFR hoti hai: r_frame_rate kabhi 90000/1 jaisa aata hai -> avg_frame_rate behtar
+    fps = 0.0
+    for cand in (_rate(v.get("avg_frame_rate")), _rate(v.get("r_frame_rate"))):
+        if 1 <= cand <= 120:
+            fps = cand
+            break
+    fps = fps or 25.0
+    dur = 0.0
+    for cand in (d.get("format", {}).get("duration"), v.get("duration")):
+        try:
+            dur = float(cand)
+            if dur > 0:
+                break
+        except (TypeError, ValueError):
+            pass
+    if dur <= 0 and v.get("nb_frames"):
+        dur = int(v["nb_frames"]) / fps
+    rot = 0
+    try:
+        rot = int(float((v.get("tags") or {}).get("rotate", 0)))
+    except ValueError:
+        pass
+    for sd in v.get("side_data_list", []) or []:
+        if "rotation" in sd:
+            rot = int(float(sd["rotation"]))
+    w, h = int(v["width"]), int(v["height"])
+    if abs(rot) in (90, 270):               # phone ki khadi video
+        w, h = h, w
+    return {"w": w, "h": h, "fps": fps, "duration": dur,
+            "has_audio": any(s["codec_type"] == "audio" for s in d["streams"])}
 
 
 def read_frames(path, w, h, fps, max_frames=None, start=0.0):
@@ -146,23 +174,56 @@ class Writer:
     def __init__(self, path, w, h, fps, crf=18, preset="veryfast"):
         os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
         self.path = path
+        self.err = open(path + ".log", "w+b")
         self.p = subprocess.Popen(
             [FFMPEG, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{w}x{h}",
              "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", preset, "-crf", str(crf),
              "-pix_fmt", "yuv420p", "-movflags", "+faststart", path],
-            stdin=subprocess.PIPE)
+            stdin=subprocess.PIPE, stderr=self.err)
         self.n = 0
 
+    def _why(self):
+        self.err.seek(0)
+        return self.err.read().decode(errors="replace").strip()[-400:]
+
     def write(self, frame):
-        self.p.stdin.write(to_u8(frame).tobytes())
+        try:
+            self.p.stdin.write(to_u8(frame).tobytes())
+        except (BrokenPipeError, OSError):
+            self.p.wait()
+            raise RuntimeError(f"ffmpeg beech mein band ho gaya: {self._why() or 'disk bhari?'}") from None
         self.n += 1
 
     def close(self):
-        self.p.stdin.close()
+        try:
+            self.p.stdin.close()
+        except OSError:
+            pass
         rc = self.p.wait()
+        why = self._why()
+        self._cleanup()
         if rc != 0:
-            raise RuntimeError(f"ffmpeg video likhne mein fail (code {rc})")
+            raise RuntimeError(f"ffmpeg video likhne mein fail (code {rc}): {why}")
         return self.path
+
+    def abort(self):
+        """Galti/Ctrl-C par: ffmpeg band, adhuri file hatao."""
+        try:
+            self.p.stdin.close()
+        except OSError:
+            pass
+        self.p.kill()
+        self.p.wait()
+        self._cleanup()
+        if os.path.exists(self.path):
+            os.remove(self.path)
+
+    def _cleanup(self):
+        try:
+            self.err.close()
+            os.remove(self.path + ".log")
+        except OSError:
+            pass
 
 
 def extract_audio(path, sr=44100, start=0.0, duration=None):
@@ -183,11 +244,13 @@ def mux_audio(video_path, audio, sr, out_path):
     from scipy.io import wavfile
     wavfile.write(tmp, sr, (np.clip(audio, -1, 1) * 32767).astype(np.int16))
     tmp_out = out_path + ".tmp.mp4"
-    subprocess.run([FFMPEG, "-v", "error", "-y", "-i", video_path, "-i", tmp, "-c:v", "copy",
-                    "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", tmp_out],
-                   check=True)
-    os.replace(tmp_out, out_path)
+    r = subprocess.run([FFMPEG, "-v", "error", "-y", "-i", video_path, "-i", tmp, "-c:v", "copy",
+                        "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", tmp_out],
+                       capture_output=True, text=True)
     os.remove(tmp)
+    if r.returncode != 0:
+        raise RuntimeError(f"aawaz jodne mein ffmpeg fail: {r.stderr.strip()[-300:]}")
+    os.replace(tmp_out, out_path)
 
 
 def make_plate(spec, w, h):
@@ -197,7 +260,12 @@ def make_plate(spec, w, h):
       {gradient: ["#0b1026", "#3a1c4a"]}       upar se neeche
       {image: path}                            photo
     """
+    bad = set(spec) - {"image", "gradient", "color"}
+    if bad:
+        raise ValueError(f"anjaan {sorted(bad)} (color / gradient / image)")
     if "image" in spec:
+        if not os.path.exists(str(spec["image"])):
+            raise ValueError(f"photo nahi mili: {spec['image']}")
         return load_image(spec["image"], w, h)
     if "gradient" in spec:
         a, b = hex_rgb(spec["gradient"][0]), hex_rgb(spec["gradient"][1])

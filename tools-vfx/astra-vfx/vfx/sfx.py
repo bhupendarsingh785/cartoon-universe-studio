@@ -8,6 +8,13 @@ Shot YAML:
     - {file: inputs/meri_aawaz.wav, at: 0.5}      # apni file (wav/mp3/ogg)
   audio: keep        # plate video ki apni aawaz bhi rakho (default keep), 'none' = sirf sfx
 
+Physics (physics.py):
+    - {name: thunder, at: "bijli.start", distance: 1200}   # 1200 m door: 3.5 s der, dheemi, sirf gadgadahat
+    - {name: boom, at: "gend.impact"}                      # layer `id: gend` ki pehli takkar ke pal par
+    - {name: punch, at: "gend.impact2+0.02"}               # doosri takkar, +20 ms
+  distance (m): der = d/c (c = 343 m/s @ 20°C) + hawa oonchi aawaz sokh leti hai (door ki garaj = sirf gadgadahat).
+                kitni tez — woh `vol` se (python -m vfx.physics sound 1200 asli dB fark bhi batata hai).
+
 Aawazein:
   power/action : whoosh, boom, zap, beam, charge, laser, punch, shot, shockwave, sparkle, portal,
                  teleport, glitch, fire (bed), thunder, wind (bed), bats, rumble
@@ -15,6 +22,7 @@ Aawazein:
                  dramatic (dun dun dunnn), cartoon_run, quack
 """
 import os
+import re
 
 import numpy as np
 from scipy import signal
@@ -334,7 +342,80 @@ def quack(rng, **_):
 
 
 SOUNDS = {k: v for k, v in globals().items() if callable(v) and not k.startswith("_")
-          and k not in ("build_audio", "load_file", "mix_in", "signal")}
+          and k not in ("build_audio", "load_file", "mix_in", "signal", "validate_sfx", "resolve_at")}
+
+_AT = re.compile(r"^\s*([A-Za-z0-9_]+\.[A-Za-z0-9_]+)\s*([+-]\s*[0-9.]+)?\s*$")
+SFX_KEYS = {"name", "file", "at", "vol", "pan", "duration", "pitch", "seed", "distance", "note"}
+
+
+def resolve_at(ev, events, temp_c=20.0):
+    """sfx ka asli samay: number, ya "id.event(+/-sec)", + doori ki der. Returns (sec, note)."""
+    at = ev.get("at", 0)
+    note = ""
+    if isinstance(at, str):
+        m = _AT.match(at)
+        if not m or m.group(1) not in events:
+            raise ValueError(f"sfx at '{at}' nahi mila. Events: {sorted(events) or 'koi nahi (layer ko id: do)'}")
+        base = events[m.group(1)]
+        at = base + (float(m.group(2).replace(" ", "")) if m.group(2) else 0.0)
+        note = f"  (= {m.group(1)})"
+    at = float(at)
+    d = float(ev.get("distance", 0) or 0)
+    if d > 0:
+        from .physics import sound_delay
+        dl = sound_delay(d, temp_c)
+        note += f"  (+{dl:.2f}s: {d:g} m door)"
+        at += dl
+    return at, note
+
+
+def validate_sfx(shot, events, absfn):
+    """Render se PEHLE har sfx jaancho (naam, file, samay) — 10 min render ke baad error nahi."""
+    evs = shot.get("sfx") or []
+    if not isinstance(evs, list):
+        raise ValueError("sfx: ek list honi chahiye")
+    a = str(shot.get("audio", "keep")).lower()
+    if a not in ("keep", "none"):
+        raise ValueError(f"audio: '{a}' — keep ya none")
+    for i, ev in enumerate(evs):
+        if not isinstance(ev, dict):
+            raise ValueError(f"sfx {i + 1}: {{name: ..., at: ...}} jaisa hona chahiye")
+        bad = set(ev) - SFX_KEYS
+        if bad:
+            raise ValueError(f"sfx {i + 1}: anjaan {sorted(bad)}. Chalne wale: {sorted(SFX_KEYS)}")
+        if "file" in ev:
+            p = absfn(shot, ev["file"])
+            if not p or not os.path.exists(p):
+                raise ValueError(f"sfx {i + 1}: file nahi mili: {ev['file']}")
+            ev["file"] = p
+            try:                                  # kharab/khaali audio abhi pakdo, render ke baad nahi
+                if len(load_file(p)) == 0:
+                    raise ValueError("khaali")
+            except Exception as e:  # noqa: BLE001
+                raise ValueError(f"sfx {i + 1}: aawaz file padh nahi paaye ({ev['file']}): {e}") from None
+        elif ev.get("name") not in SOUNDS:
+            raise ValueError(f"sfx {i + 1}: '{ev.get('name')}' nahi hai. Chalne wale: {', '.join(sorted(SOUNDS))}")
+        for k in ("vol", "pan", "duration", "pitch", "distance"):
+            if k in ev and (isinstance(ev[k], bool) or not isinstance(ev[k], (int, float))):
+                raise ValueError(f"sfx {i + 1}: {k} number hona chahiye")
+        if "duration" in ev and not 0.02 <= float(ev["duration"]) <= 600:
+            raise ValueError(f"sfx {i + 1}: duration 0.02..600 sec")
+        if float(ev.get("distance", 0) or 0) < 0:
+            raise ValueError(f"sfx {i + 1}: distance 0 ya zyada (metre)")
+        resolve_at(ev, events)
+
+
+def _air(clip, distance):
+    """Hawa ka sokhna (har frequency alag) — FFT mein, ISO 9613 jaisa andaza."""
+    from .physics import air_absorption_db
+    n = clip.shape[0]
+    f = np.fft.rfftfreq(n, 1 / SR)
+    g = 10 ** (-air_absorption_db(f, distance) / 20)
+    X = np.fft.rfft(clip, axis=0)
+    X *= g[:, None] if clip.ndim == 2 else g
+    # inverse-square se awaaz kam karna yahan nahi: kitni tez sunani hai woh aap `vol` se tay karte ho
+    # (warna door ki garaj baaki mix ke saamne gayab ho jaati). Physics der + door ka 'rang' deti hai.
+    return np.fft.irfft(X, n, axis=0).astype(np.float32)
 
 
 # ------------------------------------------------------------ mixing
@@ -361,29 +442,32 @@ def mix_in(canvas, clip, at, vol_db=0.0, pan=0.0):
     if clip.ndim == 1:
         ang = (np.clip(pan, -1, 1) + 1) * np.pi / 4
         clip = np.stack([clip * np.cos(ang), clip * np.sin(ang)], 1) * 1.41
-    s = int(max(0.0, at) * SR)
-    if s >= len(canvas):
+    if at < 0:                                   # shuru se pehle wala hissa kaato (poori clip khiske nahi)
+        clip = clip[int(-at * SR):]
+        at = 0.0
+    s = int(at * SR)
+    if s >= len(canvas) or len(clip) == 0:
         return canvas
     e = min(len(canvas), s + len(clip))
     canvas[s:e] += clip[: e - s] * 10 ** (vol_db / 20)
     return canvas
 
 
-def build_audio(shot, dur, plate_path, sr=SR):
+def build_audio(shot, dur, plate_path, sr=SR, events=None, temp_c=20.0):
     """Plate ki aawaz (agar 'keep') + saare sfx -> (n, 2). Kuch na ho to None."""
-    events = shot.get("sfx") or []
+    sfx_list = shot.get("sfx") or []
     keep = str(shot.get("audio", "keep")).lower() == "keep"
     base = None
     if keep and plate_path and not plate_path.lower().endswith((".png", ".jpg", ".jpeg", ".webp", ".bmp")):
         from .io import extract_audio
         base = extract_audio(plate_path, sr, 0.0, dur)
-    if base is None and not events:
+    if base is None and not sfx_list:
         return None
     n = int(dur * sr)
     canvas = np.zeros((n, 2), np.float32)
     if base is not None:
         canvas[: min(n, len(base))] += base[:n]
-    for i, ev in enumerate(events):
+    for i, ev in enumerate(sfx_list):
         rng = np.random.default_rng(int(ev.get("seed", i * 17 + 3)))
         if "file" in ev:
             path = ev["file"]
@@ -401,7 +485,11 @@ def build_audio(shot, dur, plate_path, sr=SR):
                 r = 2 ** (st / 12)
                 clip = signal.resample(clip, max(1, int(len(clip) / r))).astype(np.float32)
         clip = clip / (np.abs(clip).max() + 1e-9) * 0.7
-        canvas = mix_in(canvas, clip, float(ev.get("at", 0)), float(ev.get("vol", 0)), float(ev.get("pan", 0)))
+        d = float(ev.get("distance", 0) or 0)
+        if d > 0:
+            clip = _air(clip, d)
+        at, _ = resolve_at(ev, events or {}, temp_c)
+        canvas = mix_in(canvas, clip, at, float(ev.get("vol", 0)), float(ev.get("pan", 0)))
     # loudness: -16 LUFS ke aas-paas + limiter (phati aawaz nahi)
     try:
         import pyloudnorm as pyln

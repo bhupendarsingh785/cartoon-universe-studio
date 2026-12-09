@@ -60,6 +60,9 @@ jobs:
           if [ ! -f assets/plates/hero_greenscreen.mp4 ]; then python scripts/make_test_plates.py; fi
           if [ "$SHOT" = "all" ]; then SHOTS=$(ls shots/*.yaml); else SHOTS="$SHOT"; fi
           for s in $SHOTS; do
+            echo "::group::andaza (physics) $s"
+            python -m vfx.render "$s" --physics
+            echo "::endgroup::"
             python -m vfx.render "$s" --scale "$SCALE" --preview "$PREVIEW"
           done
 

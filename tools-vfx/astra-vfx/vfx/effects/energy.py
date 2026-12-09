@@ -6,7 +6,7 @@ lens flare, roshni ka rissaav, garmi ki lehar, jaadui chakra, aur bloom (chamak)
 import numpy as np
 
 from ..img import (blur, add, over, soft_circle, hex_rgb, remap, draw_polyline_glow, line_dist,
-                   luminance, ramp, resize, grid)
+                   luminance, ramp, resize, grid, illuminate)
 from ..noise import fbm, ridged
 from ..particles import Particles
 from .base import Effect, register, px
@@ -69,8 +69,12 @@ class Lightning(Effect):
         col = self.color("color", t)
         frame = _light(frame, core, gl, col, 1.1 * e * flicker)
         fl = float(self.v("flash", t)) * e * flicker
-        if fl > 0:                                     # poora maahol ek pal chamakta hai
-            frame = frame + col * fl * 0.35 + fl * 0.08
+        if fl > 0:
+            # poora maahol ek pal roshan: aasmaan ki roshni har sataha par (rang × roshni, kaala kaala rahe)
+            # + girne ki jagah ke paas zyada (inverse-square) + hawa mein bikhri thodi seedhi roshni
+            alb = np.clip(frame, 0, 1)
+            frame = frame + alb * col * fl * 1.1 + col * fl * 0.07
+            frame = illuminate(frame, b[0], b[1], col, fl * 1.5, H * 0.25, 0.1)
         return frame
 
 
@@ -78,7 +82,7 @@ class Lightning(Effect):
 class EnergyBeam(Effect):
     """Power-beam (haath/aankh se): safed core + rangeen glow + bijli jaisi lehrein + shuru par chamak"""
     defaults = {"from": [0.25, 0.5], "to": [1.05, 0.45], "color": "#45b8ff", "width": 0.035,
-                "grow": 0.25, "turbulence": 1.0, "impact": 1.0}
+                "grow": 0.25, "turbulence": 1.0, "impact": 1.0, "light": 0.5}
 
     def apply(self, frame, ctx, t):
         e = self.env(t)
@@ -105,8 +109,15 @@ class EnergyBeam(Effect):
             col = self.color("color", t)
             reg = frame[y0:y1, x0:x1]
             frame[y0:y1, x0:x1] = _light(reg, core, glow * (0.7 + 0.6 * n), col, 1.8 * e)
-        # shuru par (haath) chamakta gola + jahan lage wahan takkar
+        # beam ki roshni aas-paas (insaan, deewar) par: lambi roshni = kai chhote srot, inverse-square
         col = self.color("color", t)
+        lg = float(self.v("light", t)) * e
+        if lg > 0:
+            for k in range(4):
+                q = (k + 0.5) / 4
+                frame = illuminate(frame, a[0] + (bx - a[0]) * q, a[1] + (by - a[1]) * q, col, lg * 0.35 * u,
+                                   wdt * 5 + H * 0.05, 0.08)
+        # shuru par (haath) chamakta gola + jahan lage wahan takkar
         frame = add(frame, soft_circle(H, W, a[0], a[1], wdt * 3.5, 1.0)[..., None] * (col * 0.8 + 0.4) * e)
         if float(self.p["impact"]) > 0 and u >= 1 and 0 <= b[0] < W and 0 <= b[1] < H:
             r = wdt * (3 + 0.8 * np.sin(t * 30))
@@ -118,20 +129,32 @@ class EnergyBeam(Effect):
 class EnergyBall(Effect):
     """Urja/aag ka gola jo ek jagah se doosri jagah udta hai, peeche lakeer chhodta hai (phenkna)"""
     defaults = {"from": [0.2, 0.55], "to": [0.85, 0.5], "travel": 0.6, "size": 0.05, "color": "#7ad7ff",
-                "trail": 1.0, "arc": 0.0}
+                "trail": 1.0, "arc": 0.0, "gravity": 0.0, "light": 0.4}
     has_tail = True
 
     def setup(self):
         self.parts = Particles(self.seed + 81)
+        self.ab = None
 
     def apply(self, frame, ctx, t):
         a = self.pos("from", ctx, t)
         b = self.pos("to", ctx, t)
         if a is None or b is None:
-            return frame
-        u = np.clip(t / max(1e-3, float(self.p["travel"])), 0, 1)
+            if self.ab is None:
+                return frame
+            a, b = self.ab                     # tracker kho gaya: pichhli jagah se hi
+        self.ab = (a, b)
+        T = max(1e-3, float(self.p["travel"]))
+        u = np.clip(t / T, 0, 1)
         x = a[0] + (b[0] - a[0]) * u
         y = a[1] + (b[1] - a[1]) * u - float(self.p["arc"]) * ctx.H * np.sin(np.pi * u)
+        g = float(self.p["gravity"])
+        if g > 0:
+            # asli phenkna: y(t) = y0 + vy·t + ½·g·t²  — vy aisa ki theek `travel` sec mein `to` par pahunche
+            gp = g * ctx.world.g_px
+            tt = min(t, T)
+            vy = (b[1] - a[1] - 0.5 * gp * T * T) / T
+            y = a[1] + vy * tt + 0.5 * gp * tt * tt
         r = px(self.v("size", t), ctx)
         col = self.color("color", t)
         e = self.env(min(t, self.end - self.start - 1e-3))
@@ -141,6 +164,8 @@ class EnergyBall(Effect):
             pulse = 1 + 0.15 * np.sin(t * 50)
             body = soft_circle(ctx.H, ctx.W, x, y, r * pulse, 0.8)
             halo = soft_circle(ctx.H, ctx.W, x, y, r * 3.0, 1.0) ** 2
+            if float(self.p["light"]) > 0:
+                frame = illuminate(frame, x, y, col, float(self.p["light"]) * e, r * 3, 0.08)
             frame = add(frame, body[..., None] * (col * 0.4 + 0.9) * 1.5 * e + halo[..., None] * col * 0.6 * e)
         self.parts.step(1 / ctx.fps, drag=3.0)
         if self.parts.n:
@@ -165,7 +190,8 @@ class Shockwave(Effect):
             tt = t * float(self.v("speed", t)) - k * 0.12
             if tt <= 0 or tt > 1:
                 continue
-            frame = _shockwave(frame, ctx, pos[0], pos[1], R * (1 - (1 - tt) ** 2),
+            # R ∝ t^(2/5) (Sedov–Taylor): shuru mein bahut tez, phir dheemi — asli dhamake ki lehar jaisi
+            frame = _shockwave(frame, ctx, pos[0], pos[1], R * tt ** 0.4,
                                px(self.v("thickness", t), ctx), float(self.v("strength", t)) * (1 - tt) * e)
         return frame
 
@@ -174,7 +200,7 @@ class Shockwave(Effect):
 class Portal(Effect):
     """Ghoomta hua portal: chamakti kinaar, andar bhanwar (swirl) aur pichhli tasveer muddi hui"""
     defaults = {"pos": [0.5, 0.55], "size": 0.32, "color": "#ff8a1e", "color2": "#ffe08a", "spin": 1.0,
-                "open": 0.6, "aspect": 0.75, "inside": None}
+                "open": 0.6, "aspect": 0.75, "inside": None, "light": 0.35}
 
     def apply(self, frame, ctx, t):
         e = self.env(t)
@@ -228,6 +254,9 @@ class Portal(Effect):
         halo = np.exp(-((d - 1) / 0.25) ** 2) * 0.35
         light = rim[..., None] * (col2 * 0.6 + col * 0.6) * 2.0 + halo[..., None] * col
         frame[y0:y1, x0:x1] = add(reg, light * e)
+        lg = float(self.v("light", t)) * e * grow
+        if lg > 0:                               # portal ki roshni zameen/deewar/insaan par (inverse-square)
+            frame = illuminate(frame, cx, cy, col * 0.6 + col2 * 0.4, lg, R * 0.9, 0.06)
         return frame
 
 
@@ -317,6 +346,7 @@ class ChargeUp(Effect):
             frame = add(frame, light + blur(light, 4))
         dur = max(1e-3, self.end - self.start)
         r = px(self.v("size", t), ctx) * (0.3 + 0.7 * np.clip(t / dur, 0, 1)) * (1 + 0.1 * np.sin(t * 45))
+        frame = illuminate(frame, cx, cy, col, 0.5 * e * np.clip(t / dur, 0, 1), r * 3, 0.05)   # haath/chehra roshan
         frame = add(frame, soft_circle(ctx.H, ctx.W, cx, cy, r, 0.9)[..., None] * (col * 0.5 + 0.9) * 1.5 * e)
         return add(frame, soft_circle(ctx.H, ctx.W, cx, cy, r * 4, 1.0)[..., None] ** 2 * col * 0.6 * e)
 
@@ -457,7 +487,8 @@ class HeatHaze(Effect):
 @register("magic_circle")
 class MagicCircle(Effect):
     """Ghoomta jaadui chakra (tantra/jaadugar): do ghoomti rings, nishaan, chamakti rekhaayein"""
-    defaults = {"pos": [0.5, 0.85], "size": 0.3, "color": "#ff9a3a", "tilt": 0.35, "spin": 1.0, "open": 0.5}
+    defaults = {"pos": [0.5, 0.85], "size": 0.3, "color": "#ff9a3a", "tilt": 0.35, "spin": 1.0, "open": 0.5,
+                "light": 0.3}
 
     def apply(self, frame, ctx, t):
         e = self.env(t)
@@ -496,4 +527,7 @@ class MagicCircle(Effect):
         col = self.color("color", t)
         pulse = 0.85 + 0.15 * np.sin(t * 6)
         gl = blur(core, R * 0.03) * 2.5 + blur(core, R * 0.12) * 1.5
+        lg = float(self.v("light", t)) * e * pulse * min(1.0, R / max(1.0, px(self.v("size", t), ctx)))
+        if lg > 0:                               # chakra neeche se upar roshni deta hai (khade insaan ke pair/kapde)
+            frame = illuminate(frame, p[0], p[1] - R * tilt * 0.5, col, lg, R * 0.7, 0.05)
         return _light(frame, core, gl, col, 1.4 * e * pulse, 0.5)

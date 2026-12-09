@@ -25,17 +25,23 @@ def _background(effect, ctx, frame, t):
         return np.broadcast_to(a * (1 - y) + b * y, frame.shape).astype(np.float32)
     if isinstance(bg, str) and bg.startswith("#"):
         return np.broadcast_to(hex_rgb(bg), frame.shape).astype(np.float32)
+    from ..io import read_frames, IMAGE_EXT
     if not hasattr(effect, "_bg_src"):
-        from ..io import read_frames, IMAGE_EXT
         effect._bg_img = None
         if bg.lower().endswith(IMAGE_EXT):
             from ..io import load_image
             effect._bg_img = load_image(bg, ctx.W, ctx.H)
             effect._bg_src = None
         else:
-            effect._bg_src = read_frames(bg, ctx.W, ctx.H, ctx.fps, max_frames=10 ** 7)
+            effect._bg_src = read_frames(bg, ctx.W, ctx.H, ctx.fps)
     if effect._bg_src is not None:
-        effect._bg_img = next(effect._bg_src, effect._bg_img)
+        nxt = next(effect._bg_src, None)
+        if nxt is None:                          # background video khatam: shuru se dobara (loop)
+            effect._bg_src = read_frames(bg, ctx.W, ctx.H, ctx.fps)
+            nxt = next(effect._bg_src, None)
+        if nxt is None and effect._bg_img is None:
+            raise ValueError(f"background video se frame nahi aaya: {bg}")
+        effect._bg_img = nxt if nxt is not None else effect._bg_img
     return effect._bg_img
 
 
@@ -120,6 +126,7 @@ class Clone(Effect):
 class Teleport(Effect):
     """Gayab/prakat hona: insaan chamakte kanon mein bikhar jaata hai (mode: out) ya ban jaata hai (in)"""
     defaults = {"mode": "out", "duration": 1.2, "color": "#7ad7ff", "particles": 1.0}
+    choices = {"mode": ["out", "in"]}
     needs_person = True
     has_tail = True
 
@@ -259,6 +266,7 @@ class Invisible(Effect):
 class BlurFace(Effect):
     """Chehra/cheez chhupao (privacy): pixelate ya blur. pos: face.center (apne-aap) ya point:naam / [x, y]"""
     defaults = {"mode": "pixelate", "size": 1.4, "blocks": 12, "pos": "face.center", "radius": 0.12}
+    choices = {"mode": ["pixelate", "blur"]}
     needs_face = True
 
     def apply(self, frame, ctx, t):

@@ -176,6 +176,8 @@ class Sticker(Effect):
 
     def setup(self):
         self.img = None
+        if not self.p["image"]:
+            raise ValueError("image: PNG/JPG ka path chahiye (sticker: {image: inputs/emoji.png})")
 
     def apply(self, frame, ctx, t):
         e = self.env(t)

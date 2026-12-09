@@ -90,7 +90,14 @@ class Particles:
 
     # ------------------------------------------------ chalana
     def step(self, dt, gravity=0.0, drag=0.0, wind=(0.0, 0.0), turbulence=0.0, turb_scale=60.0,
-             buoyancy=0.0, field_size=None, seed=0):
+             buoyancy=0.0, field_size=None, seed=0, drag_quad=0.0, air=(0.0, 0.0), ground=None, bounce=0.0,
+             friction=0.0):
+        """
+        gravity, wind: px/s² (seedha zor). drag: purana linear rukaav (1/s).
+        Physics (physics.py): drag_quad = k (1/px), a = -k|v - air|(v - air) — hawa ke saapeksh asli rukaav,
+        isse har kan apni terminal raftaar par pahunchta hai. air = hawa ki raftaar (px/s).
+        ground = zameen ki y (px): neeche aate kan bounce (restitution) ke saath uchhalte, friction se dheeme.
+        """
         if self.n == 0:
             self.t += dt
             return
@@ -105,16 +112,41 @@ class Particles:
             iy = np.clip((self.pos[:, 1] / 8).astype(int), 0, fh - 1)
             acc[:, 0] += vx[iy, ix] * turbulence
             acc[:, 1] += vy[iy, ix] * turbulence
-        self.vel += acc * dt
-        if drag > 0:
+        if drag_quad > 0:
+            # chhote kadam (substeps) taaki tez kan par bhi hisaab sthir rahe: k·|v|·h < 0.5
+            air_v = np.array(air, np.float32)
+            vmax = float(np.abs(self.vel - air_v).max()) + 1e-6
+            sub = int(min(16, max(1, np.ceil(drag_quad * vmax * dt / 0.5))))
+            h = dt / sub
+            for _ in range(sub):
+                rel = self.vel - air_v
+                sp = np.sqrt((rel * rel).sum(1, keepdims=True))
+                self.vel += (acc - drag_quad * sp * rel) * h
+                self.pos += self.vel * h
+                if ground is not None:
+                    self._collide(ground, bounce, friction)
+        else:
+            self.vel += acc * dt
+            if drag > 0:
+                self.vel *= np.exp(-drag * dt)
+            self.pos += self.vel * dt
+            if ground is not None:
+                self._collide(ground, bounce, friction)
+        if drag_quad > 0 and drag > 0:
             self.vel *= np.exp(-drag * dt)
-        self.pos += self.vel * dt
         self.age += dt
         alive = self.age < self.life
         if not alive.all():
             for name in ("pos", "vel", "age", "life", "size", "kind", "spin"):
                 setattr(self, name, getattr(self, name)[alive])
         self.t += dt
+
+    def _collide(self, ground, bounce, friction):
+        hit = (self.pos[:, 1] > ground) & (self.vel[:, 1] > 0)
+        if hit.any():
+            self.pos[hit, 1] = ground - (self.pos[hit, 1] - ground) * bounce
+            self.vel[hit, 1] *= -bounce
+            self.vel[hit, 0] *= (1 - friction)
 
     def frac(self):
         """Umar ka hissa 0 (naya) .. 1 (marne wala)."""

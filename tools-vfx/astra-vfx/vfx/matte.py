@@ -31,9 +31,34 @@ def model_path(name):
     if not os.path.exists(p):
         os.makedirs(MODEL_DIR, exist_ok=True)
         print(f"  [matte] {fname} download ho raha hai (ek baar)...")
-        urllib.request.urlretrieve(url, p + ".part")
-        os.replace(p + ".part", p)
+        download(url, p)
     return p
+
+
+def download(url, path, tries=3, min_bytes=100_000):
+    """Timeout + 3 koshish + adhuri file kabhi model na bane (.part -> poora hone par hi naam badle)."""
+    import socket
+    import time
+    last = None
+    for k in range(tries):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as r, open(path + ".part", "wb") as f:
+                while True:
+                    b = r.read(1 << 20)
+                    if not b:
+                        break
+                    f.write(b)
+            if os.path.getsize(path + ".part") < min_bytes:
+                raise IOError("file bahut chhoti aayi (download adhura)")
+            os.replace(path + ".part", path)
+            return path
+        except (OSError, socket.timeout) as e:
+            last = e
+            time.sleep(2 * (k + 1))
+    if os.path.exists(path + ".part"):
+        os.remove(path + ".part")
+    raise RuntimeError(f"model download nahi hua ({url}): {last}. Internet dekho, ya file khud {path} par rakho. "
+                       f"Green screen ho to matte: {{model: chroma}} se bina model ke chalta hai")
 
 
 def _session(path):

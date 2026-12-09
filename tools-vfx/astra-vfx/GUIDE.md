@@ -1,8 +1,13 @@
-# ASTRA VFX — bina GPU, phone + GitHub se VFX
+# ASTRA VFX v2 — bina GPU, phone + GitHub se VFX (ab physics ke saath)
 
-Apni video ya photo (plate) par 57 effects ki parat-dar-parat (layer) lagao: aag, dhuaan, bijli, portal,
+Apni video ya photo (plate) par 59 effects ki parat-dar-parat (layer) lagao: aag, dhuaan, bijli, portal,
 teleport, aura, explosion, comedy text, meme zoom, "deal with it" chashma, freeze-frame, glitch, color
-grade aur 28 sound effects. Sab CPU par chalta hai, sab free, sab aapke paas (koi online service nahi).
+grade, phenki gend/patthar, roshni ke srot aur 28 sound effects. Sab CPU par chalta hai, sab free, sab aapke
+paas (koi online service nahi).
+
+**v2 mein naya:** asli physics (metre/second mein gravity, hawa, drag, uchhaal, aawaz ki raftaar) — taaki
+cheezein sahi giren-uchhlein aur render se *pehle* andaza lag jaaye ki takkar/garaj kab hogi; aawaz aur effects
+apne-aap us pal se jud jaate hain. Saath mein poore system ki kamzoriyaan theek (neeche section 10).
 
 ## 1. Kaise chalta hai (ek line mein)
 
@@ -20,10 +25,11 @@ vfx/
   keys.py        keyframes + easing, position (tracker naam bhi)
   matte.py       insaan alag karna: chroma (green screen), RVM (AI video), u2netp (AI photo)
   track.py       chehra (YuNet) + point tracking (haath, aankh) — OpenCV
-  sfx.py         28 aawazein khud banti hain (koi file nahi) + mix + -16 LUFS
-  effects/       elements, energy, camera, matte_fx, comedy
-shots/           4 taiyaar udaharan
-tests/           72 jaanch
+  sfx.py         28 aawazein khud banti hain (koi file nahi) + mix + -16 LUFS + doori ki physics
+  physics.py     world ka paimaana (m <-> px), gravity, drag, uchhaal, spring, aawaz — aur andaza CLI
+  effects/       elements, energy, camera, matte_fx, comedy, physics_fx
+shots/           5 taiyaar udaharan
+tests/           92 jaanch
 ```
 
 ## 2. GitHub se (sabse aasaan, phone se)
@@ -34,6 +40,7 @@ tests/           72 jaanch
 4. Actions → **ASTRA VFX render** → Run workflow → `shot` mein path → Run.
 5. Khatam hone par run kholo → Artifacts → `astra-vfx-output` (mp4 andar).
 
+Har render se pehle Actions log mein "andaza (physics)" group khulta hai: takkar/garaj ke pal.
 Pehle `preview: 6` daal ke chalao (6 frames ki ek tasveer, 1 minute se kam) — theek lage to `0` (poori video).
 AI models (RVM 15 MB, u2netp 4.6 MB, YuNet 227 KB) pehli baar GitHub releases se khud aate hain, phir cache.
 
@@ -43,6 +50,8 @@ AI models (RVM 15 MB, u2netp 4.6 MB, YuNet 227 KB) pehli baar GitHub releases se
 bash scripts/termux_setup.sh
 python -m vfx.render shots/comedy_scene.yaml --preview 4 --scale 0.5
 python -m vfx.render shots/comedy_scene.yaml --scale 0.5
+python -m vfx.render shots/physics_demo.yaml --physics      # sirf andaza, 1 second, render nahi
+python -m vfx.physics fall 1.8                               # 1.8 m se girna: kitna samay
 ```
 Termux mein OpenCV na mile to bhi sab effects chalte hain; sirf face tracking band (point apni jagah ruke rahenge).
 onnxruntime na mile to AI matte nahi — green screen (`model: chroma`) phone par chalega, AI matte GitHub par chalao.
@@ -69,17 +78,30 @@ sfx:
   - {file: inputs/meri_aawaz.mp3, at: 0}
 ```
 
-**Har effect ke common params:** `start`, `end`, `fade_in`, `fade_out`, `opacity`, `seed`, `tail`, `absolute`.
-Galat param likha to render shuru hone se pehle saaf error aata hai, sahi params ki list ke saath.
+**Har effect ke common params:** `start`, `end`, `fade_in`, `fade_out`, `opacity`, `seed`, `tail`, `absolute`, `id`.
+Galat param, galat rang, galat jagah, galat preset/palette, galat easing, `end` < `start`, galat sfx naam, na mili
+file, galat `point:` naam — sab render shuru hone se **pehle** saaf error deta hai (sahi values ki list ke saath).
+
+**Ek layer ko doosri ke pal se jodo** (`id` do, phir `naam.event`):
+```yaml
+  - {fx: projectile, id: gend, start: 1.4, pos: [0.5, 0.5], to: [0.75, 0.93], flight: 0.55}
+  - {fx: sparks, start: "gend.impact", end: "gend.impact+0.1", pos: [0.75, 0.93]}
+  - {fx: shake, start: "gend.impact", mode: spring, hits: ["gend.impact", "gend.impact2"]}
+sfx:
+  - {name: punch, at: "gend.impact"}
+```
+Har layer ke `naam.start`, `naam.end`; projectile ke `naam.impact`, `naam.impact2`, ... Chain bhi chalti hai;
+chakkar (A B par, B A par) ya galat naam par saaf error.
 
 **Keyframes:** koi bhi number/rang/jagah badal sakti hai: `size: [[0, 0.05], [1.5, 0.2, ease_out]]`
 (samay, value, easing). Easing: `linear, ease_in, ease_out, ease, back, bounce, step`.
+Rang bhi ab dheere badalte hain: `color: [[0, "#ff2a2a"], [1, "#3a7bff"]]` (pehle jhatke se badalta tha).
 
 **Position:** `[x, y]` (0..1), ya tracker:
 - `face.center`, `face.top`, `face.left_eye`, `face.right_eye`, `face.eyes`, `face.nose`, `face.mouth`, `face.chin`
 - `person.center`, `person.top`, `person.bottom`, `person.left`, `person.right` (matte se)
 - `point:naam` (`points:` mein diya, optical flow se chalta)
-- offset: `"face.top+0,-0.08"`
+- offset: `"face.top+0,-0.08"` ya `"point:hand-0.05,0"` (minus bhi)
 
 **Rang:** `"#ff8a1e"` ya naam (`red`, `gold`…). **Palette (aag):** `fire`, `blue`, `green`.
 **Grade presets:** horror, teal_orange, warm, cold, night, vintage, comedy, noir, matrix, sunset.
@@ -89,7 +111,13 @@ layers mein kaali parchhaai bachti thi).
 
 ## 5. Aawazein (sfx)
 
-`{name, at, vol (dB), pan (-1..1), duration, pitch, seed}` ya `{file: path}`. Sab ka mix -16 LUFS + limiter.
+`{name, at, vol (dB), pan (-1..1), duration, pitch, seed, distance}` ya `{file: path}`. Sab ka mix -16 LUFS + limiter.
+
+- `at`: second, ya layer ka pal `"gend.impact"`, `"bijli.start+0.1"`.
+- `distance` (metre): aawaz `d / 343` sec der se aati hai, aur hawa oonchi frequency sokh leti hai — door ki garaj
+  sirf gadgadahat (ISO 9613 jaisa andaza). Kitni tez — woh `vol` se aap tay karo.
+- `at` minus mein ho to aawaz ka shuru wala hissa kat-ta hai (pehle poori aawaz khisak jaati thi).
+- Audio file kharab ho to render se pehle hi error.
 
 Action/power: bats, beam, boom, charge, fire, glitch, laser, portal, punch, rumble, shockwave, shot,
 sparkle, teleport, thunder, whoosh, wind, zap.
@@ -103,18 +131,27 @@ Comedy: boing, cartoon_run, ding, dramatic, pop, quack, record_scratch, rimshot,
 | haveli_horror.yaml | haveli, kohra, chamgadad, bijli + flash, baingani portal, jaadui ghera, glitch |
 | comedy_scene.yaml | hamshakal, meme circle + teer, meme zoom, "ये क्या था?", deal-with-it chashma, confetti, freeze |
 | magic_teleport.yaml | portal, haath se jaadui dhool, ghera, kirdaar chamak ke gayab |
+| physics_demo.yaml | haveli, baarish + hawa, mashaal ki roshni, door ki bijli (garaj 2.6 s der se), haath se phenki gend jo giri-uchhli-ludhki; har takkar par spring-jhatka, chingaari, "धप!" aur aawaz — sab apne-aap sync |
 
 Ye plates (`assets/plates`) `scripts/make_test_plates.py` se bani nakli (cartoon) hain — asli video par
 apni `points` jagah aur `matte` badalni hogi.
 
 ## 7. Jaanch
 
-`python tests/test_vfx.py` — 72 test: har effect (shape, NaN nahi, same seed = same nateeja, kuch badalta
+`python tests/test_vfx.py` — 92 test: har effect (shape, NaN nahi, same seed = same nateeja, kuch badalta
 hai), keyframes, 28 aawazein, chroma/RVM/u2netp matte, YuNet, haath ka point tracking, galat effect/param/plate
 par saaf error, photo plate, chhoti video, frame ke bahar position, CLI.
 
-Yahan teen tarah chalaya: OpenCV 5.0, OpenCV 4.14 (GitHub jaisa), aur bina OpenCV (Termux jaisa) — teeno
-mein 72/72 (bina OpenCV mein 2 tracking test SKIP).
+v2 ke 20 naye test — physics **formule se milaan** (andaza sach hai ya nahi):
+girne ka samay = sqrt(2h/g) (1 ms tak), uchhaal = e guna raftaar, aim theek T sec mein nishaane par (drag ke
+saath bhi), terminal raftaar ~ vt, kan zameen ke neeche nahi, aawaz 343 m = 1 s + hawa ka sokhna, spring 1%
+tak shaant, tonemap (0.9 tak rang same), inverse-square roshni. Aur tootne ke test: beech mein galti par adhuri
+file nahi bachti, kharab video/audio, 4K plate, chhota background video (loop), tracker kho jaaye tab bhi frame
+ke andar, event ka chakkar, har galat input par render se pehle error.
+
+Yahan teen tarah chalaya: Python 3.13 + OpenCV 5.0, Python 3.11 + OpenCV 4.11 (GitHub jaisa), aur bina OpenCV
+(Termux jaisa) — teeno mein 92/92 (bina OpenCV mein 3 tracking test SKIP). AI models (RVM, u2netp, YuNet)
+download karke unke test bhi chalaye.
 
 ## 8. Seedhi baat (seemayein)
 
@@ -125,6 +162,11 @@ mein 72/72 (bina OpenCV mein 2 tracking test SKIP).
 - RVM/u2netp matte asli insaan par achha, baal/dhuaan ke kinaare par perfect nahi. Green screen sabse saaf.
 - Ye Hollywood compositor nahi: 3D camera tracking, rotoscoping brush, simulation-grade fluid nahi hai.
   Effects 2D procedural hain (noise + particles) — short video, comedy, reels, audio-drama visuals ke liye.
+- Physics 2D hai aur utni hi sahi jitna `world` sahi: `height_m` galat diya (jaise 2.5 m ki jagah 25 m) to
+  sab 10 guna dheema/tez lagega. Pehchaan: insaan frame mein kitna lamba (1.7 m) dekh ke height_m nikalo.
+  Cheezein ek-doosre se nahi takraatin (sirf zameen se), hawa ka rukaav ek gole jaisa maana gaya hai, aag/dhuan
+  ab bhi noise se bane hain (sirf hawa mein jhukna physics se). Andaza gend/patthar/kan ke liye sahi hai;
+  kaagaz (confetti) aur dhool ka girna 'dikhne mein sahi', naapne layak nahi.
 - Fonts: Noto Sans Devanagari (OFL license, `assets/fonts`). Hindi sahi judti hai agar Pillow mein raqm ho
   (pip wala Pillow mein hota hai; `python -c "from PIL import features; print(features.check('raqm'))"`).
 
@@ -161,11 +203,11 @@ mein 72/72 (bina OpenCV mein 2 tracking test SKIP).
 - **embers** — Hawa mein tairti chamakti raakh (aag ke aas-paas, horror maahol)  
   `area=[0.0, 0.3, 1.0, 1.0], rate=25, color=#ff8a2a, size=1.0, rise=0.12`
 - **energy_ball** — Urja/aag ka gola jo ek jagah se doosri jagah udta hai, peeche lakeer chhodta hai (phenkna)  
-  `from=[0.2, 0.55], to=[0.85, 0.5], travel=0.6, size=0.05, color=#7ad7ff, trail=1.0, arc=0.0`
+  `from=[0.2, 0.55], to=[0.85, 0.5], travel=0.6, size=0.05, color=#7ad7ff, trail=1.0, arc=0.0, gravity=0.0, light=0.4`
 - **energy_beam** — Power-beam (haath/aankh se): safed core + rangeen glow + bijli jaisi lehrein + shuru par chamak  
-  `from=[0.25, 0.5], to=[1.05, 0.45], color=#45b8ff, width=0.035, grow=0.25, turbulence=1.0, impact=1.0`
+  `from=[0.25, 0.5], to=[1.05, 0.45], color=#45b8ff, width=0.035, grow=0.25, turbulence=1.0, impact=1.0, light=0.5`
 - **explosion** — Dhamaka: safed chamak + aag ka gola + takkar ki lehar + chingaariyaan + dhuan (sab ek saath)  
-  `pos=[0.5, 0.6], size=0.35, debris=500, smoke=1.0, flash=1.0, shockwave=1.0, palette=fire`
+  `pos=[0.5, 0.6], size=0.35, debris=500, smoke=1.0, flash=1.0, shockwave=1.0, palette=fire, light=1.0`
 - **fire** — Lapat-ti aag (noise se lapatein + udti chingaariyaan + aas-paas roshni). palette: fire/blue/green  
   `pos=[0.5, 0.9], width=0.25, height=0.45, intensity=0.85, speed=1.0, palette=fire, embers=1.0, light=0.35, turbulence=1.0`
 - **flash** — Poori screen ka chamakna (bijli, dhamaka, transition). color safed ya koi bhi  
@@ -201,7 +243,7 @@ mein 72/72 (bina OpenCV mein 2 tracking test SKIP).
 - **lightning** — Bijli: do jagah ke beech (ya aasmaan se) tedhi chamakti lakeer + shaakhaayein + aasmaan chamakna  
   `from=[0.5, -0.05], to=[0.5, 0.85], color=#9fc8ff, branches=3, width=2.5, glow=14, rate=8, flash=0.35, jag=0.22`
 - **magic_circle** — Ghoomta jaadui chakra (tantra/jaadugar): do ghoomti rings, nishaan, chamakti rekhaayein  
-  `pos=[0.5, 0.85], size=0.3, color=#ff9a3a, tilt=0.35, spin=1.0, open=0.5`
+  `pos=[0.5, 0.85], size=0.3, color=#ff9a3a, tilt=0.35, spin=1.0, open=0.5, light=0.3`
 - **magic_dust** — Jaadui chamakti dhool: ek chalti jagah se nikalti, timtimaati (pari, jaadu ki chhadi)  
   `pos=[0.5, 0.5], rate=160, color=#ffd76a, color2=#a98bff, spread=0.03`
 - **meme_circle** — Laal gola + teer (dekho isko!): kisi cheez ki taraf ishaara  
@@ -210,14 +252,18 @@ mein 72/72 (bina OpenCV mein 2 tracking test SKIP).
   `pos=face.center, steps=3, zoom=2.2, step_time=0.35, tint=#ff3030`
 - **muzzle_flash** — Bandook ki goli ki chamak: 2 frame ki tez roshni + chingaari (har 'shots' par)  
   `pos=[0.7, 0.5], direction=0, size=0.07, shots=[0.0], color=#ffd27a`
+- **point_light** — Roshni ka srot (diya/mashaal/tubelight/police light): inverse-square se aas-paas roshan. flicker: none/candle/fire/strobe/pulse/police  
+  `pos=[0.5, 0.5], color=#ffb060, power=0.9, radius=0.12, flicker=candle, rate=8.0, scatter=0.12, glow=0.5, color2=#3a6bff`
 - **portal** — Ghoomta hua portal: chamakti kinaar, andar bhanwar (swirl) aur pichhli tasveer muddi hui  
-  `pos=[0.5, 0.55], size=0.32, color=#ff8a1e, color2=#ffe08a, spin=1.0, open=0.6, aspect=0.75, inside=None`
-- **rain** — Baarish: tirchhi boondein (motion streak) + halka andhera + dhundh  
-  `amount=1.0, angle=12, speed=1.0, darken=0.25, color=#cfd8e8, mist=0.15`
+  `pos=[0.5, 0.55], size=0.32, color=#ff8a1e, color2=#ffe08a, spin=1.0, open=0.6, aspect=0.75, inside=None, light=0.35`
+- **projectile** — Phenki/giri cheez asli physics se: udaan, uchhaal, ludhakna, parchhaai, motion blur, takkar par dhool  
+  `object=ball, image=, color=#e8452c, diameter=0.22, pos=[0.15, 0.55], to=None, flight=0.8, velocity=None, bounce=0.55, friction=0.2, ground=None, drag=0.0, shadow=0.55, motion_blur=True, dust=0.6, squash=0.2`
+- **rain** — Baarish (physics): boond ~9 m/s terminal, hawa se tirchhi (kon = atan(hawa/raftaar)), lakeer = raftaar × shutter  
+  `amount=1.0, angle=auto, speed=1.0, darken=0.25, color=#cfd8e8, mist=0.15, wind=2.0, drop_speed=9.0`
 - **rgb_split** — Rangon ka alag hona (chromatic aberration): kinaaron par laal/neela khiskaav  
   `amount=0.006`
-- **shake** — Camera ka jhatka (dhamaka, bhookamp, takkar). amount = pixels (720p par), decay = dheere shaant  
-  `amount=14, speed=18, rotate=0.6, decay=True`
+- **shake** — Camera ka jhatka. mode noise (bhookamp) / spring (takkar: camera jhool kar rukta, asli damped spring). amount = px @720p  
+  `amount=14, speed=18, rotate=0.6, decay=True, mode=noise, freq=7.0, damping=0.2, hits=[0.0]`
 - **shockwave** — Takkar ki lehar: ek ring jo baahar phailti hai aur peeche ki tasveer ko mod deti hai  
   `pos=[0.5, 0.5], size=0.8, speed=1.0, thickness=0.04, strength=1.0, rings=1`
 - **slowmo** — Slow motion ka 'ehsaas': pichhle frames ki parchhaai (motion trail) + halka zoom-blur  
@@ -226,8 +272,8 @@ mein 72/72 (bina OpenCV mein 2 tracking test SKIP).
   `pos=[0.5, 0.85], width=0.35, height=0.7, density=0.85, color=#555555, speed=1.0, wind=0.0, scale=1.0`
 - **snow** — Girti barf: alag gehraai ke gole, hawa mein jhoolte hue  
   `amount=1.0, speed=1.0, wind=0.05, size=1.0`
-- **sparks** — Chingaariyon ki bauchhaar (welding/takkar/jaadu). mode: burst (ek baar) / stream (lagataar)  
-  `pos=[0.5, 0.5], mode=burst, count=400, speed=0.9, direction=-90, spread=180, gravity=0.9, color=#ffb347, size=1.0, life=0.9`
+- **sparks** — Chingaariyon ki bauchhaar (welding/takkar/jaadu). mode: burst/stream. gravity 1 = asli g; zameen par uchhalti  
+  `pos=[0.5, 0.5], mode=burst, count=400, speed=0.9, direction=-90, spread=180, gravity=1.0, color=#ffb347, size=1.0, life=0.9, terminal=9.0, bounce=0.35`
 - **speed_lines** — Anime speed lines: kinaaron se kendr ki taraf safed/kaali lakeerein (josh, jhatka, daud)  
   `pos=[0.5, 0.5], color=#ffffff, count=90, inner=0.28, thickness=1.0, flicker=12`
 - **sticker** — PNG sticker/emoji/tasveer chipkao (chehre/haath ke saath chal sakta hai). image: path  
@@ -246,3 +292,63 @@ mein 72/72 (bina OpenCV mein 2 tracking test SKIP).
   `amount=0.45, size=0.75, color=#000000`
 - **zoom_punch** — Achanak zoom (dramatic/comedy 'kya!'): ek jagah par tez zoom in, rukna, phir wapas  
   `pos=[0.5, 0.45], zoom=1.6, in=0.12, hold=0.6, out=0.25`
+
+## 10. Physics (`world`) aur andaza
+
+```yaml
+world:
+  height_m: 2.5        # frame ki UNCHAAI kitne metre: poora khada insaan ~2.5, kamra ~4, sadak ~12, shehar ~60
+  ground: 0.93         # zameen (0..1). Chingaari, gend, confetti yahan takra kar uchhalte/tikte hain
+  gravity: 9.81        # chaand: 1.62
+  wind: [1.5, 0]       # m/s: baarish tirchhi, aag jhukti, raakh/dhool/kaagaz bahte
+  temp_c: 20           # aawaz ki raftaar (343 m/s @ 20°C)
+  shutter: 180         # camera shutter (motion blur ki lambaai: 180° = aadha frame)
+```
+
+Kahan physics lagi:
+| effect | kya hota hai |
+|---|---|
+| projectile (naya) | gend/patthar/PNG: g + hawa + drag (`drag` = terminal raftaar m/s), zameen par uchhaal (`bounce`), ludhakna (ghoomna = v/r), parchhaai (upar = halki), shutter motion blur, takkar par dhool aur halka dabna. `to` + `flight` = raftaar khud nikalti hai (theek us pal us jagah) |
+| point_light (naya) | diya/mashaal/tubelight/police: inverse-square roshni; kaali cheez kaali rehti hai |
+| sparks, explosion | asli g, quadratic drag (terminal raftaar), zameen par uchhaal; dhamaka jahan hua wahin tika rehta hai |
+| explosion, shockwave | lehar R ∝ t^(2/5) (Sedov–Taylor): pehle bahut tez phir dheemi |
+| fire | hawa mein lapat jhukti hai: tan(kon) ≈ 0.7·U/√(g·h); chingaariyaan usi disha mein |
+| rain | boond ~9 m/s, kon = atan(hawa/raftaar), lakeer = raftaar × shutter |
+| shake `mode: spring` | camera jhool kar rukta hai: A·e^(−ζωt)·sin(ω_d t), har `hits` par naya dhakka |
+| fire/explosion/beam/portal/bijli/chakra ki roshni | ab inverse-square + sataha ka rang (pehle sab par rang 'add' hota tha) |
+| confetti, dhool, raakh, dhuan, barf | world ki hawa ke saath bahte; confetti zameen par tik jaata |
+| sfx `distance` | der = d/343 s, door ki oonchi aawaz gayab |
+
+Andaza (render se pehle):
+```
+python -m vfx.render shots/physics_demo.yaml --physics
+python -m vfx.physics fall 1.8          # 1.8 m se girna: 0.606 s, 5.94 m/s
+python -m vfx.physics sound 1200        # 1200 m door: 3.50 s der
+python -m vfx.physics throw 0 1 4 0.2 0.6   # (0,1 m) se (4,0.2 m) 0.6 s mein: raftaar aur kon
+python -m vfx.physics spring 7 0.2      # 7 Hz, damping 0.2: kitni der mein shaant
+```
+
+## 11. v2 mein theek hui kamzoriyaan
+
+- Galat sfx naam/file, galat rang/preset/palette/jagah/easing, `end < start`, galat `point:` naam — pehle ye
+  render ke beech ya **baad** mein (10 min ki mehnat bekaar) ya chupchaap (effect kabhi dikhta hi nahi) fail
+  hote the. Ab sab render se pehle saaf error.
+- Render beech mein fail/Ctrl-C ho to adhuri `.video.mp4` / `.tmp` files bachti thin aur ffmpeg latka rehta tha.
+  Ab saaf band + kaunsi layer, kaunsa frame, kya galti — sab batata hai.
+- Phone ki VFR video: `r_frame_rate` kabhi 90000 aata tha (hazaaron frames). Ab `avg_frame_rate`, 1..120 tak.
+  Duration na mile to frames se. Purana `rotate` tag bhi.
+- Kharab/khaali video par ab saaf error (pehle ffmpeg ka ajeeb error / 0 frame ki video).
+- 4K plate: har frame ~100 MB float — phone/GitHub ki RAM bhar jaati. Ab apne-aap 1920 tak (chahiye to `resolution`).
+- Model download: timeout + 3 koshish + adhuri file kabhi model na bane (pehle adhura download hamesha ke liye kharab).
+- Tracker: haath dhundhla/chhupa to bindu kahin bhi bhaag jaata tha. Ab aage-peeche jaanch (forward-backward),
+  kho jaaye to pichhli raftaar se thoda aage phir ruk jaata hai, kabhi frame ke bahar nahi.
+- Chamgadad ka size har frame badalta tha (jhilmil) — theek.
+- Tracker kho jaane par aag/dhool/gole ke udte kan hawa mein jam jaate the — ab chalte rehte hain.
+- Dhamaka tracker ke saath khisakta tha — ab jahan hua wahin.
+- chroma_key ho aur `matte:` na likha ho to aura/clone ke liye AI model (onnxruntime + download) maanga jaata tha —
+  ab wahi green screen apne-aap.
+- Background video plate se chhoti ho to aakhri frame par atak jaati thi — ab loop.
+- Tonemap 0.8 se upar ke saare rang dabata tha (aapki video ka safed 236 ho jaata tha) — ab 0.9 tak bilkul same;
+  tez rangeen roshni ka dil camera ki tarah safed hota hai.
+- `face`/`person` tracker ki zaroorat YAML ke text mein dhoondh kar tay hoti thi (subtitle mein "face" likha to
+  face model chal padta) — ab asli values se.

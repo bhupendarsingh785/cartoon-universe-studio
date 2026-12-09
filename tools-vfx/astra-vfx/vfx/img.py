@@ -24,12 +24,19 @@ def hex_rgb(c):
              "blue": "#3a7bff", "yellow": "#ffe14a", "orange": "#ff8a1e", "purple": "#a24bff",
              "cyan": "#3ff2ff", "pink": "#ff5fc8", "gold": "#ffc83a"}
     if isinstance(c, (list, tuple, np.ndarray)):
-        v = np.array(c, np.float32)
+        v = np.array(c, np.float32).reshape(-1)
+        if v.size != 3:
+            raise ValueError(f"rang {list(c)} samajh nahi aaya: [r, g, b] chahiye")
         return v / 255.0 if v.max() > 1.0 else v
-    c = named.get(str(c).lower(), str(c)).lstrip("#")
-    if len(c) == 3:
-        c = "".join(ch * 2 for ch in c)
-    return np.array([int(c[i:i + 2], 16) / 255.0 for i in (0, 2, 4)], np.float32)
+    s = named.get(str(c).lower(), str(c)).strip().lstrip("#")
+    if len(s) == 3:
+        s = "".join(ch * 2 for ch in s)
+    try:
+        if len(s) != 6:
+            raise ValueError
+        return np.array([int(s[i:i + 2], 16) / 255.0 for i in (0, 2, 4)], np.float32)
+    except ValueError:
+        raise ValueError(f"rang '{c}' samajh nahi aaya. '#ff8800' jaisa likho ya naam: {sorted(named)}") from None
 
 
 def ramp(t, stops):
@@ -140,10 +147,38 @@ def multiply(base, shade):
     return base * shade
 
 
+TONE_KNEE = 0.9
+
+
 def tonemap(img):
-    """HDR roshni ko 0..1 mein naram tareeke se laao (bahut tez roshni 'jal' kar safed na ho)."""
-    over1 = np.maximum(img - 0.8, 0)
-    return np.minimum(img, 0.8) + 0.2 * (1 - np.exp(-over1 / 0.2))
+    """
+    HDR roshni -> 0..1, camera sensor jaisa:
+      1) kisi channel ki 1 se upar wali roshni baaki channels mein bhi failti hai (sensor ka 'bleed') —
+         isliye bahut tez rangeen roshni (aag ka dil, beam ka core) safed ho jaati hai, jaisa asli camera mein.
+      2) 0.9 tak rang bilkul waise hi (aapki video ke rang nahi badalte), upar naram 'shoulder'.
+    """
+    excess = np.maximum(img.max(axis=-1, keepdims=True) - 1.0, 0) if img.ndim == 3 else 0.0
+    x = img + excess * 0.5
+    k = TONE_KNEE
+    over1 = np.maximum(x - k, 0)
+    return np.minimum(x, k) + (1 - k) * (1 - np.exp(-over1 / (1 - k)))
+
+
+def illuminate(frame, cx, cy, color, power, radius, scatter=0.12):
+    """
+    Ek roshni ke srot (aag, portal, beam, bijli) se aas-paas ki cheezon par roshni — physics jaisi:
+      roshni = sataha ka rang (albedo) × rang × power × r²/(d² + r²)      (inverse-square)
+    Isliye kaali cheez kaali hi rehti hai (purane 'add' mein kaala bhi naarangi ho jaata tha);
+    scatter = hawa/dhundh mein bikhri thodi roshni (seedha add).
+    """
+    H, W = frame.shape[:2]
+    if power <= 0 or radius <= 0:
+        return frame
+    yy, xx = np.ogrid[0:H, 0:W]
+    E = (radius * radius) / ((xx - cx) ** 2 + (yy - cy) ** 2 + radius * radius)
+    albedo = np.clip(frame, 0, 1)
+    c = np.asarray(color, np.float32)
+    return frame + (albedo * (1 - scatter) + scatter) * c * (E * power).astype(np.float32)[..., None]
 
 
 def to_u8(img):

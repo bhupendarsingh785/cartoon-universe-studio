@@ -19,6 +19,10 @@ from .img import HAS_CV2, to_u8, luminance
 
 if HAS_CV2:
     import cv2
+    try:                                    # OpenCV 5 ke DNN ki faaltu WARN lines band
+        cv2.utils.logging.setLogLevel(cv2.utils.logging.LOG_LEVEL_ERROR)
+    except Exception:  # noqa: BLE001
+        pass
 
 _WARNED = False
 YUNET_URL = ("https://media.githubusercontent.com/media/opencv/opencv_zoo/main/models/"
@@ -32,6 +36,8 @@ class Tracker:
         self.face = None            # smoothed [x, y, w, h, le_x, le_y, re_x, re_y, nose_x, nose_y, mouth_x, mouth_y]
         self.face_age = 99.0
         self.points = {k: np.array([v[0] * W, v[1] * H], np.float32) for k, v in (points or {}).items()}
+        self.vel = {}
+        self.lost = {}
         self.prev_gray = None
         self.frame_i = -1
         self.cascade = None
@@ -56,10 +62,26 @@ class Tracker:
         if self.points and self.prev_gray is not None:
             names = list(self.points)
             p0 = np.array([self.points[n] for n in names], np.float32).reshape(-1, 1, 2)
-            p1, st, _ = cv2.calcOpticalFlowPyrLK(self.prev_gray, gray, p0, None, winSize=(31, 31), maxLevel=3)
-            for n, q, ok in zip(names, p1.reshape(-1, 2), st.reshape(-1)):
-                if ok:
+            lk = dict(winSize=(31, 31), maxLevel=3,
+                      criteria=(cv2.TERM_CRITERIA_EPS | cv2.TERM_CRITERIA_COUNT, 30, 0.01))
+            p1, st, _ = cv2.calcOpticalFlowPyrLK(self.prev_gray, gray, p0, None, **lk)
+            # aage-peeche jaanch (forward-backward): ulta track karke wapas usi jagah aaye tabhi bharosa
+            pb, st2, _ = cv2.calcOpticalFlowPyrLK(gray, self.prev_gray, p1, None, **lk)
+            fb = np.linalg.norm((pb - p0).reshape(-1, 2), axis=1)
+            tol = max(1.5, 0.004 * max(self.W, self.H))
+            for n, q, ok, ok2, e in zip(names, p1.reshape(-1, 2), st.reshape(-1), st2.reshape(-1), fb):
+                old = self.points[n]
+                if ok and ok2 and e < tol:
+                    self.vel[n] = self.vel.get(n, np.zeros(2, np.float32)) * 0.5 + (q - old) * 0.5
+                    self.lost[n] = 0
                     self.points[n] = q
+                else:
+                    # bindu kho gaya (haath dhundhla/chhup gaya): pichhli raftaar se aage (thodi der), phir ruk jao
+                    self.lost[n] = self.lost.get(n, 0) + 1
+                    v = self.vel.get(n, np.zeros(2, np.float32)) * (0.8 ** self.lost[n])
+                    self.points[n] = old + v
+                p = self.points[n]
+                self.points[n] = np.array([np.clip(p[0], 0, self.W - 1), np.clip(p[1], 0, self.H - 1)], np.float32)
         self.prev_gray = gray
 
     def _detector(self):
@@ -67,13 +89,12 @@ class Tracker:
             try:
                 from .matte import MODEL_DIR
                 import os
-                import urllib.request
                 p = os.path.join(MODEL_DIR, "face_detection_yunet_2023mar.onnx")
                 if not os.path.exists(p):
                     os.makedirs(MODEL_DIR, exist_ok=True)
                     print("  [track] YuNet face model download ho raha hai (227 KB, ek baar)...")
-                    urllib.request.urlretrieve(YUNET_URL, p + ".part")
-                    os.replace(p + ".part", p)
+                    from .matte import download
+                    download(YUNET_URL, p, min_bytes=100_000)
                 self.yunet = cv2.FaceDetectorYN.create(p, "", (320, 320), 0.6, 0.3, 50)
             except Exception as e:
                 hc = cv2.data.haarcascades + "haarcascade_frontalface_default.xml"

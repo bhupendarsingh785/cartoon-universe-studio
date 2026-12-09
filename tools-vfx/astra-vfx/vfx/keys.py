@@ -11,8 +11,10 @@ Samay (t) effect ke apne shuru se gina jaata hai (start par t=0), jab tak `absol
 Position (pos/from/to/at): normalized [x, y], 0..1 (frame ke size se alag, har resolution par same)
   ya tracker se: "face", "face.eyes", "face.left_eye", "face.right_eye", "face.mouth", "face.top",
                  "person.top", "person.center", "person.left", "person.right", "point:naam"
-  plus offset: "face.top+0,-0.08"
+  plus offset: "face.top+0,-0.08" ya "point:haath-0.05,0"
 """
+import re
+
 import numpy as np
 
 EASE = {
@@ -64,8 +66,27 @@ def value_at(v, t):
                 return [float(x + (y - x) * e) for x, y in zip(va, vb)]
             if isinstance(va, (int, float)) and isinstance(vb, (int, float)):
                 return float(va + (vb - va) * e)
+            if _is_color(va) and _is_color(vb):          # rang bhi dheere badle: "#ff0000" -> "#0000ff"
+                from .img import hex_rgb
+                ca, cb = hex_rgb(va), hex_rgb(vb)
+                return [float(x + (y - x) * e) for x, y in zip(ca, cb)]
             return va if u < 1 else vb
     return keys[-1][1]
+
+
+def _is_color(v):
+    return isinstance(v, str) and v.startswith("#")
+
+
+_OFF = re.compile(r"^(.*?)([+-]\s*[0-9.]+)\s*,\s*([+-]?\s*[0-9.]+)$")
+
+
+def split_offset(v):
+    """'face.top+0,-0.08' / 'point:haath-0.05,0' -> ('face.top', (0.0, -0.08))"""
+    m = _OFF.match(v.strip())
+    if not m:
+        return v.strip(), (0.0, 0.0)
+    return m.group(1).strip(), (float(m.group(2).replace(" ", "")), float(m.group(3).replace(" ", "")))
 
 
 def resolve_pos(v, ctx, t=0.0, default=(0.5, 0.5)):
@@ -74,11 +95,8 @@ def resolve_pos(v, ctx, t=0.0, default=(0.5, 0.5)):
     if v is None:
         v = default
     if isinstance(v, str):
-        name, off = v, (0.0, 0.0)
-        if "+" in v:
-            name, o = v.split("+", 1)
-            off = tuple(float(q) for q in o.split(","))
-        p = ctx.track(name.strip())
+        name, off = split_offset(v)
+        p = ctx.track(name)
         if p is None:
             return None                           # tracker ko is frame mein kuch nahi mila
         return (p[0] + off[0] * ctx.W, p[1] + off[1] * ctx.H)

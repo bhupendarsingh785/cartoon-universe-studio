@@ -1,0 +1,33 @@
+# Physics demo: baarish + hawa, door ki bijli (garaj der se), haath se phenki gend jo asli gravity se
+# girti-uchhalti-ludhakti hai; har takkar par camera spring-jhatka, chingaari, aawaz — sab apne-aap sync.
+#   Andaza (bina render):  python -m vfx.render shots/physics_demo.yaml --physics
+output: output/physics_demo.mp4
+plate: assets/plates/hero_greenscreen.mp4
+duration: 4.0
+world:
+  height_m: 2.55        # kirdaar (1.7 m) frame ka 2/3 -> frame ~2.55 m unchaa
+  ground: 0.93          # pairon ki jagah
+  wind: [1.5, 0]        # 1.5 m/s daayein: baarish tirchhi, chingaari/dhool behti
+layers:
+  - {fx: chroma_key, background: assets/plates/haveli_night.png, light_wrap: 0.25}
+  - {fx: rain, amount: 0.7, darken: 0.15, mist: 0.1}
+  - {fx: point_light, pos: [0.9, 0.6], color: "#ff9a3a", power: 1.2, radius: 0.12, flicker: fire, glow: 0}
+  - {fx: fire, pos: [0.9, 0.66], width: 0.06, height: 0.14, light: 0.0, embers: 0.5}
+  - {fx: lightning, id: bijli, start: 0.35, end: 0.7, from: [0.8, -0.05], to: [0.74, 0.32], rate: 14, flash: 0.5}
+  - {fx: projectile, id: gend, start: 1.45, pos: [0.51, 0.5], to: [0.74, 0.93], flight: 0.55,
+     diameter: 0.22, bounce: 0.6, friction: 0.15, color: "#e8452c"}
+  - {fx: shake, start: "gend.impact", mode: spring, hits: ["gend.impact", "gend.impact2"], amount: 9,
+     freq: 6, damping: 0.22}
+  - {fx: sparks, start: "gend.impact", end: "gend.impact+0.1", pos: [0.74, 0.93], count: 120, speed: 0.8,
+     spread: 70, life: 0.8, color: "#ffd27a"}
+  - {fx: text_pop, start: "gend.impact", end: "gend.impact+1.0", text: "धप!", pos: [0.7, 0.3], size: 0.11,
+     burst_color: "#3a7bff", fade_out: 0.2}
+  - {fx: grade, preset: night, amount: 0.5, exposure: 0.35}
+  - {fx: vignette, amount: 0.35}
+sfx:
+  - {name: wind, at: 0, duration: 4.0, vol: -14}
+  - {name: thunder, at: "bijli.start", distance: 900, vol: -2}       # 900 m: 2.6 s baad, sirf gadgadahat
+  - {name: whoosh, at: "gend.start", duration: 0.5, vol: -8}
+  - {name: punch, at: "gend.impact", vol: -2}
+  - {name: punch, at: "gend.impact2", vol: -9, pitch: 3}
+  - {name: fire, at: 0, duration: 4.0, vol: -18}
