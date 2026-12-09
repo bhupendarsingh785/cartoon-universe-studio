@@ -16,6 +16,8 @@ jobs:
           node-version: "20"
       - name: check (files, syntax, imports)
         run: node tools/check.js
+      - name: tool registry
+        run: node tools/check_all_tools.js
       - name: edge cases
         run: node tools/edge_test.js
       - name: runtime bug hunt

@@ -433,7 +433,28 @@ def gen_chime(rng=None, **_):
     return y
 
 
-GENERATORS = {name[4:]: fn for name, fn in globals().items() if name.startswith("gen_")}
+def _rng_safe(fn):
+    """rng=None se crash na ho. Kuch generators me rng pehla argument hai
+    (gen_thunder(rng=None, duration=6)), kuch me duration — dono sambhalo."""
+    import functools, inspect
+    params = list(inspect.signature(fn).parameters)
+    rng_first = params and params[0] == "rng"
+
+    @functools.wraps(fn)
+    def wrap(*a, **kw):
+        if kw.get("rng") is None:
+            kw["rng"] = _rng(kw.get("seed"))
+        if rng_first and a and not isinstance(a[0], (np.random.Generator, type(None))):
+            # pehla positional rng me chala jayega — use duration banao
+            a = tuple(a[1:])
+            if len(params) > 1 and params[1] == "duration":
+                kw.setdefault("duration", a[0] if a else 10)
+                a = tuple(a[1:]) if a else ()
+        return fn(*a, **kw)
+    return wrap
+
+
+GENERATORS = {name[4:]: _rng_safe(fn) for name, fn in globals().items() if name.startswith("gen_")}
 BEDS = {"wind", "crickets", "rain", "fire", "room_tone", "clock", "dark_drone", "train"}
 
 

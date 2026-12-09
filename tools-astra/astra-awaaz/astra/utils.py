@@ -69,6 +69,8 @@ def fade(x, fade_in=0.01, fade_out=0.01):
 def trim_silence(x, threshold_db=-45, pad=0.04):
     """TTS aksar aage-peeche khaali jagah chhodta hai. Use kaat do."""
     m = np.abs(np.nan_to_num(to_mono(x)))
+    if m.size == 0:
+        return x
     if m.max() == 0:
         return x
     thr = m.max() * db_to_gain(threshold_db)

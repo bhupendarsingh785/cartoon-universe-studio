@@ -1,0 +1,113 @@
+{
+ "_about": "Poore system ka naksha — kaun sa tool kahan hai, kya karta hai, kaise jaanchein",
+ "_updated": "2026-12-09",
+ "tools": {
+  "video-engine": {
+   "path": "plus2/",
+   "entry": "plus2/core/scene-plus2.js",
+   "kind": "video",
+   "checks": [
+    "node tools/check.js",
+    "node tools/edge_test.js"
+   ],
+   "healthy": true
+  },
+  "video-engine-base": {
+   "path": "src/core/toon/",
+   "entry": "src/core/toon/scene.js",
+   "kind": "video",
+   "checks": [
+    "node tools/check.js"
+   ],
+   "healthy": true
+  },
+  "video-engine-plus": {
+   "path": "plus/",
+   "entry": "plus/core/scene-plus.js",
+   "kind": "video",
+   "checks": [
+    "node --test plus/tests/plus.test.js"
+   ],
+   "healthy": true
+  },
+  "render-pipeline": {
+   "path": "tools/",
+   "entry": "tools/render_story.py",
+   "kind": "pipeline",
+   "checks": [
+    "node tools/check.js"
+   ],
+   "healthy": true
+  },
+  "audio-system-1": {
+   "path": "tools/audio_fx.py",
+   "entry": "tools/audio_fx.py",
+   "kind": "audio",
+   "checks": [
+    "node --test tests/unit/audiofx.test.js"
+   ],
+   "healthy": true,
+   "note": "FROZEN — chhua nahi jaata"
+  },
+  "sound-library": {
+   "path": "assets/sounds/",
+   "entry": "assets/sounds/manifest.json",
+   "kind": "audio-assets",
+   "checks": [
+    "python3 tools/verify_sounds.py"
+   ],
+   "healthy": true
+  },
+  "astra-awaaz": {
+   "path": "tools-astra/astra-awaaz/",
+   "entry": "tools-astra/astra-awaaz/astra/render.py",
+   "kind": "audio-tts",
+   "checks": [
+    "cd tools-astra/astra-awaaz && python3 tests/test_all.py"
+   ],
+   "healthy": true,
+   "tests": "20/20 PASS (CI)",
+   "note": "alag tool — Kokoro TTS, 11 awaaz, WORLD vocoder, Whisper CER",
+   "tests_entry": "tools-astra/astra-awaaz/tests/test_all.py",
+   "eq_fix": "tools-astra/eq_fix.py"
+  },
+  "data-layer": {
+   "path": "data/",
+   "entry": "data/index.js",
+   "kind": "data",
+   "checks": [
+    "node tools/gen_data.js",
+    "node --test tests/unit/realdata.test.js"
+   ],
+   "healthy": true
+  },
+  "docs": {
+   "path": "docs/",
+   "entry": "docs/MAKE-VIDEO.md",
+   "kind": "docs",
+   "healthy": true
+  },
+  "schemas": {
+   "path": "schemas/",
+   "entry": "schemas/project.schema.json",
+   "kind": "schema",
+   "healthy": true
+  },
+  "stories": {
+   "path": "stories/",
+   "entry": "stories/sawaari-shots.json",
+   "kind": "content",
+   "healthy": true
+  },
+  "tests": {
+   "path": "tests/",
+   "entry": "tests/unit/realdata.test.js",
+   "kind": "tests",
+   "healthy": true
+  }
+ },
+ "checker": {
+  "script": "tools/check_all_tools.js",
+  "runs": "har tool ki apni jaanch + registry se match"
+ }
+}

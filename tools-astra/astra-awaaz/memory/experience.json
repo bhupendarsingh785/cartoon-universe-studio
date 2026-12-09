@@ -27,7 +27,7 @@
  "jitter_wins": {
   "NARRATOR|normal": {
    "1": 16,
-   "0": 12
+   "0": 13
   },
   "RAKTPAL|mysterious": {
    "1": 7,
@@ -43,7 +43,7 @@
    "0": 4
   },
   "NARRATOR|sad": {
-   "0": 18,
+   "0": 19,
    "2": 2
   },
   "SUNAINA|shout": {
@@ -112,14 +112,14 @@
    "0": 1
   },
   "NARRATOR|mysterious": {
-   "0": 24,
-   "1": 12
+   "0": 26,
+   "1": 13
   },
   "RAKTESH|mysterious": {
-   "1": 12
+   "1": 13
   },
   "RAKTESH|evil_laugh": {
-   "0": 22,
+   "0": 24,
    "1": 2
   },
   "MEERA|scared": {
@@ -162,8 +162,8 @@
  },
  "line_scores": {
   "NARRATOR": [
-   6477.199999999997,
-   92
+   6878.599999999997,
+   97
   ],
   "RAKTPAL": [
    1488.9,
@@ -198,8 +198,8 @@
    1
   ],
   "RAKTESH": [
-   2827.2,
-   36
+   3084.6,
+   39
   ],
   "MEERA": [
    2338.2999999999993,
@@ -216,10 +216,10 @@
  },
  "emotion_seen": {
   "NARRATOR": {
-   "normal": 28,
+   "normal": 29,
    "scared": 8,
-   "sad": 20,
-   "mysterious": 36
+   "sad": 21,
+   "mysterious": 39
   },
   "RAKTPAL": {
    "mysterious": 8,
@@ -257,8 +257,8 @@
    "normal": 1
   },
   "RAKTESH": {
-   "mysterious": 12,
-   "evil_laugh": 24
+   "mysterious": 13,
+   "evil_laugh": 26
   },
   "MEERA": {
    "scared": 7,
