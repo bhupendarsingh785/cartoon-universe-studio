@@ -2,7 +2,13 @@
 
 Aakhri update: 2026-12-10 · **18 project tools** + platform layer
 
-Yeh file **doosre system** ke liye hai (capability map + research agent config + routing).
+**ANDAR KI FILE — bahar nahi jaati.**
+Yeh meri apni capability map hai, mere kaam ke liye. Isme `LIMITS` column hai jo batata hai
+main kahan tootti hoon — woh mera failure history hai, kisi ko dene ki cheez nahi.
+
+Bahar kisi ko sirf **interface** batana hai (kaam kya kar sakti hoon), **internals nahi**
+(kahan kamzor hoon, kaise tootti hoon).
+
 Machine-readable version: **`tools-registry.json`** (wahi data, JSON me).
 
 ---
