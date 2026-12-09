@@ -14,6 +14,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: python deps (audit/physics/viseme ke liye)
+        run: |
+          pip install -q numpy scipy pyyaml pillow
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: check (files, syntax, imports)
         run: node tools/check.js
       - name: system audit (18 tools)
