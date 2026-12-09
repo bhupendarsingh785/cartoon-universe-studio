@@ -1,0 +1,31 @@
+{
+ "id": "frame-truncation",
+ "topic": "int(fps*dur) se frames gir jaate hain",
+ "type": "fix",
+ "tags": [
+  "video",
+  "fps",
+  "sync",
+  "frame"
+ ],
+ "context": "24fps, 241 shots, audio-driven timeline",
+ "answer": "int(FPS*dur) har shot me 0-1 frame kaat deta hai; 241 shots me 4.75s gayab. Cumulative round(end*FPS)-round(start*FPS) use karo — 0.00s farak",
+ "how_to_use": "n = int(round(end*FPS)) - int(round(start*FPS))",
+ "limits": [],
+ "pitfalls": [
+  "round() akela bhi 0.25s chhodta hai — cumulative hi exact hai"
+ ],
+ "alternatives": [],
+ "sources": [
+  {
+   "url": "file://plus2/tools/render_plus2.py",
+   "score": 8,
+   "checked": "2026-12-09"
+  }
+ ],
+ "confidence": "TESTED",
+ "learned": "2026-12-09",
+ "recheck_after": "2027-03-09",
+ "times_used": 1,
+ "last_result": "worked"
+}

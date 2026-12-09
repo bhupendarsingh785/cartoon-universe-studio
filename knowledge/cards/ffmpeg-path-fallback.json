@@ -1,0 +1,32 @@
+{
+ "id": "ffmpeg-path-fallback",
+ "topic": "ffmpeg/ffprobe PATH me nahi milte to fallback",
+ "type": "fix",
+ "tags": [
+  "ffmpeg",
+  "portability",
+  "phone"
+ ],
+ "context": "sandbox/phone jahan ffmpeg PATH me nahi hota",
+ "answer": "shutil.which() fail ho to imageio_ffmpeg.get_ffmpeg_exe() use karo; ffprobe na ho to ffmpeg -i ki stderr se duration/size/fps nikaalo",
+ "how_to_use": "def _find_ffmpeg(): PATH -> imageio_ffmpeg -> /usr/bin, /usr/local/bin",
+ "limits": [
+  "imageio_ffmpeg me ffprobe nahi hota"
+ ],
+ "pitfalls": [
+  "seedha subprocess.run(['ffmpeg']) likhna — CI me chalta hai, phone par nahi"
+ ],
+ "alternatives": [],
+ "sources": [
+  {
+   "url": "https://github.com/imageio/imageio-ffmpeg",
+   "score": 7,
+   "checked": "2026-12-09"
+  }
+ ],
+ "confidence": "TESTED",
+ "learned": "2026-12-09",
+ "recheck_after": "2027-03-09",
+ "times_used": 0,
+ "last_result": null
+}

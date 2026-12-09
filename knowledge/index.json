@@ -1,0 +1,49 @@
+{
+ "ffmpeg-path-fallback": {
+  "topic": "ffmpeg/ffprobe PATH me nahi milte to fallback",
+  "type": "fix",
+  "tags": [
+   "ffmpeg",
+   "portability",
+   "phone"
+  ],
+  "confidence": "TESTED",
+  "recheck_after": "2027-03-09"
+ },
+ "frame-truncation": {
+  "topic": "int(fps*dur) se frames gir jaate hain",
+  "type": "fix",
+  "tags": [
+   "video",
+   "fps",
+   "sync",
+   "frame"
+  ],
+  "confidence": "TESTED",
+  "recheck_after": "2027-03-09"
+ },
+ "kokoro-dark-output": {
+  "topic": "Kokoro Hindi TTS ka output dabbi (bass-heavy) aata hai",
+  "type": "method",
+  "tags": [
+   "audio",
+   "tts",
+   "kokoro",
+   "eq"
+  ],
+  "confidence": "TESTED",
+  "recheck_after": "2027-03-09"
+ },
+ "video-chunk-order": {
+  "topic": "Parallel render me chunk order — alphabetical sort scenes tod deta hai",
+  "type": "fix",
+  "tags": [
+   "video",
+   "render",
+   "parallel",
+   "chunk"
+  ],
+  "confidence": "TESTED",
+  "recheck_after": "2027-03-09"
+ }
+}

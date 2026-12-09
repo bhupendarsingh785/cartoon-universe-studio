@@ -1,0 +1,32 @@
+{
+ "id": "video-chunk-order",
+ "topic": "Parallel render me chunk order — alphabetical sort scenes tod deta hai",
+ "type": "fix",
+ "tags": [
+  "video",
+  "render",
+  "parallel",
+  "chunk"
+ ],
+ "context": "30 chunk parallel render + merge",
+ "answer": "video_chunk*.mp4 ko glob karne par chunk10 chunk2 se pehle aata hai. Numeric sort (re.search chunk(\\d+)) zaroori hai warna scenes ulte-pulte ho jaate hain",
+ "how_to_use": "sorted(chunks, key=lambda p: int(re.search(r'chunk(\\d+)', p.name).group(1)))",
+ "limits": [],
+ "pitfalls": [
+  "sorted() default alphabetical hai",
+  "round-robin chunking bhi order todti hai — contiguous slices use karo"
+ ],
+ "alternatives": [],
+ "sources": [
+  {
+   "url": "file://tools/merge_chunks.py",
+   "score": 8,
+   "checked": "2026-12-09"
+  }
+ ],
+ "confidence": "TESTED",
+ "learned": "2026-12-09",
+ "recheck_after": "2027-03-09",
+ "times_used": 1,
+ "last_result": "worked"
+}

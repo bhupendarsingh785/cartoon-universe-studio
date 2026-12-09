@@ -200,6 +200,17 @@
    "cost": "fast",
    "side_effects": "reads only (browser)",
    "healthy": true
+  },
+  "knowledge-base": {
+   "path": "knowledge/",
+   "entry": "tools/kb.py",
+   "kind": "memory",
+   "best_for": "research ke baad permanent card — topic, answer, sources, confidence, recheck date",
+   "limits": "research khud nahi karta; card galat ho to turant theek/delete karna",
+   "cost": "fast",
+   "side_effects": "writes json",
+   "healthy": true,
+   "tests": "4 cards"
   }
  },
  "checker": {

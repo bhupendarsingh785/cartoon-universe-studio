@@ -1,0 +1,31 @@
+{
+ "id": "kokoro-dark-output",
+ "topic": "Kokoro Hindi TTS ka output dabbi (bass-heavy) aata hai",
+ "type": "method",
+ "tags": [
+  "audio",
+  "tts",
+  "kokoro",
+  "eq"
+ ],
+ "context": "astra-awaaz v4, Kokoro Hindi voices",
+ "answer": "Output me 84% energy 500Hz se neeche, 1-4kHz me sirf 3%. EQ lagao: highpass 110, lowshelf 250:-12, eq 2400:+13, eq 5500:+8 -> centroid 341Hz se 1349Hz",
+ "how_to_use": "python tools-astra/eq_fix.py in.mp3 out.mp3",
+ "limits": [
+  "target bands [15,30,30,15,10] poore nahi hote — bass fundamental rehta hai"
+ ],
+ "pitfalls": [],
+ "alternatives": [],
+ "sources": [
+  {
+   "url": "file://tools-astra/eq_fix.py",
+   "score": 8,
+   "checked": "2026-12-09"
+  }
+ ],
+ "confidence": "TESTED",
+ "learned": "2026-12-09",
+ "recheck_after": "2027-03-09",
+ "times_used": 0,
+ "last_result": null
+}

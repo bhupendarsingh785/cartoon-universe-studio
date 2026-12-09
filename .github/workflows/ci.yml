@@ -16,6 +16,11 @@ jobs:
           node-version: "20"
       - name: check (files, syntax, imports)
         run: node tools/check.js
+      - name: knowledge base
+        run: |
+          python3 tools/kb.py index
+          python3 tools/kb.py stale
+          python3 tools/kb.py find "ffmpeg" | head -2
       - name: tool registry
         run: node tools/check_all_tools.js
       - name: edge cases
