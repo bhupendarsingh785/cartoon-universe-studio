@@ -130,12 +130,40 @@ def save_wav(path, x, sr=SR):
     wavfile.write(path, sr, (y * 32767).astype(np.int16))
 
 
-def save_mp3(wav_path, mp3_path, bitrate="192k"):
-    """ffmpeg ho to mp3 bhi bana do (YouTube/WhatsApp ke liye chhoti file)."""
-    if not shutil.which("ffmpeg"):
+def find_ffmpeg():
+    """PATH -> imageio_ffmpeg -> system paths. Phone par ffmpeg PATH me nahi hota."""
+    p = shutil.which("ffmpeg")
+    if p:
+        return p
+    try:
+        from imageio_ffmpeg import get_ffmpeg_exe
+        return get_ffmpeg_exe()
+    except Exception:
+        pass
+    for c in ("/usr/bin/ffmpeg", "/usr/local/bin/ffmpeg", "/opt/homebrew/bin/ffmpeg"):
+        if os.path.exists(c):
+            return c
+    return None
+
+
+# Kokoro ka output dabbi aata hai: 84% energy 500 Hz se neeche, 1-4 kHz me sirf 3%.
+# 16-combo sweep se chuna (centroid 341 Hz -> 1349 Hz). ASTRA ke output par hamesha lagta hai.
+VOICE_EQ = ("highpass=f=110,lowshelf=f=250:g=-12,"
+            "equalizer=f=2400:width_type=o:width=1.5:g=13,"
+            "equalizer=f=5500:width_type=o:width=1.2:g=8,"
+            "acompressor=threshold=-18dB:ratio=2:attack=6:release=150")
+
+
+def save_mp3(wav_path, mp3_path, bitrate="192k", eq=True):
+    """mp3 banao — aur dabbi awaaz ko saaf karo (VOICE_EQ)."""
+    ff = find_ffmpeg()
+    if not ff:
         return False
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", wav_path,
-                    "-codec:a", "libmp3lame", "-b:a", bitrate, mp3_path], check=True)
+    cmd = [ff, "-y", "-loglevel", "error", "-i", wav_path]
+    if eq:
+        cmd += ["-af", VOICE_EQ]
+    cmd += ["-codec:a", "libmp3lame", "-b:a", bitrate, mp3_path]
+    subprocess.run(cmd, check=True)
     return True
 
 

@@ -51,7 +51,7 @@
    ],
    "healthy": true,
    "best_for": "shot list -> frames -> mp4",
-   "limits": "ffmpeg PATH me chahiye; int() truncation se frames girte hain — cumulative round() use karo",
+   "limits": "shots contiguous hone chahiye; chunk numeric sort zaroori; frames cumulative round() se (int() se 4.75s girta hai)",
    "cost": "slow",
    "side_effects": "writes frames + mp4"
   },
@@ -95,7 +95,7 @@
    "tests_entry": "tools-astra/astra-awaaz/tests/test_all.py",
    "eq_fix": "tools-astra/eq_fix.py",
    "best_for": "multi-voice episode — Kokoro TTS, 11 awaaz, CER jaanch",
-   "limits": "kokoro/torch chahiye (CPU); output dabbi hai — eq_fix.py lagao (centroid 341->1349 Hz)",
+   "limits": "kokoro/torch chahiye (CPU); EQ (VOICE_EQ) ab save_mp3 me khud lagta hai",
    "cost": "medium (4.5s audio ~3s)",
    "side_effects": "writes mp3"
   },
@@ -109,7 +109,7 @@
    ],
    "healthy": true,
    "best_for": "asli naap — jaanwar, insaan, gait, gaadi, region, bhav, density",
-   "limits": "JSON badlo to `node tools/gen_data.js` chalana zaroori (warna index.js purana)",
+   "limits": "JSON badlo to `node tools/gen_data.js` chalao; `--check` se pata chalta hai purana hai ya nahi",
    "cost": "fast",
    "side_effects": "reads only"
   },
@@ -165,7 +165,7 @@
    "note": "59 effects, 28 SFX, asli physics (gravity/drag/bounce/sound), CPU only",
    "version": "v2",
    "best_for": "57+ effects video/photo par — aag, bijli, portal, physics sparks, comedy text",
-   "limits": "ffmpeg/ffprobe PATH me nahi ho to fallback chahiye (maine lagaya); AI matte ke liye onnxruntime",
+   "limits": "AI matte ke liye onnxruntime; ffmpeg/ffprobe fallback lagaya hua hai",
    "cost": "medium (CPU)",
    "side_effects": "writes mp4"
   },
@@ -174,7 +174,7 @@
    "entry": "tools/check_visemes.py",
    "kind": "audio-video",
    "best_for": "line text se hoth ki shape (viseme) — 7 shapes, Hindi+English grapheme se",
-   "limits": "heuristic hai, ASR nahi — akshar ko barabar waqt deta hai, asli phoneme timing nahi",
+   "limits": "heuristic hai (ASR nahi), par ab asli audio ki energy se — chup jagah par hoth band rehte hain",
    "cost": "fast",
    "side_effects": "writes json",
    "healthy": true,

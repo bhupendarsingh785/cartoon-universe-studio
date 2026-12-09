@@ -25,7 +25,20 @@ def grapheme_to_viseme(ch):
     if g in SMALL:  return "small"
     return "rest"
 
-def build(text, start_ms, end_ms, min_cue_ms=55):
+def energy_envelope(audio_path, sr=22050, hop_ms=10):
+    """audio ki loudness envelope — kis waqt awaaz hai, kis waqt chup."""
+    import subprocess, numpy as np
+    from imageio_ffmpeg import get_ffmpeg_exe
+    r = subprocess.run([get_ffmpeg_exe(), "-v", "quiet", "-i", str(audio_path),
+                        "-f", "s16le", "-ac", "1", "-ar", str(sr), "-"], capture_output=True)
+    y = np.frombuffer(r.stdout, dtype=np.int16).astype("float32") / 32768
+    hop = int(sr * hop_ms / 1000)
+    n = len(y) // hop
+    env = np.array([float(np.sqrt((y[i*hop:(i+1)*hop] ** 2).mean() + 1e-12)) for i in range(n)])
+    return env, hop_ms
+
+
+def build(text, start_ms, end_ms, min_cue_ms=55, env=None):
     """har akshar ko barabar waqt — v0.2 jaisa"""
     if end_ms <= start_ms:
         raise ValueError(f"end <= start: {start_ms} -> {end_ms}")
@@ -39,15 +52,27 @@ def build(text, start_ms, end_ms, min_cue_ms=55):
         t1 = min(end_ms, start_ms + (i + 1) * step)
         if t1 - t0 < min(min_cue_ms, (end_ms - start_ms) / len(tokens)):
             continue
+        # asli awaaz se: chup jagah par hoth band (NIYAM 3)
+        if env is not None:
+            e0, hop = env
+            i0, i1 = int(t0 / hop), max(int(t0 / hop) + 1, int(t1 / hop))
+            seg = e0[max(0, i0):min(len(e0), i1)]
+            loud = float(seg.max()) if len(seg) else 0.0
+            if loud < 0.012:          # is waqt awaaz hi nahi — munh band
+                continue
         cues.append({"timeMs": round(t0), "endMs": round(t1),
                      "grapheme": tok, "shape": grapheme_to_viseme(tok), "confidence": 0.25})
     return cues
 
-def main(timeline_json, out_json):
+def main(timeline_json, out_json, audio=None):
     d = json.loads(Path(timeline_json).read_text(encoding="utf-8"))
+    env = None
+    if audio and Path(audio).exists():
+        env = energy_envelope(audio)
+        print(f"audio envelope: {len(env[0])} frames ({env[1]} ms hop)")
     lines = []
     for t in d["timeline"]:
-        cues = build(t["text"], int(t["start"] * 1000), int(t["end"] * 1000))
+        cues = build(t["text"], int(t["start"] * 1000), int(t["end"] * 1000), env=env)
         lines.append({"i": t["i"], "who": t["who"],
                       "start": t["start"], "end": t["end"], "cues": cues})
     total = sum(len(l["cues"]) for l in lines)
@@ -60,5 +85,6 @@ def main(timeline_json, out_json):
     return 0
 
 if __name__ == "__main__":
-    a = sys.argv[1:] or ["/tmp/aakhiri-sawaari.json", "stories/visemes.json"]
-    sys.exit(main(a[0], a[1]))
+    a = sys.argv[1:] or ["/tmp/aakhiri-sawaari.json", "stories/visemes.json",
+                         "stories/audio/aakhiri-sawaari.mp3"]
+    sys.exit(main(a[0], a[1], a[2] if len(a) > 2 else None))

@@ -17,6 +17,24 @@ async def _route(r):
         await r.fulfill(path=str(fp), content_type=ct)
     else:
         await r.fulfill(status=404, body="not found")
+def _find_ffmpeg():
+    """PATH -> imageio_ffmpeg -> system paths. Warna phone/GitHub par fail."""
+    import shutil as _sh
+    p = _sh.which("ffmpeg")
+    if p:
+        return p
+    try:
+        from imageio_ffmpeg import get_ffmpeg_exe
+        return get_ffmpeg_exe()
+    except Exception:
+        pass
+    for c in ("/usr/bin/ffmpeg", "/usr/local/bin/ffmpeg", "/opt/homebrew/bin/ffmpeg"):
+        if os.path.exists(c):
+            return c
+    return "ffmpeg"
+
+
+FFMPEG = _find_ffmpeg()
 FPS = int(os.environ.get("FPS", "24"))
 SHOTS = Path(os.environ["SHOTS_JSON"])
 OUT = Path(os.environ.get("OUT", "story.mp4"))
@@ -54,7 +72,7 @@ async def main():
                 await pg.evaluate("t => window.renderFrame(t)", f / FPS)
                 await pg.screenshot(path=str(d / f"f{f:05d}.png"))
             seg = tmp / f"seg{shot['id']:03d}.mp4"
-            subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-framerate", str(FPS),
+            subprocess.run([FFMPEG, "-v", "quiet", "-y", "-framerate", str(FPS),
                             "-i", str(d / "f%05d.png"), "-c:v", "libx264", "-preset", "veryfast",
                             "-crf", "20", "-pix_fmt", "yuv420p", str(seg)], check=True)
             parts.append(str(seg))
@@ -62,7 +80,7 @@ async def main():
             await pg.close()
         await b.close()
     lst = tmp / "list.txt"; lst.write_text("\n".join(f"file '{p}'" for p in parts))
-    subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-f", "concat", "-safe", "0",
+    subprocess.run([FFMPEG, "-v", "quiet", "-y", "-f", "concat", "-safe", "0",
                     "-i", str(lst), "-c", "copy", str(OUT)], check=True)
     print("done:", OUT, OUT.stat().st_size // 1024, "KB", flush=True)
 
