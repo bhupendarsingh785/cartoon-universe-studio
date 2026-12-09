@@ -53,8 +53,14 @@ def main(shots_json, visemes_json, out_json):
         # bolte waqt zoom — warna hoth itne chhote ki dikhte hi nahi
         if sh.get("cam") in (None, "wide", "wide_low"):
             sh["cam"] = "close"
-        cx = target.get("x", 640); cy = target.get("y", 650)
-        sh["zoom"] = 2.6
+        # zoom ka centre = bolne wale ka chehra (scene ka default x = 300 + i*300)
+        try:
+            idx = sh["cast"].index(target)
+        except ValueError:
+            idx = 0
+        cx = target.get("x", 300 + idx * 300)
+        cy = target.get("y", 650)
+        sh["zoom"] = {"x": cx, "y": max(120, cy - 215), "z": 2.6}
         attached += 1
 
     Path(out_json).write_text(json.dumps(shots, ensure_ascii=False, indent=1), encoding="utf-8")
