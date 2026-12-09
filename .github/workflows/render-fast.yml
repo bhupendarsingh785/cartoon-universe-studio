@@ -5,7 +5,7 @@ on:
     inputs:
       shots:
         description: "shot list JSON path"
-        default: "stories/sawaari-shots.json"
+        default: "stories/sawaari-lines.json"
       narration:
         description: "narration mp3 path"
         default: "stories/audio/aakhiri-sawaari.mp3"

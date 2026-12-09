@@ -1,0 +1,3664 @@
+{
+ "total": 592.2,
+ "shots": [
+  {
+   "id": 1,
+   "line": 0,
+   "start": 2.5,
+   "dur": 10.17,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश ने ऑटो का मीटर बंद किया। मीटर वैसे भी टूटा हुआ था — वह ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 2,
+   "line": 1,
+   "start": 12.574,
+   "dur": 8.72,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आज की कमाई उन्नीस सौ रुपये। स्कूल की फीस पंद्रह सौ। बचे चार ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 3,
+   "line": 2,
+   "start": 21.191,
+   "dur": 14.71,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "उसने स्टीयरिंग पर हाथ रखे और बस स्टैंड की खाली सड़क को देखा।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 4,
+   "line": 3,
+   "start": 35.8,
+   "dur": 5.96,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश चौथी तरह का था। वो जिसे घर जाना है, पर जल्दी नहीं।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 5,
+   "line": 4,
+   "start": 41.66,
+   "dur": 17.36,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "घर में बेटी सोती होगी। दरवाज़े पर ताला, चौकी पर चाबी। हर रात",
+   "cast": [
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 6,
+   "line": 5,
+   "start": 58.922,
+   "dur": 16.76,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "औरत बस स्टैंड की बंद दुकान के साये में खड़ी थी। सफ़ेद साड़ी।",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 7,
+   "line": 6,
+   "start": 75.581,
+   "dur": 2.44,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "रमेश ने गाड़ी रोकी।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 8,
+   "line": 7,
+   "start": 77.923,
+   "dur": 2.0,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "कहाँ जाना है?",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 9,
+   "line": 8,
+   "start": 79.765,
+   "dur": 8.13,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "औरत ने पहले उसका चेहरा देखा। फिर बोली, आवाज़ बहुत धीमी थी, ज",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 10,
+   "line": 9,
+   "start": 87.8,
+   "dur": 4.1,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "पुरानी बस्ती। मकान नंबर सत्तावन।",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 11,
+   "line": 10,
+   "start": 91.797,
+   "dur": 15.54,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "रमेश रुका। पुरानी बस्ती। वो इलाका कस्बे के उस पार है जहाँ बी",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 12,
+   "line": 11,
+   "start": 107.234,
+   "dur": 2.14,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "वहाँ तो कोई रहता नहीं,",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 13,
+   "line": 12,
+   "start": 109.277,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "मैं रहती हूँ।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 14,
+   "line": 13,
+   "start": 110.94,
+   "dur": 4.95,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "औरत अंदर बैठ गई। इतनी हल्की कि ऑटो हिला भी नहीं।",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 15,
+   "line": 14,
+   "start": 115.793,
+   "dur": 13.55,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "कस्बे से निकलते ही सड़क काली पड़ जाती है। दोनों तरफ़ खेत, बी",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 16,
+   "line": 15,
+   "start": 129.249,
+   "dur": 19.16,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "रमेश ने शीशे में देखा। औरत पीछे बैठी थी, हाथ गोद में, आँखें ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    },
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 17,
+   "line": 16,
+   "start": 148.313,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "आप अकेली?",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    },
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 18,
+   "line": 17,
+   "start": 150.076,
+   "dur": 6.58,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "रमेश ने पूछा। बात करने की आदत नहीं थी, पर चुप्पी से बचने के ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 19,
+   "line": 18,
+   "start": 156.555,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "इतनी रात को?",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 20,
+   "line": 19,
+   "start": 158.317,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "मुझे देर हो गई।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 21,
+   "line": 20,
+   "start": 160.087,
+   "dur": 12.92,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "फिर चुप्पी। पंद्रह मिनट तक सिर्फ़ इंजन की आवाज़। रमेश ने रेड",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 22,
+   "line": 21,
+   "start": 172.91,
+   "dur": 2.27,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "उसने रेडियो बंद कर दिया।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 23,
+   "line": 22,
+   "start": 175.085,
+   "dur": 15.21,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "पुरानी बस्ती का मोड़ आया। रमेश ने गाड़ी धीमी की। वहाँ बिजली ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 24,
+   "line": 23,
+   "start": 190.196,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "यहाँ कुआँ था?",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 25,
+   "line": 24,
+   "start": 191.948,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "है,",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 26,
+   "line": 25,
+   "start": 193.041,
+   "dur": 2.38,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "बंद कर दिया। पर है।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 27,
+   "line": 26,
+   "start": 195.319,
+   "dur": 10.33,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "ऑटो के हेडलाइट में एक पुराना मकान दिखा। या जो बचा था उसका — ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 28,
+   "line": 27,
+   "start": 205.548,
+   "dur": 3.44,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश ने गाड़ी रोकी। यही है? हाँ।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 29,
+   "line": 28,
+   "start": 208.89,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "किराया।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 30,
+   "line": 29,
+   "start": 210.264,
+   "dur": 3.03,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "वह उतरने लगी। रमेश ने कहा",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 31,
+   "line": 30,
+   "start": 213.198,
+   "dur": 15.58,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "औरत ने हाथ बढ़ाया। हथेली में सिक्के थे — चाँदी के, जो अब नही",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 32,
+   "line": 31,
+   "start": 228.673,
+   "dur": 4.5,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश ने देखा और कुछ नहीं कहा। उसने सिक्के लिए।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 33,
+   "line": 32,
+   "start": 233.068,
+   "dur": 6.49,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आप रुकिए। मैं अंदर से अपनी माँ की तस्वीर ले आऊँ। देर नहीं लग",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 34,
+   "line": 33,
+   "start": 239.457,
+   "dur": 3.19,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "जल्दी कीजिए। वह गई।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 35,
+   "line": 34,
+   "start": 242.549,
+   "dur": 4.5,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश ने इंजन बंद किया। ठंड अंदर आ गई।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 36,
+   "line": 35,
+   "start": 246.945,
+   "dur": 3.27,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "एक मिनट। दो मिनट। पाँच मिनट।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 37,
+   "line": 36,
+   "start": 250.12,
+   "dur": 5.0,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "उसने हॉर्न मारा। आवाज़ दूर तक गई और लौटी नहीं।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 38,
+   "line": 37,
+   "start": 255.023,
+   "dur": 10.78,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "उसने गाड़ी से उतरकर देखा। जली हुई दीवार, खुला आँगन, और आँगन ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 39,
+   "line": 38,
+   "start": 265.699,
+   "dur": 2.02,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कोई जवाब नहीं।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 40,
+   "line": 39,
+   "start": 267.624,
+   "dur": 9.73,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "वह अंदर गया। ज़मीन पर ईंटें बिखरी थीं, कोई चप्पल नहीं, कोई प",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 41,
+   "line": 40,
+   "start": 277.255,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "फिर उसने देखा।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 42,
+   "line": 41,
+   "start": 278.86,
+   "dur": 13.19,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "दीवार पर, जले हुए प्लास्टर के नीचे, एक तस्वीर टँगी थी। शादी ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 43,
+   "line": 42,
+   "start": 291.945,
+   "dur": 6.53,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "तस्वीर के नीचे तारीख़ लिखी थी — **14 दिसंबर 1998**।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 44,
+   "line": 43,
+   "start": 298.37,
+   "dur": 6.49,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश ने अपनी जेब में हाथ डाला। सिक्के निकाले। सब पर वही साल ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 45,
+   "line": 44,
+   "start": 304.755,
+   "dur": 13.27,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "और तभी उसे याद आया — बचपन में माँ कहती थी, इस बस्ती में आग ल",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 46,
+   "line": 45,
+   "start": 317.921,
+   "dur": 6.54,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश भागा। ऑटो स्टार्ट नहीं हुआ। तीन बार। चौथी बार में हुआ।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 47,
+   "line": 46,
+   "start": 324.363,
+   "dur": 15.5,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "वह पूरी रात गाड़ी दौड़ाता रहा। कस्बा आया, बाज़ार आया, अपना घ",
+   "cast": [
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 48,
+   "line": 47,
+   "start": 339.762,
+   "dur": 2.77,
+   "world": "room",
+   "time": "day",
+   "weather": "clear",
+   "desc": "सुबह उसने ऑटो साफ़ किया।",
+   "cast": [
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 49,
+   "line": 48,
+   "start": 342.437,
+   "dur": 11.5,
+   "world": "room",
+   "time": "day",
+   "weather": "clear",
+   "desc": "पिछली सीट पर, जहाँ वह औरत बैठी थी, कुछ नहीं था। बस एक चीज़ थ",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 50,
+   "line": 49,
+   "start": 353.833,
+   "dur": 5.65,
+   "world": "room",
+   "time": "day",
+   "weather": "clear",
+   "desc": "रमेश ने उसे हाथ से नहीं छुआ। उसने पानी डाला और साफ़ कर दिया।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 51,
+   "line": 50,
+   "start": 359.384,
+   "dur": 3.28,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "अगली रात वह ग्यारह बजे घर चला गया।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 52,
+   "line": 51,
+   "start": 362.568,
+   "dur": 9.69,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "पर दूसरी रात, फिर देर हो गई। बेटी की फीस का इंतज़ार करती आँख",
+   "cast": [
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 53,
+   "line": 52,
+   "start": 372.161,
+   "dur": 4.72,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "बारह बजे एक आदमी आया — सफ़ेद कुर्ता, हाथ में बैग।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 54,
+   "line": 53,
+   "start": 376.776,
+   "dur": 4.25,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "पुरानी बस्ती। मकान नंबर सत्तावन।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 55,
+   "line": 54,
+   "start": 380.921,
+   "dur": 6.47,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश ने उसका चेहरा देखा। अनजान था। पर आवाज़ में वही धीमापन थ",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 56,
+   "line": 55,
+   "start": 387.295,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "वहाँ कोई नहीं रहता,",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 57,
+   "line": 56,
+   "start": 388.975,
+   "dur": 2.0,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "मुझे पता है,",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 58,
+   "line": 57,
+   "start": 390.496,
+   "dur": 6.97,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "मैं उसका पति हूँ। बीस साल से हर साल इस दिन जाता हूँ। आज पहली",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 59,
+   "line": 58,
+   "start": 397.366,
+   "dur": 2.61,
+   "world": "gaon2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "रमेश ने इंजन स्टार्ट किया।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 60,
+   "line": 59,
+   "start": 399.874,
+   "dur": 13.63,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रास्ते में आदमी ने बताया — वह उस रात शहर में था। फ़ोन नहीं थ",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 61,
+   "line": 60,
+   "start": 413.405,
+   "dur": 2.77,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "वो बाहर निकलने की कोशिश कर रही थी,",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 62,
+   "line": 61,
+   "start": 416.074,
+   "dur": 2.47,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "दरवाज़ा बाहर से बंद था।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 63,
+   "line": 62,
+   "start": 418.444,
+   "dur": 2.44,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश कुछ नहीं बोला।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 64,
+   "line": 63,
+   "start": 420.786,
+   "dur": 10.81,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "वहाँ पहुँचे। आदमी उतरा। दस मिनट रहा। लौटा तो हाथ में एक जली ",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 65,
+   "line": 64,
+   "start": 431.498,
+   "dur": 2.58,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आपने इसे पहले देखा है?",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 66,
+   "line": 65,
+   "start": 433.975,
+   "dur": 5.76,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश ने देखा। सफ़ेद साड़ी। सीधे कंघी किए बाल।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 67,
+   "line": 66,
+   "start": 439.63,
+   "dur": 2.0,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "नहीं,",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 68,
+   "line": 67,
+   "start": 440.687,
+   "dur": 4.45,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "और यह पहली बार था जब उसने अपनी ज़िंदगी में झूठ बोला।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 69,
+   "line": 68,
+   "start": 445.035,
+   "dur": 2.0,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कितना?",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 70,
+   "line": 69,
+   "start": 446.504,
+   "dur": 2.76,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "किराया लेते वक़्त आदमी ने पूछा",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 71,
+   "line": 70,
+   "start": 449.161,
+   "dur": 2.0,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कुछ नहीं,",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 72,
+   "line": 71,
+   "start": 450.396,
+   "dur": 2.38,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आज रात गाड़ी खाली है।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 73,
+   "line": 72,
+   "start": 452.677,
+   "dur": 3.71,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "आदमी उतरा और अंधेरे में चला गया।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 74,
+   "line": 73,
+   "start": 456.289,
+   "dur": 9.32,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रमेश ने गाड़ी घुमाई। तभी शीशे में कुछ दिखा — पिछली सीट पर, ब",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 75,
+   "line": 74,
+   "start": 465.507,
+   "dur": 3.37,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "उसने गाड़ी रोकी और पीछे मुड़कर देखा।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 76,
+   "line": 75,
+   "start": 468.777,
+   "dur": 2.11,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "सीट खाली थी।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 77,
+   "line": 76,
+   "start": 470.786,
+   "dur": 10.3,
+   "world": "room",
+   "time": "night",
+   "weather": "fog",
+   "desc": "पर ऑटो की छत पर, हल्की-सी, कोई चीज़ थी — जले हुए काग़ज़ का ए",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 78,
+   "line": 77,
+   "start": 480.985,
+   "dur": 8.9,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "clear",
+   "desc": "सुबह रमेश ने ऑटो धोया। फिर बेटी को स्कूल छोड़ा। फिर बस स्टैं",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails"
+    },
+    {
+     "name": "चाचा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#e07b39",
+     "skin": "#b0744e",
+     "hairStyle": "bald_edge",
+     "glasses": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 79,
+   "line": 78,
+   "start": 489.787,
+   "dur": 3.61,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "चाचा, मुझे रात की ड्यूटी नहीं चाहिए।",
+   "cast": [
+    {
+     "name": "चाचा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#e07b39",
+     "skin": "#b0744e",
+     "hairStyle": "bald_edge",
+     "glasses": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 80,
+   "line": 79,
+   "start": 493.296,
+   "dur": 2.11,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "पैसे कम पड़ेंगे।",
+   "cast": [
+    {
+     "name": "चाचा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#e07b39",
+     "skin": "#b0744e",
+     "hairStyle": "bald_edge",
+     "glasses": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 81,
+   "line": 80,
+   "start": 495.305,
+   "dur": 2.49,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कम पड़ेंगे, पर ठीक है।",
+   "cast": [
+    {
+     "name": "चाचा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#e07b39",
+     "skin": "#b0744e",
+     "hairStyle": "bald_edge",
+     "glasses": true
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 82,
+   "line": 81,
+   "start": 497.691,
+   "dur": 6.83,
+   "world": "room",
+   "time": "day",
+   "weather": "clear",
+   "desc": "वह दिन में गाड़ी चलाने लगा। कमाई कम हुई, पर घर वक़्त पर पहुँ",
+   "cast": [
+    {
+     "name": "चाचा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#e07b39",
+     "skin": "#b0744e",
+     "hairStyle": "bald_edge",
+     "glasses": true
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 83,
+   "line": 82,
+   "start": 504.417,
+   "dur": 11.84,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कभी-कभी रात को, जब वह देर से लौटता, तो सड़क के किनारे किसी औ",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 84,
+   "line": 83,
+   "start": 516.158,
+   "dur": 4.39,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "पापा, आप रात में गाड़ी क्यों नहीं चलाते?",
+   "cast": [
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 85,
+   "line": 84,
+   "start": 520.446,
+   "dur": 2.24,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "एक बार बेटी ने पूछा",
+   "cast": [
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 86,
+   "line": 85,
+   "start": 522.588,
+   "dur": 6.95,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "रात में कुछ लोग ऐसे मिलते हैं जिन्हें सिर्फ़ एक बार छोड़ना च",
+   "cast": [
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 87,
+   "line": 86,
+   "start": 529.434,
+   "dur": 6.54,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "बेटी समझी नहीं। पर वह हँसी, और रमेश को लगा कि यही काफ़ी है।",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "बेटी",
+     "gender": "f",
+     "age": "child",
+     "outfit": "school_f",
+     "top": "#f4f4f0",
+     "skin": "#e2a982",
+     "hairStyle": "pigtails"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 88,
+   "line": 87,
+   "start": 535.877,
+   "dur": 13.17,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "- कहानी में **दो ही आवाज़ें** चाहिए — रमेश (थका, धीमा, 40-45",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 89,
+   "line": 88,
+   "start": 548.943,
+   "dur": 7.62,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "- **डर आवाज़ से आए, चीख से नहीं।** औरत की आवाज़ पर हल्का rev",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 90,
+   "line": 89,
+   "start": 556.466,
+   "dur": 12.78,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "- माहौल: ऑटो का इंजन, टूटी सड़क, झींगुर, दूर कुत्ता, हवा, और",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [
+    {
+     "type": "dog",
+     "x": 800,
+     "y": 640,
+     "action": "stand"
+    }
+   ],
+   "effects": [],
+   "crowd": 0
+  },
+  {
+   "id": 91,
+   "line": 90,
+   "start": 569.142,
+   "dur": 11.57,
+   "world": "gaon2",
+   "time": "night",
+   "weather": "fog",
+   "desc": "- सबसे ज़रूरी शॉट: **तस्वीर पर तारीख़ 14 दिसंबर 1998** और **",
+   "cast": [
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true
+    },
+    {
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0
+  }
+ ]
+}
