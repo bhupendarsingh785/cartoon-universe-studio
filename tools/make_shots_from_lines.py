@@ -30,6 +30,16 @@ WORDS = {
     # samay
     "रात": ("time", "night"), "सुबह": ("time", "day"), "दिन": ("time", "day"),
     "शाम": ("time", "evening"), "अंधेर": ("time", "night"),
+    # --- "कमरा नंबर नौ" ke liye ---
+    "लॉज": ("world", "shehar2"), "होटल": ("world", "shehar2"), "शहर": ("world", "shehar2"),
+    "कमरा": ("world", "room"), "सीढ़ी": ("world", "room"), "गलियारा": ("world", "room"),
+    "दरवाज़ा": ("prop", "frame"), "दरवाज़े": ("prop", "frame"),
+    "खिड़की": ("prop", "frame"), "आईना": ("prop", "mirror"),
+    "मेज़": ("prop", "table"), "पलंग": ("prop", "charpai"), "कुर्सी": ("prop", "chair"),
+    "चाबी": ("prop", "radio"), "रजिस्टर": ("prop", "table"),
+    "बत्ती": ("effect", "torch"), "दीया": ("effect", "diyas"),
+    "बारिश": ("weather", "rain"), "बरसात": ("weather", "rain"),
+    "परछाई": ("effect", "smoke"), "धुआँ": ("effect", "smoke"),
 }
 
 # kirdaar
@@ -39,11 +49,15 @@ PEOPLE = {
     "आदमी": ("aadmi", dict(name="आदमी", gender="m", age="adult", outfit="kurta", top="#f1ede3", skin="#cf9068", hairStyle="short", mustache=True)),
     "बेटी": ("beti", dict(name="बेटी", gender="f", age="child", outfit="school_f", top="#f4f4f0", skin="#e2a982", hairStyle="pigtails")),
     "चाचा": ("chacha", dict(name="चाचा", gender="m", age="elder", outfit="kurta", top="#e07b39", skin="#b0744e", hairStyle="bald_edge", glasses=True)),
+    # "कमरा नंबर नौ"
+    "विनोद": ("vinod", dict(name="विनोद", gender="m", age="adult", outfit="shirt_pants", top="#4a5568", bottom="#2d3748", skin="#b07a52", hairStyle="short")),
+    "बूढ़ा": ("buddha", dict(name="बूढ़ा", gender="m", age="elder", outfit="kurta", top="#d9cbb0", skin="#a07048", hairStyle="bald_edge", glasses=True)),
+    "बूढ़े": ("buddha", dict(name="बूढ़ा", gender="m", age="elder", outfit="kurta", top="#d9cbb0", skin="#a07048", hairStyle="bald_edge", glasses=True)),
 }
 
 def parse_line(text):
     """line me kya hai"""
-    got = {"world": None, "time": None, "objects": [], "cast": [], "effects": [], "animals": []}
+    got = {"world": None, "time": None, "weather": None, "objects": [], "cast": [], "effects": [], "animals": []}
     for word, (kind, val) in WORDS.items():
         if word in text:
             if kind == "world" and not got["world"]:
@@ -58,6 +72,8 @@ def parse_line(text):
                 got["objects"].append({"kind": "prop", "preset": val, "x": 700, "y": 620})
             elif kind == "effect":
                 got["effects"].append({"type": val, "x": 600, "y": 620})
+            elif kind == "weather":
+                got["weather"] = val
             elif kind == "animal":
                 got["animals"].append({"type": val, "x": 800, "y": 640, "action": "stand"})
     for name, (key, look) in PEOPLE.items():
@@ -107,7 +123,8 @@ def build(timeline_json, story_json, out_json):
             "line": i,
             "start": t["start"],
             "dur": round(dur, 2),
-            "world": world, "time": time, "weather": "fog" if time == "night" else "clear",
+            "world": world, "time": time,
+            "weather": got["weather"] or ("fog" if time == "night" else "clear"),
             "desc": text[:60],
             "cast": cast,
             "objects": objs,

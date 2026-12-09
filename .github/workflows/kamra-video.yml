@@ -1,0 +1,105 @@
+name: kamra nau video
+
+on:
+  workflow_dispatch:
+    inputs:
+      shots:
+        description: "shot list JSON path"
+        default: "stories/kamra-render.json"
+      narration:
+        description: "narration mp3 path"
+        default: "stories/audio/kamra-nau.mp3"
+      chunks:
+        description: "kitne parallel job"
+        default: "30"
+      fps:
+        description: "fps (12 preview / 24 standard / 30 high)"
+        default: "24"
+      out:
+        description: "final file ka naam"
+        default: "kamra-nau.mp4"
+  push:
+    paths: [".kamra-video-trigger"]
+
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    outputs:
+      n: ${{ steps.p.outputs.n }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          N="${{ github.event.inputs.chunks || '30' }}"
+          python tools/plan_chunks.py "${{ github.event.inputs.shots || 'stories/kamra-render.json' }}" "$N"
+          echo "n=$N" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunks
+          path: /tmp/chunks/*.json
+
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: chunks
+          path: /tmp/chunks
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q playwright numpy imageio-ffmpeg
+          python -m playwright install --with-deps chromium
+      - name: render chunk ${{ matrix.i }}
+        run: |
+          python tools/serve.py 8732 &
+          sleep 2
+          SHOTS_JSON=/tmp/chunks/chunk${{ matrix.i }}.json FPS=${{ github.event.inputs.fps || '24' }} \
+            OUT=video_chunk${{ matrix.i }}.mp4 python plus2/tools/render_plus2.py
+          ls -la video_chunk${{ matrix.i }}.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rendered-${{ matrix.i }}
+          path: video_chunk${{ matrix.i }}.mp4
+          if-no-files-found: error
+
+  merge:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy imageio-ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rendered-*
+          path: /tmp/chunks
+          merge-multiple: true
+      - name: merge + audio
+        env:
+          SHOTS_JSON: ${{ github.event.inputs.shots || 'stories/kamra-render.json' }}
+          NARRATION: ${{ github.event.inputs.narration || 'stories/audio/kamra-nau.mp3' }}
+          FINAL: ${{ github.event.inputs.out || 'kamra-nau.mp4' }}
+          CHUNK_DIR: /tmp/chunks
+        run: |
+          ls -la /tmp/chunks
+          python tools/merge_chunks.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-video
+          path: "*.mp4"
+          if-no-files-found: error
