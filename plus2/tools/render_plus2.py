@@ -45,7 +45,10 @@ async def main():
             if not n_obj:
                 print(f"  shot {shot['id']}: koi object nahi, skip", flush=True)
                 await pg.close(); continue
-            n = max(1, int(FPS * float(shot["dur"])))
+            # cumulative frames — rounding error jama na ho (NIYAM 1: audio hi ghadi hai)
+            st = float(shot.get("start", 0.0))
+            en = st + float(shot["dur"])
+            n = max(1, int(round(en * FPS)) - int(round(st * FPS)))
             d = tmp / f"s{shot['id']:03d}"; d.mkdir(exist_ok=True)
             for f in range(n):
                 await pg.evaluate("t => window.renderFrame(t)", f / FPS)
