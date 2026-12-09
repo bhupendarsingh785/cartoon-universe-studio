@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""Visemes ko shots ke cast me jodo — sirf bolne wale ko.
+
+NIYAM 3: jo kirdaar bol raha hai, sirf usi ke hoth hilen, theek us frame se.
+"""
+import json, sys
+from pathlib import Path
+
+def main(shots_json, visemes_json, out_json):
+    shots = json.loads(Path(shots_json).read_text(encoding="utf-8"))
+    vis = json.loads(Path(visemes_json).read_text(encoding="utf-8"))
+    by_line = {l["i"]: l for l in vis["data"]}
+
+    attached = 0
+    for sh in shots["shots"]:
+        li = sh.get("line")
+        if li is None or li not in by_line:
+            continue
+        line = by_line[li]
+        # cue ka ABSOLUTE waqt minus SHOT ka absolute start = shot ke andar ka waqt
+        off = sh["start"]
+        cues = []
+        for c in line["cues"]:
+            t0 = c["timeMs"] / 1000.0 - off
+            t1 = c["endMs"] / 1000.0 - off
+            if t1 <= 0 or t0 >= sh["dur"]:
+                continue
+            cues.append({"t0": max(0.0, round(t0, 3)),
+                         "t1": min(sh["dur"], round(t1, 3)),
+                         "shape": c["shape"]})
+        if not cues:
+            continue
+        # sirf bolne wale kirdaar par
+        speaker = line["who"]
+        # speaker key -> screen naam
+        ALIAS = {"ramesh": "रमेश", "aurat": "औरत", "aadmi": "आदमी",
+                 "beti": "बेटी", "chacha": "चाचा", "narrator": None}
+        want = ALIAS.get(speaker, speaker)
+        target = None
+        for c in sh.get("cast", []):
+            if want and c.get("name") == want:
+                target = c
+                break
+        if target is None and want is None:
+            # narrator — koi bhi cast member jise bolna hai (scene me maujood)
+            if sh.get("cast"):
+                target = sh["cast"][0]
+        if target is None and sh.get("cast"):
+            target = sh["cast"][0]   # narrator line — pahla kirdaar (jo scene me hai)
+        if target is None:
+            continue
+        target["visemes"] = cues
+        attached += 1
+
+    Path(out_json).write_text(json.dumps(shots, ensure_ascii=False, indent=1), encoding="utf-8")
+    total = sum(len(c.get("visemes", [])) for sh in shots["shots"] for c in sh.get("cast", []))
+    print(f"shots: {len(shots['shots'])} | viseme wale: {attached} | cues: {total} -> {out_json}")
+    return 0
+
+if __name__ == "__main__":
+    a = sys.argv[1:] or ["stories/sawaari-final.json", "stories/visemes.json", "stories/sawaari-viseme.json"]
+    sys.exit(main(a[0], a[1], a[2]))

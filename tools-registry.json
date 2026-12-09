@@ -168,6 +168,38 @@
    "limits": "ffmpeg/ffprobe PATH me nahi ho to fallback chahiye (maine lagaya); AI matte ke liye onnxruntime",
    "cost": "medium (CPU)",
    "side_effects": "writes mp4"
+  },
+  "lipsync": {
+   "path": "tools/",
+   "entry": "tools/make_visemes.py",
+   "kind": "audio-video",
+   "best_for": "line text se hoth ki shape (viseme) — 7 shapes, Hindi+English grapheme se",
+   "limits": "heuristic hai, ASR nahi — akshar ko barabar waqt deta hai, asli phoneme timing nahi",
+   "cost": "fast",
+   "side_effects": "writes json",
+   "healthy": true,
+   "version": "v0.2",
+   "tests": "4651 cues / 239 shots"
+  },
+  "world-catalog": {
+   "path": "src/modules/worlds/",
+   "entry": "src/modules/worlds/world-catalog.js",
+   "kind": "data",
+   "best_for": "60 building, 20 vehicle, 40 animal, 30 environment ke catalogue record",
+   "limits": "catalogue records hain, bane hue illustrated assets nahi",
+   "cost": "fast",
+   "side_effects": "reads only",
+   "healthy": true
+  },
+  "audio-studio": {
+   "path": "src/modules/audio/",
+   "entry": "src/modules/audio/audio-studio.js",
+   "kind": "audio",
+   "best_for": "browser me audio import, waveform, transcript, speaker mapping, viseme cues",
+   "limits": "audio bytes sirf session me — reload par dobara import karna padta hai",
+   "cost": "fast",
+   "side_effects": "reads only (browser)",
+   "healthy": true
   }
  },
  "checker": {

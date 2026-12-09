@@ -323,7 +323,18 @@ function drawHeadSide(ctx, P, D, c, ow, st, fem) {
   const talking = st.mode === "talk" || st.talking;
   const mx = hx + r * 0.7, my = hy + r * 0.5;
   ctx.strokeStyle = "#6b2a22"; ctx.lineWidth = Math.max(1, ow * 0.9);
-  if (talking) { const m = mouthAmt(st.t); ellipse(ctx, mx, my, r * 0.11, r * (0.03 + 0.1 * m)); paint(ctx, "#5a1e1a", ow * 0.6); }
+  if (st.viseme) {
+    // 7 viseme shapes (v0.2 pack se) — bolte waqt akshar ke hisaab se munh
+    const V = st.viseme;
+    if (V === "closed") { ctx.beginPath(); ctx.moveTo(mx - r * 0.10, my); ctx.lineTo(mx + r * 0.08, my); ctx.lineWidth = Math.max(1.5, ow * 1.2); ctx.strokeStyle = "#6b2a22"; ctx.stroke(); }
+    else if (V === "teeth") { ellipse(ctx, mx, my, r * 0.10, r * 0.05); paint(ctx, "#5a1e1a", ow * 0.6); ctx.fillStyle = "#f4f1ea"; ctx.fillRect(mx - r * 0.08, my - r * 0.045, r * 0.16, r * 0.03); }
+    else if (V === "round") { ellipse(ctx, mx, my, r * 0.07, r * 0.08); paint(ctx, "#5a1e1a", ow * 0.6); }
+    else if (V === "open") { ellipse(ctx, mx, my, r * 0.10, r * 0.13); paint(ctx, "#5a1e1a", ow * 0.6); }
+    else if (V === "wide") { ellipse(ctx, mx, my, r * 0.15, r * 0.05); paint(ctx, "#5a1e1a", ow * 0.6); }
+    else if (V === "small") { ellipse(ctx, mx, my, r * 0.09, r * 0.04); paint(ctx, "#5a1e1a", ow * 0.6); }
+    else { ellipse(ctx, mx, my, r * 0.10, r * 0.02); paint(ctx, "#5a1e1a", ow * 0.4); }
+  }
+  else if (talking) { const m = mouthAmt(st.t); ellipse(ctx, mx, my, r * 0.11, r * (0.03 + 0.1 * m)); paint(ctx, "#5a1e1a", ow * 0.6); }
   else if (E.mouth === "smile" || E.mouth === "grin") { ctx.beginPath(); ctx.arc(mx - r * 0.05, my - r * 0.1, r * 0.15, 0.25 * Math.PI, 0.75 * Math.PI); ctx.stroke(); }
   else if (E.mouth === "frown") { ctx.beginPath(); ctx.arc(mx - r * 0.05, my + r * 0.1, r * 0.13, 1.25 * Math.PI, 1.75 * Math.PI); ctx.stroke(); }
   else if (E.mouth === "o") { ellipse(ctx, mx, my, r * 0.07, r * 0.1); paint(ctx, "#5a1e1a", ow * 0.6); }

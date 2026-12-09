@@ -201,6 +201,15 @@ function genRows(rowKind, r, span, time) {
 }
 
 // ---------------- scene banao
+// viseme cue dhoondo — line ke andar ka waqt
+function visemeAt(cues, t) {
+  // cues: [{t0, t1, shape}] line ke andar (second)
+  for (const c of cues) {
+    if (t >= c.t0 && t < c.t1) return c.shape;
+  }
+  return null;
+}
+
 export function buildScenePlus2(shot) {
   const seed = (shot.seed ?? 0) + hashStr(`${shot.id ?? ""}${shot.world}`);
   const r = rng(seed);
@@ -231,6 +240,8 @@ export function buildScenePlus2(shot) {
   }
   cast.forEach((c, i) => {
     const look = makePerson(rng(hashStr(c.name || `c${i}`) + (c.seed || 0)), { age: "adult", ...c });
+    // makePerson naye fields chhod deta hai — visemes (hoth) wapas jodo
+    if (c.visemes) look.visemes = c.visemes;
     const y = c.y ?? (Wd.interior ? 660 : 650);
     let x = c.x ?? (300 + i * 300);
     let dir = c.dir ?? (c.flip ? -1 : x < W / 2 ? 1 : -1);
@@ -455,7 +466,12 @@ export function drawSceneFramePlus2(ctx, S, t) {
         let pose = poseOf(st.act, st.u, o);
         if (st.blendFrom) pose = blendPose(poseOf(st.blendFrom.act, st.blendFrom.u, o), pose, st.u / 0.3);
         draw = () => drawPosed(ctx, look, sx, e.y, H, pose, t, o);
-      } else draw = () => { drawPerson(ctx, e.look, sx, e.y, H, { mode: st.mode, dir: st.dir, phase: st.phase, t: t + (e.look.blink || 0) * 0.1 }); if (rainy) umbrella(ctx, sx, e.y, H, st.dir, e.look.top, t, wind); };
+      } else draw = () => {
+        // NIYAM 3: viseme — jo bol raha hai sirf usi ka munh, aur uske akshar ki shape
+        const vs = e.look.visemes ? visemeAt(e.look.visemes, t) : null;
+        drawPerson(ctx, e.look, sx, e.y, H, { mode: vs ? "talk" : st.mode, dir: st.dir, phase: st.phase, t: t + (e.look.blink || 0) * 0.1, viseme: vs });
+        if (rainy) umbrella(ctx, sx, e.y, H, st.dir, e.look.top, t, wind);
+      };
     } else if (e.kind === "animal") {
       const T = ANIMAL_TYPES[e.type];
       const moving = e.action === "walk" || e.action === "run" || e.action === "trot";
