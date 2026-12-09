@@ -19,8 +19,8 @@
  "alternatives": [],
  "sources": [
   {
-   "url": "file://tools/merge_chunks.py",
-   "score": 8,
+   "url": "https://trac.ffmpeg.org/wiki/Concatenate",
+   "score": 6,
    "checked": "2026-12-09"
   }
  ],

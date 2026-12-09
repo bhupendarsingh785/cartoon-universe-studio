@@ -28,7 +28,24 @@ DONE WHEN    : <kaun sa jawab mile to gap band>
 aur uska max resolution kitna hai" = accha.
 
 ### 3. Pehle apni knowledge base dekho
-Web search se pehle `python tools/kb.py find "<topic>"`. Card fresh hai to **use karo, research nahi**.
+Web search se pehle `python tools/kb.py search "<topic>"`. Card fresh hai to **use karo, research nahi**.
+
+**KB commands** (`tools/kb.py`, 642 lines, sirf stdlib — phone par bhi chalta hai):
+| Command | Kya |
+|---|---|
+| `init` | knowledge/ taiyaar karo |
+| `add card.json` / `add -` | card daalo (stdin se bhi) |
+| `ingest report.md` | report me se saare ```json card block nikaal kar daalo |
+| `search "..." -n 5` | **BM25 ranking** (k1=1.5, b=0.75) + confidence/freshness/use se adjust |
+| `get <id>` | poora card |
+| `used <id> --result worked\|failed` | istemal ka record; failed = UNRESOLVED |
+| `update <id> answer="..."` | field badlo |
+| `stale` | purane card |
+| `check` | validation (asli http URL, CONFIRMED ko 2 source) |
+| `stats` | kul kitne, kaun se type, kitne purane |
+| `delete <id>` / `restore <id>` | `_trash/` me jaata hai — wapas aa sakta hai |
+
+`log.jsonl` — har badlav ka record. `.lock` — write lock (commit nahi karna).
 
 ### 4. Effort ka paimana (L0-L3)
 | Level | Kab | Kaun | Calls |

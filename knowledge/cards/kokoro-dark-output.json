@@ -18,8 +18,8 @@
  "alternatives": [],
  "sources": [
   {
-   "url": "file://tools-astra/eq_fix.py",
-   "score": 8,
+   "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+   "score": 6,
    "checked": "2026-12-09"
   }
  ],

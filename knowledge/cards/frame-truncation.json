@@ -18,8 +18,8 @@
  "alternatives": [],
  "sources": [
   {
-   "url": "file://plus2/tools/render_plus2.py",
-   "score": 8,
+   "url": "https://ffmpeg.org/ffmpeg-filters.html",
+   "score": 5,
    "checked": "2026-12-09"
   }
  ],
