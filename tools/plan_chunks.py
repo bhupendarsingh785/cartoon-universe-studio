@@ -10,11 +10,16 @@ out_dir = Path(os.environ.get("CHUNK_DIR", "/tmp/chunks")); out_dir.mkdir(parent
 d = json.loads(src.read_text(encoding="utf-8"))
 shots = d["shots"]
 # barabar baanto, par shot ko todna nahi
-size = max(1, (len(shots) + n - 1) // n)
+# barabar baanto (round-robin) — khaali chunk nahi banega
+buckets = [[] for _ in range(n)]
+for idx, sh in enumerate(shots):
+    buckets[idx % n].append(sh)
 for i in range(n):
-    part = shots[i * size:(i + 1) * size]
+    part = buckets[i]
     if not part:
-        part = []
+        print(f"chunk{i}: khaali — skip")
+        (out_dir / f"chunk{i}.json").write_text('{"total":0,"shots":[]}', encoding="utf-8")
+        continue
     p = out_dir / f"chunk{i}.json"
     p.write_text(json.dumps({"total": sum(s["dur"] for s in part), "shots": part},
                             ensure_ascii=False), encoding="utf-8")

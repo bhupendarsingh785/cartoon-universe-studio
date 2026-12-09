@@ -18,6 +18,8 @@ def dur_of(f):
     except Exception: return 0.0
 
 def main():
+    # khaali/missing chunk chhod do (0 shot wale)
+    CHUNKS = [c for c in CHUNKS if c.stat().st_size > 5000]
     if not CHUNKS:
         print("koi chunk nahi mila"); sys.exit(1)
     print("chunks:", [c.name for c in CHUNKS])
