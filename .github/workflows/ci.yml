@@ -16,6 +16,12 @@ jobs:
           node-version: "20"
       - name: check (files, syntax, imports)
         run: node tools/check.js
+      - name: system audit (18 tools)
+        run: python3 tools/audit.py --fast
+      - name: physics formulas
+        run: python3 tools/check_physics.py
+      - name: viseme cues
+        run: python3 tools/check_visemes.py
       - name: knowledge base
         run: |
           python3 tools/test_kb.py

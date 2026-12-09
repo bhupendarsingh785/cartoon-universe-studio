@@ -25,9 +25,11 @@ def main(shots_json, visemes_json, out_json):
             t1 = c["endMs"] / 1000.0 - off
             if t1 <= 0 or t0 >= sh["dur"]:
                 continue
-            cues.append({"t0": max(0.0, round(t0, 3)),
-                         "t1": min(sh["dur"], round(t1, 3)),
-                         "shape": c["shape"]})
+            a = max(0.0, round(t0, 3))
+            b = min(sh["dur"], round(t1, 3))
+            if b - a < 0.004:      # shot ke kinare par zero-length cue — chhod do
+                continue
+            cues.append({"t0": a, "t1": b, "shape": c["shape"]})
         if not cues:
             continue
         # sirf bolne wale kirdaar par

@@ -171,7 +171,7 @@
   },
   "lipsync": {
    "path": "tools/",
-   "entry": "tools/make_visemes.py",
+   "entry": "tools/check_visemes.py",
    "kind": "audio-video",
    "best_for": "line text se hoth ki shape (viseme) — 7 shapes, Hindi+English grapheme se",
    "limits": "heuristic hai, ASR nahi — akshar ko barabar waqt deta hai, asli phoneme timing nahi",
@@ -205,12 +205,23 @@
    "path": "knowledge/",
    "entry": "tools/kb.py",
    "kind": "memory",
-   "best_for": "research ke baad permanent card — topic, answer, sources, confidence, recheck date",
-   "limits": "research khud nahi karta; card galat ho to turant theek/delete karna",
+   "best_for": "research ke baad permanent card — BM25 search, confidence, freshness, trash/restore",
+   "limits": "research khud nahi karta; source asli http(s) URL hona chahiye; CONFIRMED ke liye 2 source",
    "cost": "fast",
-   "side_effects": "writes json",
+   "side_effects": "writes json + log.jsonl",
    "healthy": true,
-   "tests": "4 cards"
+   "tests": "15 tests pass, 4 cards valid"
+  },
+  "physics": {
+   "path": "tools/physics_core.py",
+   "entry": "tools/physics_core.py",
+   "kind": "physics",
+   "best_for": "aawaz ki doori/disha/raftaar, Sabine RT60, qadam, Doppler — SI units",
+   "limits": "numpy chahiye; audio buffering ke liye scipy",
+   "cost": "fast",
+   "side_effects": "reads only",
+   "healthy": true,
+   "tests": "16 formulas verified"
   }
  },
  "checker": {
