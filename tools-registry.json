@@ -10,7 +10,11 @@
     "node tools/check.js",
     "node tools/edge_test.js"
    ],
-   "healthy": true
+   "healthy": true,
+   "best_for": "2D cartoon scene render (plus2 worlds, cast, weather)",
+   "limits": "shots contiguous hone chahiye; chunk order tootta hai to scenes ulte-pulte; 60 se zyada crowd dheema",
+   "cost": "slow (24fps ~0.3s/frame)",
+   "side_effects": "writes mp4"
   },
   "video-engine-base": {
    "path": "src/core/toon/",
@@ -19,7 +23,11 @@
    "checks": [
     "node tools/check.js"
    ],
-   "healthy": true
+   "healthy": true,
+   "best_for": "purane format ke scene (simple)",
+   "limits": "plus2 se kam features (mausam/effects kam)",
+   "cost": "fast",
+   "side_effects": "reads only"
   },
   "video-engine-plus": {
    "path": "plus/",
@@ -28,7 +36,11 @@
    "checks": [
     "node --test plus/tests/plus.test.js"
    ],
-   "healthy": true
+   "healthy": true,
+   "best_for": "plus layer — 29 actions, 10 mausam, 15 effects",
+   "limits": "plus2 se purana",
+   "cost": "medium",
+   "side_effects": "reads only"
   },
   "render-pipeline": {
    "path": "tools/",
@@ -37,7 +49,11 @@
    "checks": [
     "node tools/check.js"
    ],
-   "healthy": true
+   "healthy": true,
+   "best_for": "shot list -> frames -> mp4",
+   "limits": "ffmpeg PATH me chahiye; int() truncation se frames girte hain — cumulative round() use karo",
+   "cost": "slow",
+   "side_effects": "writes frames + mp4"
   },
   "audio-system-1": {
    "path": "tools/audio_fx.py",
@@ -47,7 +63,11 @@
     "node --test tests/unit/audiofx.test.js"
    ],
    "healthy": true,
-   "note": "FROZEN — chhua nahi jaata"
+   "note": "FROZEN — chhua nahi jaata",
+   "best_for": "mausam/effects ki awaaz (barish, bijli, aag, jhijhi) physics se",
+   "limits": "FROZEN — chhua nahi jaata; TTS nahi karta",
+   "cost": "fast",
+   "side_effects": "writes wav/mp3"
   },
   "sound-library": {
    "path": "assets/sounds/",
@@ -56,7 +76,11 @@
    "checks": [
     "python3 tools/verify_sounds.py"
    ],
-   "healthy": true
+   "healthy": true,
+   "best_for": "10 asli CC0/PD/CC-BY recording",
+   "limits": "sirf verified awaaz; naya daalne se pehle verify_sounds.py chalao",
+   "cost": "fast",
+   "side_effects": "reads only"
   },
   "astra-awaaz": {
    "path": "tools-astra/astra-awaaz/",
@@ -69,7 +93,11 @@
    "tests": "20/20 PASS (CI)",
    "note": "alag tool — Kokoro TTS, 11 awaaz, WORLD vocoder, Whisper CER",
    "tests_entry": "tools-astra/astra-awaaz/tests/test_all.py",
-   "eq_fix": "tools-astra/eq_fix.py"
+   "eq_fix": "tools-astra/eq_fix.py",
+   "best_for": "multi-voice episode — Kokoro TTS, 11 awaaz, CER jaanch",
+   "limits": "kokoro/torch chahiye (CPU); output dabbi hai — eq_fix.py lagao (centroid 341->1349 Hz)",
+   "cost": "medium (4.5s audio ~3s)",
+   "side_effects": "writes mp3"
   },
   "data-layer": {
    "path": "data/",
@@ -79,31 +107,51 @@
     "node tools/gen_data.js",
     "node --test tests/unit/realdata.test.js"
    ],
-   "healthy": true
+   "healthy": true,
+   "best_for": "asli naap — jaanwar, insaan, gait, gaadi, region, bhav, density",
+   "limits": "JSON badlo to `node tools/gen_data.js` chalana zaroori (warna index.js purana)",
+   "cost": "fast",
+   "side_effects": "reads only"
   },
   "docs": {
    "path": "docs/",
    "entry": "docs/MAKE-VIDEO.md",
    "kind": "docs",
-   "healthy": true
+   "healthy": true,
+   "best_for": "guide aur timeline table",
+   "limits": "-",
+   "cost": "fast",
+   "side_effects": "reads only"
   },
   "schemas": {
    "path": "schemas/",
    "entry": "schemas/project.schema.json",
    "kind": "schema",
-   "healthy": true
+   "healthy": true,
+   "best_for": "project JSON schema",
+   "limits": "-",
+   "cost": "fast",
+   "side_effects": "reads only"
   },
   "stories": {
    "path": "stories/",
    "entry": "stories/sawaari-shots.json",
    "kind": "content",
-   "healthy": true
+   "healthy": true,
+   "best_for": "shot list aur script JSON",
+   "limits": "-",
+   "cost": "fast",
+   "side_effects": "reads only"
   },
   "tests": {
    "path": "tests/",
    "entry": "tests/unit/realdata.test.js",
    "kind": "tests",
-   "healthy": true
+   "healthy": true,
+   "best_for": "unit/integration tests",
+   "limits": "-",
+   "cost": "fast",
+   "side_effects": "reads only"
   },
   "astra-vfx": {
    "path": "tools-vfx/astra-vfx/",
@@ -115,11 +163,16 @@
    "healthy": true,
    "tests": "92/92 PASS",
    "note": "59 effects, 28 SFX, asli physics (gravity/drag/bounce/sound), CPU only",
-   "version": "v2"
+   "version": "v2",
+   "best_for": "57+ effects video/photo par — aag, bijli, portal, physics sparks, comedy text",
+   "limits": "ffmpeg/ffprobe PATH me nahi ho to fallback chahiye (maine lagaya); AI matte ke liye onnxruntime",
+   "cost": "medium (CPU)",
+   "side_effects": "writes mp4"
   }
  },
  "checker": {
   "script": "tools/check_all_tools.js",
   "runs": "har tool ki apni jaanch + registry se match"
- }
+ },
+ "_rules": "ORCHESTRATOR.md dekho — loop mana, check ke bina deliver nahi, khatarnak kaam se pehle confirm"
 }
