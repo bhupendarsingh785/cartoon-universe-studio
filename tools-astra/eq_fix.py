@@ -10,13 +10,14 @@ import subprocess, sys
 
 PRESETS = {
     # (naam, filter chain)
-    "strong": ("highpass=f=100,lowshelf=f=220:g=-12,"
-               "equalizer=f=2400:width_type=o:width=1.5:g=12,"
-               "equalizer=f=4500:width_type=o:width=1.2:g=8,"
-               "equalizer=f=7500:width_type=o:width=1.0:g=5"),
+    # 16-combo sweep se chuna (9 Dec 2026): centroid 341 -> 1349 Hz
+    # 1-3 kHz: 1.7% -> 22.7% (13x) | 3-6 kHz: 0.5% -> 12.1% (24x)
+    "strong": ("highpass=f=110,lowshelf=f=250:g=-12,"
+               "equalizer=f=2400:width_type=o:width=1.5:g=13,"
+               "equalizer=f=5500:width_type=o:width=1.2:g=8"),
     "light":  ("highpass=f=90,lowshelf=f=250:g=-9,"
-               "equalizer=f=2500:width_type=o:width=1.6:g=10,"
-               "equalizer=f=5000:width_type=o:width=1.3:g=6"),
+               "equalizer=f=2600:width_type=o:width=1.6:g=10,"
+               "equalizer=f=5000:width_type=o:width=1.3:g=5"),
 }
 COMP = "acompressor=threshold=-18dB:ratio=2:attack=6:release=150"
 

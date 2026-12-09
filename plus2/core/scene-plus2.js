@@ -55,7 +55,9 @@ export function legacyCast(o) {
 }
 
 // ---------------- props (chhoti cheezein)
-const PROPS = new Set(["bench", "chair", "table", "lamp", "street_lamp", "fence", "signboard", "haystack", "umbrella", "charpai", "diya", "pot", "fountain", "railing", "swing", "boat_prop"]);
+const PROPS = new Set(["bench", "chair", "table", "lamp", "street_lamp", "fence", "signboard", "haystack", "umbrella", "charpai", "diya", "pot", "fountain", "railing", "swing", "boat_prop",
+  // kahani ke liye (9 Dec 2026)
+  "picture", "frame", "radio", "well", "mirror", "clock_wall", "shelf"]);
 function drawProp(ctx, k, x, y, ppm, o, lights, t) {
   const ow = Math.max(1, ppm * 0.025 + 0.6), s = ppm;
   ctx.save(); ctx.translate(x, y); if (o.flip) ctx.scale(-1, 1);
@@ -79,6 +81,38 @@ function drawProp(ctx, k, x, y, ppm, o, lights, t) {
     case "umbrella": limb(ctx, [[0, 0], [0, -s * 2.2]], s * 0.05, "#eee", ow); ctx.beginPath(); ctx.moveTo(-s * 1.1, -s * 1.9); ctx.quadraticCurveTo(0, -s * 2.8, s * 1.1, -s * 1.9); ctx.closePath(); paint(ctx, o.color || "#e2523b", ow); break;
     case "charpai": for (const d of [-0.9, 0.9]) limb(ctx, [[d * s, 0], [d * s, -s * 0.45]], s * 0.08, wood, ow); rrect(ctx, -s, -s * 0.5, s * 2, s * 0.12, 3); paint(ctx, wood, ow); ctx.strokeStyle = "#e8d8b0"; ctx.lineWidth = 1.5; for (let i = 1; i < 10; i++) { ctx.beginPath(); ctx.moveTo(-s + i * s * 0.2, -s * 0.5); ctx.lineTo(-s + i * s * 0.2 - 4, -s * 0.38); ctx.stroke(); } break;
     case "diya": ellipse(ctx, 0, -s * 0.05, s * 0.12, s * 0.05); paint(ctx, "#b0703a", ow); { const f = 1 + Math.sin(t * 9) * 0.15; ellipse(ctx, 0, -s * 0.15, s * 0.04, s * 0.08 * f); ctx.fillStyle = "#ffcf5a"; ctx.fill(); } if (lights) { const m = ctx.getTransform(); lights.push({ x: m.e, y: m.f - s * 0.15, r: s * 1.8, warm: true, flick: true }); } break;
+    case "picture": case "frame": {
+      const w = s * 0.7, h = s * 0.52;
+      rrect(ctx, -w / 2, -s * 0.95, w, h, 2); paint(ctx, "#5a3f2a", ow);
+      rrect(ctx, -w / 2 + s * 0.05, -s * 0.95 + s * 0.05, w - s * 0.1, h - s * 0.1, 1);
+      paint(ctx, k === "picture" ? "#c8b89a" : "#8a9ab0", ow * 0.6);
+      // do shakl — dulha-dulhan
+      if (k === "picture") {
+        ellipse(ctx, -w * 0.16, -s * 0.78, s * 0.06, s * 0.07); paint(ctx, "#e8c0a0", ow * 0.5);
+        ellipse(ctx, w * 0.16, -s * 0.78, s * 0.06, s * 0.07); paint(ctx, "#e8c0a0", ow * 0.5);
+        rrect(ctx, -w * 0.26, -s * 0.72, s * 0.20, s * 0.20, 2); paint(ctx, "#f4f4f0", ow * 0.5);
+        rrect(ctx, w * 0.06, -s * 0.72, s * 0.20, s * 0.20, 2); paint(ctx, "#2a3a5a", ow * 0.5);
+      }
+      break;
+    }
+    case "radio": {
+      rrect(ctx, -s * 0.30, -s * 0.26, s * 0.60, s * 0.26, 3); paint(ctx, "#6a4a2a", ow);
+      ellipse(ctx, -s * 0.12, -s * 0.13, s * 0.08, s * 0.08); paint(ctx, "#3a2a1a", ow * 0.6);
+      rrect(ctx, s * 0.04, -s * 0.22, s * 0.16, s * 0.06, 1); paint(ctx, "#d8c090", ow * 0.5);
+      break;
+    }
+    case "well": {
+      // kuan — gol deewar, upar chhat
+      ellipse(ctx, 0, -s * 0.9, s * 0.55, s * 0.16); paint(ctx, "#8a7a68", ow);
+      rrect(ctx, -s * 0.55, -s * 0.9, s * 1.1, s * 0.9, 3); paint(ctx, "#7a6a58", ow);
+      ellipse(ctx, 0, 0, s * 0.55, s * 0.16); paint(ctx, "#5a4a3a", ow);
+      ellipse(ctx, 0, -s * 0.02, s * 0.42, s * 0.12); paint(ctx, "#1a1410", ow * 0.6);
+      // do khamba + chhat
+      rrect(ctx, -s * 0.5, -s * 1.5, s * 0.08, s * 0.6, 2); paint(ctx, "#6a4a2a", ow);
+      rrect(ctx, s * 0.42, -s * 1.5, s * 0.08, s * 0.6, 2); paint(ctx, "#6a4a2a", ow);
+      poly(ctx, [[-s * 0.62, -s * 1.5], [0, -s * 1.75], [s * 0.62, -s * 1.5]]); paint(ctx, "#8a4a2a", ow);
+      break;
+    }
     case "pot": ellipse(ctx, 0, -s * 0.3, s * 0.3, s * 0.3); paint(ctx, "#b8653a", ow); rrect(ctx, -s * 0.13, -s * 0.66, s * 0.26, s * 0.1, 2); paint(ctx, "#a2552e", ow); break;
     case "fountain": ellipse(ctx, 0, -s * 0.2, s * 1.2, s * 0.3); paint(ctx, "#b9bec6", ow); ellipse(ctx, 0, -s * 0.28, s * 1.0, s * 0.2); paint(ctx, "#7cc8e6", 0); limb(ctx, [[0, -s * 0.3], [0, -s * 1.1]], s * 0.12, "#b9bec6", ow); for (let i = 0; i < 5; i++) { const a = -Math.PI / 2 + (i - 2) * 0.4; ctx.strokeStyle = "rgba(160,220,250,0.8)"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(0, -s * 1.1); ctx.quadraticCurveTo(Math.cos(a) * s * 0.6, -s * 1.6, Math.cos(a) * s * 0.9, -s * 0.35); ctx.stroke(); } break;
     case "swing": limb(ctx, [[-s * 0.9, 0], [-s * 0.6, -s * 2.2], [s * 0.6, -s * 2.2], [s * 0.9, 0]], s * 0.07, "#c0392b", ow); { const a = Math.sin(t * 2) * 0.3; const sx = Math.sin(a) * s * 1.6; limb(ctx, [[0, -s * 2.2], [sx, -s * 0.6]], 2, "#555", 0); rrect(ctx, sx - s * 0.25, -s * 0.62, s * 0.5, s * 0.08, 2); paint(ctx, wood, ow); } break;

@@ -10,6 +10,9 @@ export const BUILD2 = {
   mobile_tower: { w: 3, h: 26 }, thana: { w: 12, h: 7 }, post_office: { w: 9, h: 6.5 }, bank: { w: 11, h: 9 }, lighthouse: { w: 4, h: 18 },
   palace: { w: 26, h: 16 }, ghat: { w: 16, h: 3 }, bridge_wood: { w: 10, h: 2.4 }, bridge_stone: { w: 14, h: 5 }, tent: { w: 4, h: 2.6 },
   shop_row: { w: 16, h: 9 }, school2: { w: 15, h: 8 }, hospital2: { w: 16, h: 12 },
+  // --- jala/khandar makaan (kahani ke liye) ---
+  ruined_house: { w: 9, h: 5.5, ruined: true },
+  burnt_house:  { w: 8, h: 5, ruined: true, burnt: true },
 };
 export const isBuilding2 = (k) => !!BUILD2[k];
 
@@ -116,6 +119,34 @@ export function drawBuilding2(ctx, k, x, y, ppm, o = {}, lights = null) {
       door(-w * 0.12, w * 0.16, h * 0.42, "#5a3420"); win(w * 0.12, -h * 0.45, w * 0.14, h * 0.16, 1);
       // aangan ki deewar pe chitrakari
       ctx.strokeStyle = "#f6efe2"; ctx.lineWidth = Math.max(1, ow * 0.6); for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.arc(-w * 0.4 + i * w * 0.14, -h * 0.08, w * 0.025, 0, Math.PI * 2); ctx.stroke(); }
+      break;
+    }
+    case "ruined_house": case "burnt_house": {
+      const burnt = k === "burnt_house";
+      const wall = burnt ? "#3a2a22" : "#8a7a68";
+      const dark = burnt ? "#22160f" : "#6a5a48";
+      // toota hua front wall — beech me suraakh
+      const gapL = sw * 0.30, gapR = sw * 0.52;
+      rect(ctx, -sw / 2, -h * 0.85, gapL, h * 0.85, wall, ow);
+      rect(ctx, -sw / 2 + gapR, -h * 0.62, sw / 2 - gapR + sw / 2, h * 0.62, wall, ow);
+      // tooti deewar ka upar ka kinara (aadha girа)
+      poly(ctx, [[-sw / 2, -h * 0.85], [-sw / 2 + gapL * 0.6, -h * 0.95], [-sw / 2 + gapL, -h * 0.70], [-sw / 2 + gapL, -h * 0.85]], dark, ow);
+      // jali hui khidki — kaali
+      rect(ctx, -sw * 0.36, -h * 0.62, sw * 0.16, h * 0.26, burnt ? "#0a0705" : "#2a2420", ow);
+      // chhat gir chuki — sirf shahbal
+      rect(ctx, -sw * 0.42, -h * 0.90, sw * 0.30, h * 0.06, dark, ow);
+      // malba — zameen par eente
+      for (let j = 0; j < 7; j++) {
+        const bx = -sw * 0.45 + j * sw * 0.15, by = -h * 0.05 - (j % 3) * h * 0.04;
+        rect(ctx, bx, by, sw * 0.09, h * 0.05, burnt ? "#4a3428" : "#7a6a58", ow * 0.7);
+      }
+      // jale nishan — kaali patti
+      if (burnt) {
+        ctx.globalAlpha = 0.45; ctx.fillStyle = "#0a0604";
+        ctx.fillRect(-sw / 2, -h * 0.85, sw, h * 0.30); ctx.globalAlpha = 1;
+      }
+      // sookha peepal jaisa ped
+      rect(ctx, sw * 0.38, -h * 0.55, ow * 1.6, h * 0.55, burnt ? "#2a1e16" : "#4a3a2a", ow);
       break;
     }
     case "cowshed": {

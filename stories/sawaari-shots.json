@@ -28,7 +28,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 3,
    "traffic": 1
@@ -60,7 +60,15 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690,
+     "flip": false
+    }
+   ],
    "effects": [],
    "crowd": 3,
    "traffic": 1
@@ -92,7 +100,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 3,
    "traffic": 1
@@ -122,7 +130,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 3,
    "traffic": 1
@@ -169,7 +177,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 3,
    "traffic": 1
@@ -216,7 +224,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 3,
    "traffic": 1
@@ -246,7 +254,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 3,
    "traffic": 1
@@ -270,7 +278,7 @@
      "hairStyle": "long",
      "expression": "neutral",
      "x": 560,
-     "y": 660,
+     "y": 655,
      "scale": 1.0,
      "action": "sit",
      "dir": -1
@@ -293,7 +301,15 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 600,
+     "y": 690,
+     "flip": false
+    }
+   ],
    "effects": [],
    "crowd": 3,
    "traffic": 1
@@ -306,14 +322,47 @@
    "time": "night",
    "weather": "fog",
    "desc": "कस्बे से निकलते ही सड़क काली",
-   "cast": [],
-   "animals": [
+   "cast": [
     {
-     "type": "car",
-     "x": 640,
-     "y": 660,
-     "action": "stand",
+     "name": "औरत",
+     "gender": "f",
+     "age": "adult",
+     "outfit": "saree",
+     "top": "#f4f4f0",
+     "skin": "#cf9068",
+     "hairStyle": "long",
+     "expression": "neutral",
+     "x": 620,
+     "y": 655,
+     "scale": 1.0,
+     "action": "sit",
      "dir": -1
+    },
+    {
+     "name": "रमेश",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#2e6fb5",
+     "bottom": "#3e4a61",
+     "skin": "#8c5838",
+     "hairStyle": "short",
+     "mustache": true,
+     "expression": "sad",
+     "x": 400,
+     "y": 660,
+     "scale": 1.0,
+     "action": "sit",
+     "dir": 1
+    }
+   ],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690,
+     "flip": true
     }
    ],
    "effects": [],
@@ -329,7 +378,7 @@
    "weather": "fog",
    "desc": "खेत, टूटा डामर, तारे",
    "cast": [],
-   "animals": [
+   "objects": [
     {
      "type": "cow",
      "x": 200,
@@ -362,11 +411,19 @@
      "x": 620,
      "y": 655,
      "scale": 1.0,
-     "action": "stand",
+     "action": "sit",
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690,
+     "flip": true
+    }
+   ],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -413,7 +470,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -443,7 +500,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -469,7 +526,7 @@
      "x": 600,
      "y": 655,
      "scale": 1.0,
-     "action": "stand",
+     "action": "sit",
      "dir": -1
     },
     {
@@ -490,7 +547,21 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 560,
+     "y": 690,
+     "flip": true
+    },
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 430,
+     "y": 645
+    }
+   ],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -504,7 +575,7 @@
    "weather": "fog",
    "desc": "पुरानी बस्ती का मोड़, टूटे खंभे",
    "cast": [],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -518,7 +589,21 @@
    "weather": "fog",
    "desc": "सड़क किनारे बंद कुआँ, ताले के साथ",
    "cast": [],
-   "animals": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "well",
+     "x": 430,
+     "y": 665
+    },
+    {
+     "kind": "vehicle",
+     "preset": "auto",
+     "x": 880,
+     "y": 690,
+     "flip": true
+    }
+   ],
    "effects": [
     {
      "type": "torch",
@@ -538,7 +623,13 @@
    "weather": "fog",
    "desc": "आधी दीवार, जली खिड़की, सूखा पीपल",
    "cast": [],
-   "animals": [
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 820,
+     "y": 660
+    },
     {
      "type": "crow",
      "x": 900,
@@ -591,7 +682,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -621,7 +712,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [
     {
      "type": "torch",
@@ -658,7 +749,7 @@
      "toX": 1000
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -690,7 +781,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -722,7 +813,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -736,7 +827,20 @@
    "weather": "fog",
    "desc": "जली हुई दीवार, खुला आँगन, जला पलंग",
    "cast": [],
-   "animals": [],
+   "objects": [
+    {
+     "kind": "building",
+     "preset": "ruined_house",
+     "x": 800,
+     "y": 660
+    },
+    {
+     "kind": "building",
+     "preset": "burnt_house",
+     "x": 400,
+     "y": 665
+    }
+   ],
    "effects": [
     {
      "type": "torch",
@@ -775,7 +879,7 @@
      "toX": 800
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -789,7 +893,14 @@
    "weather": "clear",
    "desc": "दीवार पर टँगी शादी की तस्वीर",
    "cast": [],
-   "animals": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 760,
+     "y": 555
+    }
+   ],
    "effects": [
     {
      "type": "diyas",
@@ -826,7 +937,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -858,7 +969,14 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "picture",
+     "x": 760,
+     "y": 555
+    }
+   ],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -890,7 +1008,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -923,7 +1041,7 @@
      "toX": 200
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -937,7 +1055,7 @@
    "weather": "storm",
    "desc": "तीसरी बार, चौथी बार में गाड़ी चलती है",
    "cast": [],
-   "animals": [
+   "objects": [
     {
      "type": "car",
      "x": 640,
@@ -991,7 +1109,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1023,7 +1141,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1055,7 +1173,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1087,7 +1205,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 1,
    "traffic": 1
@@ -1135,7 +1253,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 1,
    "traffic": 1
@@ -1166,7 +1284,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 1,
    "traffic": 1
@@ -1214,7 +1332,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 1,
    "traffic": 1
@@ -1263,7 +1381,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1294,7 +1412,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [
     {
      "type": "torch",
@@ -1348,7 +1466,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1380,7 +1498,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1429,7 +1547,7 @@
      "toX": 1150
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1461,7 +1579,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1493,7 +1611,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1542,7 +1660,7 @@
      "toX": 1050
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 1,
    "traffic": 1
@@ -1590,7 +1708,7 @@
      "dir": -1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 1,
    "traffic": 1
@@ -1623,7 +1741,7 @@
      "toX": 250
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 1,
    "traffic": 1
@@ -1670,7 +1788,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1717,7 +1835,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1749,7 +1867,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
@@ -1796,7 +1914,7 @@
      "dir": 1
     }
    ],
-   "animals": [],
+   "objects": [],
    "effects": [],
    "crowd": 0,
    "traffic": 0
