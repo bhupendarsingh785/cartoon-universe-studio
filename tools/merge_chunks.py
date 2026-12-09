@@ -9,7 +9,14 @@ import audio_fx as A
 SHOTS = Path(os.environ["SHOTS_JSON"])
 NARR = os.environ["NARRATION"]
 OUT = os.environ.get("FINAL", "final.mp4")
-CHUNKS = sorted(Path(os.environ.get("CHUNK_DIR", "/tmp/chunks")).glob("video_chunk*.mp4"))
+def _num(p):
+    """chunk2 < chunk10 — alphabetical nahi, numeric order"""
+    import re as _re
+    m = _re.search(r"chunk(\d+)", p.name)
+    return int(m.group(1)) if m else 0
+
+
+CHUNKS = sorted(Path(os.environ.get("CHUNK_DIR", "/tmp/chunks")).glob("video_chunk*.mp4"), key=_num)
 
 def dur_of(f):
     r = subprocess.run(["ffprobe", "-v", "quiet", "-show_entries", "format=duration",
