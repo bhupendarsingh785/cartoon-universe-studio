@@ -104,6 +104,13 @@ def main(src, out):
                 # line ka koi bhav nahi — act ka base bhav (suspense kahani)
                 c["expression"] = base_emotion(sh.get("line", 0))
 
+        # letne/sone par palang chahiye — warna hawa me leta dikhta hai
+        if any(c.get("action") in ("lie", "sleep") for c in sh.get("cast", [])):
+            have = {(o.get("kind"), o.get("preset")) for o in sh.get("objects", [])}
+            if ("prop", "charpai") not in have:
+                sh.setdefault("objects", []).append(
+                    {"kind": "prop", "preset": "charpai", "x": 560, "y": 660})
+
         # MODULE 6 ke fields
         sh["scene"] = f'{sh["world"]} — {text[:44]}'
         # shot ka bhav: line ka bhav -> warna act ka base (aage tak carry nahi)

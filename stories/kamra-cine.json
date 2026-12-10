@@ -2041,7 +2041,14 @@
      "expression": "scared"
     }
    ],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 560,
+     "y": 660
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -2085,7 +2092,14 @@
      "expression": "scared"
     }
    ],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 560,
+     "y": 660
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -2135,6 +2149,12 @@
      "preset": "frame",
      "x": 700,
      "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 560,
+     "y": 660
     }
    ],
    "animals": [],
