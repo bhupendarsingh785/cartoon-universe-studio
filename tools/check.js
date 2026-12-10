@@ -82,3 +82,23 @@ if (problems.length) {
 } else {
   console.log("✅ sab theek — koi missing file, syntax ya broken import nahi");
 }
+
+// --- GitHub workflow validation: duplicate keys, missing run/uses ---
+import { readdirSync, readFileSync } from "node:fs";
+const wfDir = ".github/workflows";
+let wfBad = 0;
+try {
+  for (const f of readdirSync(wfDir).filter(x => x.endsWith(".yml") || x.endsWith(".yaml"))) {
+    const txt = readFileSync(`${wfDir}/${f}`, "utf8");
+    // ek step me do "run:" — GitHub isse "workflow file issue" bolta hai
+    for (const block of txt.split(/\n      - /)) {
+      const runs = (block.match(/\n        run:/g) || []).length;
+      const uses = (block.match(/\n        uses:/g) || []).length;
+      if (runs > 1 || (runs && uses)) {
+        console.error(`❌ ${f}: ek step me ${runs} run aur ${uses} uses — GitHub reject karega`);
+        wfBad++;
+      }
+    }
+  }
+} catch { }
+if (wfBad) process.exit(1);
