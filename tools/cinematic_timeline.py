@@ -1,0 +1,142 @@
+#!/usr/bin/env python3
+"""MODULE 5 + 6 — line se ACTION aur EMOTION nikalo, poori cinematic timeline banao.
+
+Har shot me: kaun, kya kar raha, chehre par kya bhav, camera, environment, continuity.
+"""
+import json, sys
+from pathlib import Path
+
+# ---- shabd -> engine ka action (plus/core/actions.js ke naam) ----
+ACT = [
+    (("भाग", "दौड़"), "run"),                          # sabse pehle — bhaagna zyada zaroori
+    (("रुक गया", "जम गया", "ठिठक"), "shiver"),
+    (("दरवाज़ा खोल", "खोला", "खोलने"), "point"),      # haath handle tak
+    (("रुक गया", "जम गया", "ठिठक"), "shiver"),        # darr se jamna
+    (("काँप", "कांप"), "shiver"),
+    (("लेट गया", "लेटा"), "lie"),
+    (("बैठा", "बैठ गया"), "sit"),
+    (("उठा", "खड़ा हुआ"), "stand"),
+    (("सोचा", "याद आई", "याद आया"), "think"),
+    (("हाँफ", "हांफ"), "bend"),
+    (("देखा", "देखने", "नज़र", "नजर"), "point"),
+    (("झुका", "झुक"), "bend"),
+    (("हाथ बढ़ा", "हाथ रखा", "छुआ"), "point"),
+    (("मुस्कुरा", "हँस"), "laugh"),
+    (("पूछा",), "point"),
+    (("सिर हिला", "सिर उठा"), "point"),
+]
+
+# ---- shabd -> chehre ka bhav ----
+EMO = [
+    (("डर", "भय", "काँप", "कांप", "जम गया", "दहशत", "खौफ"), "scared"),
+    (("आश्चर्य", "हैरान", "चौंक"), "surprise"),
+    (("गुस्सा", "क्रोध"), "angry"),
+    (("दुख", "रो", "उदास"), "sad"),
+    (("हँस", "मुस्कुरा", "खुश"), "happy"),
+    (("सोच", "उलझन", "समझ नहीं"), "neutral"),
+]
+
+CAM = [
+    (("दरवाज़ा", "दरवाज़े", "हैंडल"), "medium — darwaza"),
+    (("आईना",), "close-up — aaina"),
+    (("चेहरा", "आँख", "आंख"), "close-up — chehra"),
+    (("खिड़की",), "medium — khidki"),
+    (("सीढ़ी", "गलियारा"), "wide — seedhi"),
+    (("दस्तक", "खटखट"), "close-up — darwaza (dastak)"),
+    (("भाग", "दौड़"), "tracking — bhaagta hua"),
+    (("बारिश", "बरसात"), "wide — bahar baarish"),
+]
+
+# kahani ka act -> base bhav (poori kahani suspense hai, isliye neutral nahi)
+BASE_EMO = [
+    (0, 12, "neutral"),     # bahar, luj — thoda tense
+    (13, 24, "neutral"),    # seedhi, kamra dekhna
+    (25, 44, "scared"),     # dastak
+    (45, 49, "scared"),     # bhoot ki awaaz
+    (50, 58, "surprise"),   # aaina
+    (59, 69, "scared"),     # bhaag kar counter
+    (70, 76, "surprise"),   # aakhir
+]
+
+
+def base_emotion(line):
+    for a, b, e in BASE_EMO:
+        if a <= line <= b:
+            return e
+    return "neutral"
+
+
+def pick(text, table, default):
+    for keys, val in table:
+        if any(k in text for k in keys):
+            return val
+    return default
+
+def main(src, out):
+    d = json.loads(Path(src).read_text(encoding="utf-8"))
+    prev = None
+    carry_a = None
+    carry_e = None
+    cam_used = {}
+    for i, sh in enumerate(d["shots"]):
+        text = sh.get("desc", "")
+        act = pick(text, ACT, None)
+        emo = pick(text, EMO, None)
+
+        for c in sh.get("cast", []):
+            # action: line se, warna pichhle shot se (continuity)
+            if act:
+                c["action"] = act
+                carry_a = act
+            elif prev and prev.get("cast") and carry_a:
+                c["action"] = carry_a          # sirf ek shot aage
+                carry_a = None
+            else:
+                c["action"] = "stand"
+            # emotion: line se, warna pichhla
+            if emo:
+                c["expression"] = emo
+                carry_e = emo
+            elif prev and prev.get("cast") and carry_e:
+                c["expression"] = carry_e      # sirf ek shot aage
+                carry_e = None
+            else:
+                # line ka koi bhav nahi — act ka base bhav (suspense kahani)
+                c["expression"] = base_emotion(sh.get("line", 0))
+
+        # MODULE 6 ke fields
+        sh["scene"] = f'{sh["world"]} — {text[:44]}'
+        sh["emotion"] = emo or (prev.get("emotion") if prev else "neutral") or "neutral"
+        cam = pick(text, CAM, sh.get("cam", "wide"))
+        # ek hi line ke shots me camera dohrana nahi (MODULE 11)
+        ln = sh.get("line")
+        used = cam_used.setdefault(ln, set())
+        if cam in used:
+            ROT = ["medium", "close-up — chehra", "detail", "wide", "medium — darwaza",
+                   "close-up — aaina", "wide — seedhi"]
+            for alt in ROT:
+                if alt not in used:
+                    cam = alt
+                    break
+        used.add(cam)
+        sh["camera_angle"] = cam
+        # renderer "cam" padhta hai — descriptive naam se seedha naam nikaalo
+        base = cam.split("—")[0].strip()
+        sh["cam"] = {"close-up": "close", "tracking": "wide_low"}.get(base, base)
+        sh["environment"] = sh.get("weather", "clear")
+        sh["continuity_reference"] = prev["id"] if prev else None
+        sh["validation_status"] = "pending"
+        prev = sh
+
+    Path(out).write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    from collections import Counter
+    acts = Counter(c.get("action") for s in d["shots"] for c in s.get("cast", []))
+    emos = Counter(c.get("expression") for s in d["shots"] for c in s.get("cast", []))
+    print(f"shots: {len(d['shots'])}")
+    print("actions:", dict(acts))
+    print("emotions:", dict(emos))
+    print("camera:", dict(Counter(s["camera_angle"] for s in d["shots"])))
+
+if __name__ == "__main__":
+    a = sys.argv[1:] or ["stories/kamra-render.json", "stories/kamra-cine.json"]
+    main(a[0], a[1])

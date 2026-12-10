@@ -1,0 +1,106 @@
+#!/usr/bin/env python3
+"""MODULE 11 — Automatic Quality Control. 12 test, timestamp ke saath."""
+import json, subprocess, sys
+from pathlib import Path
+
+def dur_of(f):
+    try:
+        from imageio_ffmpeg import get_ffmpeg_exe
+        ff = get_ffmpeg_exe()
+    except Exception:
+        ff = "ffmpeg"
+    r = subprocess.run([ff, "-i", str(f)], capture_output=True, text=True)
+    import re
+    m = re.search(r"Duration:\s*(\d+):(\d+):(\d+\.\d+)", r.stderr)
+    return (int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))) if m else 0.0
+
+def main(video, shots_json, audio, fps=24):
+    d = json.loads(Path(shots_json).read_text(encoding="utf-8"))
+    shots = d["shots"]
+    rows, fails = [], []
+
+    def t(name, ok, note=""):
+        rows.append((name, ok, note))
+        if not ok:
+            fails.append(f"{name}: {note}")
+
+    vd = dur_of(video); ad = dur_of(audio); exp = sum(s["dur"] for s in shots)
+
+    # 1 Audio scene match — har shot ka audio segment hai
+    t("Audio Scene Match", all(s.get("line") is not None for s in shots), "kuch shot ka line nahi")
+
+    # 2 Character match — bolne wala kirdaar screen par hai
+    miss = []
+    for s in shots:
+        for c in s.get("cast", []):
+            if c.get("visemes") and not c.get("name"):
+                miss.append(s["id"])
+    t("Character Match", not miss, f"shot {miss[:3]}")
+
+    # 3 Character consistency — ek naam, ek shakl (same outfit/skin)
+    looks = {}
+    bad = []
+    for s in shots:
+        for c in s.get("cast", []):
+            key = (c.get("name"), c.get("top"), c.get("skin"), c.get("outfit"))
+            if c.get("name") in looks and looks[c["name"]] != key:
+                bad.append(s["id"])
+            looks[c.get("name")] = key
+    t("Character Consistency", not bad, f"shot {bad[:3]} me kapde/skin badle")
+
+    # 4 Lip sync — viseme cue shot ke andar
+    bad = []
+    for s in shots:
+        for c in s.get("cast", []):
+            for q in c.get("visemes") or []:
+                if q["t1"] > s["dur"] + 0.01 or q["t1"] <= q["t0"]:
+                    bad.append(s["id"])
+    t("Lip Sync", not bad, f"shot {sorted(set(bad))[:3]} me cue galat")
+
+    # 5 Action match — koi bhi kirdaar action rakhta hai
+    noact = [s["id"] for s in shots if any(not c.get("action") for c in s.get("cast", []))]
+    t("Action Match", not noact, f"shot {noact[:3]} me action nahi")
+
+    # 6 Emotion match
+    noemo = [s["id"] for s in shots if any(not c.get("expression") for c in s.get("cast", []))]
+    t("Emotion Match", not noemo, f"shot {noemo[:3]} me bhav nahi")
+
+    # 7 Frame timing — total = audio
+    t("Frame Timing", abs(vd - ad) <= 2/fps, f"video {vd:.2f}s vs audio {ad:.2f}s")
+
+    # 8 Scene continuity — har shot ka pichhla reference
+    nochain = [s["id"] for s in shots[1:] if s.get("continuity_reference") is None]
+    t("Scene Continuity", not nochain, f"shot {nochain[:3]} ka link nahi")
+
+    # 9 Environment match — weather set hai
+    nowx = [s["id"] for s in shots if not s.get("weather")]
+    t("Environment Match", not nowx, f"shot {nowx[:3]} me weather nahi")
+
+    # 10 Missing scene — har audio line ka shot hai
+    lines = {s.get("line") for s in shots}
+    t("Missing Scene Detection", len(lines) >= 70, f"sirf {len(lines)} lines cover hui")
+
+    # 11 Duplicate scene — same line + same desc + same camera = sach me dohraya
+    # (ek line ke kai shot hona theek hai, agar camera badalta ho)
+    dup = []
+    seen = {}
+    for s in shots:
+        k = (s.get("line"), s.get("desc", "")[:20], s.get("camera_angle"))
+        if k in seen and seen[k] != s["id"]:
+            dup.append(s["id"])
+        seen[k] = s["id"]
+    t("Duplicate Scene Detection", not dup, f"shot {dup[:3]} dohraya")
+
+    # 12 Audio completeness
+    t("Audio Completeness", abs(exp - ad) <= 1.0, f"shots {exp:.2f}s vs audio {ad:.2f}s")
+
+    print(f"=== QC: {Path(video).name} ===")
+    for name, ok, note in rows:
+        print(f"  {'✓' if ok else '✗'} {name:26} {'' if ok else note}")
+    p = sum(1 for _, ok, _ in rows if ok)
+    print(f"\n{p}/{len(rows)} pass")
+    return 0 if not fails else 1
+
+if __name__ == "__main__":
+    a = sys.argv[1:] or ["kamra-nau.mp4", "stories/kamra-cine.json", "stories/audio/kamra-nau.mp3"]
+    sys.exit(main(*a))

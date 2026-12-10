@@ -5,7 +5,7 @@ on:
     inputs:
       shots:
         description: "shot list JSON path"
-        default: "stories/kamra-render.json"
+        default: "stories/kamra-cine.json"
       narration:
         description: "narration mp3 path"
         default: "stories/audio/kamra-nau.mp3"
@@ -31,7 +31,7 @@ jobs:
       - id: p
         run: |
           N="${{ github.event.inputs.chunks || '30' }}"
-          python tools/plan_chunks.py "${{ github.event.inputs.shots || 'stories/kamra-render.json' }}" "$N"
+          python tools/plan_chunks.py "${{ github.event.inputs.shots || 'stories/kamra-cine.json' }}" "$N"
           echo "n=$N" >> $GITHUB_OUTPUT
       - uses: actions/upload-artifact@v4
         with:
@@ -91,7 +91,7 @@ jobs:
           merge-multiple: true
       - name: merge + audio
         env:
-          SHOTS_JSON: ${{ github.event.inputs.shots || 'stories/kamra-render.json' }}
+          SHOTS_JSON: ${{ github.event.inputs.shots || 'stories/kamra-cine.json' }}
           NARRATION: ${{ github.event.inputs.narration || 'stories/audio/kamra-nau.mp3' }}
           FINAL: ${{ github.event.inputs.out || 'kamra-nau.mp4' }}
           CHUNK_DIR: /tmp/chunks

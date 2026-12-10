@@ -1,0 +1,4816 @@
+{
+ "total": 225.5,
+ "shots": [
+  {
+   "id": 1,
+   "line": 0,
+   "start": 0.0,
+   "dur": 2.5,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "(opening) raat, kohra, chand",
+   "cast": [],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "motion": "slow",
+   "scene": "shehar2 — (opening) raat, kohra, chand",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": null
+  },
+  {
+   "id": 2,
+   "line": 0,
+   "start": 2.5,
+   "dur": 2.34,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "रात के ग्यारह बजे थे।",
+   "cast": [],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — रात के ग्यारह बजे थे।",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 1
+  },
+  {
+   "id": 3,
+   "line": 1,
+   "start": 4.842,
+   "dur": 1.815,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "शहर के आखिरी छोर पर एक पुराना लॉज था —",
+   "cast": [],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "shehar2 — शहर के आखिरी छोर पर एक पुराना लॉज था —",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 2
+  },
+  {
+   "id": 4,
+   "line": 1,
+   "start": 6.657,
+   "dur": 1.815,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "शहर के आखिरी छोर पर एक पुराना लॉज था —",
+   "cast": [],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "shehar2 — शहर के आखिरी छोर पर एक पुराना लॉज था —",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 3
+  },
+  {
+   "id": 5,
+   "line": 2,
+   "start": 8.471,
+   "dur": 1.99,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "शांति निवास",
+   "cast": [],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — शांति निवास",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 4
+  },
+  {
+   "id": 6,
+   "line": 3,
+   "start": 10.457,
+   "dur": 2.34,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घंटे से रुकने का ",
+   "cast": [],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 3,
+   "motion": "slow",
+   "scene": "shehar2 — बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घ",
+   "emotion": "neutral",
+   "camera_angle": "wide — bahar baarish",
+   "environment": "rain",
+   "continuity_reference": 5
+  },
+  {
+   "id": 7,
+   "line": 3,
+   "start": 12.797,
+   "dur": 2.34,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घंटे से रुकने का ",
+   "cast": [],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 3,
+   "motion": "drift",
+   "scene": "shehar2 — बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घ",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 6
+  },
+  {
+   "id": 8,
+   "line": 3,
+   "start": 15.137,
+   "dur": 2.34,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घंटे से रुकने का ",
+   "cast": [],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 2,
+   "subof": 3,
+   "motion": "settle",
+   "scene": "shehar2 — बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घ",
+   "emotion": "neutral",
+   "camera_angle": "close-up — chehra",
+   "environment": "rain",
+   "continuity_reference": 7
+  },
+  {
+   "id": 9,
+   "line": 4,
+   "start": 17.474,
+   "dur": 1.87,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "shehar2 — दरवाज़े पर एक आदमी खड़ा था — विनोद।",
+   "emotion": "neutral",
+   "camera_angle": "medium — darwaza",
+   "environment": "rain",
+   "continuity_reference": 8
+  },
+  {
+   "id": 10,
+   "line": 4,
+   "start": 19.344,
+   "dur": 1.87,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "shehar2 — दरवाज़े पर एक आदमी खड़ा था — विनोद।",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 9
+  },
+  {
+   "id": 11,
+   "line": 5,
+   "start": 21.214,
+   "dur": 2.1433,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "rain",
+   "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 3,
+   "motion": "slow",
+   "scene": "shehar2 — तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से स",
+   "emotion": "neutral",
+   "camera_angle": "close-up — chehra",
+   "environment": "rain",
+   "continuity_reference": 10
+  },
+  {
+   "id": 12,
+   "line": 5,
+   "start": 23.3573,
+   "dur": 2.1433,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "rain",
+   "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 3,
+   "motion": "drift",
+   "scene": "shehar2 — तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से स",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 11
+  },
+  {
+   "id": 13,
+   "line": 5,
+   "start": 25.5007,
+   "dur": 2.1433,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "rain",
+   "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "detail",
+   "sub": 2,
+   "subof": 3,
+   "motion": "settle",
+   "scene": "shehar2 — तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से स",
+   "emotion": "neutral",
+   "camera_angle": "detail",
+   "environment": "rain",
+   "continuity_reference": 12
+  },
+  {
+   "id": 14,
+   "line": 6,
+   "start": 27.64,
+   "dur": 1.51,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "rain",
+   "desc": "काउंटर पर एक बूढ़ा आदमी बैठा था।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "sit",
+     "expression": "neutral"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "sit",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "shehar2 — काउंटर पर एक बूढ़ा आदमी बैठा था।",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 13
+  },
+  {
+   "id": 15,
+   "line": 6,
+   "start": 29.15,
+   "dur": 1.51,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "rain",
+   "desc": "काउंटर पर एक बूढ़ा आदमी बैठा था।",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "sit",
+     "expression": "neutral"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "sit",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "shehar2 — काउंटर पर एक बूढ़ा आदमी बैठा था।",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 14
+  },
+  {
+   "id": 16,
+   "line": 7,
+   "start": 30.658,
+   "dur": 2.72,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "rain",
+   "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "sit",
+     "expression": "neutral"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "shehar2 — रजिस्टर खुला था, पर उसमें पिछले दो साल से को",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 15
+  },
+  {
+   "id": 17,
+   "line": 7,
+   "start": 33.378,
+   "dur": 2.72,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "rain",
+   "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
+   "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "shehar2 — रजिस्टर खुला था, पर उसमें पिछले दो साल से को",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 16
+  },
+  {
+   "id": 18,
+   "line": 8,
+   "start": 36.095,
+   "dur": 1.39,
+   "world": "shehar2",
+   "time": "day",
+   "weather": "rain",
+   "desc": "विनोद ने कहा,",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — विनोद ने कहा,",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 17
+  },
+  {
+   "id": 19,
+   "line": 9,
+   "start": 37.487,
+   "dur": 1.585,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "एक कमरा चाहिए। सिर्फ एक रात।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "visemes": [
+      {
+       "t0": 0.136,
+       "t1": 0.273,
+       "shape": "small"
+      },
+      {
+       "t0": 0.273,
+       "t1": 0.409,
+       "shape": "small"
+      },
+      {
+       "t0": 0.409,
+       "t1": 0.546,
+       "shape": "closed"
+      },
+      {
+       "t0": 0.546,
+       "t1": 0.682,
+       "shape": "small"
+      },
+      {
+       "t0": 0.682,
+       "t1": 0.819,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.819,
+       "t1": 0.955,
+       "shape": "small"
+      },
+      {
+       "t0": 0.955,
+       "t1": 1.092,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.501,
+       "t1": 1.585,
+       "shape": "small"
+      }
+     ],
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "zoom": {
+    "x": 300,
+    "y": 435,
+    "z": 2.6
+   },
+   "scene": "shehar2 — एक कमरा चाहिए। सिर्फ एक रात।",
+   "emotion": "neutral",
+   "camera_angle": "close",
+   "environment": "rain",
+   "continuity_reference": 18
+  },
+  {
+   "id": 20,
+   "line": 9,
+   "start": 39.072,
+   "dur": 1.585,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "एक कमरा चाहिए। सिर्फ एक रात।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "visemes": [
+      {
+       "t0": 0.0,
+       "t1": 0.053,
+       "shape": "small"
+      },
+      {
+       "t0": 0.053,
+       "t1": 0.189,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.189,
+       "t1": 0.326,
+       "shape": "small"
+      },
+      {
+       "t0": 0.462,
+       "t1": 0.599,
+       "shape": "teeth"
+      },
+      {
+       "t0": 0.599,
+       "t1": 0.735,
+       "shape": "wide"
+      },
+      {
+       "t0": 0.735,
+       "t1": 0.872,
+       "shape": "small"
+      },
+      {
+       "t0": 0.872,
+       "t1": 1.008,
+       "shape": "small"
+      }
+     ],
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "zoom": {
+    "x": 300,
+    "y": 435,
+    "z": 2.6
+   },
+   "scene": "shehar2 — एक कमरा चाहिए। सिर्फ एक रात।",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 19
+  },
+  {
+   "id": 21,
+   "line": 10,
+   "start": 40.653,
+   "dur": 2.02,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बूढ़े ने सिर उठाया।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — बूढ़े ने सिर उठाया।",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 20
+  },
+  {
+   "id": 22,
+   "line": 11,
+   "start": 42.668,
+   "dur": 2.51,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "कमरा नंबर नौ खाली है।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — कमरा नंबर नौ खाली है।",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 21
+  },
+  {
+   "id": 23,
+   "line": 12,
+   "start": 45.177,
+   "dur": 2.01,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "विनोद ने पैसे रखे।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — विनोद ने पैसे रखे।",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 22
+  },
+  {
+   "id": 24,
+   "line": 13,
+   "start": 47.186,
+   "dur": 2.96,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 23
+  },
+  {
+   "id": 25,
+   "line": 13,
+   "start": 50.146,
+   "dur": 2.96,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 24
+  },
+  {
+   "id": 26,
+   "line": 14,
+   "start": 53.111,
+   "dur": 1.805,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "emotion": "neutral",
+   "camera_angle": "medium — darwaza",
+   "environment": "clear",
+   "continuity_reference": 25
+  },
+  {
+   "id": 27,
+   "line": 14,
+   "start": 54.916,
+   "dur": 1.805,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 26
+  },
+  {
+   "id": 28,
+   "line": 15,
+   "start": 56.717,
+   "dur": 1.65,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "विनोद हँसा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "laugh",
+     "expression": "happy"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — विनोद हँसा।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 27
+  },
+  {
+   "id": 29,
+   "line": 16,
+   "start": 58.367,
+   "dur": 1.86,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "कौन खटखटाएगा? कोई तो नहीं है।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "laugh",
+     "expression": "happy"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
+   "emotion": "happy",
+   "camera_angle": "close-up — darwaza (dastak)",
+   "environment": "clear",
+   "continuity_reference": 28
+  },
+  {
+   "id": 30,
+   "line": 16,
+   "start": 60.227,
+   "dur": 1.86,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "कौन खटखटाएगा? कोई तो नहीं है।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 29
+  },
+  {
+   "id": 31,
+   "line": 17,
+   "start": 62.084,
+   "dur": 2.02,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "बूढ़ा मुस्कुराया।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "laugh",
+     "expression": "happy"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — बूढ़ा मुस्कुराया।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 30
+  },
+  {
+   "id": 32,
+   "line": 18,
+   "start": 64.099,
+   "dur": 2.01,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "इसीलिए तो कह रहा हूँ।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "laugh",
+     "expression": "happy"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — इसीलिए तो कह रहा हूँ।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 31
+  },
+  {
+   "id": 33,
+   "line": 19,
+   "start": 66.107,
+   "dur": 2.26,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "सीढ़ी पुरानी थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — सीढ़ी पुरानी थी।",
+   "emotion": "happy",
+   "camera_angle": "wide — seedhi",
+   "environment": "rain",
+   "continuity_reference": 32
+  },
+  {
+   "id": 34,
+   "line": 20,
+   "start": 68.369,
+   "dur": 1.655,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "हर कदम पर लकड़ी चरमराती थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 33
+  },
+  {
+   "id": 35,
+   "line": 20,
+   "start": 70.024,
+   "dur": 1.655,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "हर कदम पर लकड़ी चरमराती थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 34
+  },
+  {
+   "id": 36,
+   "line": 21,
+   "start": 71.683,
+   "dur": 2.38,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से खींचे गए हों।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "detail",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
+   "emotion": "happy",
+   "camera_angle": "detail",
+   "environment": "rain",
+   "continuity_reference": 35
+  },
+  {
+   "id": 37,
+   "line": 21,
+   "start": 74.063,
+   "dur": 2.38,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से खींचे गए हों।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
+   "emotion": "happy",
+   "camera_angle": "close",
+   "environment": "rain",
+   "continuity_reference": 36
+  },
+  {
+   "id": 38,
+   "line": 22,
+   "start": 76.441,
+   "dur": 2.34,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "कमरा नंबर नौ।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — कमरा नंबर नौ।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 37
+  },
+  {
+   "id": 39,
+   "line": 23,
+   "start": 78.783,
+   "dur": 1.84,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "दरवाज़ा खुला।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — दरवाज़ा खुला।",
+   "emotion": "happy",
+   "camera_angle": "medium — darwaza",
+   "environment": "rain",
+   "continuity_reference": 38
+  },
+  {
+   "id": 40,
+   "line": 24,
+   "start": 80.625,
+   "dur": 2.465,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक पुराना आईना।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक ",
+   "emotion": "happy",
+   "camera_angle": "close-up — aaina",
+   "environment": "rain",
+   "continuity_reference": 39
+  },
+  {
+   "id": 41,
+   "line": 24,
+   "start": 83.09,
+   "dur": 2.465,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक पुराना आईना।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 700,
+     "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक ",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 40
+  },
+  {
+   "id": 42,
+   "line": 25,
+   "start": 85.551,
+   "dur": 2.09,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "विनोद ने बैग रखा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — विनोद ने बैग रखा।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 41
+  },
+  {
+   "id": 43,
+   "line": 26,
+   "start": 87.637,
+   "dur": 1.93,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "खिड़की खोली।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — खिड़की खोली।",
+   "emotion": "happy",
+   "camera_angle": "medium — khidki",
+   "environment": "rain",
+   "continuity_reference": 42
+  },
+  {
+   "id": 44,
+   "line": 27,
+   "start": 89.563,
+   "dur": 1.585,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बाहर सिर्फ अंधेरा और बारिश थी।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — बाहर सिर्फ अंधेरा और बारिश थी।",
+   "emotion": "happy",
+   "camera_angle": "wide — bahar baarish",
+   "environment": "rain",
+   "continuity_reference": 43
+  },
+  {
+   "id": 45,
+   "line": 27,
+   "start": 91.148,
+   "dur": 1.585,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बाहर सिर्फ अंधेरा और बारिश थी।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — बाहर सिर्फ अंधेरा और बारिश थी।",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 44
+  },
+  {
+   "id": 46,
+   "line": 28,
+   "start": 92.738,
+   "dur": 1.585,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "उसने बत्ती बुझाई और लेट गया।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "lie",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [
+    {
+     "type": "torch",
+     "x": 600,
+     "y": 620
+    }
+   ],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — उसने बत्ती बुझाई और लेट गया।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 45
+  },
+  {
+   "id": 47,
+   "line": 28,
+   "start": 94.323,
+   "dur": 1.585,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "उसने बत्ती बुझाई और लेट गया।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "lie",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [
+    {
+     "type": "torch",
+     "x": 600,
+     "y": 620
+    }
+   ],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — उसने बत्ती बुझाई और लेट गया।",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 46
+  },
+  {
+   "id": 48,
+   "line": 29,
+   "start": 95.913,
+   "dur": 1.955,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "lie",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
+   "emotion": "happy",
+   "camera_angle": "medium — darwaza",
+   "environment": "rain",
+   "continuity_reference": 47
+  },
+  {
+   "id": 49,
+   "line": 29,
+   "start": 97.868,
+   "dur": 1.955,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 48
+  },
+  {
+   "id": 50,
+   "line": 30,
+   "start": 99.825,
+   "dur": 2.34,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "तीन धीमी दस्तकें।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — तीन धीमी दस्तकें।",
+   "emotion": "happy",
+   "camera_angle": "close-up — darwaza (dastak)",
+   "environment": "rain",
+   "continuity_reference": 49
+  },
+  {
+   "id": 51,
+   "line": 31,
+   "start": 102.167,
+   "dur": 1.97,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "इतनी धीमी कि विनोद को लगा सपना है।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — इतनी धीमी कि विनोद को लगा सपना है।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 50
+  },
+  {
+   "id": 52,
+   "line": 31,
+   "start": 104.137,
+   "dur": 1.97,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "इतनी धीमी कि विनोद को लगा सपना है।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — इतनी धीमी कि विनोद को लगा सपना है।",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 51
+  },
+  {
+   "id": 53,
+   "line": 32,
+   "start": 106.11,
+   "dur": 1.51,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "वह उठा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — वह उठा।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 52
+  },
+  {
+   "id": 54,
+   "line": 33,
+   "start": 107.619,
+   "dur": 1.94,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "दरवाज़े तक गया।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — दरवाज़े तक गया।",
+   "emotion": "happy",
+   "camera_angle": "medium — darwaza",
+   "environment": "rain",
+   "continuity_reference": 53
+  },
+  {
+   "id": 55,
+   "line": 34,
+   "start": 109.563,
+   "dur": 2.51,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "हाथ हैंडल पर रखा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — हाथ हैंडल पर रखा।",
+   "emotion": "happy",
+   "camera_angle": "medium — darwaza",
+   "environment": "rain",
+   "continuity_reference": 54
+  },
+  {
+   "id": 56,
+   "line": 35,
+   "start": 112.071,
+   "dur": 2.01,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बूढ़े की बात याद आई।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "think",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — बूढ़े की बात याद आई।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 55
+  },
+  {
+   "id": 57,
+   "line": 36,
+   "start": 114.08,
+   "dur": 2.17,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "उसने हाथ खींच लिया।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "think",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — उसने हाथ खींच लिया।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 56
+  },
+  {
+   "id": 58,
+   "line": 37,
+   "start": 116.255,
+   "dur": 2.18,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "दस्तक फिर हुई।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — दस्तक फिर हुई।",
+   "emotion": "happy",
+   "camera_angle": "close-up — darwaza (dastak)",
+   "environment": "rain",
+   "continuity_reference": 57
+  },
+  {
+   "id": 59,
+   "line": 38,
+   "start": 118.43,
+   "dur": 2.34,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "इस बार ज़्यादा तेज़।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — इस बार ज़्यादा तेज़।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 58
+  },
+  {
+   "id": 60,
+   "line": 39,
+   "start": 120.772,
+   "dur": 1.56,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "विनोद ने पूछा,",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "point",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — विनोद ने पूछा,",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 59
+  },
+  {
+   "id": 61,
+   "line": 40,
+   "start": 122.331,
+   "dur": 1.36,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "कौन है?",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "visemes": [
+      {
+       "t0": 0.422,
+       "t1": 0.634,
+       "shape": "small"
+      },
+      {
+       "t0": 0.634,
+       "t1": 0.845,
+       "shape": "small"
+      },
+      {
+       "t0": 0.845,
+       "t1": 1.056,
+       "shape": "rest"
+      }
+     ],
+     "action": "point",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 1,
+   "zoom": {
+    "x": 300,
+    "y": 435,
+    "z": 2.6
+   },
+   "scene": "room — कौन है?",
+   "emotion": "happy",
+   "camera_angle": "close",
+   "environment": "rain",
+   "continuity_reference": 60
+  },
+  {
+   "id": 62,
+   "line": 41,
+   "start": 123.687,
+   "dur": 2.09,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "जवाब नहीं आया।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — जवाब नहीं आया।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 61
+  },
+  {
+   "id": 63,
+   "line": 42,
+   "start": 125.779,
+   "dur": 2.32,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "सिर्फ बारिश की आवाज़।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — सिर्फ बारिश की आवाज़।",
+   "emotion": "happy",
+   "camera_angle": "wide — bahar baarish",
+   "environment": "rain",
+   "continuity_reference": 62
+  },
+  {
+   "id": 64,
+   "line": 43,
+   "start": 128.103,
+   "dur": 1.71,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "उसने आँख को दरवाज़े की झिरी पर रखा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — उसने आँख को दरवाज़े की झिरी पर रखा।",
+   "emotion": "happy",
+   "camera_angle": "medium — darwaza",
+   "environment": "rain",
+   "continuity_reference": 63
+  },
+  {
+   "id": 65,
+   "line": 43,
+   "start": 129.813,
+   "dur": 1.71,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "उसने आँख को दरवाज़े की झिरी पर रखा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — उसने आँख को दरवाज़े की झिरी पर रखा।",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 64
+  },
+  {
+   "id": 66,
+   "line": 44,
+   "start": 131.528,
+   "dur": 2.18,
+   "world": "room",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बाहर कोई नहीं था।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — बाहर कोई नहीं था।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 65
+  },
+  {
+   "id": 67,
+   "line": 45,
+   "start": 133.703,
+   "dur": 1.88,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "गलियारा खाली था, बत्ती जल रही थी।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [
+    {
+     "type": "torch",
+     "x": 600,
+     "y": 620
+    }
+   ],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — गलियारा खाली था, बत्ती जल रही थी।",
+   "emotion": "happy",
+   "camera_angle": "wide — seedhi",
+   "environment": "clear",
+   "continuity_reference": 66
+  },
+  {
+   "id": 68,
+   "line": 45,
+   "start": 135.583,
+   "dur": 1.88,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "गलियारा खाली था, बत्ती जल रही थी।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [
+    {
+     "type": "torch",
+     "x": 600,
+     "y": 620
+    }
+   ],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — गलियारा खाली था, बत्ती जल रही थी।",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 67
+  },
+  {
+   "id": 69,
+   "line": 46,
+   "start": 137.462,
+   "dur": 2.34,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर से आई।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर",
+   "emotion": "happy",
+   "camera_angle": "close-up — darwaza (dastak)",
+   "environment": "clear",
+   "continuity_reference": 68
+  },
+  {
+   "id": 70,
+   "line": 46,
+   "start": 139.802,
+   "dur": 2.34,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर से आई।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर",
+   "emotion": "happy",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 69
+  },
+  {
+   "id": 71,
+   "line": 47,
+   "start": 142.137,
+   "dur": 2.43,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "विनोद जम गया।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "shiver",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — विनोद जम गया।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 70
+  },
+  {
+   "id": 72,
+   "line": 48,
+   "start": 144.562,
+   "dur": 1.5,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "आवाज़ आई,",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "shiver",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — आवाज़ आई,",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 71
+  },
+  {
+   "id": 73,
+   "line": 49,
+   "start": 146.058,
+   "dur": 2.55,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 72
+  },
+  {
+   "id": 74,
+   "line": 49,
+   "start": 148.608,
+   "dur": 2.55,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
+   "emotion": "scared",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 73
+  },
+  {
+   "id": 75,
+   "line": 50,
+   "start": 151.156,
+   "dur": 1.83,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "विनोद पलटा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — विनोद पलटा।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 74
+  },
+  {
+   "id": 76,
+   "line": 51,
+   "start": 152.982,
+   "dur": 2.09,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "पलंग खाली था।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — पलंग खाली था।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 75
+  },
+  {
+   "id": 77,
+   "line": 52,
+   "start": 155.074,
+   "dur": 1.505,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "आईने में सिर्फ वह खुद दिख रहा था।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — आईने में सिर्फ वह खुद दिख रहा था।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 76
+  },
+  {
+   "id": 78,
+   "line": 52,
+   "start": 156.579,
+   "dur": 1.505,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "आईने में सिर्फ वह खुद दिख रहा था।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — आईने में सिर्फ वह खुद दिख रहा था।",
+   "emotion": "scared",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 77
+  },
+  {
+   "id": 79,
+   "line": 53,
+   "start": 158.083,
+   "dur": 2.66,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "उसने आईने के पास जाकर देखा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "point",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — उसने आईने के पास जाकर देखा।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 78
+  },
+  {
+   "id": 80,
+   "line": 54,
+   "start": 160.747,
+   "dur": 2.97,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "काँच पर उँगली से कुछ लिखा था —",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "point",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — काँच पर उँगली से कुछ लिखा था —",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 79
+  },
+  {
+   "id": 81,
+   "line": 55,
+   "start": 163.722,
+   "dur": 1.91,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "नौ साल से",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — नौ साल से",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 80
+  },
+  {
+   "id": 82,
+   "line": 56,
+   "start": 165.627,
+   "dur": 2.68,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "उसका हाथ काँपा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "shiver",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — उसका हाथ काँपा।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 81
+  },
+  {
+   "id": 83,
+   "line": 57,
+   "start": 168.311,
+   "dur": 1.675,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "run",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "room — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
+   "emotion": "scared",
+   "camera_angle": "medium — darwaza",
+   "environment": "clear",
+   "continuity_reference": 82
+  },
+  {
+   "id": 84,
+   "line": 57,
+   "start": 169.986,
+   "dur": 1.675,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "run",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "room — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
+   "emotion": "scared",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 83
+  },
+  {
+   "id": 85,
+   "line": 58,
+   "start": 171.666,
+   "dur": 3.0,
+   "world": "room",
+   "time": "night",
+   "weather": "clear",
+   "desc": "काउंटर पर बूढ़ा अब भी बैठा था।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "sit",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "room — काउंटर पर बूढ़ा अब भी बैठा था।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 84
+  },
+  {
+   "id": 86,
+   "line": 59,
+   "start": 174.663,
+   "dur": 2.02,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "रजिस्टर खुला था।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "sit",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — रजिस्टर खुला था।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 85
+  },
+  {
+   "id": 87,
+   "line": 60,
+   "start": 176.687,
+   "dur": 2.07,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "विनोद ने हाँफते हुए कहा,",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "bend",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — विनोद ने हाँफते हुए कहा,",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 86
+  },
+  {
+   "id": 88,
+   "line": 61,
+   "start": 178.758,
+   "dur": 1.84,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "कमरे में कोई है!",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "visemes": [
+      {
+       "t0": 0.512,
+       "t1": 0.64,
+       "shape": "closed"
+      },
+      {
+       "t0": 0.64,
+       "t1": 0.768,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.768,
+       "t1": 0.897,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.897,
+       "t1": 1.025,
+       "shape": "small"
+      },
+      {
+       "t0": 1.025,
+       "t1": 1.153,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.153,
+       "t1": 1.281,
+       "shape": "wide"
+      },
+      {
+       "t0": 1.281,
+       "t1": 1.409,
+       "shape": "small"
+      },
+      {
+       "t0": 1.409,
+       "t1": 1.537,
+       "shape": "rest"
+      }
+     ],
+     "action": "bend",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 1,
+   "zoom": {
+    "x": 300,
+    "y": 435,
+    "z": 2.6
+   },
+   "scene": "shehar2 — कमरे में कोई है!",
+   "emotion": "scared",
+   "camera_angle": "close",
+   "environment": "rain",
+   "continuity_reference": 87
+  },
+  {
+   "id": 89,
+   "line": 62,
+   "start": 180.595,
+   "dur": 2.34,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बूढ़े ने रजिस्टर पलटा।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — बूढ़े ने रजिस्टर पलटा।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 88
+  },
+  {
+   "id": 90,
+   "line": 63,
+   "start": 182.937,
+   "dur": 2.17,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "उसका चेहरा नहीं बदला।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — उसका चेहरा नहीं बदला।",
+   "emotion": "scared",
+   "camera_angle": "close-up — chehra",
+   "environment": "rain",
+   "continuity_reference": 89
+  },
+  {
+   "id": 91,
+   "line": 64,
+   "start": 185.112,
+   "dur": 2.67,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "scene": "shehar2 — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 90
+  },
+  {
+   "id": 92,
+   "line": 64,
+   "start": 187.782,
+   "dur": 2.67,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "scene": "shehar2 — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
+   "emotion": "scared",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 91
+  },
+  {
+   "id": 93,
+   "line": 65,
+   "start": 190.454,
+   "dur": 1.31,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "उसने कहा,",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — उसने कहा,",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 92
+  },
+  {
+   "id": 94,
+   "line": 66,
+   "start": 191.763,
+   "dur": 2.89,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज तक नहीं खोला।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "visemes": [
+      {
+       "t0": 0.509,
+       "t1": 0.637,
+       "shape": "small"
+      },
+      {
+       "t0": 0.637,
+       "t1": 0.764,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.764,
+       "t1": 0.891,
+       "shape": "small"
+      },
+      {
+       "t0": 0.891,
+       "t1": 1.019,
+       "shape": "small"
+      },
+      {
+       "t0": 1.019,
+       "t1": 1.146,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.146,
+       "t1": 1.273,
+       "shape": "wide"
+      },
+      {
+       "t0": 1.273,
+       "t1": 1.401,
+       "shape": "small"
+      },
+      {
+       "t0": 1.656,
+       "t1": 1.783,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.783,
+       "t1": 1.91,
+       "shape": "small"
+      },
+      {
+       "t0": 1.91,
+       "t1": 2.038,
+       "shape": "small"
+      },
+      {
+       "t0": 2.038,
+       "t1": 2.165,
+       "shape": "rest"
+      },
+      {
+       "t0": 2.165,
+       "t1": 2.292,
+       "shape": "small"
+      },
+      {
+       "t0": 2.292,
+       "t1": 2.42,
+       "shape": "small"
+      },
+      {
+       "t0": 2.42,
+       "t1": 2.547,
+       "shape": "small"
+      },
+      {
+       "t0": 2.547,
+       "t1": 2.674,
+       "shape": "small"
+      },
+      {
+       "t0": 2.674,
+       "t1": 2.802,
+       "shape": "rest"
+      },
+      {
+       "t0": 2.802,
+       "t1": 2.89,
+       "shape": "small"
+      }
+     ],
+     "action": "point",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "zoom": {
+    "x": 300,
+    "y": 435,
+    "z": 2.6
+   },
+   "scene": "shehar2 — पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज त",
+   "emotion": "scared",
+   "camera_angle": "medium — darwaza",
+   "environment": "rain",
+   "continuity_reference": 93
+  },
+  {
+   "id": 95,
+   "line": 66,
+   "start": 194.653,
+   "dur": 2.89,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज तक नहीं खोला।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "visemes": [
+      {
+       "t0": 0.0,
+       "t1": 0.039,
+       "shape": "small"
+      },
+      {
+       "t0": 0.039,
+       "t1": 0.166,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.166,
+       "t1": 0.294,
+       "shape": "small"
+      },
+      {
+       "t0": 0.294,
+       "t1": 0.421,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.421,
+       "t1": 0.548,
+       "shape": "closed"
+      },
+      {
+       "t0": 0.548,
+       "t1": 0.676,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.185,
+       "t1": 1.313,
+       "shape": "small"
+      },
+      {
+       "t0": 1.313,
+       "t1": 1.44,
+       "shape": "small"
+      },
+      {
+       "t0": 1.44,
+       "t1": 1.567,
+       "shape": "small"
+      },
+      {
+       "t0": 1.567,
+       "t1": 1.695,
+       "shape": "small"
+      },
+      {
+       "t0": 1.695,
+       "t1": 1.822,
+       "shape": "small"
+      },
+      {
+       "t0": 1.822,
+       "t1": 1.949,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.949,
+       "t1": 2.077,
+       "shape": "rest"
+      },
+      {
+       "t0": 2.077,
+       "t1": 2.204,
+       "shape": "small"
+      },
+      {
+       "t0": 2.204,
+       "t1": 2.331,
+       "shape": "rest"
+      },
+      {
+       "t0": 2.331,
+       "t1": 2.459,
+       "shape": "small"
+      },
+      {
+       "t0": 2.459,
+       "t1": 2.586,
+       "shape": "rest"
+      }
+     ],
+     "action": "point",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "zoom": {
+    "x": 300,
+    "y": 435,
+    "z": 2.6
+   },
+   "scene": "shehar2 — पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज त",
+   "emotion": "scared",
+   "camera_angle": "medium",
+   "environment": "rain",
+   "continuity_reference": 94
+  },
+  {
+   "id": 96,
+   "line": 67,
+   "start": 197.539,
+   "dur": 2.09,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "विनोद ने पीछे देखा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "point",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — विनोद ने पीछे देखा।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 95
+  },
+  {
+   "id": 97,
+   "line": 68,
+   "start": 199.631,
+   "dur": 2.44,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "सीढ़ियों पर कोई नहीं था।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "point",
+     "expression": "scared"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — सीढ़ियों पर कोई नहीं था।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 96
+  },
+  {
+   "id": 98,
+   "line": 69,
+   "start": 202.073,
+   "dur": 2.5,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "rain",
+   "desc": "बूढ़े ने चाबी वापस माँगी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "scared"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — बूढ़े ने चाबी वापस माँगी।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "rain",
+   "continuity_reference": 97
+  },
+  {
+   "id": 99,
+   "line": 70,
+   "start": 204.569,
+   "dur": 2.43,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "clear",
+   "desc": "विनोद ने जेब में हाथ डाला।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — विनोद ने जेब में हाथ डाला।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 98
+  },
+  {
+   "id": 100,
+   "line": 71,
+   "start": 206.995,
+   "dur": 2.51,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "clear",
+   "desc": "जेब खाली थी।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — जेब खाली थी।",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 99
+  },
+  {
+   "id": 101,
+   "line": 72,
+   "start": 209.504,
+   "dur": 2.14,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "clear",
+   "desc": "बूढ़े ने धीरे से कहा,",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — बूढ़े ने धीरे से कहा,",
+   "emotion": "scared",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 100
+  },
+  {
+   "id": 102,
+   "line": 73,
+   "start": 211.646,
+   "dur": 2.31,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "clear",
+   "desc": "चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़ेगी नहीं।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "visemes": [
+      {
+       "t0": 0.648,
+       "t1": 0.756,
+       "shape": "small"
+      },
+      {
+       "t0": 0.756,
+       "t1": 0.864,
+       "shape": "small"
+      },
+      {
+       "t0": 0.864,
+       "t1": 0.972,
+       "shape": "small"
+      },
+      {
+       "t0": 0.972,
+       "t1": 1.08,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.08,
+       "t1": 1.189,
+       "shape": "small"
+      },
+      {
+       "t0": 1.189,
+       "t1": 1.297,
+       "shape": "small"
+      },
+      {
+       "t0": 1.297,
+       "t1": 1.405,
+       "shape": "small"
+      },
+      {
+       "t0": 1.405,
+       "t1": 1.513,
+       "shape": "wide"
+      },
+      {
+       "t0": 1.513,
+       "t1": 1.621,
+       "shape": "closed"
+      },
+      {
+       "t0": 1.621,
+       "t1": 1.729,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.729,
+       "t1": 1.837,
+       "shape": "small"
+      },
+      {
+       "t0": 1.837,
+       "t1": 1.945,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.945,
+       "t1": 2.053,
+       "shape": "open"
+      },
+      {
+       "t0": 2.053,
+       "t1": 2.161,
+       "shape": "closed"
+      }
+     ],
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "zoom": {
+    "x": 300,
+    "y": 435,
+    "z": 2.6
+   },
+   "scene": "shehar2 — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
+   "emotion": "scared",
+   "camera_angle": "close",
+   "environment": "clear",
+   "continuity_reference": 101
+  },
+  {
+   "id": 103,
+   "line": 73,
+   "start": 213.956,
+   "dur": 2.31,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "clear",
+   "desc": "चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़ेगी नहीं।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "visemes": [
+      {
+       "t0": 0.391,
+       "t1": 0.499,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.499,
+       "t1": 0.607,
+       "shape": "small"
+      },
+      {
+       "t0": 0.607,
+       "t1": 0.715,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.715,
+       "t1": 0.823,
+       "shape": "rest"
+      },
+      {
+       "t0": 0.823,
+       "t1": 0.932,
+       "shape": "small"
+      },
+      {
+       "t0": 0.932,
+       "t1": 1.04,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.04,
+       "t1": 1.148,
+       "shape": "small"
+      },
+      {
+       "t0": 1.148,
+       "t1": 1.256,
+       "shape": "small"
+      },
+      {
+       "t0": 1.256,
+       "t1": 1.364,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.364,
+       "t1": 1.472,
+       "shape": "small"
+      },
+      {
+       "t0": 1.472,
+       "t1": 1.58,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.58,
+       "t1": 1.688,
+       "shape": "small"
+      },
+      {
+       "t0": 1.688,
+       "t1": 1.796,
+       "shape": "small"
+      },
+      {
+       "t0": 1.796,
+       "t1": 1.904,
+       "shape": "rest"
+      },
+      {
+       "t0": 1.904,
+       "t1": 2.012,
+       "shape": "rest"
+      }
+     ],
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "radio",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "zoom": {
+    "x": 300,
+    "y": 435,
+    "z": 2.6
+   },
+   "scene": "shehar2 — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
+   "emotion": "scared",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 102
+  },
+  {
+   "id": 104,
+   "line": 74,
+   "start": 216.268,
+   "dur": 2.44,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "clear",
+   "desc": "बाहर बारिश रुक गई थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "scene": "shehar2 — बाहर बारिश रुक गई थी।",
+   "emotion": "scared",
+   "camera_angle": "wide — bahar baarish",
+   "environment": "clear",
+   "continuity_reference": 103
+  },
+  {
+   "id": 105,
+   "line": 75,
+   "start": 218.706,
+   "dur": 2.2633,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "clear",
+   "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [
+    {
+     "type": "smoke",
+     "x": 600,
+     "y": 620
+    }
+   ],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 3,
+   "motion": "slow",
+   "scene": "shehar2 — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
+   "emotion": "scared",
+   "camera_angle": "medium — khidki",
+   "environment": "clear",
+   "continuity_reference": 104
+  },
+  {
+   "id": 106,
+   "line": 75,
+   "start": 220.9693,
+   "dur": 2.2633,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "clear",
+   "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [
+    {
+     "type": "smoke",
+     "x": 600,
+     "y": 620
+    }
+   ],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 3,
+   "motion": "drift",
+   "scene": "shehar2 — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
+   "emotion": "scared",
+   "camera_angle": "medium",
+   "environment": "clear",
+   "continuity_reference": 105
+  },
+  {
+   "id": 107,
+   "line": 75,
+   "start": 223.2327,
+   "dur": 2.2633,
+   "world": "shehar2",
+   "time": "night",
+   "weather": "clear",
+   "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "surprise"
+    }
+   ],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "frame",
+     "x": 700,
+     "y": 620
+    }
+   ],
+   "animals": [],
+   "effects": [
+    {
+     "type": "smoke",
+     "x": 600,
+     "y": 620
+    }
+   ],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 2,
+   "subof": 3,
+   "motion": "settle",
+   "scene": "shehar2 — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
+   "emotion": "scared",
+   "camera_angle": "close-up — chehra",
+   "environment": "clear",
+   "continuity_reference": 106
+  }
+ ]
+}

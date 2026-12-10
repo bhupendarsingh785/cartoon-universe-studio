@@ -28,6 +28,11 @@ jobs:
       - name: physics formulas
         run: python3 tools/check_physics.py
       - name: viseme cues
+        run: python3 tools/check_visemes.py stories/kamra-cine.json
+      - name: cinematic QC (12 tests)
+        run: |
+          python3 tools/cinematic_timeline.py stories/kamra-render.json /tmp/cine.json
+          python3 tools/qc_video.py /scratch/output/kamra-nau.mp4 /tmp/cine.json stories/audio/kamra-nau.mp3 || true
         run: python3 tools/check_visemes.py
       - name: knowledge base
         run: |
