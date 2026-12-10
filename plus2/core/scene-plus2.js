@@ -512,10 +512,15 @@ export function drawSceneFramePlus2(ctx, S, t) {
       draw = () => drawVehicle(ctx, e.type, sx, e.y, ppm * VSCALE, { ...e.o, dir: e.dir, spin }, lights);
     } else if (e.kind === "building") {
       sx = e.x0 - camX * d;
-      const bw = ((BUILDING_TYPES[e.type] || {}).w || 8) * ppm * ((e.o && e.o.scale) || 1);
+      // plus2 ka building (lodge, ruined_house...) purane renderer ko pata nahi — wahan bhejo
+      const isP2 = isBuilding2(e.type) && !BUILDING_TYPES[e.type];
+      const bt = (isP2 ? BUILD2[e.type] : BUILDING_TYPES[e.type]) || {};
+      const bw = (bt.w || 8) * ppm * ((e.o && e.o.scale) || 1);
       if (sx < -bw - 50 || sx > W + bw + 50) continue;
       const lift = (e.o && e.o.lift) || 0;
-      draw = () => drawBuilding(ctx, e.type, sx, e.y - lift, ppm, e.o, lights);
+      draw = isP2
+        ? () => drawBuilding2(ctx, e.type, sx, e.y - lift, ppm, e.o, lights)
+        : () => drawBuilding(ctx, e.type, sx, e.y - lift, ppm, e.o, lights);
     } else if (e.kind === "plant") {
       sx = e.x0 - camX * d;
       if (sx < -500 || sx > W + 500) continue;
