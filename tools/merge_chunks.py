@@ -6,7 +6,7 @@ _d = _os.path.dirname(_os.path.abspath(__file__))
 while _d != _os.path.dirname(_d) and not _os.path.exists(_os.path.join(_d, "tools", "ffmpeg_bin.py")):
     _d = _os.path.dirname(_d)
 _sys.path.insert(0, _d)
-from tools.ffmpeg_bin import FFMPEG  # ek jagah se ffmpeg
+from tools.ffmpeg_bin import FFMPEG, FFPROBE  # ek jagah se ffmpeg
   # ek jagah se ffmpeg
 import json, os, subprocess, sys
 from pathlib import Path
@@ -27,10 +27,17 @@ def _num(p):
 CHUNKS = sorted(Path(os.environ.get("CHUNK_DIR", "/tmp/chunks")).glob("video_chunk*.mp4"), key=_num)
 
 def dur_of(f):
-    r = subprocess.run(["ffprobe", "-v", "quiet", "-show_entries", "format=duration",
-                        "-of", "default=nw=1:nk=1", str(f)], capture_output=True, text=True)
-    try: return float(r.stdout.strip())
-    except Exception: return 0.0
+    """ffprobe se; na chale to ffmpeg -i ki stderr se (phone/CI par ffprobe nahi hota)."""
+    try:
+        r = subprocess.run([FFPROBE, "-v", "quiet", "-show_entries", "format=duration",
+                            "-of", "default=nw=1:nk=1", str(f)], capture_output=True, text=True)
+        return float(r.stdout.strip())
+    except (FileNotFoundError, ValueError, subprocess.SubprocessError):
+        pass
+    r = subprocess.run([FFMPEG, "-i", str(f)], capture_output=True, text=True)
+    import re as _re
+    m = _re.search(r"Duration:\s*(\d+):(\d+):(\d+\.\d+)", r.stderr)
+    return (int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))) if m else 0.0
 
 def main():
     # khaali/missing chunk chhod do (0 shot wale)

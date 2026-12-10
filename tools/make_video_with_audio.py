@@ -6,7 +6,7 @@ _d = _os.path.dirname(_os.path.abspath(__file__))
 while _d != _os.path.dirname(_d) and not _os.path.exists(_os.path.join(_d, "tools", "ffmpeg_bin.py")):
     _d = _os.path.dirname(_d)
 _sys.path.insert(0, _d)
-from tools.ffmpeg_bin import FFMPEG  # ek jagah se ffmpeg
+from tools.ffmpeg_bin import FFMPEG, FFPROBE  # ek jagah se ffmpeg
   # ek jagah se ffmpeg
 import json, os, subprocess, sys
 from pathlib import Path
@@ -21,7 +21,7 @@ VIDEO = os.environ.get("VIDEO", "video.mp4")
 DUR = float(os.environ.get("DUR", "0"))
 
 def dur_of(f):
-    r = subprocess.run(["ffprobe", "-v", "quiet", "-show_entries", "format=duration",
+    r = subprocess.run([FFPROBE, "-v", "quiet", "-show_entries", "format=duration",
                         "-of", "default=nw=1:nk=1", str(f)], capture_output=True, text=True)
     try: return float(r.stdout.strip())
     except Exception: return 0.0
