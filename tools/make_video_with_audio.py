@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Video banao + mausam ki awaaz + narration — ek hi MP4 me."""
+
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from tools.ffmpeg_bin import FFMPEG  # ek jagah se ffmpeg
 import json, os, subprocess, sys
 from pathlib import Path
 
@@ -26,7 +30,7 @@ def main():
     mixed = "/tmp/mixed.mp3"
     A.mix_with_narration(fx, AUDIO, mixed, fx_db=-17.0)
     print("mixed:", mixed)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", VIDEO, "-i", mixed,
+    subprocess.run([FFMPEG, "-v", "error", "-y", "-i", VIDEO, "-i", mixed,
                     "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "192k", "-shortest",
                     "-movflags", "+faststart", OUT], check=True)

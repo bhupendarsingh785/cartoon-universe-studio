@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Naye toon engine se kahani ki video + audio."""
+
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from tools.ffmpeg_bin import FFMPEG
 import asyncio, json, os, subprocess, sys
 from pathlib import Path
 from playwright.async_api import async_playwright
@@ -47,7 +51,7 @@ async def main():
                 await pg.evaluate("t => window.frame(t)", f / FPS)
                 await pg.screenshot(path=str(d / f"f{f:05d}.png"))
             seg = tmp / f"seg{sh['id']:03d}.mp4"
-            subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-framerate", str(FPS),
+            subprocess.run([FFMPEG, "-v", "quiet", "-y", "-framerate", str(FPS),
                             "-i", str(d / "f%05d.png"), "-c:v", "libx264",
                             "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", str(seg)], check=True)
             parts.append(str(seg))
@@ -56,14 +60,14 @@ async def main():
         await br.close()
     lst = tmp / "list.txt"; lst.write_text("\n".join(f"file '{x}'" for x in parts))
     silent = tmp / "silent.mp4"
-    subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-f", "concat", "-safe", "0",
+    subprocess.run([FFMPEG, "-v", "quiet", "-y", "-f", "concat", "-safe", "0",
                     "-i", str(lst), "-c", "copy", str(silent)], check=True)
     if AUDIO and Path(AUDIO).exists():
-        subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-i", str(silent), "-i", AUDIO,
+        subprocess.run([FFMPEG, "-v", "quiet", "-y", "-i", str(silent), "-i", AUDIO,
                         "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy", "-c:a", "aac",
                         "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(OUT)], check=True)
     else:
-        subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-i", str(silent), "-c", "copy", str(OUT)], check=True)
+        subprocess.run([FFMPEG, "-v", "quiet", "-y", "-i", str(silent), "-c", "copy", str(OUT)], check=True)
     print("done:", OUT, OUT.stat().st_size // 1024, "KB", flush=True)
 
 asyncio.run(main())

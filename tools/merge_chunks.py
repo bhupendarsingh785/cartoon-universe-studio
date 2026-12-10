@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Chunk videos jodo, awaaz lagao — ek final MP4."""
+
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from tools.ffmpeg_bin import FFMPEG  # ek jagah se ffmpeg
 import json, os, subprocess, sys
 from pathlib import Path
 
@@ -35,7 +39,7 @@ def main():
     silent = "/tmp/video_all.mp4"
     # -c copy se chunk boundaries par frame gir jaate hain (30 chunk = ~4.7s loss)
     # re-encode se exact duration milti hai
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0",
+    subprocess.run([FFMPEG, "-v", "error", "-y", "-f", "concat", "-safe", "0",
                     "-i", str(lst), "-c:v", "libx264", "-preset", "veryfast",
                     "-crf", "20", "-pix_fmt", "yuv420p", "-r", "24", silent], check=True)
     total = dur_of(silent)
@@ -44,7 +48,7 @@ def main():
     fx = A.build(str(SHOTS), total, "/tmp/fx.wav")
     mixed = "/tmp/mixed.mp3"
     A.mix_with_narration(fx, NARR, mixed, fx_db=-17.0)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", mixed,
+    subprocess.run([FFMPEG, "-v", "error", "-y", "-i", silent, "-i", mixed,
                     "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "192k", "-shortest",
                     "-movflags", "+faststart", OUT], check=True)

@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """PLUS2: kahani ki video — base render_story.py ki alag copy (plus2/render-plus2.html)."""
+
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from tools.ffmpeg_bin import FFMPEG  # ek jagah se ffmpeg
 import asyncio, json, mimetypes, os, subprocess, sys
 from pathlib import Path
 from urllib.parse import urlparse, unquote
@@ -17,24 +21,6 @@ async def _route(r):
         await r.fulfill(path=str(fp), content_type=ct)
     else:
         await r.fulfill(status=404, body="not found")
-def _find_ffmpeg():
-    """PATH -> imageio_ffmpeg -> system paths. Warna phone/GitHub par fail."""
-    import shutil as _sh
-    p = _sh.which("ffmpeg")
-    if p:
-        return p
-    try:
-        from imageio_ffmpeg import get_ffmpeg_exe
-        return get_ffmpeg_exe()
-    except Exception:
-        pass
-    for c in ("/usr/bin/ffmpeg", "/usr/local/bin/ffmpeg", "/opt/homebrew/bin/ffmpeg"):
-        if os.path.exists(c):
-            return c
-    return "ffmpeg"
-
-
-FFMPEG = _find_ffmpeg()
 FPS = int(os.environ.get("FPS", "24"))
 SHOTS = Path(os.environ["SHOTS_JSON"])
 OUT = Path(os.environ.get("OUT", "story.mp4"))

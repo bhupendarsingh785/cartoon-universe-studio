@@ -3,6 +3,10 @@
 
 Asli CC0/PD sample mile to wahi, warna khud banata hai (numpy).
 """
+
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
+from tools.ffmpeg_bin import FFMPEG  # ek jagah se ffmpeg
 import json, math, subprocess, sys
 from pathlib import Path
 import numpy as np
@@ -34,7 +38,7 @@ def real_bank():
 
 def load_sample(path, dur):
     try:
-        r = subprocess.run(["ffmpeg", "-v", "quiet", "-i", str(path), "-f", "s16le",
+        r = subprocess.run([FFMPEG, "-v", "quiet", "-i", str(path), "-f", "s16le",
                             "-ac", "1", "-ar", str(SR), "-t", str(dur), "-"],
                            capture_output=True, timeout=90)
         y = np.frombuffer(r.stdout, dtype=np.int16).astype("float32") / 32768
