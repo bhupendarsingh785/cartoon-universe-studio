@@ -111,6 +111,22 @@ def main(src, out):
                 sh.setdefault("objects", []).append(
                     {"kind": "prop", "preset": "charpai", "x": 560, "y": 660})
 
+        # MODULE 4 — har shot me kuch badle. Room ke frames bilkul same the (47/107).
+        # camera_angle se base zoom + shot id se halka farak -> do shot kabhi same nahi
+        ZB = {"wide": 1.00, "medium": 1.30, "close": 1.85, "detail": 2.35,
+              "wide_low": 1.10, "over_shoulder": 1.45}
+        base = sh.get("cam", "wide")
+        z = ZB.get(base, 1.0) + ((sh["id"] * 7) % 5) * 0.04
+        # kirdaar ka chehra/body centre me aaye
+        cast = sh.get("cast", [])
+        cx = cast[0].get("x", 300) if cast else 640
+        cy = cast[0].get("y", 650) if cast else 650
+        sh["zoom"] = {"x": cx, "y": max(100, cy - 210), "z": round(z, 2)}
+        # kirdaar ki jagah bhi thodi badle (room me wahi khada nahi rehta)
+        for k, c in enumerate(cast):
+            if "x" not in c:
+                c["x"] = 300 + k * 300 + ((sh["id"] * 13) % 60) - 30
+
         # MODULE 6 ke fields
         sh["scene"] = f'{sh["world"]} — {text[:44]}'
         # shot ka bhav: line ka bhav -> warna act ka base (aage tak carry nahi)

@@ -105,6 +105,8 @@ jobs:
         run: |
           ls -la /tmp/chunks
           python tools/merge_chunks.py
+      - name: poori video inspect (PART T)
+        run: python3 tools/inspect_video.py kamra-nau.mp4 stories/kamra-cine.json || true
       - uses: actions/upload-artifact@v4
         with:
           name: final-video
