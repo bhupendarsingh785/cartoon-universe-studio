@@ -121,9 +121,20 @@ def hero_frame(t, Wv=960, Hv=540):
 
 
 def hero_video(path, dur=4.0, fps=24):
-    import subprocess
+    import subprocess, shutil, os
+
+    def _ff():
+        q = shutil.which("ffmpeg")
+        if q: return q
+        try:
+            from imageio_ffmpeg import get_ffmpeg_exe
+            return get_ffmpeg_exe()
+        except Exception:
+            return "ffmpeg"
+
+    FFMPEG = _ff()
     Wv, Hv = 960, 540
-    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{Wv}x{Hv}",
+    p = subprocess.Popen([FFMPEG, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{Wv}x{Hv}",
                           "-r", str(fps), "-i", "-", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16",
                           "-pix_fmt", "yuv420p", path], stdin=subprocess.PIPE)
     for i in range(int(dur * fps)):

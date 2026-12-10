@@ -104,10 +104,11 @@ def match_rms(x, target_db=-20.0):
 def load_audio(path):
     """wav seedha padho; mp3/ogg/flac ho to ffmpeg se wav bana ke padho."""
     if not path.lower().endswith(".wav"):
-        if not shutil.which("ffmpeg"):
+        ff = find_ffmpeg()
+        if not ff:
             raise RuntimeError(f"{path}: wav ke alawa file ke liye ffmpeg chahiye")
         tmp = tempfile.NamedTemporaryFile(suffix=".wav", delete=False).name
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path,
+        subprocess.run([ff, "-y", "-loglevel", "error", "-i", path,
                         "-ar", str(SR), tmp], check=True)
         path_to_read, cleanup = tmp, True
     else:
