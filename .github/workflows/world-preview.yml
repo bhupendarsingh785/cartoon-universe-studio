@@ -1,0 +1,24 @@
+name: world preview
+on:
+  workflow_dispatch:
+  push:
+    paths: [".world-trigger"]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          for i in 1 2 3; do pip install -q playwright numpy imageio-ffmpeg && break; sleep 10; done
+          python -m playwright install --with-deps chromium
+      - run: |
+          SHOTS_JSON=stories/world-preview.json FPS=24 OUT=world-preview.mp4 python3 plus2/tools/render_plus2.py
+        continue-on-error: true
+      - run: |
+          cp stories/world-preview.json . 2>/dev/null || true
+          SHOTS_JSON=stories/world-preview.json FPS=24 OUT=world-preview.mp4 python3 plus2/tools/render_plus2.py || true
+      - uses: actions/upload-artifact@v4
+        with: {name: world-preview, path: world-preview.mp4}

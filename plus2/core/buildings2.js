@@ -11,6 +11,8 @@ export const BUILD2 = {
   palace: { w: 26, h: 16 }, ghat: { w: 16, h: 3 }, bridge_wood: { w: 10, h: 2.4 }, bridge_stone: { w: 14, h: 5 }, tent: { w: 4, h: 2.6 },
   shop_row: { w: 16, h: 9 }, school2: { w: 15, h: 8 }, hospital2: { w: 16, h: 12 },
   // --- jala/khandar makaan (kahani ke liye) ---
+  // purana lodge — 2 manzil, toota board, ek jalti khidki (focal point)
+  lodge: { w: 13, h: 9.5 },
   ruined_house: { w: 9, h: 5.5, ruined: true },
   burnt_house:  { w: 8, h: 5, ruined: true, burnt: true },
 };
@@ -119,6 +121,49 @@ export function drawBuilding2(ctx, k, x, y, ppm, o = {}, lights = null) {
       door(-w * 0.12, w * 0.16, h * 0.42, "#5a3420"); win(w * 0.12, -h * 0.45, w * 0.14, h * 0.16, 1);
       // aangan ki deewar pe chitrakari
       ctx.strokeStyle = "#f6efe2"; ctx.lineWidth = Math.max(1, ow * 0.6); for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.arc(-w * 0.4 + i * w * 0.14, -h * 0.08, w * 0.025, 0, Math.PI * 2); ctx.stroke(); }
+      break;
+    }
+    case "lodge": {
+      // research: ek focal point (jalti khidki), baaki sab shaant; deewar purani
+      const wall = "#4a4238", wall2 = "#3b342c", trim = "#2c2620";
+      const roof = "#2e2a26";
+      // deewar
+      rect(ctx, -sw / 2, -h * 0.92, sw, h * 0.92, wall, ow);
+      // chhat — tirchhi, ek hissa toota
+      poly(ctx, [[-sw / 2 - sw * 0.05, -h * 0.92], [-sw * 0.18, -h * 1.06],
+                 [sw / 2 + sw * 0.05, -h * 1.02], [sw / 2 + sw * 0.05, -h * 0.92]], roof, ow);
+      rect(ctx, sw * 0.10, -h * 1.02, sw * 0.12, h * 0.10, wall2, ow);   // toota hissa
+      // manzil ke beech ki patti
+      rect(ctx, -sw / 2, -h * 0.48, sw, h * 0.03, trim, ow * 0.8);
+      // khidkiyan — 2 upar, 2 neeche
+      const win = (x, y, lit) => {
+        rect(ctx, x, y, sw * 0.12, h * 0.17, lit ? "#f0c070" : "#20242c", ow);
+        if (lit) {   // parda / andar ki roshni
+          ctx.globalAlpha = 0.35; ctx.fillStyle = "#fff0c0";
+          ctx.fillRect(x + sw * 0.01, y + h * 0.02, sw * 0.10, h * 0.05); ctx.globalAlpha = 1;
+        }
+        rect(ctx, x + sw * 0.055, y, sw * 0.012, h * 0.17, trim, ow * 0.5);   // beech ka sarkanda
+      };
+      win(-sw * 0.34, -h * 0.80, false);
+      win(-sw * 0.08, -h * 0.80, true);      // <<< FOCAL POINT — ek hi jalti
+      win(sw * 0.20, -h * 0.80, false);
+      win(-sw * 0.34, -h * 0.38, false);
+      win(sw * 0.16, -h * 0.38, false);
+      // darwaza
+      rect(ctx, -sw * 0.06, -h * 0.30, sw * 0.14, h * 0.30, "#1a1c20", ow);
+      rect(ctx, -sw * 0.055, -h * 0.26, sw * 0.12, h * 0.26, "#241f1a", ow * 0.6);
+      // latakta toota board
+      rect(ctx, -sw * 0.46, -h * 0.62, sw * 0.05, h * 0.20, "#5a4a32", ow);
+      ctx.save();
+      ctx.translate(-sw * 0.44, -h * 0.60); ctx.rotate(0.10);
+      rect(ctx, 0, 0, sw * 0.22, h * 0.10, "#6b5638", ow);
+      ctx.fillStyle = "#d8c9a8"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      let fs = h * 0.055; ctx.font = `bold ${fs}px ${HF}`;
+      while (ctx.measureText("शांति निवास").width > sw * 0.20 && fs > 3) { fs -= 0.5; ctx.font = `bold ${fs}px ${HF}`; }
+      ctx.fillText("शांति निवास", sw * 0.11, h * 0.05);
+      ctx.restore();
+      // neeche ka sabse gehra hissa — depth ke liye
+      rect(ctx, -sw / 2, -h * 0.04, sw, h * 0.04, wall2, ow * 0.7);
       break;
     }
     case "ruined_house": case "burnt_house": {

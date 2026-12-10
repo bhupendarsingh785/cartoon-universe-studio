@@ -11,6 +11,11 @@ export const WORLDS2 = {
   gufa_andar:  { label: "गुफ़ा (अंदर)", crowd: 0, bands: [[600, 700]], animals: [], birds: { bats: 6 }, dark: true },
   jharna:      { label: "झरना", crowd: 2, bands: [[640, 705]], animals: ["deer", "monkey"], birds: { kingfisher: 2, perched: 3, kite: 1 } },
   jheel:       { label: "झील / तालाब", crowd: 3, bands: [[640, 712]], animals: ["buffalo"], birds: { egret: 3, ducks: 5, kingfisher: 1, perched: 2 } },
+  // purana lodge, khamosh sadak, raat — kahani ke liye (koi bus/car/dukaan nahi)
+  lodge_bahar: { label: "पुराना लॉज (बाहर, रात)", crowd: 0, bands: [[600, 700]], animals: [], birds: {},
+                 quiet: true, interior: false },
+  purani_sadak:{ label: "पुरानी सड़क (वीरान)", crowd: 0, bands: [[605, 705]], animals: [], birds: {},
+                 quiet: true, interior: false },
   nala:        { label: "गाँव का नाला", crowd: 4, bands: [[610, 700]], animals: ["cow", "goat", "dog"], birds: { egret: 2, ground: 4, perched: 4 } },
   nadi_ghat:   { label: "नदी और घाट", crowd: 6, bands: [[628, 712]], animals: ["cow"], birds: { flock: "saras", perched: 3, ducks: 3, kite: 1 } },
   ghana_jungle:{ label: "घना जंगल", crowd: 0, bands: [[610, 680]], animals: ["elephant", "deer", "tiger", "monkey", "leopard"], birds: { parrot: 4, perched: 4, kite: 1 }, vines: true },
@@ -139,6 +144,29 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
         ctx.restore();
       }
       break;
+    case "lodge_bahar": case "purani_sadak": {
+      // 3 planes — research: dark foreground, light background, ek focal point
+      // far: dhundh me doobti chhaton ki silhoutte (kam contrast, neeli)
+      const P = 3000;
+      for (let L = 0; L < 2; L++) {
+        const par = 0.20 + L * 0.10;
+        const col = night(time) ? ["#232c47", "#1b2338"][L] : ["#b3bfcc", "#98a6b6"][L];
+        ctx.fillStyle = col;
+        for (let i = 0; i < 26; i++) {
+          const w = 70 + hash(L * 71 + i) * 120;
+          const h = 40 + hash(L * 37 + i) * (L ? 120 : 80);   // neeche silhoutte — unchi imaratein nahi
+          const sx = wrap(i * 150 + hash(i) * 40, camX * par, P) - 150;
+          ctx.fillRect(sx, HOR + 6 - h, w, h);
+          // ek-do jalti khidki, bahut halki
+          if (night(time) && hash(i * 13 + L) < 0.18) {
+            ctx.fillStyle = "rgba(255,190,110,0.30)";
+            ctx.fillRect(sx + w * 0.3, HOR - h + 12, 5, 6);
+            ctx.fillStyle = col;
+          }
+        }
+      }
+      break;
+    }
     case "shehar2": {
       // door ka skyline + dhundh
       const P = 2600;
@@ -193,6 +221,26 @@ export function drawGround2(ctx, name, time, camX, t, seed) {
     case "ghana_jungle": band(HOR, HG, "#2f6a30"); { const g = ctx.createLinearGradient(0, HOR, 0, HG); g.addColorStop(0, "rgba(10,30,10,0.5)"); g.addColorStop(1, "rgba(0,0,0,0.05)"); ctx.fillStyle = g; ctx.fillRect(0, HOR, W, HG - HOR); } path(606, 676, "#7a5a3a"); tufts(HOR + 5, 600, 220, "#1f5a22"); tufts(680, HG, 80, "#1f5a22"); ctx.fillStyle = dk("#8a6a2a", time); for (let i = 0; i < 60; i++) { const y = 470 + hash(i * 2.2) * 250, x = wrap(hash(i * 5.5) * 3000, off(y), 3000) - 200; ell(ctx, x, y, 4 * depth2(y), 2 * depth2(y), hash(i)); ctx.fill(); } break;
     case "shehar2": band(HOR, 505, "#c9ccd2"); band(503, 512, "#8d9099"); band(512, 605, "#55585f"); { ctx.fillStyle = dk("#f2f2f2", time); const o = off(558) % 120; for (let x = -o - 120; x < W + 120; x += 120) ctx.fillRect(x, 556, 60, 5); } band(605, 616, "#8d9099"); band(616, HG, "#bfc3c9"); { ctx.strokeStyle = dk("#a9adb4", time); ctx.lineWidth = 1.5; const o = off(668) % 90; for (let x = -o - 90; x < W + 90; x += 90) { ctx.beginPath(); ctx.moveTo(x, 616); ctx.lineTo(x - 18, HG); ctx.stroke(); } } break;
     case "gaon2": band(HOR, HG, "#8cc463"); path(585, 685, "#cfa874"); pebbles(590, 682, 50, "#b08a58"); tufts(HOR + 5, 580, 90, "#5f9e44"); tufts(688, HG, 40, "#5f9e44"); break;
+    case "lodge_bahar": case "purani_sadak": {
+      // research: near plane sabse dark; geele raste par roshni ka aks
+      band(HOR, 512, "#2a2f3f");              // aangan / deewar ke neeche
+      band(512, 600, "#33383f");              // geele raste ka kinara
+      band(600, HG, "#2b3038");               // sadak
+      // puddle — do-teen, halki roshni ka aks
+      for (let i = 0; i < 5; i++) {
+        const px = wrap(i * 320 + hash(i * 7) * 200, off(640) * 0.9, 2600) - 200;
+        const py = 630 + hash(i * 3) * 55, rw = 40 + hash(i * 11) * 55;
+        ctx.fillStyle = night(time) ? "rgba(120,150,190,0.16)" : "rgba(200,220,240,0.35)";
+        ell(ctx, px, py, rw, rw * 0.22); ctx.fill();
+        // lamp ka peela aks
+        if (night(time)) {
+          ctx.fillStyle = "rgba(255,196,110,0.10)";
+          ell(ctx, px + rw * 0.3, py + 2, rw * 0.5, rw * 0.12); ctx.fill();
+        }
+      }
+      pebbles(612, 700, 26, "#3a4048");
+      break;
+    }
   }
 }
 
@@ -327,6 +375,16 @@ export function rows2(name, span, time, R) {
       fill(596, 110, (x) => add("plant2", pick(["fern2", "mushroom", "log", "fern2", "fern2", "stone", "fern2", "termite"]), x, 594 + R() * 8, { scale: R() < 0.2 ? 0.3 : 0.5 + R() * 0.3 }));
       fill(712, 150, (x) => add("plant2", pick(["fern2", "fern2", "stone"]), x, 718, { scale: 0.45 }));
       break;
+    case "lodge_bahar": case "purani_sadak": {
+      // research: "anavashyak hospital, bazaar, sadak, ped, vaahan, log mat jodo"
+      // isliye: 1 lodge + 2 lamp + 1 sookha ped + deewar. Bas.
+      fill(470, 2400, (x) => add("building2", "lodge", x, 470, { scale: 0.62 }));      // ~1 per screen
+      fill(505, 1500, (x) => add("pole", "pole", x, 505, {}));
+      fill(620, 1400, (x) => add("prop", "street_lamp", x, 620, { night: nt }));       // 2-3 lamp, door-door
+      if (name === "purani_sadak") fill(492, 1500, (x) => add("plant", "tree_dead", x, 492, { scale: 0.4 }));
+      fill(470, 1700, (x) => add("prop", "fence", x, 470, {}));
+      break;
+    }
     case "shehar2":
       fill(462, 210, (x) => { const k = pick(["chawl", "shop_row", "kirana", "chawl", "bank", "post_office", "shop_row", "water_tank", "gurudwara", "church", "mobile_tower", "thana", "hospital2", "school2"]); add("building2", k, x, 462, { scale: k === "chawl" || k === "shop_row" ? 0.5 : k === "water_tank" || k === "mobile_tower" ? 0.35 : 0.48 }); });
       fill(498, 260, (x) => add(R() < 0.6 ? "building2" : "plant2", R() < 0.6 ? "chai" : "gulmohar", x, 498, { scale: R() < 0.6 ? 0.7 : 0.3, platform: false }));
