@@ -5,14 +5,14 @@ from pathlib import Path
 
 # (line se, line tak, world, weather, kaun scene me)
 ACTS = [
-    (0,  12, "shehar2", "rain",  ["vinod", "buddha"]),   # bahar, luj ka darwaza
+    (0,  12, "lodge_bahar", "rain",  ["vinod", "buddha"]),   # bahar, lodge ka darwaza
     (13, 18, "room",    "clear", ["vinod"]),             # seedhi, kamra
     (19, 24, "room",    "rain",  ["vinod"]),             # kamre ke andar
     (25, 44, "room",    "rain",  ["vinod"]),             # dastak
     (45, 49, "room",    "clear", ["vinod"]),             # galiyara, bhoot ki awaaz
     (50, 58, "room",    "clear", ["vinod"]),             # aaina
-    (59, 69, "shehar2", "rain",  ["vinod", "buddha"]),   # bhag kar counter
-    (70, 76, "shehar2", "clear", ["vinod", "buddha"]),   # bahar, chhat par parchhai
+    (59, 69, "lodge_bahar", "rain",  ["vinod", "buddha"]),   # bhag kar counter
+    (70, 76, "lodge_bahar", "clear", ["vinod", "buddha"]),   # bahar, chhat par parchhai
 ]
 
 def main(src, out):
