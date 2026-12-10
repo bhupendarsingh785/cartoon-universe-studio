@@ -56,8 +56,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q playwright numpy imageio-ffmpeg
+          python -c "from imageio_ffmpeg import get_ffmpeg_exe as g; print('ffmpeg:', g())"
           python -m playwright install --with-deps chromium
       - name: render chunk ${{ matrix.i }}
         run: |
@@ -82,8 +82,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q numpy imageio-ffmpeg
+          python -c "from imageio_ffmpeg import get_ffmpeg_exe as g; print('ffmpeg:', g())"
       - uses: actions/download-artifact@v4
         with:
           pattern: rendered-*
