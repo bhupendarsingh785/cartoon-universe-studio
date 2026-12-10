@@ -235,7 +235,8 @@ def build(shots_path, dur_total, out_path):
     return wav
 
 
-def mix_with_narration(fx_wav, narration_mp3, out_mp3, fx_db=-17.0, ffmpeg="ffmpeg"):
+def mix_with_narration(fx_wav, narration_mp3, out_mp3, fx_db=-17.0, ffmpeg=None):
+    ffmpeg = ffmpeg or FFMPEG
     subprocess.run([ffmpeg, "-v", "quiet", "-y",
                     "-i", narration_mp3, "-i", fx_wav,
                     "-filter_complex",
