@@ -1,0 +1,35 @@
+#!/usr/bin/env node
+// Har world ka scene banao aur dekho ki koi JS error nahi — bina browser ke
+import { buildScenePlus2 } from "../plus2/core/scene-plus2.js";
+import { WORLDS2 } from "../plus2/core/worlds2.js";
+
+const times = ["night", "day", "evening"];
+const weathers = ["rain", "clear", "fog"];
+let bad = 0, ok = 0;
+for (const w of Object.keys(WORLDS2)) {
+  for (const tm of times) {
+    try {
+      const S = buildScenePlus2({ id: 1, world: w, time: tm, weather: weathers[0], cast: [], objects: [] });
+      if (!S || !Array.isArray(S.ents)) throw new Error("ents nahi");
+      ok++;
+    } catch (e) {
+      console.error(`❌ ${w} / ${tm}: ${e.message}`);
+      bad++;
+    }
+  }
+}
+// buildings bhi — jo bhi BUILD2 me hai
+const { BUILD2, drawBuilding2 } = await import("../plus2/core/buildings2.js");
+const fakeCtx = new Proxy({}, { get: (t, k) => {
+  if (k === "measureText") return () => ({ width: 10 });
+  if (k === "getTransform") return () => ({ e: 0, f: 0 });
+  if (k === "createLinearGradient") return () => ({ addColorStop: () => {} });
+  if (k === "save" || k === "restore" || k === "translate" || k === "scale" || k === "rotate") return () => {};
+  return () => {};
+}, set: () => true });
+for (const b of Object.keys(BUILD2)) {
+  try { drawBuilding2(fakeCtx, b, 100, 100, 20, { night: true, seed: 1 }, []); ok++; }
+  catch (e) { console.error(`❌ building ${b}: ${e.message}`); bad++; }
+}
+console.log(`\nworld+building: ${ok} theek, ${bad} kharab`);
+process.exit(bad ? 1 : 0);

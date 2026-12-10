@@ -124,46 +124,160 @@ export function drawBuilding2(ctx, k, x, y, ppm, o = {}, lights = null) {
       break;
     }
     case "lodge": {
-      // research: ek focal point (jalti khidki), baaki sab shaant; deewar purani
-      const wall = "#4a4238", wall2 = "#3b342c", trim = "#2c2620";
-      const roof = "#2e2a26";
-      // deewar
-      rect(ctx, -sw / 2, -h * 0.92, sw, h * 0.92, wall, ow);
-      // chhat — tirchhi, ek hissa toota
-      poly(ctx, [[-sw / 2 - sw * 0.05, -h * 0.92], [-sw * 0.18, -h * 1.06],
-                 [sw / 2 + sw * 0.05, -h * 1.02], [sw / 2 + sw * 0.05, -h * 0.92]], roof, ow);
-      rect(ctx, sw * 0.10, -h * 1.02, sw * 0.12, h * 0.10, wall2, ow);   // toota hissa
+      // research: ek focal point (jalti khidki), baaki shaant; deewar purani
+      const wall = "#4a4238", wall2 = "#3b342c", trim = "#2c2620", roof = "#2e2a26";
+      rect(ctx, -w / 2, -h * 0.92, w, h * 0.92, wall, ow);
+      // chhat — ek hissa toota
+      poly(ctx, [[-w / 2 - w * 0.05, -h * 0.92], [-w * 0.18, -h * 1.06],
+                 [w / 2 + w * 0.05, -h * 1.02], [w / 2 + w * 0.05, -h * 0.92]], roof, ow);
+      rect(ctx, w * 0.10, -h * 1.02, w * 0.12, h * 0.10, wall2, ow);
       // manzil ke beech ki patti
-      rect(ctx, -sw / 2, -h * 0.48, sw, h * 0.03, trim, ow * 0.8);
-      // khidkiyan — 2 upar, 2 neeche
-      const win = (x, y, lit) => {
-        rect(ctx, x, y, sw * 0.12, h * 0.17, lit ? "#f0c070" : "#20242c", ow);
-        if (lit) {   // parda / andar ki roshni
+      rect(ctx, -w / 2, -h * 0.48, w, h * 0.03, trim, ow * 0.8);
+      // khidki — ek hi jalti (focal point)
+      const winL = (x0, y0, isLit) => {
+        rect(ctx, x0, y0, w * 0.12, h * 0.17, isLit ? "#f0c070" : "#20242c", ow);
+        if (isLit) {
           ctx.globalAlpha = 0.35; ctx.fillStyle = "#fff0c0";
-          ctx.fillRect(x + sw * 0.01, y + h * 0.02, sw * 0.10, h * 0.05); ctx.globalAlpha = 1;
+          ctx.fillRect(x0 + w * 0.01, y0 + h * 0.02, w * 0.10, h * 0.05); ctx.globalAlpha = 1;
         }
-        rect(ctx, x + sw * 0.055, y, sw * 0.012, h * 0.17, trim, ow * 0.5);   // beech ka sarkanda
+        rect(ctx, x0 + w * 0.055, y0, w * 0.012, h * 0.17, trim, ow * 0.5);
       };
-      win(-sw * 0.34, -h * 0.80, false);
-      win(-sw * 0.08, -h * 0.80, true);      // <<< FOCAL POINT — ek hi jalti
-      win(sw * 0.20, -h * 0.80, false);
-      win(-sw * 0.34, -h * 0.38, false);
-      win(sw * 0.16, -h * 0.38, false);
+      winL(-w * 0.34, -h * 0.80, false);
+      winL(-w * 0.08, -h * 0.80, true);      // <<< FOCAL POINT
+      winL(w * 0.20, -h * 0.80, false);
+      winL(-w * 0.34, -h * 0.38, false);
+      winL(w * 0.16, -h * 0.38, false);
       // darwaza
-      rect(ctx, -sw * 0.06, -h * 0.30, sw * 0.14, h * 0.30, "#1a1c20", ow);
-      rect(ctx, -sw * 0.055, -h * 0.26, sw * 0.12, h * 0.26, "#241f1a", ow * 0.6);
-      // latakta toota board
-      rect(ctx, -sw * 0.46, -h * 0.62, sw * 0.05, h * 0.20, "#5a4a32", ow);
+      rect(ctx, -w * 0.06, -h * 0.30, w * 0.14, h * 0.30, "#1a1c20", ow);
+      rect(ctx, -w * 0.055, -h * 0.26, w * 0.12, h * 0.26, "#241f1a", ow * 0.6);
+      // latakta toota board — "शांति निवास"
+      rect(ctx, -w * 0.46, -h * 0.62, w * 0.05, h * 0.20, "#5a4a32", ow);
       ctx.save();
-      ctx.translate(-sw * 0.44, -h * 0.60); ctx.rotate(0.10);
-      rect(ctx, 0, 0, sw * 0.22, h * 0.10, "#6b5638", ow);
+      ctx.translate(-w * 0.44, -h * 0.60); ctx.rotate(0.10);
+      rect(ctx, 0, 0, w * 0.22, h * 0.10, "#6b5638", ow);
       ctx.fillStyle = "#d8c9a8"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
       let fs = h * 0.055; ctx.font = `bold ${fs}px ${HF}`;
-      while (ctx.measureText("शांति निवास").width > sw * 0.20 && fs > 3) { fs -= 0.5; ctx.font = `bold ${fs}px ${HF}`; }
-      ctx.fillText("शांति निवास", sw * 0.11, h * 0.05);
+      while (ctx.measureText("शांति निवास").width > w * 0.20 && fs > 3) { fs -= 0.5; ctx.font = `bold ${fs}px ${HF}`; }
+      ctx.fillText("शांति निवास", w * 0.11, h * 0.05);
       ctx.restore();
-      // neeche ka sabse gehra hissa — depth ke liye
-      rect(ctx, -sw / 2, -h * 0.04, sw, h * 0.04, wall2, ow * 0.7);
+      // neeche gehra — depth
+      rect(ctx, -w / 2, -h * 0.04, w, h * 0.04, wall2, ow * 0.7);
+      break;
+    }
+    case "chawl": {
+      rect(ctx, -w / 2, -h, w, h, wall, ow);
+      const fl = 4, fh = h / fl;
+      for (let f = 0; f < fl; f++) {
+        const fy = -h + f * fh;
+        for (let i = 0; i < 5; i++) { const cx = -w / 2 + w * 0.1 + i * w * 0.18; win(cx, fy + fh * 0.18, w * 0.09, fh * 0.42, f * 10 + i); }
+        if (f > 0) { // balcony + railing + sukhte kapde
+          rect(ctx, -w / 2 - w * 0.02, fy + fh * 0.72, w * 1.04, fh * 0.06, shade(wall, -0.25), ow * 0.8);
+          ctx.strokeStyle = "#5a5a62"; ctx.lineWidth = Math.max(1, ow * 0.5); for (let i = 0; i < 24; i++) { const xx = -w / 2 + i * w / 23; ctx.beginPath(); ctx.moveTo(xx, fy + fh * 0.72); ctx.lineTo(xx, fy + fh * 0.6); ctx.stroke(); }
+          ctx.beginPath(); ctx.moveTo(-w / 2, fy + fh * 0.6); ctx.lineTo(w / 2, fy + fh * 0.6); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(-w * 0.45, fy + fh * 0.12); ctx.lineTo(w * 0.45, fy + fh * 0.14); ctx.stroke();
+          const cl = ["#e2523b", "#2e6fb5", "#f5d33b", "#ffffff", "#3c9a5f", "#c2185b"];
+          for (let i = 0; i < 6; i++) { if (R(f * 7 + i) < 0.4) continue; const cx = -w * 0.4 + i * w * 0.15; rect(ctx, cx, fy + fh * 0.13, w * 0.05, fh * (0.18 + R(i) * 0.12), cl[(f + i) % cl.length], ow * 0.5); }
+        }
+      }
+      rect(ctx, -w * 0.52, -h - h * 0.02, w * 1.04, h * 0.03, shade(wall, -0.3), ow);
+      door(0, w * 0.1, fh * 0.8);
+      rect(ctx, w * 0.3, -h - h * 0.12, w * 0.12, h * 0.1, "#5f8fb5", ow); // tanki
+      break;
+    }
+    case "kirana": case "shop_row": {
+      const n = k === "shop_row" ? 3 : 1, sw = w / n;
+      for (let i = 0; i < n; i++) {
+        const sx = -w / 2 + i * sw, c = o.color && n === 1 ? o.color : pal[Math.floor(R(i + 2) * pal.length)];
+        if (k === "shop_row") { rect(ctx, sx, -h, sw, h * 0.5, c, ow); for (let j = 0; j < 2; j++) win(sx + sw * 0.15 + j * sw * 0.42, -h + h * 0.1, sw * 0.28, h * 0.25, i * 3 + j); }
+        const by = k === "shop_row" ? -h * 0.5 : -h;
+        const bh = k === "shop_row" ? h * 0.5 : h;
+        rect(ctx, sx, by, sw, bh, shade(c, -0.05), ow);
+        sign(ctx, o.label || SIGNS[Math.floor(R(i + 7) * SIGNS.length)], sx + sw * 0.06, by + bh * 0.04, sw * 0.88, bh * 0.2, ["#c0392b", "#1f6fb5", "#2e8b57", "#8e44ad", "#d35400"][Math.floor(R(i + 9) * 5)]);
+        // shutter khula + andar saman
+        rect(ctx, sx + sw * 0.08, by + bh * 0.3, sw * 0.84, bh * 0.7, "#5a3c28", ow);
+        ctx.fillStyle = "#8c8c94"; ctx.fillRect(sx + sw * 0.08, by + bh * 0.3, sw * 0.84, bh * 0.08);
+        const goods = ["#e2523b", "#f5d33b", "#3c9a5f", "#ff9a3c", "#9b59d0", "#f06a8a", "#ffffff", "#6b4a2b"];
+        for (let r2 = 0; r2 < 3; r2++) { rect(ctx, sx + sw * 0.1, by + bh * (0.45 + r2 * 0.17), sw * 0.8, bh * 0.015, "#3a2a1a", 0); for (let j = 0; j < 6; j++) { const gx = sx + sw * (0.14 + j * 0.12); rect(ctx, gx, by + bh * (0.36 + r2 * 0.17), sw * 0.08, bh * 0.09, goods[(j + r2 + i) % goods.length], ow * 0.4); } }
+        // taraazu wali counter
+        rect(ctx, sx + sw * 0.05, -bh * 0.22, sw * 0.9, bh * 0.22, "#a0703f", ow);
+        if (o.night && lights) { const m = ctx.getTransform(); lights.push({ x: m.e + (sx + sw / 2) * m.a, y: m.f + (by + bh * 0.5) * m.d, r: Math.min(80, sw * 0.7 * Math.abs(m.a)), warm: true }); }
+      }
+      break;
+    }
+    case "chai": {
+      for (const s of [-1, 1]) rect(ctx, s * w * 0.42 - w * 0.03, -h, w * 0.06, h, "#6b4a2b", ow);
+      poly(ctx, [[-w * 0.55, -h * 0.85], [w * 0.55, -h * 0.85], [w * 0.62, -h * 0.7], [-w * 0.62, -h * 0.7]], "#3a7bd5", ow);
+      for (let i = 0; i < 6; i++) { ctx.fillStyle = i % 2 ? "#ffffff" : "#3a7bd5"; ctx.fillRect(-w * 0.6 + i * w * 0.2, -h * 0.7, w * 0.2, h * 0.08); }
+      sign(ctx, o.label || "चाय", -w * 0.3, -h * 1.02, w * 0.6, h * 0.17, "#f5d33b", "#7a1e1e");
+      rect(ctx, -w * 0.45, -h * 0.42, w * 0.9, h * 0.42, "#a0703f", ow);
+      rect(ctx, -w * 0.2, -h * 0.58, w * 0.18, h * 0.16, "#5a5a62", ow * 0.7); // bhagona
+      rect(ctx, w * 0.05, -h * 0.52, w * 0.06, h * 0.1, "#f8f4ea", ow * 0.5); rect(ctx, w * 0.15, -h * 0.52, w * 0.06, h * 0.1, "#f8f4ea", ow * 0.5);
+      // bench
+      rect(ctx, w * 0.55, -h * 0.22, w * 0.6, h * 0.05, "#8a5a34", ow);
+      for (const xx of [0.6, 1.1]) rect(ctx, w * xx - w * 0.02, -h * 0.17, w * 0.04, h * 0.17, "#6b4a2b", ow * 0.6);
+      if (o.night && lights) { const m = ctx.getTransform(); lights.push({ x: m.e, y: m.f - h * 0.6 * m.d, r: 70, warm: true, flick: true }); }
+      break;
+    }
+    case "dhaba": {
+      rect(ctx, -w / 2, -h * 0.8, w, h * 0.8, "#e9c08a", ow);
+      poly(ctx, [[-w * 0.6, -h * 0.78], [w * 0.6, -h * 0.78], [w * 0.5, -h], [-w * 0.5, -h]], "#7a5636", ow);
+      sign(ctx, o.label || "शेर-ए-पंजाब ढाबा", -w * 0.38, -h * 0.74, w * 0.76, h * 0.16, "#c0392b");
+      for (let i = 0; i < 3; i++) win(-w * 0.38 + i * w * 0.28, -h * 0.5, w * 0.18, h * 0.22, i);
+      // khaat (charpai) bahar
+      for (const cx of [-w * 0.3, w * 0.25]) { rect(ctx, cx - w * 0.14, -h * 0.13, w * 0.28, h * 0.035, "#8a5a34", ow * 0.8); ctx.strokeStyle = "#e8d8b0"; ctx.lineWidth = 1; for (let i = 1; i < 8; i++) { ctx.beginPath(); ctx.moveTo(cx - w * 0.14 + i * w * 0.035, -h * 0.13); ctx.lineTo(cx - w * 0.14 + i * w * 0.035 - 3, -h * 0.095); ctx.stroke(); } for (const s of [-1, 1]) rect(ctx, cx + s * w * 0.12 - 1, -h * 0.1, 3, h * 0.1, "#6b4a2b", 0); }
+      break;
+    }
+    case "mud_house": {
+      rect(ctx, -w * 0.46, -h * 0.62, w * 0.92, h * 0.62, o.color || "#c99266", ow);
+      ctx.fillStyle = "rgba(255,255,255,0.18)"; ctx.fillRect(-w * 0.46, -h * 0.62, w * 0.92, h * 0.12);
+      // khaprail (mitti ke khapre)
+      poly(ctx, [[-w * 0.56, -h * 0.58], [w * 0.56, -h * 0.58], [w * 0.3, -h], [-w * 0.3, -h]], "#b5523a", ow);
+      ctx.strokeStyle = "#8a3a28"; ctx.lineWidth = Math.max(1, ow * 0.6);
+      for (let i = 1; i < 5; i++) { const yy = -h * 0.58 - i * h * 0.084; const xx = w * 0.56 - (w * 0.26) * i / 5; ctx.beginPath(); for (let j = -xx; j <= xx; j += w * 0.06) { ctx.moveTo(j, yy); ctx.arc(j + w * 0.03, yy, w * 0.03, Math.PI, 0); } ctx.stroke(); }
+      door(-w * 0.12, w * 0.16, h * 0.42, "#5a3420"); win(w * 0.12, -h * 0.45, w * 0.14, h * 0.16, 1);
+      // aangan ki deewar pe chitrakari
+      ctx.strokeStyle = "#f6efe2"; ctx.lineWidth = Math.max(1, ow * 0.6); for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.arc(-w * 0.4 + i * w * 0.14, -h * 0.08, w * 0.025, 0, Math.PI * 2); ctx.stroke(); }
+      break;
+    }
+    case "lodge": {
+      // research: ek focal point (jalti khidki), baaki shaant; deewar purani
+      const wall = "#4a4238", wall2 = "#3b342c", trim = "#2c2620", roof = "#2e2a26";
+      rect(ctx, -w / 2, -h * 0.92, w, h * 0.92, wall, ow);
+      // chhat — ek hissa toota
+      poly(ctx, [[-w / 2 - w * 0.05, -h * 0.92], [-w * 0.18, -h * 1.06],
+                 [w / 2 + w * 0.05, -h * 1.02], [w / 2 + w * 0.05, -h * 0.92]], roof, ow);
+      rect(ctx, w * 0.10, -h * 1.02, w * 0.12, h * 0.10, wall2, ow);
+      // manzil ke beech ki patti
+      rect(ctx, -w / 2, -h * 0.48, w, h * 0.03, trim, ow * 0.8);
+      // khidki — ek hi jalti (focal point)
+      const winL = (x0, y0, isLit) => {
+        rect(ctx, x0, y0, w * 0.12, h * 0.17, isLit ? "#f0c070" : "#20242c", ow);
+        if (isLit) {
+          ctx.globalAlpha = 0.35; ctx.fillStyle = "#fff0c0";
+          ctx.fillRect(x0 + w * 0.01, y0 + h * 0.02, w * 0.10, h * 0.05); ctx.globalAlpha = 1;
+        }
+        rect(ctx, x0 + w * 0.055, y0, w * 0.012, h * 0.17, trim, ow * 0.5);
+      };
+      winL(-w * 0.34, -h * 0.80, false);
+      winL(-w * 0.08, -h * 0.80, true);      // <<< FOCAL POINT
+      winL(w * 0.20, -h * 0.80, false);
+      winL(-w * 0.34, -h * 0.38, false);
+      winL(w * 0.16, -h * 0.38, false);
+      // darwaza
+      rect(ctx, -w * 0.06, -h * 0.30, w * 0.14, h * 0.30, "#1a1c20", ow);
+      rect(ctx, -w * 0.055, -h * 0.26, w * 0.12, h * 0.26, "#241f1a", ow * 0.6);
+      // latakta toota board — "शांति निवास"
+      rect(ctx, -w * 0.46, -h * 0.62, w * 0.05, h * 0.20, "#5a4a32", ow);
+      ctx.save();
+      ctx.translate(-w * 0.44, -h * 0.60); ctx.rotate(0.10);
+      rect(ctx, 0, 0, w * 0.22, h * 0.10, "#6b5638", ow);
+      ctx.fillStyle = "#d8c9a8"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      let fs = h * 0.055; ctx.font = `bold ${fs}px ${HF}`;
+      while (ctx.measureText("शांति निवास").width > w * 0.20 && fs > 3) { fs -= 0.5; ctx.font = `bold ${fs}px ${HF}`; }
+      ctx.fillText("शांति निवास", w * 0.11, h * 0.05);
+      ctx.restore();
+      // neeche gehra — depth
+      rect(ctx, -w / 2, -h * 0.04, w, h * 0.04, wall2, ow * 0.7);
       break;
     }
     case "ruined_house": case "burnt_house": {
@@ -171,27 +285,27 @@ export function drawBuilding2(ctx, k, x, y, ppm, o = {}, lights = null) {
       const wall = burnt ? "#3a2a22" : "#8a7a68";
       const dark = burnt ? "#22160f" : "#6a5a48";
       // toota hua front wall — beech me suraakh
-      const gapL = sw * 0.30, gapR = sw * 0.52;
-      rect(ctx, -sw / 2, -h * 0.85, gapL, h * 0.85, wall, ow);
-      rect(ctx, -sw / 2 + gapR, -h * 0.62, sw / 2 - gapR + sw / 2, h * 0.62, wall, ow);
+      const gapL = w * 0.30, gapR = w * 0.52;
+      rect(ctx, -w / 2, -h * 0.85, gapL, h * 0.85, wall, ow);
+      rect(ctx, -w / 2 + gapR, -h * 0.62, w / 2 - gapR + w / 2, h * 0.62, wall, ow);
       // tooti deewar ka upar ka kinara (aadha girа)
-      poly(ctx, [[-sw / 2, -h * 0.85], [-sw / 2 + gapL * 0.6, -h * 0.95], [-sw / 2 + gapL, -h * 0.70], [-sw / 2 + gapL, -h * 0.85]], dark, ow);
+      poly(ctx, [[-w / 2, -h * 0.85], [-w / 2 + gapL * 0.6, -h * 0.95], [-w / 2 + gapL, -h * 0.70], [-w / 2 + gapL, -h * 0.85]], dark, ow);
       // jali hui khidki — kaali
-      rect(ctx, -sw * 0.36, -h * 0.62, sw * 0.16, h * 0.26, burnt ? "#0a0705" : "#2a2420", ow);
+      rect(ctx, -w * 0.36, -h * 0.62, w * 0.16, h * 0.26, burnt ? "#0a0705" : "#2a2420", ow);
       // chhat gir chuki — sirf shahbal
-      rect(ctx, -sw * 0.42, -h * 0.90, sw * 0.30, h * 0.06, dark, ow);
+      rect(ctx, -w * 0.42, -h * 0.90, w * 0.30, h * 0.06, dark, ow);
       // malba — zameen par eente
       for (let j = 0; j < 7; j++) {
-        const bx = -sw * 0.45 + j * sw * 0.15, by = -h * 0.05 - (j % 3) * h * 0.04;
-        rect(ctx, bx, by, sw * 0.09, h * 0.05, burnt ? "#4a3428" : "#7a6a58", ow * 0.7);
+        const bx = -w * 0.45 + j * w * 0.15, by = -h * 0.05 - (j % 3) * h * 0.04;
+        rect(ctx, bx, by, w * 0.09, h * 0.05, burnt ? "#4a3428" : "#7a6a58", ow * 0.7);
       }
       // jale nishan — kaali patti
       if (burnt) {
         ctx.globalAlpha = 0.45; ctx.fillStyle = "#0a0604";
-        ctx.fillRect(-sw / 2, -h * 0.85, sw, h * 0.30); ctx.globalAlpha = 1;
+        ctx.fillRect(-w / 2, -h * 0.85, w, h * 0.30); ctx.globalAlpha = 1;
       }
       // sookha peepal jaisa ped
-      rect(ctx, sw * 0.38, -h * 0.55, ow * 1.6, h * 0.55, burnt ? "#2a1e16" : "#4a3a2a", ow);
+      rect(ctx, w * 0.38, -h * 0.55, ow * 1.6, h * 0.55, burnt ? "#2a1e16" : "#4a3a2a", ow);
       break;
     }
     case "cowshed": {

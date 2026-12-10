@@ -23,6 +23,8 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: check (files, syntax, imports)
         run: node tools/check.js
+      - name: worlds + buildings (bina browser)
+        run: node tools/check_worlds.js
       - name: system audit (18 tools)
         run: python3 tools/audit.py --fast
       - name: physics formulas
