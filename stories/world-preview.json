@@ -1,1 +1,1 @@
-{"total": 6.0, "shots": [{"id": 1, "start": 0, "dur": 3, "world": "lodge_bahar", "time": "night", "weather": "rain", "desc": "lodge saamne", "cast": [], "objects": [{"kind": "building", "preset": "lodge", "x": 640, "y": 660}], "cam": "wide"}]}
+{"total": 6.0, "shots": [{"id": 1, "start": 0, "dur": 3, "world": "lodge_bahar", "time": "night", "weather": "rain", "desc": "lodge saamne", "cast": [], "objects": [{"kind": "building", "preset": "lodge", "x": 560, "y": 660, "scale": 0.42}], "cam": "wide"}]}
