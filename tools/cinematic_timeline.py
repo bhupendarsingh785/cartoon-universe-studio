@@ -106,7 +106,8 @@ def main(src, out):
 
         # MODULE 6 ke fields
         sh["scene"] = f'{sh["world"]} — {text[:44]}'
-        sh["emotion"] = emo or (prev.get("emotion") if prev else "neutral") or "neutral"
+        # shot ka bhav: line ka bhav -> warna act ka base (aage tak carry nahi)
+        sh["emotion"] = emo or base_emotion(sh.get("line", 0))
         cam = pick(text, CAM, sh.get("cam", "wide"))
         # ek hi line ke shots me camera dohrana nahi (MODULE 11)
         ln = sh.get("line")

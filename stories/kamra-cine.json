@@ -23,7 +23,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": null
+   "continuity_reference": null,
+   "validation_status": "pending"
   },
   {
    "id": 2,
@@ -46,7 +47,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 1
+   "continuity_reference": 1,
+   "validation_status": "pending"
   },
   {
    "id": 3,
@@ -70,7 +72,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 2
+   "continuity_reference": 2,
+   "validation_status": "pending"
   },
   {
    "id": 4,
@@ -94,7 +97,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 3
+   "continuity_reference": 3,
+   "validation_status": "pending"
   },
   {
    "id": 5,
@@ -117,7 +121,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 4
+   "continuity_reference": 4,
+   "validation_status": "pending"
   },
   {
    "id": 6,
@@ -141,7 +146,8 @@
    "emotion": "neutral",
    "camera_angle": "wide — bahar baarish",
    "environment": "rain",
-   "continuity_reference": 5
+   "continuity_reference": 5,
+   "validation_status": "pending"
   },
   {
    "id": 7,
@@ -165,7 +171,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 6
+   "continuity_reference": 6,
+   "validation_status": "pending"
   },
   {
    "id": 8,
@@ -189,7 +196,8 @@
    "emotion": "neutral",
    "camera_angle": "close-up — chehra",
    "environment": "rain",
-   "continuity_reference": 7
+   "continuity_reference": 7,
+   "validation_status": "pending"
   },
   {
    "id": 9,
@@ -245,7 +253,8 @@
    "emotion": "neutral",
    "camera_angle": "medium — darwaza",
    "environment": "rain",
-   "continuity_reference": 8
+   "continuity_reference": 8,
+   "validation_status": "pending"
   },
   {
    "id": 10,
@@ -301,7 +310,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 9
+   "continuity_reference": 9,
+   "validation_status": "pending"
   },
   {
    "id": 11,
@@ -357,7 +367,8 @@
    "emotion": "neutral",
    "camera_angle": "close-up — chehra",
    "environment": "rain",
-   "continuity_reference": 10
+   "continuity_reference": 10,
+   "validation_status": "pending"
   },
   {
    "id": 12,
@@ -413,7 +424,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 11
+   "continuity_reference": 11,
+   "validation_status": "pending"
   },
   {
    "id": 13,
@@ -469,7 +481,8 @@
    "emotion": "neutral",
    "camera_angle": "detail",
    "environment": "rain",
-   "continuity_reference": 12
+   "continuity_reference": 12,
+   "validation_status": "pending"
   },
   {
    "id": 14,
@@ -525,7 +538,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 13
+   "continuity_reference": 13,
+   "validation_status": "pending"
   },
   {
    "id": 15,
@@ -581,7 +595,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 14
+   "continuity_reference": 14,
+   "validation_status": "pending"
   },
   {
    "id": 16,
@@ -643,7 +658,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 15
+   "continuity_reference": 15,
+   "validation_status": "pending"
   },
   {
    "id": 17,
@@ -705,7 +721,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 16
+   "continuity_reference": 16,
+   "validation_status": "pending"
   },
   {
    "id": 18,
@@ -754,7 +771,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 17
+   "continuity_reference": 17,
+   "validation_status": "pending"
   },
   {
    "id": 19,
@@ -838,7 +856,8 @@
    "emotion": "neutral",
    "camera_angle": "close",
    "environment": "rain",
-   "continuity_reference": 18
+   "continuity_reference": 18,
+   "validation_status": "pending"
   },
   {
    "id": 20,
@@ -917,7 +936,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 19
+   "continuity_reference": 19,
+   "validation_status": "pending"
   },
   {
    "id": 21,
@@ -953,7 +973,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 20
+   "continuity_reference": 20,
+   "validation_status": "pending"
   },
   {
    "id": 22,
@@ -989,7 +1010,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 21
+   "continuity_reference": 21,
+   "validation_status": "pending"
   },
   {
    "id": 23,
@@ -1025,7 +1047,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 22
+   "continuity_reference": 22,
+   "validation_status": "pending"
   },
   {
    "id": 24,
@@ -1081,7 +1104,8 @@
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 23
+   "continuity_reference": 23,
+   "validation_status": "pending"
   },
   {
    "id": 25,
@@ -1137,7 +1161,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 24
+   "continuity_reference": 24,
+   "validation_status": "pending"
   },
   {
    "id": 26,
@@ -1193,7 +1218,8 @@
    "emotion": "neutral",
    "camera_angle": "medium — darwaza",
    "environment": "clear",
-   "continuity_reference": 25
+   "continuity_reference": 25,
+   "validation_status": "pending"
   },
   {
    "id": 27,
@@ -1249,7 +1275,8 @@
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 26
+   "continuity_reference": 26,
+   "validation_status": "pending"
   },
   {
    "id": 28,
@@ -1285,7 +1312,8 @@
    "emotion": "happy",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 27
+   "continuity_reference": 27,
+   "validation_status": "pending"
   },
   {
    "id": 29,
@@ -1319,10 +1347,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "close-up — darwaza (dastak)",
    "environment": "clear",
-   "continuity_reference": 28
+   "continuity_reference": 28,
+   "validation_status": "pending"
   },
   {
    "id": 30,
@@ -1356,10 +1385,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 29
+   "continuity_reference": 29,
+   "validation_status": "pending"
   },
   {
    "id": 31,
@@ -1395,7 +1425,8 @@
    "emotion": "happy",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 30
+   "continuity_reference": 30,
+   "validation_status": "pending"
   },
   {
    "id": 32,
@@ -1428,10 +1459,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — इसीलिए तो कह रहा हूँ।",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 31
+   "continuity_reference": 31,
+   "validation_status": "pending"
   },
   {
    "id": 33,
@@ -1464,10 +1496,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — सीढ़ी पुरानी थी।",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "wide — seedhi",
    "environment": "rain",
-   "continuity_reference": 32
+   "continuity_reference": 32,
+   "validation_status": "pending"
   },
   {
    "id": 34,
@@ -1501,10 +1534,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 33
+   "continuity_reference": 33,
+   "validation_status": "pending"
   },
   {
    "id": 35,
@@ -1538,10 +1572,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 34
+   "continuity_reference": 34,
+   "validation_status": "pending"
   },
   {
    "id": 36,
@@ -1575,10 +1610,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "detail",
    "environment": "rain",
-   "continuity_reference": 35
+   "continuity_reference": 35,
+   "validation_status": "pending"
   },
   {
    "id": 37,
@@ -1612,10 +1648,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "close",
    "environment": "rain",
-   "continuity_reference": 36
+   "continuity_reference": 36,
+   "validation_status": "pending"
   },
   {
    "id": 38,
@@ -1648,10 +1685,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — कमरा नंबर नौ।",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 37
+   "continuity_reference": 37,
+   "validation_status": "pending"
   },
   {
    "id": 39,
@@ -1691,10 +1729,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — दरवाज़ा खुला।",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "medium — darwaza",
    "environment": "rain",
-   "continuity_reference": 38
+   "continuity_reference": 38,
+   "validation_status": "pending"
   },
   {
    "id": 40,
@@ -1753,10 +1792,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक ",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "close-up — aaina",
    "environment": "rain",
-   "continuity_reference": 39
+   "continuity_reference": 39,
+   "validation_status": "pending"
   },
   {
    "id": 41,
@@ -1815,10 +1855,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक ",
-   "emotion": "happy",
+   "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 40
+   "continuity_reference": 40,
+   "validation_status": "pending"
   },
   {
    "id": 42,
@@ -1851,10 +1892,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — विनोद ने बैग रखा।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 41
+   "continuity_reference": 41,
+   "validation_status": "pending"
   },
   {
    "id": 43,
@@ -1894,10 +1936,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — खिड़की खोली।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium — khidki",
    "environment": "rain",
-   "continuity_reference": 42
+   "continuity_reference": 42,
+   "validation_status": "pending"
   },
   {
    "id": 44,
@@ -1931,10 +1974,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — बाहर सिर्फ अंधेरा और बारिश थी।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide — bahar baarish",
    "environment": "rain",
-   "continuity_reference": 43
+   "continuity_reference": 43,
+   "validation_status": "pending"
   },
   {
    "id": 45,
@@ -1968,10 +2012,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — बाहर सिर्फ अंधेरा और बारिश थी।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 44
+   "continuity_reference": 44,
+   "validation_status": "pending"
   },
   {
    "id": 46,
@@ -2011,10 +2056,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — उसने बत्ती बुझाई और लेट गया।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 45
+   "continuity_reference": 45,
+   "validation_status": "pending"
   },
   {
    "id": 47,
@@ -2054,10 +2100,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — उसने बत्ती बुझाई और लेट गया।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 46
+   "continuity_reference": 46,
+   "validation_status": "pending"
   },
   {
    "id": 48,
@@ -2098,10 +2145,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium — darwaza",
    "environment": "rain",
-   "continuity_reference": 47
+   "continuity_reference": 47,
+   "validation_status": "pending"
   },
   {
    "id": 49,
@@ -2142,10 +2190,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 48
+   "continuity_reference": 48,
+   "validation_status": "pending"
   },
   {
    "id": 50,
@@ -2178,10 +2227,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — तीन धीमी दस्तकें।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "close-up — darwaza (dastak)",
    "environment": "rain",
-   "continuity_reference": 49
+   "continuity_reference": 49,
+   "validation_status": "pending"
   },
   {
    "id": 51,
@@ -2215,10 +2265,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — इतनी धीमी कि विनोद को लगा सपना है।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 50
+   "continuity_reference": 50,
+   "validation_status": "pending"
   },
   {
    "id": 52,
@@ -2252,10 +2303,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — इतनी धीमी कि विनोद को लगा सपना है।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 51
+   "continuity_reference": 51,
+   "validation_status": "pending"
   },
   {
    "id": 53,
@@ -2288,10 +2340,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — वह उठा।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 52
+   "continuity_reference": 52,
+   "validation_status": "pending"
   },
   {
    "id": 54,
@@ -2331,10 +2384,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — दरवाज़े तक गया।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium — darwaza",
    "environment": "rain",
-   "continuity_reference": 53
+   "continuity_reference": 53,
+   "validation_status": "pending"
   },
   {
    "id": 55,
@@ -2367,10 +2421,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — हाथ हैंडल पर रखा।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium — darwaza",
    "environment": "rain",
-   "continuity_reference": 54
+   "continuity_reference": 54,
+   "validation_status": "pending"
   },
   {
    "id": 56,
@@ -2403,10 +2458,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — बूढ़े की बात याद आई।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 55
+   "continuity_reference": 55,
+   "validation_status": "pending"
   },
   {
    "id": 57,
@@ -2439,10 +2495,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — उसने हाथ खींच लिया।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 56
+   "continuity_reference": 56,
+   "validation_status": "pending"
   },
   {
    "id": 58,
@@ -2475,10 +2532,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — दस्तक फिर हुई।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "close-up — darwaza (dastak)",
    "environment": "rain",
-   "continuity_reference": 57
+   "continuity_reference": 57,
+   "validation_status": "pending"
   },
   {
    "id": 59,
@@ -2511,10 +2569,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — इस बार ज़्यादा तेज़।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 58
+   "continuity_reference": 58,
+   "validation_status": "pending"
   },
   {
    "id": 60,
@@ -2547,10 +2606,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — विनोद ने पूछा,",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 59
+   "continuity_reference": 59,
+   "validation_status": "pending"
   },
   {
    "id": 61,
@@ -2605,10 +2665,11 @@
     "z": 2.6
    },
    "scene": "room — कौन है?",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "close",
    "environment": "rain",
-   "continuity_reference": 60
+   "continuity_reference": 60,
+   "validation_status": "pending"
   },
   {
    "id": 62,
@@ -2641,10 +2702,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — जवाब नहीं आया।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 61
+   "continuity_reference": 61,
+   "validation_status": "pending"
   },
   {
    "id": 63,
@@ -2677,10 +2739,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — सिर्फ बारिश की आवाज़।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide — bahar baarish",
    "environment": "rain",
-   "continuity_reference": 62
+   "continuity_reference": 62,
+   "validation_status": "pending"
   },
   {
    "id": 64,
@@ -2721,10 +2784,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — उसने आँख को दरवाज़े की झिरी पर रखा।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium — darwaza",
    "environment": "rain",
-   "continuity_reference": 63
+   "continuity_reference": 63,
+   "validation_status": "pending"
   },
   {
    "id": 65,
@@ -2765,10 +2829,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — उसने आँख को दरवाज़े की झिरी पर रखा।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 64
+   "continuity_reference": 64,
+   "validation_status": "pending"
   },
   {
    "id": 66,
@@ -2801,10 +2866,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — बाहर कोई नहीं था।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 65
+   "continuity_reference": 65,
+   "validation_status": "pending"
   },
   {
    "id": 67,
@@ -2844,10 +2910,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — गलियारा खाली था, बत्ती जल रही थी।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "wide — seedhi",
    "environment": "clear",
-   "continuity_reference": 66
+   "continuity_reference": 66,
+   "validation_status": "pending"
   },
   {
    "id": 68,
@@ -2887,10 +2954,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — गलियारा खाली था, बत्ती जल रही थी।",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 67
+   "continuity_reference": 67,
+   "validation_status": "pending"
   },
   {
    "id": 69,
@@ -2924,10 +2992,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "close-up — darwaza (dastak)",
    "environment": "clear",
-   "continuity_reference": 68
+   "continuity_reference": 68,
+   "validation_status": "pending"
   },
   {
    "id": 70,
@@ -2961,10 +3030,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर",
-   "emotion": "happy",
+   "emotion": "scared",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 69
+   "continuity_reference": 69,
+   "validation_status": "pending"
   },
   {
    "id": 71,
@@ -3000,7 +3070,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 70
+   "continuity_reference": 70,
+   "validation_status": "pending"
   },
   {
    "id": 72,
@@ -3036,7 +3107,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 71
+   "continuity_reference": 71,
+   "validation_status": "pending"
   },
   {
    "id": 73,
@@ -3073,7 +3145,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 72
+   "continuity_reference": 72,
+   "validation_status": "pending"
   },
   {
    "id": 74,
@@ -3110,7 +3183,8 @@
    "emotion": "scared",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 73
+   "continuity_reference": 73,
+   "validation_status": "pending"
   },
   {
    "id": 75,
@@ -3143,10 +3217,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — विनोद पलटा।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 74
+   "continuity_reference": 74,
+   "validation_status": "pending"
   },
   {
    "id": 76,
@@ -3186,10 +3261,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — पलंग खाली था।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 75
+   "continuity_reference": 75,
+   "validation_status": "pending"
   },
   {
    "id": 77,
@@ -3223,10 +3299,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — आईने में सिर्फ वह खुद दिख रहा था।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 76
+   "continuity_reference": 76,
+   "validation_status": "pending"
   },
   {
    "id": 78,
@@ -3260,10 +3337,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — आईने में सिर्फ वह खुद दिख रहा था।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 77
+   "continuity_reference": 77,
+   "validation_status": "pending"
   },
   {
    "id": 79,
@@ -3296,10 +3374,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — उसने आईने के पास जाकर देखा।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 78
+   "continuity_reference": 78,
+   "validation_status": "pending"
   },
   {
    "id": 80,
@@ -3332,10 +3411,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — काँच पर उँगली से कुछ लिखा था —",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 79
+   "continuity_reference": 79,
+   "validation_status": "pending"
   },
   {
    "id": 81,
@@ -3368,10 +3448,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — नौ साल से",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 80
+   "continuity_reference": 80,
+   "validation_status": "pending"
   },
   {
    "id": 82,
@@ -3407,7 +3488,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 81
+   "continuity_reference": 81,
+   "validation_status": "pending"
   },
   {
    "id": 83,
@@ -3448,10 +3530,11 @@
    "subof": 2,
    "motion": "slow",
    "scene": "room — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "medium — darwaza",
    "environment": "clear",
-   "continuity_reference": 82
+   "continuity_reference": 82,
+   "validation_status": "pending"
   },
   {
    "id": 84,
@@ -3492,10 +3575,11 @@
    "subof": 2,
    "motion": "settle",
    "scene": "room — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 83
+   "continuity_reference": 83,
+   "validation_status": "pending"
   },
   {
    "id": 85,
@@ -3528,10 +3612,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "room — काउंटर पर बूढ़ा अब भी बैठा था।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 84
+   "continuity_reference": 84,
+   "validation_status": "pending"
   },
   {
    "id": 86,
@@ -3574,7 +3659,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 85
+   "continuity_reference": 85,
+   "validation_status": "pending"
   },
   {
    "id": 87,
@@ -3610,7 +3696,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 86
+   "continuity_reference": 86,
+   "validation_status": "pending"
   },
   {
    "id": 88,
@@ -3693,7 +3780,8 @@
    "emotion": "scared",
    "camera_angle": "close",
    "environment": "rain",
-   "continuity_reference": 87
+   "continuity_reference": 87,
+   "validation_status": "pending"
   },
   {
    "id": 89,
@@ -3736,7 +3824,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 88
+   "continuity_reference": 88,
+   "validation_status": "pending"
   },
   {
    "id": 90,
@@ -3772,7 +3861,8 @@
    "emotion": "scared",
    "camera_angle": "close-up — chehra",
    "environment": "rain",
-   "continuity_reference": 89
+   "continuity_reference": 89,
+   "validation_status": "pending"
   },
   {
    "id": 91,
@@ -3809,7 +3899,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 90
+   "continuity_reference": 90,
+   "validation_status": "pending"
   },
   {
    "id": 92,
@@ -3846,7 +3937,8 @@
    "emotion": "scared",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 91
+   "continuity_reference": 91,
+   "validation_status": "pending"
   },
   {
    "id": 93,
@@ -3882,7 +3974,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 92
+   "continuity_reference": 92,
+   "validation_status": "pending"
   },
   {
    "id": 94,
@@ -4018,7 +4111,8 @@
    "emotion": "scared",
    "camera_angle": "medium — darwaza",
    "environment": "rain",
-   "continuity_reference": 93
+   "continuity_reference": 93,
+   "validation_status": "pending"
   },
   {
    "id": 95,
@@ -4154,7 +4248,8 @@
    "emotion": "scared",
    "camera_angle": "medium",
    "environment": "rain",
-   "continuity_reference": 94
+   "continuity_reference": 94,
+   "validation_status": "pending"
   },
   {
    "id": 96,
@@ -4190,7 +4285,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 95
+   "continuity_reference": 95,
+   "validation_status": "pending"
   },
   {
    "id": 97,
@@ -4226,7 +4322,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 96
+   "continuity_reference": 96,
+   "validation_status": "pending"
   },
   {
    "id": 98,
@@ -4269,7 +4366,8 @@
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "rain",
-   "continuity_reference": 97
+   "continuity_reference": 97,
+   "validation_status": "pending"
   },
   {
    "id": 99,
@@ -4302,10 +4400,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "shehar2 — विनोद ने जेब में हाथ डाला।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 98
+   "continuity_reference": 98,
+   "validation_status": "pending"
   },
   {
    "id": 100,
@@ -4338,10 +4437,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "shehar2 — जेब खाली थी।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 99
+   "continuity_reference": 99,
+   "validation_status": "pending"
   },
   {
    "id": 101,
@@ -4374,10 +4474,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "shehar2 — बूढ़े ने धीरे से कहा,",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "clear",
-   "continuity_reference": 100
+   "continuity_reference": 100,
+   "validation_status": "pending"
   },
   {
    "id": 102,
@@ -4495,10 +4596,11 @@
     "z": 2.6
    },
    "scene": "shehar2 — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "close",
    "environment": "clear",
-   "continuity_reference": 101
+   "continuity_reference": 101,
+   "validation_status": "pending"
   },
   {
    "id": 103,
@@ -4621,10 +4723,11 @@
     "z": 2.6
    },
    "scene": "shehar2 — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 102
+   "continuity_reference": 102,
+   "validation_status": "pending"
   },
   {
    "id": 104,
@@ -4657,10 +4760,11 @@
    "sub": 0,
    "subof": 1,
    "scene": "shehar2 — बाहर बारिश रुक गई थी।",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "wide — bahar baarish",
    "environment": "clear",
-   "continuity_reference": 103
+   "continuity_reference": 103,
+   "validation_status": "pending"
   },
   {
    "id": 105,
@@ -4707,10 +4811,11 @@
    "subof": 3,
    "motion": "slow",
    "scene": "shehar2 — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "medium — khidki",
    "environment": "clear",
-   "continuity_reference": 104
+   "continuity_reference": 104,
+   "validation_status": "pending"
   },
   {
    "id": 106,
@@ -4757,10 +4862,11 @@
    "subof": 3,
    "motion": "drift",
    "scene": "shehar2 — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "medium",
    "environment": "clear",
-   "continuity_reference": 105
+   "continuity_reference": 105,
+   "validation_status": "pending"
   },
   {
    "id": 107,
@@ -4807,10 +4913,11 @@
    "subof": 3,
    "motion": "settle",
    "scene": "shehar2 — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
-   "emotion": "scared",
+   "emotion": "surprise",
    "camera_angle": "close-up — chehra",
    "environment": "clear",
-   "continuity_reference": 106
+   "continuity_reference": 106,
+   "validation_status": "pending"
   }
  ]
 }
