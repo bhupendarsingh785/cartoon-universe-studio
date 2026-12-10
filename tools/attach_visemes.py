@@ -36,17 +36,21 @@ def main(shots_json, visemes_json, out_json):
         speaker = line["who"]
         # speaker key -> screen naam
         ALIAS = {"ramesh": "रमेश", "aurat": "औरत", "aadmi": "आदमी",
-                 "beti": "बेटी", "chacha": "चाचा", "narrator": None}
+                 "beti": "बेटी", "chacha": "चाचा", "narrator": None,
+                 "vinod": "विनोद", "buddha": "बूढ़ा", "ghost": None}
         want = ALIAS.get(speaker, speaker)
         target = None
         for c in sh.get("cast", []):
             if want and c.get("name") == want:
                 target = c
                 break
-        if target is None and want is None:
-            # narrator — koi bhi cast member jise bolna hai (scene me maujood)
-            if sh.get("cast"):
-                target = sh["cast"][0]
+        # NARRATOR ke waqt screen par koi bol nahi raha — hoth nahi hilenge (NIYAM 3)
+        # bhooth ki awaaz bhi bina jism ke aati hai — uska munh nahi hai
+        # narrator / ghost — screen par koi bol nahi raha (bhooth ka jism nahi)
+        if want is None or speaker in ("narrator", "ghost") or want == "ghost":
+            continue
+        if target is None:
+            continue
         if target is None and sh.get("cast"):
             target = sh["cast"][0]   # narrator line — pahla kirdaar (jo scene me hai)
         if target is None:
