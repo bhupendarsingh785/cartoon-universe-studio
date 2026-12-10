@@ -23,13 +23,15 @@ def main(src, out):
             if a <= i <= b:
                 sh["world"] = world
                 sh["weather"] = wx
-                # sirf woh kirdaar jo us scene me hain
+                # sirf woh kirdaar jo US SCENE me hain — boodha neeche counter par hai,
+                # Vinod upar kamre me; dono ek saath kabhi nahi (MODULE 4/10)
                 keep = {"vinod": "विनोद", "buddha": "बूढ़ा"}
-                have = {c["name"] for c in sh.get("cast", [])}
                 want = {keep[k] for k in cast}
-                if not (have & want):
-                    sh["cast"] = [c for c in sh.get("cast", []) if c["name"] in want] or \
-                                 [c for c in sh.get("cast", []) if c["name"] in keep.values()]
+                allowed = [c for c in sh.get("cast", []) if c["name"] in want]
+                if not allowed and sh.get("cast"):
+                    # line me jiska naam hai wahi rakho, warna scene ka pehla
+                    allowed = [c for c in sh["cast"] if c["name"] in keep.values()][:1]
+                sh["cast"] = allowed
                 break
     Path(out).write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
     from collections import Counter

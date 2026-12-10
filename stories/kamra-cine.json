@@ -250,19 +250,6 @@
    "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 327
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -273,7 +260,7 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 627
+     "x": 327
     }
    ],
    "objects": [
@@ -314,19 +301,6 @@
    "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 280
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -337,7 +311,7 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 580
+     "x": 280
     }
    ],
    "objects": [
@@ -378,19 +352,6 @@
    "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 293
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -401,7 +362,7 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 593
+     "x": 293
     }
    ],
    "objects": [
@@ -442,19 +403,6 @@
    "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 306
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -465,7 +413,7 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 606
+     "x": 306
     }
    ],
    "objects": [
@@ -506,19 +454,6 @@
    "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 319
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -529,7 +464,7 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 619
+     "x": 319
     }
    ],
    "objects": [
@@ -570,19 +505,6 @@
    "desc": "काउंटर पर एक बूढ़ा आदमी बैठा था।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "sit",
-     "expression": "neutral",
-     "x": 272
-    },
-    {
      "name": "बूढ़ा",
      "gender": "m",
      "age": "elder",
@@ -593,7 +515,7 @@
      "glasses": true,
      "action": "sit",
      "expression": "neutral",
-     "x": 572
+     "x": 272
     }
    ],
    "objects": [
@@ -634,19 +556,6 @@
    "desc": "काउंटर पर एक बूढ़ा आदमी बैठा था।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "sit",
-     "expression": "neutral",
-     "x": 285
-    },
-    {
      "name": "बूढ़ा",
      "gender": "m",
      "age": "elder",
@@ -657,7 +566,7 @@
      "glasses": true,
      "action": "sit",
      "expression": "neutral",
-     "x": 585
+     "x": 285
     }
    ],
    "objects": [
@@ -698,19 +607,6 @@
    "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "sit",
-     "expression": "neutral",
-     "x": 298
-    },
-    {
      "name": "बूढ़ा",
      "gender": "m",
      "age": "elder",
@@ -719,9 +615,9 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "sit",
      "expression": "neutral",
-     "x": 598
+     "x": 298
     }
    ],
    "objects": [
@@ -768,19 +664,6 @@
    "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 311
-    },
-    {
      "name": "बूढ़ा",
      "gender": "m",
      "age": "elder",
@@ -791,7 +674,7 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 611
+     "x": 311
     }
    ],
    "objects": [
@@ -1201,19 +1084,6 @@
      "action": "stand",
      "expression": "neutral",
      "x": 282
-    },
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 582
     }
    ],
    "objects": [
@@ -1265,19 +1135,6 @@
      "action": "stand",
      "expression": "neutral",
      "x": 295
-    },
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 595
     }
    ],
    "objects": [
@@ -1329,19 +1186,6 @@
      "action": "stand",
      "expression": "neutral",
      "x": 308
-    },
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 608
     }
    ],
    "objects": [
@@ -1393,19 +1237,6 @@
      "action": "stand",
      "expression": "neutral",
      "x": 321
-    },
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 621
     }
    ],
    "objects": [

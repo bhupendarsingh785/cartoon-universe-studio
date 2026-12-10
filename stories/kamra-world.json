@@ -72,16 +72,6 @@
    "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -114,16 +104,6 @@
    "weather": "rain",
    "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
    "cast": [
-    {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true
-    },
     {
      "name": "विनोद",
      "gender": "m",
@@ -158,16 +138,6 @@
    "desc": "काउंटर पर एक बूढ़ा आदमी बैठा था।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true
-    },
-    {
      "name": "बूढ़ा",
      "gender": "m",
      "age": "elder",
@@ -200,16 +170,6 @@
    "weather": "rain",
    "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
    "cast": [
-    {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true
-    },
     {
      "name": "बूढ़ा",
      "gender": "m",
@@ -401,16 +361,6 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short"
-    },
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true
     }
    ],
    "objects": [
@@ -444,16 +394,6 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short"
-    },
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true
     }
    ],
    "objects": [
