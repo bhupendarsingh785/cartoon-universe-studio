@@ -436,9 +436,11 @@ export function drawSceneFramePlus2(ctx, S, t) {
   const wind = windAt(S.weather, t);
   drawSky(ctx, S.backdrop, camX, t);
   if (S.isNew) drawBack2(ctx, S.world, S.time, camX, t, S.seed); else drawFar(ctx, S.backdrop, camX, t);
-  drawWeatherSky(ctx, S.weather, t, S.night);
+  // ghar ke andar barish/badl nahi hoti — sirf khidki ke bahar (NIYAM 5)
+  const indoor = !!(S.Wd && S.Wd.interior);
+  if (!indoor) drawWeatherSky(ctx, S.weather, t, S.night);
   if (S.isNew) { drawGround2(ctx, S.world, S.time, camX, t, S.seed); drawMid2(ctx, S.world, S.time, camX, t, S.seed); } else drawGround(ctx, S.world, S.time, camX, t, S.seed);
-  drawWeatherGround(ctx, S.weather, t, camX);
+  if (!indoor) drawWeatherGround(ctx, S.weather, t, camX);
   if (S.backdrop.interior && !S.isNew) drawRoomWall(ctx, S.time, t);
 
   const items = [];
@@ -599,7 +601,7 @@ export function drawSceneFramePlus2(ctx, S, t) {
 
   if (S.Wd.canopy) drawCanopy(ctx, camX, t, S.time, S.seed);
   if (S.isNew) { if (S.Wd.vines) drawVinesFront(ctx, camX, t, S.night, S.seed); drawFront2(ctx, S.world, S.time, camX, t, S.seed); }
-  drawWeatherFront(ctx, S.weather, t, camX);
+  if (!indoor) drawWeatherFront(ctx, S.weather, t, camX);
   // --- roshni ---
   const overcast = (S.weather && S.weather.cloud > 0.45 && S.time === "day") || S.world === "gufa_andar";
   if (S.time !== "day" || overcast) {
