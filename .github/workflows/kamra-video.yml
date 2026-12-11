@@ -57,9 +57,10 @@ jobs:
           python-version: "3.11"
       - run: |
           # pip/network flake — 3 baar koshish (Code 100 PyPI par aata hai)
-          for i in 1 2 3; do
-            pip install -q playwright numpy imageio-ffmpeg && break
-            echo "pip try $i fail — 10s baad dobara"; sleep 10
+          # PyPI code 100 transient hai — pip ke apne retries + lamba timeout + 5 koshish
+          for i in 1 2 3 4 5; do
+            pip install -q --retries 5 --timeout 90 playwright numpy imageio-ffmpeg && break
+            echo "pip try $i fail — 30s baad dobara"; sleep 30
           done
           python -c "from imageio_ffmpeg import get_ffmpeg_exe as g; print('ffmpeg:', g())"
           python -m playwright install --with-deps chromium
@@ -86,9 +87,9 @@ jobs:
         with:
           python-version: "3.11"
       - run: |
-          for i in 1 2 3; do
-            pip install -q numpy imageio-ffmpeg && break
-            echo "pip try $i fail — 10s baad dobara"; sleep 10
+          for i in 1 2 3 4 5; do
+            pip install -q --retries 5 --timeout 90 numpy imageio-ffmpeg && break
+            echo "pip try $i fail — 30s baad dobara"; sleep 30
           done
           python -c "from imageio_ffmpeg import get_ffmpeg_exe as g; print('ffmpeg:', g())"
       - uses: actions/download-artifact@v4
