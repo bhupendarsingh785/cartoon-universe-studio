@@ -148,7 +148,7 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
       // 3 planes — research: dark foreground, light background, ek focal point
       // CHAND — doosra roshni ka srot; raat ko value contrast deta hai (warna flat dark)
       if (night(time)) {
-        const mx = wrap(980, camX * 0.05, 4200) - 300, my = 120;
+        const mx = 980 - camX * 0.05, my = 120;   // EK chand — wrap nahi, warna do dikhte hain
         // halo
         const g = ctx.createRadialGradient(mx, my, 8, mx, my, 190);
         g.addColorStop(0, "rgba(210,225,255,0.30)");
@@ -398,7 +398,9 @@ export function rows2(name, span, time, R) {
     case "lodge_bahar": case "purani_sadak": {
       // research: "anavashyak hospital, bazaar, sadak, ped, vaahan, log mat jodo"
       // isliye: 1 lodge + 2 lamp + 1 sookha ped + deewar. Bas.
-      fill(470, 2400, (x) => add("building2", "lodge", x, 470, { scale: 0.42 }));      // ~1 per screen
+      // lodge hamesha dikhe — ek screen-centre par, ek door
+      add("building2", "lodge", 620, 470, { scale: 0.42 });
+      fill(470, 2600, (x) => add("building2", "lodge", x, 470, { scale: 0.42 }));
       fill(505, 1500, (x) => add("pole", "pole", x, 505, {}));
       fill(620, 1400, (x) => add("prop", "street_lamp", x, 620, { night: nt }));       // 2-3 lamp, door-door
       if (name === "purani_sadak") fill(492, 1500, (x) => add("plant", "tree_dead", x, 492, { scale: 0.4 }));

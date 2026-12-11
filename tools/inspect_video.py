@@ -47,14 +47,17 @@ def main(video, shots_json, out_json=None):
         diff = None if prev is None else float(np.abs(img.astype("int16") - prev.astype("int16")).mean())
         rows.append({"id": s["id"], "t": round(t, 2), "bright": round(b, 3), "contrast": round(c, 3),
                      "edges": round(e, 4), "colors": u, "diff_prev": None if diff is None else round(diff, 2),
-                     "world": s.get("world"), "desc": s.get("desc", "")[:40]})
+                     "world": s.get("world"), "time": s.get("time"), "desc": s.get("desc", "")[:40]})
         prev = img
 
     # shak
     issues = []
     for r in rows:
         if "err" in r: issues.append((r["id"], r["t"], "frame nahi mila")); continue
-        if r["bright"] < 0.10: issues.append((r["id"], r["t"], f"bahut andhera ({r['bright']:.2f})"))
+        # raat ka shot andhera hona SAHI hai — threshold context ke hisaab se
+        dark_min = 0.055 if r.get("time") == "night" else 0.10
+        if r["bright"] < dark_min:
+            issues.append((r["id"], r["t"], f"bahut andhera ({r['bright']:.2f}, {'raat' if r.get('time')=='night' else 'din'} ka threshold {dark_min})"))
         if r["bright"] > 0.92: issues.append((r["id"], r["t"], f"bahut roshan ({r['bright']:.2f})"))
         if r["contrast"] < 0.03: issues.append((r["id"], r["t"], f"flat — kuch dikh nahi raha ({r['contrast']:.3f})"))
         if r["diff_prev"] is not None and r["diff_prev"] < 0.5:
