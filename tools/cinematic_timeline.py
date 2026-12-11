@@ -119,9 +119,14 @@ def main(src, out):
         z = ZB.get(base, 1.0) + ((sh["id"] * 7) % 5) * 0.04
         # kirdaar ka chehra/body centre me aaye
         cast = sh.get("cast", [])
-        cx = cast[0].get("x", 300) if cast else 640
-        cy = cast[0].get("y", 650) if cast else 650
-        sh["zoom"] = {"x": cx, "y": max(100, cy - 210), "z": round(z, 2)}
+        if cast:
+            cx = cast[0].get("x", 300)
+            cy = cast[0].get("y", 650)
+            zy = max(100, cy - 210)
+        else:
+            # koi kirdaar nahi — aasman ke andhere me zoom mat karo (flat/dark aa jaata hai)
+            cx, zy, z = 640, 470, 1.0        # horizon par, bina zoom
+        sh["zoom"] = {"x": cx, "y": zy, "z": round(z, 2)}
         # kirdaar ki jagah bhi thodi badle (room me wahi khada nahi rehta)
         for k, c in enumerate(cast):
             if "x" not in c:
