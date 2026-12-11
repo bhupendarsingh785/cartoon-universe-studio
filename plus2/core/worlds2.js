@@ -150,7 +150,7 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
       const P = 3000;
       for (let L = 0; L < 2; L++) {
         const par = 0.20 + L * 0.10;
-        const col = night(time) ? ["#232c47", "#1b2338"][L] : ["#b3bfcc", "#98a6b6"][L];
+        const col = night(time) ? ["#2e3a5c", "#26304a"][L] : ["#b3bfcc", "#98a6b6"][L];
         ctx.fillStyle = col;
         for (let i = 0; i < 26; i++) {
           const w = 70 + hash(L * 71 + i) * 120;
@@ -223,9 +223,13 @@ export function drawGround2(ctx, name, time, camX, t, seed) {
     case "gaon2": band(HOR, HG, "#8cc463"); path(585, 685, "#cfa874"); pebbles(590, 682, 50, "#b08a58"); tufts(HOR + 5, 580, 90, "#5f9e44"); tufts(688, HG, 40, "#5f9e44"); break;
     case "lodge_bahar": case "purani_sadak": {
       // research: near plane sabse dark; geele raste par roshni ka aks
-      band(HOR, 512, "#2a2f3f");              // aangan / deewar ke neeche
-      band(512, 600, "#33383f");              // geele raste ka kinara
-      band(600, HG, "#2b3038");               // sadak
+      band(HOR, 512, "#3a4152");              // aangan / deewar ke neeche
+      band(512, 600, "#454b57");              // geele raste ka kinara
+      band(600, HG, "#383e48");               // sadak
+      // horizon par halki roshni — depth ka pehla step
+      { const g = ctx.createLinearGradient(0, HOR - 30, 0, 512);
+        g.addColorStop(0, night(time) ? "rgba(120,140,180,0.16)" : "rgba(255,255,255,0.10)");
+        g.addColorStop(1, "rgba(0,0,0,0)"); ctx.fillStyle = g; ctx.fillRect(0, HOR - 30, W, 542 - HOR); }
       // puddle — do-teen, halki roshni ka aks
       for (let i = 0; i < 5; i++) {
         const px = wrap(i * 320 + hash(i * 7) * 200, off(640) * 0.9, 2600) - 200;
