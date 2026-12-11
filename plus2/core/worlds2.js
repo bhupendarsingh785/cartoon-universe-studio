@@ -146,6 +146,22 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
       break;
     case "lodge_bahar": case "purani_sadak": {
       // 3 planes — research: dark foreground, light background, ek focal point
+      // CHAND — doosra roshni ka srot; raat ko value contrast deta hai (warna flat dark)
+      if (night(time)) {
+        const mx = wrap(980, camX * 0.05, 4200) - 300, my = 120;
+        // halo
+        const g = ctx.createRadialGradient(mx, my, 8, mx, my, 190);
+        g.addColorStop(0, "rgba(210,225,255,0.30)");
+        g.addColorStop(0.35, "rgba(160,185,235,0.10)");
+        g.addColorStop(1, "rgba(0,0,0,0)");
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(mx, my, 190, 0, 7); ctx.fill();
+        // chand
+        ctx.fillStyle = "#e8eeff"; ctx.beginPath(); ctx.arc(mx, my, 30, 0, 7); ctx.fill();
+        ctx.fillStyle = "rgba(190,205,235,0.55)";
+        ctx.beginPath(); ctx.arc(mx - 9, my - 7, 5, 0, 7); ctx.fill();
+        ctx.beginPath(); ctx.arc(mx + 8, my + 6, 7, 0, 7); ctx.fill();
+        ctx.beginPath(); ctx.arc(mx + 2, my - 12, 3, 0, 7); ctx.fill();
+      }
       // far: dhundh me doobti chhaton ki silhoutte (kam contrast, neeli)
       const P = 3000;
       for (let L = 0; L < 2; L++) {
