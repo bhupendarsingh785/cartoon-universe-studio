@@ -343,6 +343,14 @@ def main(src, out):
             if "x" not in c:
                 c["x"] = 300 + k * 300 + ((sh["id"] * 13) % 60) - 30
 
+        # CAPTION — reference video se: bada saaf text, sirf jab zaroori ho
+        # (har shot par nahi — warna clutter)
+        CAP_WORDS = ("शांति निवास", "कमरा नंबर नौ", "नौ साल", "दो बजे", "तीन दस्तक", "कौन है")
+        for w in CAP_WORDS:
+            if w in text:
+                sh["caption"] = w
+                break
+
         # MODULE 6 ke fields
         sh["scene"] = f'{sh["world"]} — {text[:44]}'
         # shot ka bhav: line ka bhav -> warna act ka base (aage tak carry nahi)

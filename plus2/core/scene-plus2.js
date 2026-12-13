@@ -23,6 +23,7 @@ import { skyOf } from "../../src/core/toon/worlds.js";
 import { WORLDS, resolveWorld, makeBackdrop, drawSky, drawFar, drawGround, drawRoomWall, drawCanopy, depth, ppmAt, W, HGT } from "../../src/core/toon/worlds.js";
 
 const WRAP_PAD = 450;
+const HF = "'Noto Sans Devanagari','FreeSans','Mangal',sans-serif";
 const VSCALE = 0.62;   // gaadiyan cartoon me thodi chhoti
 const ASCALE = 0.9;
 const PIX = (y) => ppmAt(y);
@@ -702,6 +703,27 @@ export function drawSceneFramePlus2(ctx, S, t) {
       ctx.beginPath(); ctx.arc(sp.x, sp.y, sp.r, 0, 7); ctx.fill(); ctx.restore();
     }
     ctx.globalCompositeOperation = "source-over";
+  }
+
+  // ON-SCREEN TEXT — reference video se: bada, saaf, ek idea
+  // (knowledge/cs/video/explainer-video-visual-language-mascot-big-text.md)
+  const cap = S.shot && S.shot.caption;
+  if (cap) {
+    const t2 = String(cap);
+    ctx.save();
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    let fs = HGT * 0.072;
+    ctx.font = `bold ${fs}px ${HF}`;
+    while (ctx.measureText(t2).width > W * 0.84 && fs > 12) {
+      fs -= 1; ctx.font = `bold ${fs}px ${HF}`;
+    }
+    const cy = HGT * 0.11;
+    // glow — reference me text chamakta hai
+    ctx.shadowColor = "rgba(120,255,190,0.85)"; ctx.shadowBlur = fs * 0.55;
+    ctx.fillStyle = "#eafff2";
+    ctx.fillText(t2, W / 2, cy);
+    ctx.shadowBlur = 0;
+    ctx.restore();
   }
 
   // ---- CINEMATIC GRADE (reference images se) ----

@@ -244,6 +244,7 @@
     "y": 500,
     "z": 1.15
    },
+   "caption": "शांति निवास",
    "scene": "lodge_bahar — शांति निवास",
    "emotion": "neutral",
    "camera_angle": "wide",
@@ -1234,6 +1235,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "कमरा नंबर नौ",
    "scene": "lodge_bahar — कमरा नंबर नौ खाली है।",
    "emotion": "neutral",
    "camera_angle": "wide",
@@ -2400,6 +2402,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "कमरा नंबर नौ",
    "scene": "room — कमरा नंबर नौ।",
    "emotion": "neutral",
    "camera_angle": "wide",
@@ -3332,6 +3335,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "दो बजे",
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "emotion": "scared",
    "camera_angle": "medium — darwaza",
@@ -3426,6 +3430,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "दो बजे",
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "emotion": "scared",
    "camera_angle": "medium",
@@ -4562,6 +4567,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "कौन है",
    "scene": "room — कौन है?",
    "emotion": "scared",
    "camera_angle": "close",
@@ -5695,6 +5701,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "कमरा नंबर नौ",
    "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
    "camera_angle": "wide",
@@ -5789,6 +5796,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "कमरा नंबर नौ",
    "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
    "camera_angle": "medium",
@@ -6353,6 +6361,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "नौ साल",
    "scene": "room — नौ साल से",
    "emotion": "surprise",
    "camera_angle": "wide",
@@ -7149,6 +7158,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "नौ साल",
    "scene": "lodge_bahar — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "emotion": "scared",
    "camera_angle": "wide",
@@ -7213,6 +7223,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "नौ साल",
    "scene": "lodge_bahar — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "emotion": "scared",
    "camera_angle": "medium",
@@ -8355,6 +8366,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "कमरा नंबर नौ",
    "scene": "lodge_bahar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
    "camera_angle": "medium — khidki",
@@ -8418,6 +8430,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "कमरा नंबर नौ",
    "scene": "lodge_bahar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
    "camera_angle": "medium",
@@ -8481,6 +8494,7 @@
     "rule": "thirds",
     "space": 1
    },
+   "caption": "कमरा नंबर नौ",
    "scene": "lodge_bahar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
    "camera_angle": "close-up — chehra",
