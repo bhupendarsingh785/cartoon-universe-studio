@@ -761,6 +761,25 @@ export function drawRig(ctx, P, x, y, H, R, st = {}) {
   ctx.restore();
   drawArm(R.arms[0], false);
   if ((P.outfit === "saree" || P.outfit === "salwar") && !lying) drawDrapeSide(ctx, P, D, shoulder, hip, ow, R.drape || 0, true);
+  // RIM LIGHT — reference images se: roshni ke kinaare par halki chamak
+  // (har reference me subject ka kinara roshan hai, warna flat lagta hai)
+  if (st.rim !== 0) {
+    const rc = st.rimColor || "rgba(255,196,120,0.55)";
+    ctx.globalCompositeOperation = "lighter";
+    ctx.strokeStyle = rc;
+    ctx.lineWidth = Math.max(1.5, H * 0.012);
+    ctx.lineCap = "round";
+    // sar ka kinara
+    ctx.beginPath();
+    ctx.arc(headC[0], headC[1], D.r * 0.98, -0.9, 0.9, (st.rim || 1) < 0);
+    ctx.stroke();
+    // kandha se kamar tak
+    ctx.beginPath();
+    ctx.moveTo(shoulder[0] + (st.rim || 1) * D.sw * 0.42, shoulder[1] + H * 0.01);
+    ctx.lineTo(hip[0] + (st.rim || 1) * D.sw * 0.30, hip[1]);
+    ctx.stroke();
+    ctx.globalCompositeOperation = "source-over";
+  }
   ctx.restore();
   return { headC, shoulder, hip };
 }

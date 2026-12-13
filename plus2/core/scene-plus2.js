@@ -533,6 +533,8 @@ export function drawSceneFramePlus2(ctx, S, t) {
         drawPerson(ctx, e.look, sx, e.y, H, {
           mode: vs ? "talk" : st.mode, dir: st.dir, phase: st.phase,
           t: t + (e.look.blink || 0) * 0.1,
+          rim: e.look.rim ?? (S.night ? 1 : 0),
+          rimColor: S.night ? "rgba(255,190,110,0.5)" : "rgba(255,240,200,0.35)",
           viseme: vs ? vs.shape : null,
           visemePrev: vs ? vs.prev : null,
           visemeBlend: vs ? vs.blend : 1,
@@ -666,6 +668,35 @@ export function drawSceneFramePlus2(ctx, S, t) {
   if (S.Wd.canopy) drawCanopy(ctx, camX, t, S.time, S.seed);
   if (S.isNew) { if (S.Wd.vines) drawVinesFront(ctx, camX, t, S.night, S.seed); drawFront2(ctx, S.world, S.time, camX, t, S.seed); }
   if (!indoor) drawWeatherFront(ctx, S.weather, t, camX);
+
+  // ---- CINEMATIC GRADE (reference images se) ----
+  // 1. VIGNETTE — kinare gehra (har reference me hai)
+  {
+    const g = ctx.createRadialGradient(W / 2, HGT * 0.52, HGT * 0.30,
+                                       W / 2, HGT * 0.52, HGT * 0.95);
+    g.addColorStop(0, "rgba(0,0,0,0)");
+    g.addColorStop(0.65, "rgba(0,0,0,0.18)");
+    g.addColorStop(1, "rgba(0,0,0,0.55)");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, HGT);
+  }
+  // 2. WARM vs COLD — raat me neela, roshni me garam (reference ka core)
+  if (S.night) {
+    ctx.globalCompositeOperation = "soft-light";
+    const c = ctx.createLinearGradient(0, 0, W, HGT);
+    c.addColorStop(0, "rgba(30,60,120,0.30)");     // thanda
+    c.addColorStop(0.55, "rgba(20,30,60,0.10)");
+    c.addColorStop(1, "rgba(255,170,90,0.22)");    // garam (lamp/darwaza)
+    ctx.fillStyle = c; ctx.fillRect(0, 0, W, HGT);
+    ctx.globalCompositeOperation = "source-over";
+  }
+  // 3. FOG LAYER — door ke plane alag dikhein (depth)
+  if (S.night && !indoor) {
+    const f = ctx.createLinearGradient(0, HOR - 60, 0, HOR + 120);
+    f.addColorStop(0, "rgba(120,140,180,0.00)");
+    f.addColorStop(0.5, "rgba(120,140,180,0.14)");
+    f.addColorStop(1, "rgba(120,140,180,0.00)");
+    ctx.fillStyle = f; ctx.fillRect(0, HOR - 60, W, 180);
+  }
   // --- roshni ---
   const overcast = (S.weather && S.weather.cloud > 0.45 && S.time === "day") || S.world === "gufa_andar";
   if (S.time !== "day" || overcast) {
