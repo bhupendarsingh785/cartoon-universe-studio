@@ -57,7 +57,7 @@ export function legacyCast(o) {
 // ---------------- props (chhoti cheezein)
 const PROPS = new Set(["bench", "chair", "table", "lamp", "street_lamp", "fence", "signboard", "haystack", "umbrella", "charpai", "diya", "pot", "fountain", "railing", "swing", "boat_prop",
   // kahani ke liye (9 Dec 2026)
-  "picture", "frame", "radio", "well", "mirror", "clock_wall", "shelf"]);
+  "picture", "frame", "radio", "well", "mirror", "clock_wall", "shelf", "door"]);
 function drawProp(ctx, k, x, y, ppm, o, lights, t) {
   const ow = Math.max(1, ppm * 0.025 + 0.6), s = ppm;
   ctx.save(); ctx.translate(x, y); if (o.flip) ctx.scale(-1, 1);
@@ -81,6 +81,33 @@ function drawProp(ctx, k, x, y, ppm, o, lights, t) {
     case "umbrella": limb(ctx, [[0, 0], [0, -s * 2.2]], s * 0.05, "#eee", ow); ctx.beginPath(); ctx.moveTo(-s * 1.1, -s * 1.9); ctx.quadraticCurveTo(0, -s * 2.8, s * 1.1, -s * 1.9); ctx.closePath(); paint(ctx, o.color || "#e2523b", ow); break;
     case "charpai": for (const d of [-0.9, 0.9]) limb(ctx, [[d * s, 0], [d * s, -s * 0.45]], s * 0.08, wood, ow); rrect(ctx, -s, -s * 0.5, s * 2, s * 0.12, 3); paint(ctx, wood, ow); ctx.strokeStyle = "#e8d8b0"; ctx.lineWidth = 1.5; for (let i = 1; i < 10; i++) { ctx.beginPath(); ctx.moveTo(-s + i * s * 0.2, -s * 0.5); ctx.lineTo(-s + i * s * 0.2 - 4, -s * 0.38); ctx.stroke(); } break;
     case "diya": ellipse(ctx, 0, -s * 0.05, s * 0.12, s * 0.05); paint(ctx, "#b0703a", ow); { const f = 1 + Math.sin(t * 9) * 0.15; ellipse(ctx, 0, -s * 0.15, s * 0.04, s * 0.08 * f); ctx.fillStyle = "#ffcf5a"; ctx.fill(); } if (lights) { const m = ctx.getTransform(); lights.push({ x: m.e, y: m.f - s * 0.15, r: s * 1.8, warm: true, flick: true }); } break;
+    case "door": {
+      // darwaza — dastak par hilega, khulega. (backdrop wala door static hai)
+      const knock = o.knock || 0;               // 0..1 — dastak ki taakat
+      const open = o.open || 0;                 // 0..1 — khula
+      const sh = knock * Math.sin(t * 42) * s * 0.012;
+      const dw = s * 0.62, dh = s * 1.30;
+      // chaukat
+      rrect(ctx, -dw / 2 - 4 + sh, -dh, dw + 8, dh, 3); paint(ctx, "#4a3020", ow);
+      // panel — khulta hua (perspective: chaurai kam hoti hai)
+      const pw = dw * (1 - open * 0.62);
+      rrect(ctx, -pw / 2 + sh, -dh + 4, pw, dh - 4, 2); paint(ctx, "#5e3c22", ow);
+      // andar ka andhera jab khule
+      if (open > 0.15) {
+        ctx.globalAlpha = Math.min(1, open * 1.4); ctx.fillStyle = "#05060a";
+        rrect(ctx, -pw / 2 + sh, -dh + 4, pw, dh - 4, 1); ctx.fill(); ctx.globalAlpha = 1;
+      }
+      // handle
+      ellipse(ctx, pw / 2 - s * 0.10 + sh, -dh * 0.48, s * 0.035, s * 0.035);
+      paint(ctx, "#c9a24a", ow * 0.6);
+      // dastak ki roshni — jhatka
+      if (knock > 0.2) {
+        ctx.globalAlpha = knock * 0.20 * (0.6 + 0.4 * Math.sin(t * 30));
+        ctx.fillStyle = "#ffd9a0"; rrect(ctx, -pw / 2, -dh, pw, dh, 2); ctx.fill();
+        ctx.globalAlpha = 1;
+      }
+      break;
+    }
     case "picture": case "frame": {
       const w = s * 0.7, h = s * 0.52;
       rrect(ctx, -w / 2, -s * 0.95, w, h, 2); paint(ctx, "#5a3f2a", ow);

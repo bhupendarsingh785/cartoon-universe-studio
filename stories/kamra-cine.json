@@ -1194,6 +1194,13 @@
      "preset": "frame",
      "x": 700,
      "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
     }
    ],
    "animals": [],
@@ -1245,6 +1252,13 @@
      "preset": "frame",
      "x": 700,
      "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
     }
    ],
    "animals": [],
@@ -1333,7 +1347,15 @@
      "x": 287
     }
    ],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
+    }
+   ],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -1377,7 +1399,15 @@
      "x": 300
     }
    ],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
+    }
+   ],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -1816,7 +1846,8 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 310
+     "walkTo": 300,
+     "x": 300
     }
    ],
    "objects": [
@@ -1885,7 +1916,8 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 323
+     "walkTo": 300,
+     "x": 300
     }
    ],
    "objects": [
@@ -1997,7 +2029,8 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "scared",
-     "x": 289
+     "walkTo": 300,
+     "x": 300
     }
    ],
    "objects": [
@@ -2135,7 +2168,8 @@
      "hairStyle": "short",
      "action": "lie",
      "expression": "scared",
-     "x": 328
+     "walkTo": 520,
+     "x": 520
     }
    ],
    "objects": [
@@ -2160,7 +2194,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 520,
     "y": 440,
     "z": 1.08
    },
@@ -2192,7 +2226,8 @@
      "hairStyle": "short",
      "action": "lie",
      "expression": "scared",
-     "x": 281
+     "walkTo": 520,
+     "x": 520
     }
    ],
    "objects": [
@@ -2217,7 +2252,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 520,
     "y": 440,
     "z": 1.46
    },
@@ -2249,7 +2284,8 @@
      "hairStyle": "short",
      "action": "lie",
      "expression": "scared",
-     "x": 294
+     "walkTo": 950,
+     "x": 950
     }
    ],
    "objects": [
@@ -2264,6 +2300,13 @@
      "preset": "charpai",
      "x": 560,
      "y": 660
+    },
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
     }
    ],
    "animals": [],
@@ -2274,7 +2317,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 950,
     "y": 440,
     "z": 1.04
    },
@@ -2306,7 +2349,8 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "scared",
-     "x": 307
+     "walkTo": 950,
+     "x": 950
     }
    ],
    "objects": [
@@ -2315,6 +2359,13 @@
      "preset": "frame",
      "x": 700,
      "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
     }
    ],
    "animals": [],
@@ -2325,7 +2376,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 950,
     "y": 440,
     "z": 1.42
    },
@@ -2360,7 +2411,15 @@
      "x": 320
     }
    ],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
+    }
+   ],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -2531,7 +2590,8 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "scared",
-     "x": 312
+     "walkTo": 950,
+     "x": 950
     }
    ],
    "objects": [
@@ -2540,6 +2600,13 @@
      "preset": "frame",
      "x": 700,
      "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 0.0
     }
    ],
    "animals": [],
@@ -2549,7 +2616,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 950,
     "y": 440,
     "z": 1.12
    },
@@ -2581,10 +2648,19 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "scared",
-     "x": 325
+     "walkTo": 950,
+     "x": 950
     }
    ],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 0.0
+    }
+   ],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -2592,7 +2668,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 950,
     "y": 440,
     "z": 1.0
    },
@@ -2713,7 +2789,15 @@
      "x": 304
     }
    ],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
+    }
+   ],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -3233,7 +3317,15 @@
      "x": 327
     }
    ],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
+    }
+   ],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -3277,7 +3369,15 @@
      "x": 280
     }
    ],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 1.0
+    }
+   ],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -3535,7 +3635,8 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 298
+     "walkTo": 520,
+     "x": 520
     }
    ],
    "objects": [
@@ -3553,7 +3654,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 520,
     "y": 440,
     "z": 1.08
    },
@@ -3585,7 +3686,8 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 311
+     "walkTo": 720,
+     "x": 720
     }
    ],
    "objects": [],
@@ -3597,7 +3699,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 720,
     "y": 440,
     "z": 1.16
    },
@@ -3629,7 +3731,8 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 324
+     "walkTo": 720,
+     "x": 720
     }
    ],
    "objects": [],
@@ -3641,7 +3744,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 720,
     "y": 440,
     "z": 1.34
    },
@@ -3673,7 +3776,8 @@
      "hairStyle": "short",
      "action": "point",
      "expression": "surprise",
-     "x": 277
+     "walkTo": 720,
+     "x": 720
     }
    ],
    "objects": [],
@@ -3684,7 +3788,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 720,
     "y": 440,
     "z": 1.12
    },
@@ -3845,7 +3949,8 @@
      "hairStyle": "short",
      "action": "run",
      "expression": "scared",
-     "x": 329
+     "walkTo": 950,
+     "x": 950
     }
    ],
    "objects": [
@@ -3854,6 +3959,13 @@
      "preset": "frame",
      "x": 700,
      "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 0.0
     }
    ],
    "animals": [],
@@ -3864,7 +3976,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 950,
     "y": 440,
     "z": 1.34
    },
@@ -3896,7 +4008,8 @@
      "hairStyle": "short",
      "action": "run",
      "expression": "surprise",
-     "x": 282
+     "walkTo": 950,
+     "x": 950
     }
    ],
    "objects": [
@@ -3905,6 +4018,13 @@
      "preset": "frame",
      "x": 700,
      "y": 620
+    },
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 1065,
+     "y": 660,
+     "knock": 0.0
     }
    ],
    "animals": [],
@@ -3915,7 +4035,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 950,
     "y": 440,
     "z": 2.47
    },
@@ -3947,7 +4067,8 @@
      "glasses": true,
      "action": "sit",
      "expression": "surprise",
-     "x": 295
+     "walkTo": 700,
+     "x": 700
     }
    ],
    "objects": [],
@@ -3958,7 +4079,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 700,
     "y": 440,
     "z": 1.0
    },

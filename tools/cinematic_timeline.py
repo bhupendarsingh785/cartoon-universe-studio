@@ -66,6 +66,27 @@ def base_emotion(line):
     return "neutral"
 
 
+# STAGING — kahani me kirdaar kahan khada hoga (yahi asli kami thi: woh beech me hi khada rehta tha)
+# room ka darwaza x≈1065 par hai (backdrop me), khidki x≈250
+STAGE = [
+    (("दरवाज़े तक", "दरवाज़े के पास", "हैंडल", "दरवाज़ा खोल", "दरवाज़े पर"), 950),
+    (("खिड़की", "खिड़की खोली"), 300),
+    (("आईने", "आईना"), 720),
+    (("बिस्तर", "लेट गया", "लेटा", "पलंग"), 520),
+    (("काउंटर", "रजिस्टर"), 700),
+]
+
+# DASTAK — jis line me dastak ho, us waqt darwaza hile
+KNOCK = ("दस्तक", "खटखट", "खटके")
+
+
+def stage_x(text):
+    for keys, x in STAGE:
+        if any(k in text for k in keys):
+            return x
+    return None
+
+
 def pick(text, table, default):
     for keys, val in table:
         if any(k in text for k in keys):
@@ -111,6 +132,27 @@ def main(src, out):
                 sh.setdefault("objects", []).append(
                     {"kind": "prop", "preset": "charpai", "x": 560, "y": 660})
 
+        # STAGING — kirdaar ko sahi jagah bhejo
+        tx = stage_x(text)
+        if tx is not None and sh.get("world") == "room":
+            for c in sh.get("cast", []):
+                c["walkTo"] = tx
+                c["x"] = tx
+
+        # DASTAK — darwaza object + us waqt hilna
+        # (darwaze ke paas gaya ho to bhi darwaza dikhna chahiye)
+        near_door = tx is not None and tx >= 900
+        if (any(k in text for k in KNOCK) or near_door) and sh.get("world") == "room":
+            have = {(o.get("kind"), o.get("preset")) for o in sh.get("objects", [])}
+            if ("prop", "door") not in have:
+                sh.setdefault("objects", []).append(
+                    {"kind": "prop", "preset": "door", "x": 1065, "y": 660,
+                     "knock": 1.0 if any(k in text for k in KNOCK) else 0.0})
+            else:
+                for o in sh["objects"]:
+                    if o.get("preset") == "door":
+                        o["knock"] = 1.0
+
         # MODULE 4 — har shot me kuch badle. Room ke frames bilkul same the (47/107).
         # camera_angle se base zoom + shot id se halka farak -> do shot kabhi same nahi
         ZB = {"wide": 1.00, "medium": 1.30, "close": 1.85, "detail": 2.35,
@@ -120,7 +162,7 @@ def main(src, out):
         # kirdaar ka chehra/body centre me aaye
         cast = sh.get("cast", [])
         if cast:
-            cx = cast[0].get("x", 300)
+            cx = cast[0].get("walkTo") or cast[0].get("x", 300)
             cy = cast[0].get("y", 650)
             zy = max(100, cy - 210)
         else:
