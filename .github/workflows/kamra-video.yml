@@ -56,7 +56,6 @@ jobs:
         with:
           python-version: "3.11"
       - run: |
-          # pip/network flake — 3 baar koshish (Code 100 PyPI par aata hai)
           # PyPI code 100 transient hai — pip ke apne retries + lamba timeout + 5 koshish
           for i in 1 2 3 4 5; do
             pip install -q --retries 5 --timeout 90 playwright numpy imageio-ffmpeg && break
@@ -64,6 +63,12 @@ jobs:
           done
           python -c "from imageio_ffmpeg import get_ffmpeg_exe as g; print('ffmpeg:', g())"
           python -m playwright install --with-deps chromium
+      - name: pip cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: pip-${{ runner.os }}-${{ hashFiles('**/requirements*.txt') }}-v1
+          restore-keys: pip-${{ runner.os }}-
       - name: render chunk ${{ matrix.i }}
         run: |
           python tools/serve.py 8732 &
