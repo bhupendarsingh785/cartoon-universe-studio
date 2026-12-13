@@ -271,7 +271,12 @@ export function buildScenePlus2(shot) {
     if (c.visemes) look.visemes = c.visemes;
     const y = c.y ?? (Wd.interior ? 660 : 650);
     let x = c.x ?? (300 + i * 300);
-    let dir = c.dir ?? (c.flip ? -1 : x < W / 2 ? 1 : -1);
+    // DISHA — kahani se: kisko/kaisee cheez ko dekh raha hai (screen position se nahi)
+    let dir;
+    if (c.dir !== undefined) dir = c.dir;
+    else if (c.faceAt !== undefined) dir = (c.faceAt >= x) ? 1 : -1;   // us cheez ki taraf
+    else if (c.flip) dir = -1;
+    else dir = x < W / 2 ? 1 : -1;
     const action = c.action || "stand";
     let toX = c.toX;
     if ((action === "walk" || action === "run") && toX === undefined && legacy) toX = clamp(x + dir * 380, 90, W - 90);

@@ -80,6 +80,24 @@ STAGE = [
 KNOCK = ("दस्तक", "खटखट", "खटके")
 
 
+# DISHA — kirdaar kis taraf munh karega (kahani se, screen position se nahi)
+# room: darwaza 1065, khidki 250, aaina 720, bistar 520
+FACE = [
+    (("दरवाज़", "दस्तक", "खटखट", "हैंडल", "कौन है"), 1065),
+    (("खिड़की", "बाहर"), 250),
+    (("आईने", "आईना"), 720),
+    (("बिस्तर", "लेट"), 520),
+]
+
+
+def face_x(text, x):
+    """Kirdaar ko kis taraf dekhna hai — apni jagah se door/khidki/bande ki taraf."""
+    for keys, tx in FACE:
+        if any(k in text for k in keys):
+            return tx
+    return None
+
+
 def stage_x(text):
     for keys, x in STAGE:
         if any(k in text for k in keys):
@@ -100,6 +118,7 @@ def main(src, out):
     carry_e = None
     cam_used = {}
     cur_x = 300          # kirdaar abhi kahan hai (shot se shot track)
+    cur_face = None      # kis taraf munh hai — yaad rehta hai
     for i, sh in enumerate(d["shots"]):
         text = sh.get("desc", "")
         act = pick(text, ACT, None)
@@ -187,6 +206,15 @@ def main(src, out):
         if tx is None and sh.get("world") == "room":
             for c in sh.get("cast", []):
                 c["x"] = cur_x
+
+        # DISHA — munh us taraf jahan dekh raha hai (yahi asli kami thi)
+        # ek baar mud gaya to wahi rehta hai jab tak kahani kuch aur na kahe
+        fx = face_x(text, 0)
+        if fx is not None:
+            cur_face = fx
+        if cur_face is not None and sh.get("world") == "room":
+            for c in sh.get("cast", []):
+                c["faceAt"] = cur_face
 
         # cur_x ko hamesha update karo (chahe staging word na ho)
         if sh.get("cast"):
