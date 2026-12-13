@@ -91,7 +91,21 @@ def main(video, shots_json, audio, fps=24):
         seen[k] = s["id"]
     t("Duplicate Scene Detection", not dup, f"shot {dup[:3]} dohraya")
 
-    # 12 Audio completeness
+    # 12 Zoom kirdaar par hai? — warna "कौन है?" bole par screen par koi na ho
+    off = []
+    for s2 in shots:
+        c = s2.get("cast") or []
+        z = s2.get("zoom") or {}
+        if c and z.get("z", 1) > 1:
+            cx = c[0].get("x"); zx = z.get("x")
+            if cx is not None and zx is not None:
+                # frame me dikhne wala hissa
+                half = 640 / z["z"]
+                if abs(cx - zx) > half * 0.95:
+                    off.append(s2["id"])
+    t("Zoom on Character", not off, f"shot {off[:3]} me kirdaar frame ke bahar")
+
+    # 13 Audio completeness
     t("Audio Completeness", abs(exp - ad) <= 1.0, f"shots {exp:.2f}s vs audio {ad:.2f}s")
 
     print(f"=== QC: {Path(video).name} ===")

@@ -181,27 +181,6 @@ def main(src, out):
                     if o.get("preset") == "door":
                         o["knock"] = 1.0
 
-        # MODULE 4 — har shot me kuch badle. Room ke frames bilkul same the (47/107).
-        # camera_angle se base zoom + shot id se halka farak -> do shot kabhi same nahi
-        ZB = {"wide": 1.00, "medium": 1.30, "close": 1.85, "detail": 2.35,
-              "wide_low": 1.10, "over_shoulder": 1.45}
-        base = sh.get("cam", "wide")
-        z = ZB.get(base, 1.0) + ((sh["id"] * 7) % 5) * 0.04
-        # kirdaar ka chehra/body centre me aaye
-        cast = sh.get("cast", [])
-        if cast:
-            cx = cast[0].get("walkTo") or cast[0].get("x", 300)
-            cy = cast[0].get("y", 650)
-            zy = max(100, cy - 210)
-        else:
-            # koi kirdaar nahi — aasman ke andhere me zoom mat karo (flat/dark aa jaata hai)
-            cx, zy, z = 640, 470, 1.0        # horizon par, bina zoom
-        sh["zoom"] = {"x": cx, "y": zy, "z": round(z, 2)}
-        # kirdaar ki jagah bhi thodi badle (room me wahi khada nahi rehta)
-        for k, c in enumerate(cast):
-            if "x" not in c:
-                c["x"] = 300 + k * 300 + ((sh["id"] * 13) % 60) - 30
-
         # staging word na ho to kirdaar wahin rahe jahan tha (teleport wapas nahi)
         if tx is None and sh.get("world") == "room":
             for c in sh.get("cast", []):
@@ -223,6 +202,27 @@ def main(src, out):
                 cur_x = c0["walkTo"]
             elif c0.get("x") is not None:
                 cur_x = c0["x"]
+
+        # MODULE 4 — har shot me kuch badle. Room ke frames bilkul same the (47/107).
+        # camera_angle se base zoom + shot id se halka farak -> do shot kabhi same nahi
+        ZB = {"wide": 1.00, "medium": 1.30, "close": 1.85, "detail": 2.35,
+              "wide_low": 1.10, "over_shoulder": 1.45}
+        base = sh.get("cam", "wide")
+        z = ZB.get(base, 1.0) + ((sh["id"] * 7) % 5) * 0.04
+        # kirdaar ka chehra/body centre me aaye
+        cast = sh.get("cast", [])
+        if cast:
+            cx = cast[0].get("walkTo") or cast[0].get("x", 300)
+            cy = cast[0].get("y", 650)
+            zy = max(100, cy - 210)
+        else:
+            # koi kirdaar nahi — aasman ke andhere me zoom mat karo (flat/dark aa jaata hai)
+            cx, zy, z = 640, 470, 1.0        # horizon par, bina zoom
+        sh["zoom"] = {"x": cx, "y": zy, "z": round(z, 2)}
+        # kirdaar ki jagah bhi thodi badle (room me wahi khada nahi rehta)
+        for k, c in enumerate(cast):
+            if "x" not in c:
+                c["x"] = 300 + k * 300 + ((sh["id"] * 13) % 60) - 30
 
         # MODULE 6 ke fields
         sh["scene"] = f'{sh["world"]} — {text[:44]}'
