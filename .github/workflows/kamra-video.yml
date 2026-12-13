@@ -5,7 +5,7 @@ on:
     inputs:
       shots:
         description: "shot list JSON path"
-        default: "stories/kamra-cine.json"
+        default: "stories/kamra-cine-real.json"
       narration:
         description: "narration mp3 path"
         default: "stories/audio/kamra-nau.mp3"
@@ -31,7 +31,7 @@ jobs:
       - id: p
         run: |
           N="${{ github.event.inputs.chunks || '30' }}"
-          python tools/plan_chunks.py "${{ github.event.inputs.shots || 'stories/kamra-cine.json' }}" "$N"
+          python tools/plan_chunks.py "${{ github.event.inputs.shots || 'stories/kamra-cine-real.json' }}" "$N"
           echo "n=$N" >> $GITHUB_OUTPUT
       - uses: actions/upload-artifact@v4
         with:
@@ -104,7 +104,7 @@ jobs:
           merge-multiple: true
       - name: merge + audio
         env:
-          SHOTS_JSON: ${{ github.event.inputs.shots || 'stories/kamra-cine.json' }}
+          SHOTS_JSON: ${{ github.event.inputs.shots || 'stories/kamra-cine-real.json' }}
           NARRATION: ${{ github.event.inputs.narration || 'stories/audio/kamra-nau.mp3' }}
           FINAL: ${{ github.event.inputs.out || 'kamra-nau.mp4' }}
           CHUNK_DIR: /tmp/chunks
@@ -112,7 +112,7 @@ jobs:
           ls -la /tmp/chunks
           python tools/merge_chunks.py
       - name: poori video inspect (PART T)
-        run: python3 tools/inspect_video.py kamra-nau.mp4 stories/kamra-cine.json || true
+        run: python3 tools/inspect_video.py kamra-nau.mp4 stories/kamra-cine-real.json || true
       - uses: actions/upload-artifact@v4
         with:
           name: final-video

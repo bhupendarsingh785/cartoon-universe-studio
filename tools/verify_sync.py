@@ -61,7 +61,31 @@ def main(video, shots_json, audio=None):
     for b in bad[:5]:
         print(f"   shot {b[0]}: frame {b[1]} chahiye tha {b[2]} (farak {b[3]}s)")
 
-    ok = diff <= TOL and len(bad) == 0
+    # ASLI JAANCH — shot audio ke bolne ke waqt shuru hota hai ya chup me?
+    # (pehle yeh check hi nahi tha — isliye "0.06s OK" jhoothi tasalli deta tha)
+    silent_start = 0
+    if audio and Path(audio).exists():
+        try:
+            import numpy as np
+            from imageio_ffmpeg import get_ffmpeg_exe
+            r = subprocess.run([get_ffmpeg_exe(), "-v", "quiet", "-i", str(audio),
+                                "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                               capture_output=True)
+            y = np.frombuffer(r.stdout, dtype=np.int16).astype(np.float32) / 32768
+            w = 800; n = len(y) // w
+            rms = np.array([np.sqrt((y[i*w:(i+1)*w]**2).mean()) for i in range(n)])
+            sil = rms < 0.012
+            def is_sil(t):
+                i = int(t * 16000 / w)
+                return bool(sil[i]) if 0 <= i < n else True
+            silent_start = sum(1 for s in shots if is_sil(s["start"] + 0.05))
+            pct = 100 * silent_start / len(shots)
+            verdict = "OK" if pct <= 15 else "GALAT — shot chup jagah par shuru ho raha hai"
+            print(f"chup par start: {silent_start}/{len(shots)} ({pct:.0f}%)  {verdict}")
+        except Exception as e:
+            print(f"chup check nahi hua: {e}")
+
+    ok = diff <= TOL and len(bad) == 0 and silent_start <= 0.15 * len(shots)
     print("\n" + ("✅ SAB SYNC" if ok else "❌ SYNC GALAT — theek karna hai"))
     return 0 if ok else 1
 
