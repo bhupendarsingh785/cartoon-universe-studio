@@ -216,6 +216,38 @@ def build(shots_path, dur_total, out_path):
         if sh.get("time") == "night" and wx == "clear":
             rl = real_layer("crickets", d)
             place(norm(rl if rl is not None else crickets(d, sh["id"] + 11), 0.6), t, bed, 0.45)
+        # ---- baaki asli samples bhi context se (pehle 5 bekaar pade the) ----
+        world = sh.get("world", "")
+        text_l = (sh.get("desc") or "").lower()
+        tm = sh.get("time")
+        # birds — din, bahar, barish nahi
+        if tm != "night" and wx not in ("rain", "storm", "heavy") and world != "room":
+            rl = real_layer("birds", min(d, 8))
+            if rl is not None:
+                place(norm(rl, 0.5), t, bed, 0.18)
+        # village — gaon/basti ki awaaz
+        if world in ("gaon2", "nala", "purani_sadak"):
+            rl = real_layer("village", min(d, 8))
+            if rl is not None:
+                place(norm(rl, 0.5), t, bed, 0.16)
+        # river — paani ki jagah
+        if world in ("nadi_ghat", "jheel", "jharna", "nala"):
+            rl = real_layer("river", min(d, 8))
+            if rl is not None:
+                place(norm(rl, 0.6), t, bed, 0.26)
+        # bell — mandir/ghanti ka zikr
+        if any(k in text_l for k in ("मंदिर", "घंटी", "आरती", "mandir")):
+            rl = real_layer("bell", 3)
+            if rl is not None:
+                place(norm(rl, 0.7), t + d * 0.3, bed, 0.30)
+        # footsteps — asli recording, walk shots me (physics ke saath)
+        for c in sh.get("cast", []):
+            if (c.get("action") or "") in ("walk", "run"):
+                rl = real_layer("footsteps", min(d, 4))
+                if rl is not None:
+                    place(norm(rl, 0.6), t, bed, 0.20)
+                break
+
         for fx in sh.get("effects", []):
             if fx.get("type") in ("campfire", "fire", "torch", "diyas"):
                 rl = real_layer("fire", min(d, 6))

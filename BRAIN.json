@@ -1,0 +1,482 @@
+{
+ "version": 1,
+ "sounds": [
+  {
+   "id": "fire",
+   "file": "assets/sounds/fire.mp3",
+   "kind": "real",
+   "bytes": 1457738,
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "title": "Wildfire - Sound Library, Yellowstone National Park",
+   "dur": 8.0
+  },
+  {
+   "id": "village",
+   "file": "assets/sounds/village.mp3",
+   "kind": "real",
+   "bytes": 1031659,
+   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "title": "The Designer's Choice UCS Collection - AMBIENCES",
+   "dur": 8.0
+  },
+  {
+   "id": "crickets",
+   "file": "assets/sounds/crickets.ogg",
+   "kind": "real",
+   "bytes": 1300039,
+   "license": "http://creativecommons.org/licenses/by/3.0/",
+   "title": "Valonsadero, Soria, Spain - Grilos em Valonsadero - Crickets chirping in Valonsadero",
+   "dur": 8.0
+  },
+  {
+   "id": "birds",
+   "file": "assets/sounds/birds.mp3",
+   "kind": "real",
+   "bytes": 210265,
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "title": "Sparrows Chirping",
+   "dur": 8.0
+  },
+  {
+   "id": "thunder",
+   "file": "assets/sounds/thunder.ogg",
+   "kind": "real",
+   "bytes": 143493,
+   "license": "cc by 3.0",
+   "title": "File:Thunder.ogg",
+   "dur": 8.0
+  },
+  {
+   "id": "wind",
+   "file": "assets/sounds/wind.wav",
+   "kind": "real",
+   "bytes": 3938518,
+   "license": "cc by 4.0",
+   "title": "File:Wind outside atmosphere (Gravity Sound).wav",
+   "dur": 8.0
+  },
+  {
+   "id": "river",
+   "file": "assets/sounds/river.mp3",
+   "kind": "real",
+   "bytes": 187958,
+   "license": "cc by 4.0",
+   "title": "File:River flowing (Gravity Sound).mp3",
+   "dur": 8.0
+  },
+  {
+   "id": "rain",
+   "file": "assets/sounds/rain.ogg",
+   "kind": "real",
+   "bytes": 226945,
+   "license": "public domain",
+   "title": "File:Rain and thunder.ogg",
+   "dur": 8.0
+  },
+  {
+   "id": "footsteps",
+   "file": "assets/sounds/footsteps.wav",
+   "kind": "real",
+   "bytes": 100652,
+   "license": "cc0",
+   "title": "File:LL-Q1860 (eng)-Grendelkhan-footsteps.wav",
+   "dur": 1.0
+  },
+  {
+   "id": "bell",
+   "file": "assets/sounds/bell.ogg",
+   "kind": "real",
+   "bytes": 61149,
+   "license": "public domain",
+   "title": "File:GlockenSMarco.ogg",
+   "dur": 8.0
+  },
+  {
+   "id": "wind",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "crickets",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "rain",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "fire",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "room_tone",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "clock",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "footsteps",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "door_creak",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "heartbeat",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "thunder",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "bat_wings",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "wolf_howl",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "dog_bark",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "owl",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "bell",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "breath",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "scare_hit",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "tension_rise",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "dark_drone",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "train",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "train_horn",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "train_brake",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  },
+  {
+   "id": "chime",
+   "kind": "generated",
+   "file": "astra/sfx.py"
+  }
+ ],
+ "worlds": [
+  {
+   "id": "parvat",
+   "label": "पर्वत (पहाड़ी रास्ता)"
+  },
+  {
+   "id": "gufa",
+   "label": "गुफ़ा (बाहर से)"
+  },
+  {
+   "id": "gufa_andar",
+   "label": "गुफ़ा (अंदर)"
+  },
+  {
+   "id": "jharna",
+   "label": "झरना"
+  },
+  {
+   "id": "jheel",
+   "label": "झील / तालाब"
+  },
+  {
+   "id": "lodge_bahar",
+   "label": "पुराना लॉज (बाहर, रात)"
+  },
+  {
+   "id": "purani_sadak",
+   "label": "पुरानी सड़क (वीरान)"
+  },
+  {
+   "id": "nala",
+   "label": "गाँव का नाला"
+  },
+  {
+   "id": "nadi_ghat",
+   "label": "नदी और घाट"
+  },
+  {
+   "id": "ghana_jungle",
+   "label": "घना जंगल"
+  },
+  {
+   "id": "shehar2",
+   "label": "भीड़ वाला शहर"
+  },
+  {
+   "id": "gaon2",
+   "label": "भरा-पूरा गाँव"
+  }
+ ],
+ "buildings": [
+  "chawl",
+  "kirana",
+  "chai",
+  "dhaba",
+  "mud_house",
+  "cowshed",
+  "gurudwara",
+  "church",
+  "gopuram",
+  "water_tank",
+  "mobile_tower",
+  "thana",
+  "post_office",
+  "bank",
+  "lighthouse",
+  "palace",
+  "ghat",
+  "bridge_wood",
+  "bridge_stone",
+  "tent",
+  "shop_row",
+  "school2",
+  "hospital2",
+  "lodge",
+  "ruined_house",
+  "burnt_house"
+ ],
+ "effects": [
+  "campfire",
+  "chimney",
+  "diyas",
+  "dust",
+  "explosion",
+  "fire",
+  "fireworks",
+  "smoke",
+  "sparks",
+  "splash",
+  "steam",
+  "torch"
+ ],
+ "actions": [
+  "angry",
+  "bend",
+  "bhangra",
+  "carry",
+  "cheer",
+  "clap",
+  "cry",
+  "dance",
+  "eat",
+  "fall",
+  "hips",
+  "jump",
+  "kick",
+  "kneel",
+  "laugh",
+  "lie",
+  "namaste",
+  "phone",
+  "point",
+  "pray",
+  "punch",
+  "salute",
+  "shiver",
+  "sit_ground",
+  "sleep",
+  "stretch",
+  "think",
+  "throw",
+  "wave"
+ ],
+ "tools": [
+  "attach_visemes",
+  "attempts",
+  "audio_fx",
+  "audit",
+  "bench",
+  "brain",
+  "breakdown_shots",
+  "check_continuity",
+  "check_physics",
+  "check_physics_parity",
+  "check_visemes",
+  "cinematic_timeline",
+  "collect_commons",
+  "collect_sounds",
+  "convert_shots",
+  "convert_to_plus2",
+  "ffmpeg_bin",
+  "footsteps_from_shots",
+  "fuzz",
+  "inspect_video",
+  "kb",
+  "make_sawaari_shots",
+  "make_shots",
+  "make_shots_from_lines",
+  "make_shots_full",
+  "make_timeline_table",
+  "make_video_with_audio",
+  "make_visemes",
+  "merge_chunks",
+  "physics_core",
+  "plan_chunks",
+  "qc_video",
+  "render_demo",
+  "render_story",
+  "render_toon_story",
+  "serve",
+  "set_worlds_kamra",
+  "smoke",
+  "test_kb",
+  "vad_timeline",
+  "verify_sounds",
+  "verify_sync",
+  "verify_wiring"
+ ],
+ "stories": [
+  {
+   "file": "stories/demo-shots.json",
+   "lines": null
+  },
+  {
+   "file": "stories/kamra-shots-real.json",
+   "lines": null
+  },
+  {
+   "file": "stories/kali-raat-shots.json",
+   "lines": null
+  },
+  {
+   "file": "stories/kamra-shots.json",
+   "lines": null
+  },
+  {
+   "file": "stories/kamra-cine-real.json",
+   "lines": null
+  },
+  {
+   "file": "stories/sawaari-shots.json",
+   "lines": null
+  },
+  {
+   "file": "stories/kamra-cine.json",
+   "lines": null
+  }
+ ],
+ "use_when": {
+  "rain": [
+   "baarish",
+   "बारिश",
+   "बरसात",
+   "बौछार"
+  ],
+  "thunder": [
+   "बिजली",
+   "गरज",
+   "तूफान",
+   "बादल"
+  ],
+  "wind": [
+   "हवा",
+   "हवाएँ",
+   "झोंका",
+   "सनसन"
+  ],
+  "fire": [
+   "आग",
+   "जल",
+   "दीया",
+   "मशाल",
+   "अलाव"
+  ],
+  "crickets": [
+   "रात",
+   "झींगुर",
+   "सन्नाटा",
+   "टिड्डे"
+  ],
+  "birds": [
+   "सुबह",
+   "चिड़िया",
+   "पक्षी",
+   "दिन"
+  ],
+  "river": [
+   "नदी",
+   "पानी",
+   "बहता",
+   "घाट",
+   "झरना"
+  ],
+  "village": [
+   "गाँव",
+   "बस्ती",
+   "गली",
+   "मोहल्ला"
+  ],
+  "bell": [
+   "मंदिर",
+   "घंटी",
+   "आरती",
+   "प्रार्थना"
+  ],
+  "footsteps": [
+   "चला",
+   "कदम",
+   "दौड़",
+   "गया",
+   "आया"
+  ]
+ },
+ "counts": {
+  "sounds": 33,
+  "worlds": 12,
+  "buildings": 26,
+  "effects": 12,
+  "actions": 29,
+  "tools": 43,
+  "stories": 7
+ }
+}
