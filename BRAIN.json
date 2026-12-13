@@ -233,6 +233,10 @@
    "label": "पुराना लॉज (बाहर, रात)"
   },
   {
+   "id": "colony",
+   "label": "कॉलोनी (आबाद)"
+  },
+  {
    "id": "purani_sadak",
    "label": "पुरानी सड़क (वीरान)"
   },
@@ -282,6 +286,8 @@
   "school2",
   "hospital2",
   "lodge",
+  "mandir",
+  "stall",
   "ruined_house",
   "burnt_house"
  ],
@@ -350,6 +356,7 @@
   "ffmpeg_bin",
   "footsteps_from_shots",
   "fuzz",
+  "independence",
   "inspect_video",
   "kb",
   "make_sawaari_shots",
@@ -472,11 +479,11 @@
  },
  "counts": {
   "sounds": 33,
-  "worlds": 12,
-  "buildings": 26,
+  "worlds": 13,
+  "buildings": 28,
   "effects": 12,
   "actions": 29,
-  "tools": 43,
+  "tools": 44,
   "stories": 7
  }
 }

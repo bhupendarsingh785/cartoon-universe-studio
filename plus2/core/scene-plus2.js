@@ -669,6 +669,23 @@ export function drawSceneFramePlus2(ctx, S, t) {
   if (S.isNew) { if (S.Wd.vines) drawVinesFront(ctx, camX, t, S.night, S.seed); drawFront2(ctx, S.world, S.time, camX, t, S.seed); }
   if (!indoor) drawWeatherFront(ctx, S.weather, t, camX);
 
+  // FOREGROUND — research: "flat images arise when cues are absent: a subject
+  // against a plain wall, lit frontally, WITH NO FOREGROUND"
+  // Ghar ke andar: deewar ka kinara / khidki ka parda neeche.
+  // Bahar: deewaza / ped ka patta / barish ki boondein lens par.
+  if (!indoor && S.night) {
+    ctx.fillStyle = "rgba(6,8,16,0.55)";
+    ctx.beginPath();                       // baayein kinare par andhera dhaancha
+    ctx.moveTo(0, 0); ctx.lineTo(W * 0.10, 0);
+    ctx.lineTo(W * 0.04, HGT); ctx.lineTo(0, HGT); ctx.closePath(); ctx.fill();
+  }
+  if (indoor) {
+    ctx.fillStyle = "rgba(0,0,0,0.35)";
+    ctx.beginPath();                       // neeche ka kinara
+    ctx.moveTo(0, HGT); ctx.lineTo(0, HGT - 26); ctx.lineTo(W, HGT - 14);
+    ctx.lineTo(W, HGT); ctx.closePath(); ctx.fill();
+  }
+
   // LIGHT POOL — roshni zameen par girti hai (har reference me hai)
   if (S.night) {
     const spots = indoor
