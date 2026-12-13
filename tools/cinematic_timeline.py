@@ -311,7 +311,13 @@ def main(src, out):
         # kirdaar ka chehra/body centre me aaye
         cast = sh.get("cast", [])
         if cast:
-            cx = cast[0].get("walkTo") or cast[0].get("x", 300)
+            # WALK shot: zoom ko raaste ke BEECH me rakho, destination par nahi
+            # (warna shuru me kirdaar frame ke bahar hota hai)
+            c0 = cast[0]
+            if c0.get("action") == "walk" and c0.get("toX") is not None and c0.get("x") is not None:
+                cx = (c0["x"] + c0["toX"]) / 2
+            else:
+                cx = c0.get("walkTo") or c0.get("x", 300)
             cy = cast[0].get("y", 650)
             zy = max(100, cy - 210)
         else:
@@ -320,7 +326,18 @@ def main(src, out):
             cx = 420 + (sh["id"] * 173) % 460      # halka pan
             zy = 500
             z = 1.0 + ((sh["id"] * 3) % 4) * 0.05  # 1.00 - 1.15
-        sh["zoom"] = {"x": cx, "y": zy, "z": round(z, 2)}
+        # RULE OF THIRDS + RULE OF SPACE (knowledge/cs/video/camera-composition-shot-framing.md)
+        # Subject ko beech me nahi — 1/3 ya 2/3 par rakho.
+        # Aur jis taraf dekh/chal raha hai us taraf JAGAH chhodo (warna 'kaid' lagta hai)
+        if cast:
+            look_dir = 1 if (sh.get("cast", [{}])[0].get("faceAt", cx) or cx) >= cx else -1
+            # agar subject daayein dekh raha hai, use frame ke BAAYEIN teesre hisse me rakho
+            third = -1 if look_dir > 0 else 1
+            zx = cx - third * (640 / z) * 0.28
+            sh["zoom"] = {"x": round(zx), "y": zy, "z": round(z, 2),
+                          "rule": "thirds", "space": look_dir}
+        else:
+            sh["zoom"] = {"x": cx, "y": zy, "z": round(z, 2)}
         # kirdaar ki jagah bhi thodi badle (room me wahi khada nahi rehta)
         for k, c in enumerate(cast):
             if "x" not in c:

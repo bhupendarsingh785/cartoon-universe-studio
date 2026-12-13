@@ -464,9 +464,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 460,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "emotion": "neutral",
@@ -526,9 +528,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 438,
     "y": 440,
-    "z": 1.3
+    "z": 1.3,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "emotion": "neutral",
@@ -588,9 +592,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 393,
     "y": 440,
-    "z": 1.93
+    "z": 1.93,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से स",
    "emotion": "neutral",
@@ -650,9 +656,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 423,
     "y": 440,
-    "z": 1.46
+    "z": 1.46,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से स",
    "emotion": "neutral",
@@ -711,9 +719,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 472,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — काउंटर पर एक बूढ़ा आदमी बैठा था।",
    "emotion": "neutral",
@@ -773,9 +783,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 460,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — रजिस्टर खुला था, पर उसमें पिछले दो साल से को",
    "emotion": "neutral",
@@ -835,9 +847,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 438,
     "y": 440,
-    "z": 1.3
+    "z": 1.3,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — रजिस्टर खुला था, पर उसमें पिछले दो साल से को",
    "emotion": "neutral",
@@ -896,9 +910,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 466,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — विनोद ने कहा,",
    "emotion": "neutral",
@@ -995,9 +1011,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 389,
     "y": 440,
-    "z": 2.01
+    "z": 2.01,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — एक कमरा चाहिए। सिर्फ एक रात।",
    "emotion": "neutral",
@@ -1084,9 +1102,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 434,
     "y": 440,
-    "z": 1.34
+    "z": 1.34,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — एक कमरा चाहिए। सिर्फ एक रात।",
    "emotion": "neutral",
@@ -1145,9 +1165,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 460,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — बूढ़े ने सिर उठाया।",
    "emotion": "neutral",
@@ -1206,9 +1228,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 479,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — कमरा नंबर नौ खाली है।",
    "emotion": "neutral",
@@ -1267,9 +1291,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 466,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — विनोद ने पैसे रखे।",
    "emotion": "neutral",
@@ -1325,9 +1351,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 454,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
    "emotion": "neutral",
@@ -1383,9 +1411,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 434,
     "y": 440,
-    "z": 1.34
+    "z": 1.34,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
    "emotion": "neutral",
@@ -1457,9 +1487,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 426,
     "y": 440,
-    "z": 1.42
+    "z": 1.42,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
    "emotion": "neutral",
@@ -1531,9 +1563,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 376,
     "y": 440,
-    "z": 2.35
+    "z": 2.35,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
    "emotion": "neutral",
@@ -1604,9 +1638,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 466,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — विनोद हँसा।",
    "emotion": "happy",
@@ -1678,9 +1714,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 454,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
    "emotion": "neutral",
@@ -1752,9 +1790,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 434,
     "y": 440,
-    "z": 1.34
+    "z": 1.34,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
    "emotion": "neutral",
@@ -1825,9 +1865,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 460,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — बूढ़ा मुस्कुराया।",
    "emotion": "happy",
@@ -1898,9 +1940,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 479,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — इसीलिए तो कह रहा हूँ।",
    "emotion": "neutral",
@@ -1971,9 +2015,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 466,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — सीढ़ी पुरानी थी।",
    "emotion": "neutral",
@@ -2045,9 +2091,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 454,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
    "emotion": "neutral",
@@ -2119,9 +2167,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 434,
     "y": 440,
-    "z": 1.34
+    "z": 1.34,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
    "emotion": "neutral",
@@ -2193,9 +2243,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 373,
     "y": 440,
-    "z": 2.47
+    "z": 2.47,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
    "emotion": "neutral",
@@ -2267,9 +2319,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 397,
     "y": 440,
-    "z": 1.85
+    "z": 1.85,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
    "emotion": "neutral",
@@ -2340,9 +2394,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 466,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — कमरा नंबर नौ।",
    "emotion": "neutral",
@@ -2413,9 +2469,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 423,
     "y": 440,
-    "z": 1.46
+    "z": 1.46,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — दरवाज़ा खुला।",
    "emotion": "neutral",
@@ -2505,9 +2563,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 166,
     "y": 440,
-    "z": 1.34
+    "z": 1.34,
+    "rule": "thirds",
+    "space": -1
    },
    "scene": "room — अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक ",
    "emotion": "neutral",
@@ -2597,9 +2657,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 227,
     "y": 440,
-    "z": 2.47
+    "z": 2.47,
+    "rule": "thirds",
+    "space": -1
    },
    "scene": "room — अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक ",
    "emotion": "neutral",
@@ -2688,9 +2750,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 121,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": -1
    },
    "scene": "room — विनोद ने बैग रखा।",
    "emotion": "scared",
@@ -2779,9 +2843,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 170,
     "y": 440,
-    "z": 1.38
+    "z": 1.38,
+    "rule": "thirds",
+    "space": -1
    },
    "scene": "room — खिड़की खोली।",
    "emotion": "scared",
@@ -2871,9 +2937,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 146,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": -1
    },
    "scene": "room — बाहर सिर्फ अंधेरा और बारिश थी।",
    "emotion": "scared",
@@ -2963,9 +3031,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 166,
     "y": 440,
-    "z": 1.34
+    "z": 1.34,
+    "rule": "thirds",
+    "space": -1
    },
    "scene": "room — बाहर सिर्फ अंधेरा और बारिश थी।",
    "emotion": "scared",
@@ -3063,9 +3133,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 520,
+    "x": 570,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — उसने बत्ती बुझाई और लेट गया।",
    "emotion": "scared",
@@ -3160,9 +3232,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 520,
+    "x": 658,
     "y": 440,
-    "z": 1.3
+    "z": 1.3,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — उसने बत्ती बुझाई और लेट गया।",
    "emotion": "scared",
@@ -3252,9 +3326,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 520,
+    "x": 686,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "emotion": "scared",
@@ -3344,9 +3420,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 520,
+    "x": 643,
     "y": 440,
-    "z": 1.46
+    "z": 1.46,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "emotion": "scared",
@@ -3435,9 +3513,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 520,
+    "x": 692,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — तीन धीमी दस्तकें।",
    "emotion": "scared",
@@ -3527,9 +3607,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 520,
+    "x": 680,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — इतनी धीमी कि विनोद को लगा सपना है।",
    "emotion": "scared",
@@ -3619,9 +3701,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 520,
+    "x": 658,
     "y": 440,
-    "z": 1.3
+    "z": 1.3,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — इतनी धीमी कि विनोद को लगा सपना है।",
    "emotion": "scared",
@@ -3710,9 +3794,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 520,
+    "x": 686,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — वह उठा।",
    "emotion": "scared",
@@ -3804,9 +3890,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 822,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — दरवाज़े तक गया।",
    "emotion": "scared",
@@ -3898,9 +3986,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1067,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — हाथ हैंडल पर रखा।",
    "emotion": "scared",
@@ -3989,9 +4079,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1135,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — बूढ़े की बात याद आई।",
    "emotion": "scared",
@@ -4080,9 +4172,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1154,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — उसने हाथ खींच लिया।",
    "emotion": "scared",
@@ -4171,9 +4265,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1141,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — दस्तक फिर हुई।",
    "emotion": "scared",
@@ -4262,9 +4358,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1129,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — इस बार ज़्यादा तेज़।",
    "emotion": "scared",
@@ -4353,9 +4451,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1147,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — विनोद ने पूछा,",
    "emotion": "scared",
@@ -4456,9 +4556,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1066,
     "y": 440,
-    "z": 1.97
+    "z": 1.97,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — कौन है?",
    "emotion": "scared",
@@ -4547,9 +4649,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1154,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — जवाब नहीं आया।",
    "emotion": "scared",
@@ -4638,9 +4742,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1141,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — सिर्फ बारिश की आवाज़।",
    "emotion": "scared",
@@ -4730,9 +4836,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 975,
+    "x": 1064,
     "y": 440,
-    "z": 2.01
+    "z": 2.01,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — उसने आँख को दरवाज़े की झिरी पर रखा।",
    "emotion": "scared",
@@ -4822,9 +4930,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 975,
+    "x": 1109,
     "y": 440,
-    "z": 1.34
+    "z": 1.34,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — उसने आँख को दरवाज़े की झिरी पर रखा।",
    "emotion": "scared",
@@ -4913,9 +5023,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 815,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": -1
    },
    "scene": "room — बाहर कोई नहीं था।",
    "emotion": "scared",
@@ -5010,9 +5122,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 975,
+    "x": 796,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": -1
    },
    "scene": "room — गलियारा खाली था, बत्ती जल रही थी।",
    "emotion": "scared",
@@ -5107,9 +5221,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 975,
+    "x": 845,
     "y": 440,
-    "z": 1.38
+    "z": 1.38,
+    "rule": "thirds",
+    "space": -1
    },
    "scene": "room — गलियारा खाली था, बत्ती जल रही थी।",
    "emotion": "scared",
@@ -5199,9 +5315,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 975,
+    "x": 1129,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर",
    "emotion": "scared",
@@ -5291,9 +5409,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 975,
+    "x": 1109,
     "y": 440,
-    "z": 1.34
+    "z": 1.34,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर",
    "emotion": "scared",
@@ -5382,9 +5502,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1135,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — विनोद जम गया।",
    "emotion": "scared",
@@ -5473,9 +5595,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1154,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — आवाज़ आई,",
    "emotion": "scared",
@@ -5565,9 +5689,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 975,
+    "x": 1141,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
@@ -5657,9 +5783,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 975,
+    "x": 1098,
     "y": 440,
-    "z": 1.46
+    "z": 1.46,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
@@ -5748,9 +5876,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 975,
+    "x": 1147,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — विनोद पलटा।",
    "emotion": "surprise",
@@ -5842,9 +5972,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 520,
+    "x": 976,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — पलंग खाली था।",
    "emotion": "surprise",
@@ -5936,9 +6068,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 720,
+    "x": 868,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — आईने में सिर्फ वह खुद दिख रहा था।",
    "emotion": "surprise",
@@ -6027,9 +6161,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 720,
+    "x": 886,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — उसने आईने के पास जाकर देखा।",
    "emotion": "surprise",
@@ -6118,9 +6254,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 720,
+    "x": 874,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — काँच पर उँगली से कुछ लिखा था —",
    "emotion": "surprise",
@@ -6209,9 +6347,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 720,
+    "x": 892,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — नौ साल से",
    "emotion": "surprise",
@@ -6300,9 +6440,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 720,
+    "x": 880,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — उसका हाथ काँपा।",
    "emotion": "scared",
@@ -6395,9 +6537,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 975,
+    "x": 985,
     "y": 440,
-    "z": 1.3
+    "z": 1.3,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
    "emotion": "surprise",
@@ -6487,9 +6631,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 975,
+    "x": 1049,
     "y": 440,
-    "z": 2.43
+    "z": 2.43,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
    "emotion": "surprise",
@@ -6581,9 +6727,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 700,
+    "x": 992,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "room — काउंटर पर बूढ़ा अब भी बैठा था।",
    "emotion": "surprise",
@@ -6642,9 +6790,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 472,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — रजिस्टर खुला था।",
    "emotion": "scared",
@@ -6703,9 +6853,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 460,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — विनोद ने हाँफते हुए कहा,",
    "emotion": "scared",
@@ -6801,9 +6953,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 397,
     "y": 440,
-    "z": 1.85
+    "z": 1.85,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — कमरे में कोई है!",
    "emotion": "scared",
@@ -6862,9 +7016,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 466,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — बूढ़े ने रजिस्टर पलटा।",
    "emotion": "scared",
@@ -6923,9 +7079,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 389,
     "y": 440,
-    "z": 2.01
+    "z": 2.01,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — उसका चेहरा नहीं बदला।",
    "emotion": "scared",
@@ -6985,9 +7143,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 472,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "emotion": "scared",
@@ -7047,9 +7207,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 426,
     "y": 440,
-    "z": 1.42
+    "z": 1.42,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "emotion": "scared",
@@ -7108,9 +7270,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 479,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — उसने कहा,",
    "emotion": "scared",
@@ -7252,9 +7416,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 430,
     "y": 440,
-    "z": 1.38
+    "z": 1.38,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज त",
    "emotion": "scared",
@@ -7391,9 +7557,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 371,
     "y": 440,
-    "z": 2.51
+    "z": 2.51,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज त",
    "emotion": "scared",
@@ -7452,9 +7620,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 472,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — विनोद ने पीछे देखा।",
    "emotion": "scared",
@@ -7513,9 +7683,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 460,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — सीढ़ियों पर कोई नहीं था।",
    "emotion": "scared",
@@ -7574,9 +7746,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 479,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — बूढ़े ने चाबी वापस माँगी।",
    "emotion": "scared",
@@ -7629,9 +7803,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 466,
     "y": 440,
-    "z": 1.08
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — विनोद ने जेब में हाथ डाला।",
    "emotion": "surprise",
@@ -7684,9 +7860,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 423,
     "y": 440,
-    "z": 1.46
+    "z": 1.46,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — विनोद ने जेब में हाथ डाला।",
    "emotion": "surprise",
@@ -7738,9 +7916,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 472,
     "y": 440,
-    "z": 1.04
+    "z": 1.04,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — जेब खाली थी।",
    "emotion": "surprise",
@@ -7792,9 +7972,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 460,
     "y": 440,
-    "z": 1.12
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — बूढ़े ने धीरे से कहा,",
    "emotion": "surprise",
@@ -7919,9 +8101,11 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 397,
     "y": 440,
-    "z": 1.85
+    "z": 1.85,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
    "emotion": "surprise",
@@ -8046,9 +8230,11 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 430,
     "y": 440,
-    "z": 1.38
+    "z": 1.38,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
    "emotion": "surprise",
@@ -8100,9 +8286,11 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 300,
+    "x": 454,
     "y": 440,
-    "z": 1.16
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — बाहर बारिश रुक गई थी।",
    "emotion": "surprise",
@@ -8161,9 +8349,11 @@
    "subof": 3,
    "motion": "slow",
    "zoom": {
-    "x": 300,
+    "x": 434,
     "y": 440,
-    "z": 1.34
+    "z": 1.34,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
@@ -8222,9 +8412,11 @@
    "subof": 3,
    "motion": "drift",
    "zoom": {
-    "x": 300,
+    "x": 373,
     "y": 440,
-    "z": 2.47
+    "z": 2.47,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
@@ -8283,9 +8475,11 @@
    "subof": 3,
    "motion": "settle",
    "zoom": {
-    "x": 300,
+    "x": 479,
     "y": 440,
-    "z": 1.0
+    "z": 1.0,
+    "rule": "thirds",
+    "space": 1
    },
    "scene": "lodge_bahar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",

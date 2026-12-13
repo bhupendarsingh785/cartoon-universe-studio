@@ -99,9 +99,10 @@ def main(video, shots_json, audio, fps=24):
         if c and z.get("z", 1) > 1:
             cx = c[0].get("x"); zx = z.get("x")
             if cx is not None and zx is not None:
-                # frame me dikhne wala hissa
+                # frame me dikhne wala hissa — kirdaar uske ANDAR ho
+                # (beech me hona zaroori nahi: rule-of-thirds se offset hai)
                 half = 640 / z["z"]
-                if abs(cx - zx) > half * 0.95:
+                if abs(cx - zx) > half * 0.92:
                     off.append(s2["id"])
     t("Zoom on Character", not off, f"shot {off[:3]} me kirdaar frame ke bahar")
 
@@ -130,7 +131,14 @@ def main(video, shots_json, audio, fps=24):
                 drift.append((s2["id"], sorted(gone)))
     t("Location Consistency", not drift, f"shot {drift[:2]} me cheezein gayab")
 
-    # 14 Audio completeness
+    # 14 Rule of thirds — subject beech me nahi, teesre hisse par
+    centred = [s2["id"] for s2 in shots
+               if s2.get("cast") and (s2.get("zoom") or {}).get("z", 1) > 1
+               and s2["zoom"].get("rule") != "thirds"]
+    t("Rule of Thirds", len(centred) <= len(shots) * 0.25,
+      f"{len(centred)} shot me subject beech me")
+
+    # 15 Audio completeness
     t("Audio Completeness", abs(exp - ad) <= 1.0, f"shots {exp:.2f}s vs audio {ad:.2f}s")
 
     print(f"=== QC: {Path(video).name} ===")
