@@ -3,6 +3,7 @@ import { paint, ellipse, limb, ik2, shade, smooth, softShadow, OUTLINE } from ".
 
 // lambai meter me (sharir), unchai (kandhe tak), rang, khaasiyat
 export const ANIMAL_TYPES = {
+  hen:      { len: 0.32, h: 0.30, col: "#d9a441", belly: "#e8c98a", head: 0.10, snout: 0.30, ears: "none", tail: "short", spd: 0.6, neck: 0.35, beak: "#e08a2a", comb: "#c8402a" },
   dog:      { len: 0.75, h: 0.55, col: "#b07a4a", belly: "#e2c49c", head: 0.17, snout: 0.6, ears: "floppy", tail: "wag", spd: 1.4, neck: 0.5 },
   cat:      { len: 0.45, h: 0.28, col: "#e39a4a", belly: "#f6dcb8", head: 0.12, snout: 0.25, ears: "pointy", tail: "up", spd: 0.9, neck: 0.4, stripes: "#b8692a" },
   cow:      { len: 1.9, h: 1.35, col: "#f3efe6", belly: "#f8f5ee", head: 0.3, snout: 0.55, muzzle: "#f2b8a8", ears: "side", tail: "tuft", spd: 0.9, neck: 0.4, horns: "cow", spots: "#5a4a40", hump: true },

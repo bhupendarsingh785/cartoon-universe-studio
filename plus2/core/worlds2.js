@@ -18,9 +18,11 @@ export const WORLDS2 = {
   lodge_andar: { label: "लॉज (अंदर, काउंटर)", crowd: 0, bands: [[600, 700]], animals: [], birds: {},
                  quiet: true, interior: true },
   // COLONY — kai ghar, log, jaanwar, ped. Zinda jagah.
-  colony:      { label: "कॉलोनी (आबाद)", crowd: 7, bands: [[600, 705]],
-                 animals: ["dog", "dog", "cat", "cow", "goat"],
-                 birds: { sparrow: 4, pigeon: 3, kite: 1, perched: 5, ground: 3 } },
+  // research: basti ghani hoti hai — tang galiyan, mili-juli quality, 3 depth layer
+  colony:      { label: "कॉलोनी (आबाद)", crowd: 12,
+                 bands: [[500, 556], [556, 622], [622, 704]],
+                 animals: ["dog", "dog", "dog", "cat", "cat", "cow", "goat", "goat", "chicken", "chicken", "chicken"],
+                 birds: { sparrow: 6, pigeon: 5, crow: 3, kite: 2, parrot: 2, perched: 8, ground: 5 } },
   purani_sadak:{ label: "पुरानी सड़क (वीरान)", crowd: 0, bands: [[605, 705]], animals: [], birds: {},
                  quiet: true, interior: false },
   nala:        { label: "गाँव का नाला", crowd: 4, bands: [[610, 700]], animals: ["cow", "goat", "dog"], birds: { egret: 2, ground: 4, perched: 4 } },
@@ -452,9 +454,13 @@ export function rows2(name, span, time, R) {
       add("building2", "mandir", 780, 470, { scale: 0.40 });
       // school ek
       add("building2", "school2", 320, 470, { scale: 0.34 });
-      // baaki ghar + dukaanein
-      fill(470, 330, (x) => add("building2", pick(["chawl", "shop_row", "kirana", "dhaba", "thana", "post_office"]), x, 470,
-                                { scale: 0.42 + R() * 0.10 }));
+      // GHANI basti — research: 'houses are cramped together along small lanes'
+      fill(470, 250, (x) => add("building2", pick(["chawl", "shop_row", "kirana", "dhaba", "thana",
+                                                    "post_office", "ruined_house", "bank"]), x, 470,
+                                { scale: 0.38 + R() * 0.12 }));
+      // doosri pankt — gali ke paar, chhote ghar (mili-juli quality)
+      fill(498, 300, (x) => add("building2", pick(["mud_house", "kirana", "chai", "shop_row", "ruined_house"]),
+                                x, 498, { scale: 0.30 + R() * 0.12 }));
       // bazaar ki chhoti chhatri wali dukaanein
       fill(500, 900, (x) => add("building2", "stall", x, 500, { scale: 0.44 }));  // 3-4 bas
       fill(492, 420, (x) => add("plant", pick(["neem", "mango", "tree_small", "bush"]), x, 492,
