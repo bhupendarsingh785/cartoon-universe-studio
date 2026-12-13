@@ -281,6 +281,12 @@ function drawHeadSide(ctx, P, D, c, ow, st, fem) {
   ellipse(ctx, hx + r * 0.97, hy + r * 0.12, r * 0.17, r * 0.15); paint(ctx, P.skin, ow);
   ellipse(ctx, hx, hy, r, r * 1.02); paint(ctx, P.skin, ow);
   ellipse(ctx, hx + r * 0.9, hy + r * 0.12, r * 0.15, r * 0.12); ctx.fillStyle = P.skin; ctx.fill();
+  // naak ki parchhai — warna naak dikhti hi nahi
+  ctx.beginPath();
+  ctx.moveTo(hx + r * 0.78, hy + r * 0.20);
+  ctx.quadraticCurveTo(hx + r * 0.95, hy + r * 0.28, hx + r * 1.02, hy + r * 0.20);
+  ctx.strokeStyle = shade(P.skin, -0.30); ctx.lineWidth = Math.max(1, ow * 0.9);
+  ctx.lineCap = "round"; ctx.stroke();
   // kaan
   ellipse(ctx, hx - r * 0.12, hy + r * 0.08, r * 0.17, r * 0.22); paint(ctx, shade(P.skin, -0.06), ow * 0.8);
   // baal ki topi
@@ -317,6 +323,13 @@ function drawHeadSide(ctx, P, D, c, ow, st, fem) {
   ctx.beginPath(); ctx.moveTo(ex - r * 0.15, ey - r * 0.3 + E.brow * r * 0.12); ctx.lineTo(ex + r * 0.17, ey - r * 0.33 - E.brow * r * 0.08); ctx.stroke();
   if (P.glasses) { ctx.strokeStyle = "#222"; ctx.lineWidth = Math.max(1, ow * 0.7); ellipse(ctx, ex + r * 0.04, ey, r * 0.22, r * 0.2); ctx.stroke(); ctx.beginPath(); ctx.moveTo(ex - r * 0.18, ey); ctx.lineTo(hx - r * 0.1, hy); ctx.stroke(); }
   if (P.bindi) { ellipse(ctx, hx + r * 0.83, hy - r * 0.32, r * 0.05, r * 0.05); ctx.fillStyle = "#c0262d"; ctx.fill(); }
+  // gaal ka shade — chehre ko volume deta hai (pehle bilkul flat tha)
+  ctx.save();
+  ctx.beginPath(); ctx.ellipse(hx - r * 0.35, hy + r * 0.30, r * 0.55, r * 0.62, 0, 0, 7);
+  ctx.clip();
+  ctx.fillStyle = shade(P.skin, -0.16);
+  ctx.beginPath(); ctx.ellipse(hx - r * 0.95, hy + r * 0.1, r * 0.75, r * 1.1, 0, 0, 7); ctx.fill();
+  ctx.restore();
   if (fem || P.age === "child") { ellipse(ctx, hx + r * 0.45, hy + r * 0.35, r * 0.13, r * 0.08); ctx.fillStyle = "rgba(230,110,110,0.35)"; ctx.fill(); }
   if (P.beard) { ctx.beginPath(); ctx.arc(hx + r * 0.1, hy + r * 0.1, r * 0.98, Math.PI * 0.05, Math.PI * 0.62); ctx.quadraticCurveTo(hx + r * 0.2, hy + r * 0.55, hx + r * 0.95, hy + r * 0.35); ctx.closePath(); paint(ctx, P.hair.color, ow * 0.8); }
   // mooch — munh se PEHLE, warna hoth chhup jaate hain
@@ -775,6 +788,16 @@ export function drawRig(ctx, P, x, y, H, R, st = {}) {
     }
   } else drawLowerGarment(ctx, P, D, hip, legs, ow, true);
   drawTorsoSide(ctx, P, D, hip, shoulder, ow, lean, tl);
+  // GALA — sar aur dhad ke beech (pehle seedha baitha tha, putla lagta tha)
+  if (!lying) {
+    const nw = D.r * 0.52;
+    ctx.beginPath();
+    ctx.moveTo(headC[0] - nw * 0.5, headC[1] + D.r * 0.55);
+    ctx.lineTo(headC[0] + nw * 0.5, headC[1] + D.r * 0.55);
+    ctx.lineTo(shoulder[0] + nw * 0.55, shoulder[1] + H * 0.012);
+    ctx.lineTo(shoulder[0] - nw * 0.55, shoulder[1] + H * 0.012);
+    ctx.closePath(); paint(ctx, shade(P.skin, -0.14), ow * 0.8);
+  }
   // sir: dhad ke saath ghoome
   ctx.save(); ctx.translate(headC[0], headC[1]); ctx.rotate((lying ? lean : lean * 0.4) + (R.tilt || 0)); ctx.translate(-headC[0], -headC[1]);
   const tt = st.eyes ? 0.05 - (P.blink || 0) : (st.t || 0);
