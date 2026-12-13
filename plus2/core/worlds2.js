@@ -232,6 +232,9 @@ export function drawGround2(ctx, name, time, camX, t, seed) {
         }
       }
       pebbles(612, 700, 26, "#3a4048");
+      // ghaas — natural zameen, khaali maidan nahi
+      tufts(HOR + 10, 596, 70, "#3d5240");
+      tufts(700, HG, 34, "#34462f");
       break;
     }
   }
@@ -375,7 +378,8 @@ export function rows2(name, span, time, R) {
       add("building2", "lodge", 640, 470, { scale: 0.46 });
       add("prop", "street_lamp", 980, 620, { night: nt });     // ek hi lamp, darwaze ke paas
       add("prop", "fence", 200, 470, {});
-      if (name === "purani_sadak") add("plant", "tree_dead", 1150, 492, { scale: 0.45 });
+      add("plant", "tree_dead", 1120, 492, { scale: 0.52 });   // purana sookha ped
+      if (name === "purani_sadak") add("plant", "tree_dead", 180, 492, { scale: 0.40 });
       break;
     }
     case "shehar2":

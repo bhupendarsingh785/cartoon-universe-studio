@@ -196,9 +196,13 @@ def main(src, out):
             have = {(o.get("kind"), o.get("preset")) for o in sh.get("objects", [])}
             if ("prop", "door") not in have:
                 # bahar darwaza lodge ke beech me hota hai, kamre me daayein
-                dx = 640 if sh.get("world") == "lodge_bahar" else 1065
+                # SIZE: asli darwaza ~2.1m, lodge 9.5m -> 22%. (pehle 97% tha — bahut bada)
+                if sh.get("world") == "lodge_bahar":
+                    dx, dw, dh, dy = 640, 46, 82, 470
+                else:
+                    dx, dw, dh, dy = 1065, 170, 312, 462
                 sh.setdefault("objects", []).append(
-                    {"kind": "prop", "preset": "door", "x": dx, "y": 462, "w": 170, "h": 312,
+                    {"kind": "prop", "preset": "door", "x": dx, "y": dy, "w": dw, "h": dh,
                      "knock": 1.0 if any(k in text for k in KNOCK) else 0.0,
                      "open": 1.0 if any(k in text for k in OPEN_WORDS) else 0.0})
             else:
