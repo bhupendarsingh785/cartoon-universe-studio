@@ -1,0 +1,16 @@
+{
+ "providers": {
+  "openai": 4,
+  "gemini": 1,
+  "anthropic": 2,
+  "groq": 1,
+  "sarvam": 1,
+  "runway": 1,
+  "elevenlabs": 1,
+  "huggingface": 1
+ },
+ "limits": 0,
+ "incomplete": 2,
+ "fallbacks": 59,
+ "problems": []
+}

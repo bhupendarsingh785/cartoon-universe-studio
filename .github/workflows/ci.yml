@@ -27,6 +27,8 @@ jobs:
         run: node tools/check_worlds.js
       - name: system audit (18 tools)
         run: python3 tools/audit.py --fast
+      - name: independence (lock-in check)
+        run: python3 tools/independence.py
       - name: brain (kya hai, kitna hai, kab use karna)
         run: python3 tools/brain.py
       - name: physics parity (python = js)
