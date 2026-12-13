@@ -145,24 +145,14 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
       }
       break;
     case "lodge_bahar": case "purani_sadak": {
-      // 3 planes — research: dark foreground, light background, ek focal point
-      const P = 3000;
-      for (let L = 0; L < 2; L++) {
-        const par = 0.20 + L * 0.10;
-        const col = night(time) ? ["#2e3a5c", "#26304a"][L] : ["#b3bfcc", "#98a6b6"][L];
-        ctx.fillStyle = col;
-        for (let i = 0; i < 26; i++) {
-          const w = 70 + hash(L * 71 + i) * 120;
-          const h = 40 + hash(L * 37 + i) * (L ? 120 : 80);   // neeche silhoutte — unchi imaratein nahi
-          const sx = wrap(i * 150 + hash(i) * 40, camX * par, P) - 150;
-          ctx.fillRect(sx, HOR + 6 - h, w, h);
-          // ek-do jalti khidki, bahut halki
-          if (night(time) && hash(i * 13 + L) < 0.18) {
-            ctx.fillStyle = "rgba(255,190,110,0.30)";
-            ctx.fillRect(sx + w * 0.3, HOR - h + 12, 5, 6);
-            ctx.fillStyle = col;
-          }
-        }
+      // AKELA GHAR — Arjun: "aaspaas koi market nahi, koi colony nahi, akela ghar hai"
+      // Isliye: koi skyline nahi, koi padosi imarat nahi. Sirf khamosh raat, dhundh, aur zameen.
+      // Door ki dhundaar — bas ek halki silhoutte, koi dukaan/bank nahi.
+      if (night(time)) {
+        const g = ctx.createLinearGradient(0, HOR - 150, 0, HOR + 20);
+        g.addColorStop(0, "rgba(0,0,0,0)");
+        g.addColorStop(1, "rgba(40,52,80,0.55)");
+        ctx.fillStyle = g; ctx.fillRect(0, HOR - 150, W, 172);
       }
       break;
     }
@@ -381,13 +371,11 @@ export function rows2(name, span, time, R) {
     case "lodge_bahar": case "purani_sadak": {
       // research: "anavashyak hospital, bazaar, sadak, ped, vaahan, log mat jodo"
       // isliye: 1 lodge + 2 lamp + 1 sookha ped + deewar. Bas.
-      // lodge hamesha dikhe — ek screen-centre par, ek door
-      add("building2", "lodge", 620, 470, { scale: 0.42 });
-      fill(470, 2600, (x) => add("building2", "lodge", x, 470, { scale: 0.42 }));
-      fill(505, 1500, (x) => add("pole", "pole", x, 505, {}));
-      fill(620, 1400, (x) => add("prop", "street_lamp", x, 620, { night: nt }));       // 2-3 lamp, door-door
-      if (name === "purani_sadak") fill(492, 1500, (x) => add("plant", "tree_dead", x, 492, { scale: 0.4 }));
-      fill(470, 1700, (x) => add("prop", "fence", x, 470, {}));
+      // AKELA GHAR — ek hi lodge, ek lamp, ek deewar. Bas.
+      add("building2", "lodge", 640, 470, { scale: 0.46 });
+      add("prop", "street_lamp", 980, 620, { night: nt });     // ek hi lamp, darwaze ke paas
+      add("prop", "fence", 200, 470, {});
+      if (name === "purani_sadak") add("plant", "tree_dead", 1150, 492, { scale: 0.45 });
       break;
     }
     case "shehar2":

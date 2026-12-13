@@ -11,7 +11,18 @@
    "weather": "rain",
    "desc": "(opening) raat, kohra, chand",
    "cast": [],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -48,7 +59,18 @@
    "weather": "rain",
    "desc": "रात के ग्यारह बजे थे।",
    "cast": [],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -84,7 +106,18 @@
    "weather": "rain",
    "desc": "शहर के आखिरी छोर पर एक पुराना लॉज था —",
    "cast": [],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -127,7 +160,18 @@
    "weather": "rain",
    "desc": "शहर के आखिरी छोर पर एक पुराना लॉज था —",
    "cast": [],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -170,7 +214,18 @@
    "weather": "rain",
    "desc": "शांति निवास",
    "cast": [],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -206,7 +261,18 @@
    "weather": "rain",
    "desc": "बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घंटे से रुकने का ",
    "cast": [],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -249,7 +315,18 @@
    "weather": "rain",
    "desc": "बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घंटे से रुकने का ",
    "cast": [],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -292,7 +369,18 @@
    "weather": "rain",
    "desc": "बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घंटे से रुकने का ",
    "cast": [],
-   "objects": [],
+   "objects": [
+    {
+     "kind": "prop",
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
+    }
+   ],
    "animals": [],
    "effects": [
     {
@@ -352,9 +440,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -410,9 +502,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -468,9 +564,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -526,9 +626,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -584,9 +688,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -641,15 +749,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 1.0
     }
    ],
    "animals": [],
@@ -705,15 +811,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 1.0
     }
    ],
    "animals": [],
@@ -769,15 +873,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -869,15 +971,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -960,15 +1060,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1024,15 +1122,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1087,15 +1183,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1150,15 +1244,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1347,7 +1439,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1420,7 +1513,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1493,7 +1587,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1565,7 +1660,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1638,7 +1734,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1711,7 +1808,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1783,7 +1881,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1855,7 +1954,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -1927,7 +2027,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -2000,7 +2101,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -2073,7 +2175,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -2146,7 +2249,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -2219,7 +2323,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -2291,7 +2396,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -2363,7 +2469,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -2454,7 +2561,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -2545,7 +2653,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -2635,7 +2744,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -2725,7 +2835,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -2816,7 +2927,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -2910,7 +3022,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3006,7 +3119,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3102,7 +3216,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3193,7 +3308,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3284,7 +3400,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3374,7 +3491,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3465,7 +3583,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3556,7 +3675,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3649,7 +3769,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 0.0
+     "knock": 0.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3742,7 +3863,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 0.0
+     "knock": 0.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3832,7 +3954,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 0.0
+     "knock": 0.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -3922,7 +4045,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 0.0
+     "knock": 0.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4012,7 +4136,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4102,7 +4227,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4192,7 +4318,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4294,7 +4421,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4384,7 +4512,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4474,7 +4603,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4564,7 +4694,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4655,7 +4786,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4746,7 +4878,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4836,7 +4969,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -4932,7 +5066,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5028,7 +5163,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5119,7 +5255,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5210,7 +5347,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5300,7 +5438,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5390,7 +5529,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5481,7 +5621,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5572,7 +5713,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5665,7 +5807,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5758,7 +5901,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5848,7 +5992,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -5938,7 +6083,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -6028,7 +6174,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -6118,7 +6265,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 1.0
+     "knock": 1.0,
+     "open": 0.0
     },
     {
      "kind": "prop",
@@ -6211,7 +6359,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 0.0
+     "knock": 0.0,
+     "open": 1.0
     },
     {
      "kind": "prop",
@@ -6302,7 +6451,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 0.0
+     "knock": 0.0,
+     "open": 1.0
     },
     {
      "kind": "prop",
@@ -6396,7 +6546,8 @@
      "y": 462,
      "w": 170,
      "h": 312,
-     "knock": 0.0
+     "knock": 0.0,
+     "open": 1.0
     },
     {
      "kind": "prop",
@@ -6468,15 +6619,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 1.0
     }
    ],
    "animals": [],
@@ -6531,15 +6680,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -6631,15 +6778,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -6694,15 +6839,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -6757,15 +6900,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -6820,15 +6961,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -6884,15 +7023,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -6948,15 +7085,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -7093,15 +7228,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
+     "open": 1.0
     }
    ],
    "animals": [],
@@ -7234,15 +7367,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
+     "open": 1.0
     }
    ],
    "animals": [],
@@ -7298,15 +7429,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -7361,15 +7490,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -7424,21 +7551,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -7493,21 +7612,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -7556,21 +7667,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -7619,21 +7722,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -7681,21 +7776,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -7815,21 +7902,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -7950,21 +8029,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -8013,21 +8084,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -8075,21 +8138,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -8144,21 +8199,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],
@@ -8213,21 +8260,13 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "frame",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 700,
-     "y": 620
-    },
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 700,
-     "y": 620
+     "preset": "door",
+     "x": 640,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 0.0,
+     "open": 0.0
     }
    ],
    "animals": [],

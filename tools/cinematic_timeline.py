@@ -78,6 +78,7 @@ STAGE = [
 
 # DASTAK — jis line me dastak ho, us waqt darwaza hile
 KNOCK = ("दस्तक", "खटखट", "खटके")
+OPEN_WORDS = ("दरवाज़ा खोल", "खोला", "खुला", "खोल दिया")
 
 
 # DISHA — kirdaar kis taraf munh karega (kahani se, screen position se nahi)
@@ -190,12 +191,16 @@ def main(src, out):
         # DASTAK — darwaza object + us waqt hilna
         # (darwaze ke paas gaya ho to bhi darwaza dikhna chahiye)
         near_door = tx is not None and tx >= 900
-        if (any(k in text for k in KNOCK) or near_door) and sh.get("world") == "room":
+        is_out = sh.get("world") == "lodge_bahar"
+        if (is_out or any(k in text for k in KNOCK) or near_door) and sh.get("world") in ("room", "lodge_bahar"):
             have = {(o.get("kind"), o.get("preset")) for o in sh.get("objects", [])}
             if ("prop", "door") not in have:
+                # bahar darwaza lodge ke beech me hota hai, kamre me daayein
+                dx = 640 if sh.get("world") == "lodge_bahar" else 1065
                 sh.setdefault("objects", []).append(
-                    {"kind": "prop", "preset": "door", "x": 1065, "y": 462, "w": 170, "h": 312,
-                     "knock": 1.0 if any(k in text for k in KNOCK) else 0.0})
+                    {"kind": "prop", "preset": "door", "x": dx, "y": 462, "w": 170, "h": 312,
+                     "knock": 1.0 if any(k in text for k in KNOCK) else 0.0,
+                     "open": 1.0 if any(k in text for k in OPEN_WORDS) else 0.0})
             else:
                 for o in sh["objects"]:
                     if o.get("preset") == "door":
@@ -228,15 +233,33 @@ def main(src, out):
         # (Arjun: "kamre mein jo chijen dikh rahi hain vah dusre frame mein bhi honi chahiye")
         w = sh.get("world", "")
         keep = place_props.setdefault(w, {})
+        # bahar ghar ke andar ki cheezein nahi (frame/table/mirror/charpai/radio)
+        if w != "room":
+            for k in [k for k in keep if k[0] == "prop" and k[1] not in ("door", "street_lamp", "fence")]:
+                keep.pop(k, None)
         for o in sh.get("objects", []):
             k = (o.get("kind"), o.get("preset"))
             keep[k] = dict(o)                 # naya ya update
         # door sirf tab jab us shot me dastak/paas ho (warna har shot me darwaza na dikhe)
         out_objs = []
         for k, o in keep.items():
-            if k == ("prop", "door") and sh.get("world") != "room":
+            if k == ("prop", "door") and sh.get("world") not in ("room", "lodge_bahar"):
                 continue
             out_objs.append(dict(o))
+        # is shot ke apne naye objects bhi jodo (filter se PEHLE)
+        for o in sh.get("objects", []):
+            if not any((p2.get("kind"), p2.get("preset")) == (o.get("kind"), o.get("preset")) for p2 in out_objs):
+                out_objs.append(dict(o))
+
+        # BAHAR sirf bahar ki cheezein (ghar ke andar ka frame/table/mirror nahi)
+        if w != "room":
+            BAHAR_OK = {"door", "street_lamp", "fence", "well", "tree_dead"}
+            out_objs = [o for o in out_objs
+                        if o.get("kind") != "prop" or o.get("preset") in BAHAR_OK]
+            keep = {k: v for k, v in keep.items()
+                    if k[0] != "prop" or k[1] in BAHAR_OK}
+            place_props[w] = keep
+
         # RASTA KHALI — kirdaar furniture ke aar-paar se nahi guzrega
         # room me chalne ki lane x=450..1000 hai; prop usse hat kar, peeche (y kam)
         if sh.get("world") == "room":
@@ -254,10 +277,6 @@ def main(src, out):
                         o["x"] = RIGHT[ri % len(RIGHT)]; ri += 1
                 o["y"] = min(o.get("y", 620), 600)   # peeche
 
-        # is shot ke apne naye objects ko age rakho
-        for o in sh.get("objects", []):
-            if not any((p2.get("kind"), p2.get("preset")) == (o.get("kind"), o.get("preset")) for p2 in out_objs):
-                out_objs.append(dict(o))
         sh["objects"] = out_objs
 
         # VFX — khud, bina kahe (jagah + mausam + waqt se)
