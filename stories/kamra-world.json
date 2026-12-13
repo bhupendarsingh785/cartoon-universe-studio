@@ -1,14 +1,16 @@
 {
- "total": 223.0,
+ "duration": 222.82,
+ "default_world": "lodge_bahar",
+ "total": 222.82,
  "shots": [
   {
    "id": 1,
    "line": 0,
-   "start": 2.5,
-   "dur": 2.34,
+   "start": 2.65,
+   "dur": 2.35,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "रात के ग्यारह बजे थे।",
    "cast": [],
    "objects": [],
@@ -19,11 +21,11 @@
   {
    "id": 2,
    "line": 1,
-   "start": 4.842,
-   "dur": 3.63,
+   "start": 5.0,
+   "dur": 3.6,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "शहर के आखिरी छोर पर एक पुराना लॉज था —",
    "cast": [],
    "objects": [],
@@ -34,11 +36,11 @@
   {
    "id": 3,
    "line": 2,
-   "start": 8.471,
-   "dur": 1.99,
+   "start": 8.6,
+   "dur": 2.0,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "शांति निवास",
    "cast": [],
    "objects": [],
@@ -49,8 +51,8 @@
   {
    "id": 4,
    "line": 3,
-   "start": 10.457,
-   "dur": 7.02,
+   "start": 10.6,
+   "dur": 7.0,
    "world": "lodge_bahar",
    "time": "night",
    "weather": "rain",
@@ -64,13 +66,23 @@
   {
    "id": 5,
    "line": 4,
-   "start": 17.474,
-   "dur": 3.74,
+   "start": 17.6,
+   "dur": 4.8,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    },
     {
      "name": "विनोद",
      "gender": "m",
@@ -97,13 +109,23 @@
   {
    "id": 6,
    "line": 5,
-   "start": 21.214,
-   "dur": 6.43,
+   "start": 22.4,
+   "dur": 5.4,
    "world": "lodge_bahar",
    "time": "day",
-   "weather": "rain",
+   "weather": "clear",
    "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
    "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    },
     {
      "name": "विनोद",
      "gender": "m",
@@ -130,13 +152,23 @@
   {
    "id": 7,
    "line": 6,
-   "start": 27.64,
-   "dur": 3.02,
-   "world": "lodge_bahar",
+   "start": 27.8,
+   "dur": 3.0,
+   "world": "lodge_andar",
    "time": "day",
-   "weather": "rain",
+   "weather": "clear",
    "desc": "काउंटर पर एक बूढ़ा आदमी बैठा था।",
    "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    },
     {
      "name": "बूढ़ा",
      "gender": "m",
@@ -163,13 +195,23 @@
   {
    "id": 8,
    "line": 7,
-   "start": 30.658,
-   "dur": 5.44,
-   "world": "lodge_bahar",
+   "start": 30.8,
+   "dur": 5.45,
+   "world": "lodge_andar",
    "time": "day",
-   "weather": "rain",
+   "weather": "clear",
    "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
    "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true
+    },
     {
      "name": "बूढ़ा",
      "gender": "m",
@@ -202,11 +244,11 @@
   {
    "id": 9,
    "line": 8,
-   "start": 36.095,
-   "dur": 1.39,
+   "start": 36.25,
+   "dur": 1.35,
    "world": "lodge_bahar",
    "time": "day",
-   "weather": "rain",
+   "weather": "clear",
    "desc": "विनोद ने कहा,",
    "cast": [
     {
@@ -241,11 +283,11 @@
   {
    "id": 10,
    "line": 9,
-   "start": 37.487,
-   "dur": 3.17,
-   "world": "lodge_bahar",
+   "start": 37.6,
+   "dur": 3.15,
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "एक कमरा चाहिए। सिर्फ एक रात।",
    "cast": [
     {
@@ -267,11 +309,11 @@
   {
    "id": 11,
    "line": 10,
-   "start": 40.653,
-   "dur": 2.02,
+   "start": 40.75,
+   "dur": 2.05,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बूढ़े ने सिर उठाया।",
    "cast": [
     {
@@ -293,11 +335,11 @@
   {
    "id": 12,
    "line": 11,
-   "start": 42.668,
-   "dur": 2.51,
-   "world": "lodge_bahar",
+   "start": 42.8,
+   "dur": 2.5,
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कमरा नंबर नौ खाली है।",
    "cast": [
     {
@@ -319,11 +361,11 @@
   {
    "id": 13,
    "line": 12,
-   "start": 45.177,
-   "dur": 2.01,
+   "start": 45.3,
+   "dur": 2.0,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने पैसे रखे।",
    "cast": [
     {
@@ -345,11 +387,11 @@
   {
    "id": 14,
    "line": 13,
-   "start": 47.186,
-   "dur": 5.92,
-   "world": "lodge_andar",
+   "start": 47.3,
+   "dur": 5.95,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
    "cast": [
     {
@@ -388,11 +430,11 @@
   {
    "id": 15,
    "line": 14,
-   "start": 53.111,
-   "dur": 3.61,
-   "world": "lodge_andar",
+   "start": 53.25,
+   "dur": 3.6,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
    "cast": [
     {
@@ -431,11 +473,11 @@
   {
    "id": 16,
    "line": 15,
-   "start": 56.717,
+   "start": 56.85,
    "dur": 1.65,
-   "world": "lodge_andar",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "विनोद हँसा।",
    "cast": [
     {
@@ -457,11 +499,11 @@
   {
    "id": 17,
    "line": 16,
-   "start": 58.367,
-   "dur": 3.72,
-   "world": "lodge_andar",
+   "start": 58.5,
+   "dur": 3.7,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "कौन खटखटाएगा? कोई तो नहीं है।",
    "cast": [
     {
@@ -483,11 +525,11 @@
   {
    "id": 18,
    "line": 17,
-   "start": 62.084,
-   "dur": 2.02,
-   "world": "room",
+   "start": 62.2,
+   "dur": 2.05,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "बूढ़ा मुस्कुराया।",
    "cast": [
     {
@@ -509,11 +551,11 @@
   {
    "id": 19,
    "line": 18,
-   "start": 64.099,
-   "dur": 2.01,
-   "world": "room",
+   "start": 64.25,
+   "dur": 2.0,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "इसीलिए तो कह रहा हूँ।",
    "cast": [
     {
@@ -535,11 +577,11 @@
   {
    "id": 20,
    "line": 19,
-   "start": 66.107,
-   "dur": 2.26,
-   "world": "room",
+   "start": 66.25,
+   "dur": 2.25,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "सीढ़ी पुरानी थी।",
    "cast": [
     {
@@ -561,11 +603,11 @@
   {
    "id": 21,
    "line": 20,
-   "start": 68.369,
-   "dur": 3.31,
-   "world": "room",
+   "start": 68.5,
+   "dur": 3.3,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "हर कदम पर लकड़ी चरमराती थी।",
    "cast": [
     {
@@ -587,11 +629,11 @@
   {
    "id": 22,
    "line": 21,
-   "start": 71.683,
-   "dur": 4.76,
-   "world": "room",
+   "start": 71.8,
+   "dur": 4.8,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से खींचे गए हों।",
    "cast": [
     {
@@ -613,11 +655,11 @@
   {
    "id": 23,
    "line": 22,
-   "start": 76.441,
-   "dur": 2.34,
+   "start": 76.6,
+   "dur": 2.3,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कमरा नंबर नौ।",
    "cast": [
     {
@@ -639,11 +681,11 @@
   {
    "id": 24,
    "line": 23,
-   "start": 78.783,
-   "dur": 1.84,
-   "world": "room",
+   "start": 78.9,
+   "dur": 1.85,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दरवाज़ा खुला।",
    "cast": [
     {
@@ -672,11 +714,11 @@
   {
    "id": 25,
    "line": 24,
-   "start": 80.625,
-   "dur": 4.93,
+   "start": 80.75,
+   "dur": 4.95,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक पुराना आईना।",
    "cast": [
     {
@@ -723,11 +765,11 @@
   {
    "id": 26,
    "line": 25,
-   "start": 85.551,
-   "dur": 2.09,
-   "world": "room",
+   "start": 85.7,
+   "dur": 2.05,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने बैग रखा।",
    "cast": [
     {
@@ -749,11 +791,11 @@
   {
    "id": 27,
    "line": 26,
-   "start": 87.637,
-   "dur": 1.93,
+   "start": 87.75,
+   "dur": 1.95,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "खिड़की खोली।",
    "cast": [
     {
@@ -782,9 +824,9 @@
   {
    "id": 28,
    "line": 27,
-   "start": 89.563,
-   "dur": 3.17,
-   "world": "room",
+   "start": 89.7,
+   "dur": 3.2,
+   "world": "lodge_bahar",
    "time": "night",
    "weather": "rain",
    "desc": "बाहर सिर्फ अंधेरा और बारिश थी।",
@@ -808,11 +850,11 @@
   {
    "id": 29,
    "line": 28,
-   "start": 92.738,
-   "dur": 3.17,
-   "world": "room",
+   "start": 92.9,
+   "dur": 3.15,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने बत्ती बुझाई और लेट गया।",
    "cast": [
     {
@@ -840,11 +882,11 @@
   {
    "id": 30,
    "line": 29,
-   "start": 95.913,
-   "dur": 3.91,
-   "world": "room",
+   "start": 96.05,
+   "dur": 3.9,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "cast": [
     {
@@ -873,11 +915,11 @@
   {
    "id": 31,
    "line": 30,
-   "start": 99.825,
-   "dur": 2.34,
-   "world": "room",
+   "start": 99.95,
+   "dur": 2.35,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "तीन धीमी दस्तकें।",
    "cast": [
     {
@@ -899,11 +941,11 @@
   {
    "id": 32,
    "line": 31,
-   "start": 102.167,
-   "dur": 3.94,
-   "world": "room",
+   "start": 102.3,
+   "dur": 3.95,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "इतनी धीमी कि विनोद को लगा सपना है।",
    "cast": [
     {
@@ -925,11 +967,11 @@
   {
    "id": 33,
    "line": 32,
-   "start": 106.11,
-   "dur": 1.51,
-   "world": "room",
+   "start": 106.25,
+   "dur": 1.5,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "वह उठा।",
    "cast": [
     {
@@ -951,11 +993,11 @@
   {
    "id": 34,
    "line": 33,
-   "start": 107.619,
-   "dur": 1.94,
-   "world": "room",
+   "start": 107.75,
+   "dur": 1.95,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दरवाज़े तक गया।",
    "cast": [
     {
@@ -984,11 +1026,11 @@
   {
    "id": 35,
    "line": 34,
-   "start": 109.563,
-   "dur": 2.51,
-   "world": "room",
+   "start": 109.7,
+   "dur": 2.5,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "हाथ हैंडल पर रखा।",
    "cast": [
     {
@@ -1010,11 +1052,11 @@
   {
    "id": 36,
    "line": 35,
-   "start": 112.071,
-   "dur": 2.01,
-   "world": "room",
+   "start": 112.2,
+   "dur": 2.0,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बूढ़े की बात याद आई।",
    "cast": [
     {
@@ -1036,11 +1078,11 @@
   {
    "id": 37,
    "line": 36,
-   "start": 114.08,
-   "dur": 2.17,
-   "world": "room",
+   "start": 114.2,
+   "dur": 2.2,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने हाथ खींच लिया।",
    "cast": [
     {
@@ -1062,11 +1104,11 @@
   {
    "id": 38,
    "line": 37,
-   "start": 116.255,
-   "dur": 2.18,
-   "world": "room",
+   "start": 116.4,
+   "dur": 2.15,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दस्तक फिर हुई।",
    "cast": [
     {
@@ -1088,11 +1130,11 @@
   {
    "id": 39,
    "line": 38,
-   "start": 118.43,
-   "dur": 2.34,
-   "world": "room",
+   "start": 118.55,
+   "dur": 2.35,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "इस बार ज़्यादा तेज़।",
    "cast": [
     {
@@ -1114,11 +1156,11 @@
   {
    "id": 40,
    "line": 39,
-   "start": 120.772,
-   "dur": 1.56,
-   "world": "room",
+   "start": 120.9,
+   "dur": 1.55,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने पूछा,",
    "cast": [
     {
@@ -1140,11 +1182,11 @@
   {
    "id": 41,
    "line": 40,
-   "start": 122.331,
-   "dur": 1.36,
-   "world": "room",
+   "start": 122.45,
+   "dur": 1.35,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कौन है?",
    "cast": [
     {
@@ -1166,11 +1208,11 @@
   {
    "id": 42,
    "line": 41,
-   "start": 123.687,
-   "dur": 2.09,
-   "world": "room",
+   "start": 123.8,
+   "dur": 2.1,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "जवाब नहीं आया।",
    "cast": [
     {
@@ -1192,9 +1234,9 @@
   {
    "id": 43,
    "line": 42,
-   "start": 125.779,
-   "dur": 2.32,
-   "world": "room",
+   "start": 125.9,
+   "dur": 2.35,
+   "world": "lodge_bahar",
    "time": "night",
    "weather": "rain",
    "desc": "सिर्फ बारिश की आवाज़।",
@@ -1218,11 +1260,11 @@
   {
    "id": 44,
    "line": 43,
-   "start": 128.103,
-   "dur": 3.42,
-   "world": "room",
+   "start": 128.25,
+   "dur": 3.4,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने आँख को दरवाज़े की झिरी पर रखा।",
    "cast": [
     {
@@ -1251,11 +1293,11 @@
   {
    "id": 45,
    "line": 44,
-   "start": 131.528,
-   "dur": 2.18,
-   "world": "room",
+   "start": 131.65,
+   "dur": 2.2,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बाहर कोई नहीं था।",
    "cast": [
     {
@@ -1277,11 +1319,11 @@
   {
    "id": 46,
    "line": 45,
-   "start": 133.703,
-   "dur": 3.76,
-   "world": "room",
+   "start": 133.85,
+   "dur": 3.75,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "गलियारा खाली था, बत्ती जल रही थी।",
    "cast": [
     {
@@ -1309,11 +1351,11 @@
   {
    "id": 47,
    "line": 46,
-   "start": 137.462,
-   "dur": 4.68,
+   "start": 137.6,
+   "dur": 4.65,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर से आई।",
    "cast": [
     {
@@ -1335,11 +1377,11 @@
   {
    "id": 48,
    "line": 47,
-   "start": 142.137,
-   "dur": 2.43,
-   "world": "room",
+   "start": 142.25,
+   "dur": 2.45,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "विनोद जम गया।",
    "cast": [
     {
@@ -1361,11 +1403,11 @@
   {
    "id": 49,
    "line": 48,
-   "start": 144.562,
+   "start": 144.7,
    "dur": 1.5,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "आवाज़ आई,",
    "cast": [
     {
@@ -1387,11 +1429,11 @@
   {
    "id": 50,
    "line": 49,
-   "start": 146.058,
+   "start": 146.2,
    "dur": 5.1,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "cast": [
     {
@@ -1413,11 +1455,11 @@
   {
    "id": 51,
    "line": 50,
-   "start": 151.156,
-   "dur": 1.83,
-   "world": "room",
+   "start": 151.3,
+   "dur": 1.8,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "विनोद पलटा।",
    "cast": [
     {
@@ -1439,11 +1481,11 @@
   {
    "id": 52,
    "line": 51,
-   "start": 152.982,
-   "dur": 2.09,
+   "start": 153.1,
+   "dur": 2.1,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "पलंग खाली था।",
    "cast": [
     {
@@ -1472,11 +1514,11 @@
   {
    "id": 53,
    "line": 52,
-   "start": 155.074,
-   "dur": 3.01,
-   "world": "room",
+   "start": 155.2,
+   "dur": 3.0,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "आईने में सिर्फ वह खुद दिख रहा था।",
    "cast": [
     {
@@ -1498,11 +1540,11 @@
   {
    "id": 54,
    "line": 53,
-   "start": 158.083,
-   "dur": 2.66,
-   "world": "room",
+   "start": 158.2,
+   "dur": 2.7,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "उसने आईने के पास जाकर देखा।",
    "cast": [
     {
@@ -1524,11 +1566,11 @@
   {
    "id": 55,
    "line": 54,
-   "start": 160.747,
-   "dur": 2.97,
-   "world": "room",
+   "start": 160.9,
+   "dur": 2.95,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "काँच पर उँगली से कुछ लिखा था —",
    "cast": [
     {
@@ -1550,11 +1592,11 @@
   {
    "id": 56,
    "line": 55,
-   "start": 163.722,
-   "dur": 1.91,
-   "world": "room",
+   "start": 163.85,
+   "dur": 1.9,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "नौ साल से",
    "cast": [
     {
@@ -1576,11 +1618,11 @@
   {
    "id": 57,
    "line": 56,
-   "start": 165.627,
-   "dur": 2.68,
-   "world": "room",
+   "start": 165.75,
+   "dur": 1.3,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "उसका हाथ काँपा।",
    "cast": [
     {
@@ -1602,11 +1644,11 @@
   {
    "id": 58,
    "line": 57,
-   "start": 168.311,
-   "dur": 3.35,
-   "world": "room",
+   "start": 167.05,
+   "dur": 4.75,
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
    "cast": [
     {
@@ -1635,11 +1677,11 @@
   {
    "id": 59,
    "line": 58,
-   "start": 171.666,
+   "start": 171.8,
    "dur": 3.0,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "काउंटर पर बूढ़ा अब भी बैठा था।",
    "cast": [
     {
@@ -1661,11 +1703,11 @@
   {
    "id": 60,
    "line": 59,
-   "start": 174.663,
-   "dur": 2.02,
-   "world": "lodge_bahar",
+   "start": 174.8,
+   "dur": 2.0,
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "रजिस्टर खुला था।",
    "cast": [
     {
@@ -1694,11 +1736,11 @@
   {
    "id": 61,
    "line": 60,
-   "start": 176.687,
-   "dur": 2.07,
+   "start": 176.8,
+   "dur": 2.1,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने हाँफते हुए कहा,",
    "cast": [
     {
@@ -1720,11 +1762,11 @@
   {
    "id": 62,
    "line": 61,
-   "start": 178.758,
-   "dur": 1.84,
-   "world": "lodge_bahar",
+   "start": 178.9,
+   "dur": 1.8,
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कमरे में कोई है!",
    "cast": [
     {
@@ -1746,11 +1788,11 @@
   {
    "id": 63,
    "line": 62,
-   "start": 180.595,
-   "dur": 2.34,
-   "world": "lodge_bahar",
+   "start": 180.7,
+   "dur": 2.35,
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बूढ़े ने रजिस्टर पलटा।",
    "cast": [
     {
@@ -1779,11 +1821,11 @@
   {
    "id": 64,
    "line": 63,
-   "start": 182.937,
-   "dur": 2.17,
+   "start": 183.05,
+   "dur": 2.2,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसका चेहरा नहीं बदला।",
    "cast": [
     {
@@ -1805,11 +1847,11 @@
   {
    "id": 65,
    "line": 64,
-   "start": 185.112,
-   "dur": 5.34,
-   "world": "lodge_bahar",
+   "start": 185.25,
+   "dur": 5.35,
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "cast": [
     {
@@ -1831,11 +1873,11 @@
   {
    "id": 66,
    "line": 65,
-   "start": 190.454,
-   "dur": 1.31,
+   "start": 190.6,
+   "dur": 1.3,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने कहा,",
    "cast": [
     {
@@ -1857,11 +1899,11 @@
   {
    "id": 67,
    "line": 66,
-   "start": 191.763,
-   "dur": 5.78,
+   "start": 191.9,
+   "dur": 5.8,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज तक नहीं खोला।",
    "cast": [
     {
@@ -1890,11 +1932,11 @@
   {
    "id": 68,
    "line": 67,
-   "start": 197.539,
-   "dur": 2.09,
+   "start": 197.7,
+   "dur": 2.05,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने पीछे देखा।",
    "cast": [
     {
@@ -1916,11 +1958,11 @@
   {
    "id": 69,
    "line": 68,
-   "start": 199.631,
-   "dur": 2.44,
+   "start": 199.75,
+   "dur": 2.45,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "सीढ़ियों पर कोई नहीं था।",
    "cast": [
     {
@@ -1942,11 +1984,11 @@
   {
    "id": 70,
    "line": 69,
-   "start": 202.073,
+   "start": 202.2,
    "dur": 2.5,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बूढ़े ने चाबी वापस माँगी।",
    "cast": [
     {
@@ -1975,11 +2017,11 @@
   {
    "id": 71,
    "line": 70,
-   "start": 204.569,
-   "dur": 2.43,
+   "start": 204.7,
+   "dur": 3.35,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "विनोद ने जेब में हाथ डाला।",
    "cast": [
     {
@@ -2001,11 +2043,11 @@
   {
    "id": 72,
    "line": 71,
-   "start": 206.995,
-   "dur": 2.51,
+   "start": 208.05,
+   "dur": 1.6,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "जेब खाली थी।",
    "cast": [
     {
@@ -2027,11 +2069,11 @@
   {
    "id": 73,
    "line": 72,
-   "start": 209.504,
-   "dur": 2.14,
+   "start": 209.65,
+   "dur": 2.15,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "बूढ़े ने धीरे से कहा,",
    "cast": [
     {
@@ -2053,11 +2095,11 @@
   {
    "id": 74,
    "line": 73,
-   "start": 211.646,
-   "dur": 4.62,
+   "start": 211.8,
+   "dur": 4.6,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़ेगी नहीं।",
    "cast": [
     {
@@ -2086,11 +2128,11 @@
   {
    "id": 75,
    "line": 74,
-   "start": 216.268,
-   "dur": 2.44,
+   "start": 216.4,
+   "dur": 2.45,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "rain",
    "desc": "बाहर बारिश रुक गई थी।",
    "cast": [
     {
@@ -2112,11 +2154,11 @@
   {
    "id": 76,
    "line": 75,
-   "start": 218.706,
-   "dur": 6.79,
-   "world": "lodge_bahar",
+   "start": 218.85,
+   "dur": 6.62,
+   "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
    "cast": [
     {
