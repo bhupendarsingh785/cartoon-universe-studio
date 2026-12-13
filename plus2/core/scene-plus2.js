@@ -712,12 +712,12 @@ export function drawSceneFramePlus2(ctx, S, t) {
     const t2 = String(cap);
     ctx.save();
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    let fs = HGT * 0.072;
+    let fs = HGT * 0.062;
     ctx.font = `bold ${fs}px ${HF}`;
     while (ctx.measureText(t2).width > W * 0.84 && fs > 12) {
       fs -= 1; ctx.font = `bold ${fs}px ${HF}`;
     }
-    const cy = HGT * 0.11;
+    const cy = HGT * 0.145;   // upar se na kate
     // glow — reference me text chamakta hai
     ctx.shadowColor = "rgba(120,255,190,0.85)"; ctx.shadowBlur = fs * 0.55;
     ctx.fillStyle = "#eafff2";
