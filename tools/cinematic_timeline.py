@@ -396,13 +396,15 @@ def main(src, out):
         # CAPTION — reference video se: bada saaf text, sirf jab zaroori ho
         # (har shot par nahi — warna clutter)
         # CAPTION — reference video se: keyword ka rang alag, baaki safed
+        # LABEL BAR — Beyond Quantum video se: rangen patti, tirchha, bada text
+        # laal = concept/warning, hara = nateeja, safed = neutral
         CAP = {
-            "शांति निवास":    {"text": "शांति निवास", "hi": "शांति", "color": "#7dffb0"},
-            "कमरा नंबर नौ":   {"text": "कमरा नंबर नौ", "hi": "नौ", "color": "#ff8fbf"},
-            "नौ साल":         {"text": "नौ साल", "hi": "नौ", "color": "#ff8fbf"},
-            "दो बजे":         {"text": "रात के दो बजे", "hi": "दो", "color": "#ffd166"},
-            "तीन दस्तक":      {"text": "तीन दस्तकें", "hi": "तीन", "color": "#ffd166"},
-            "कौन है":         {"text": "कौन है?", "hi": "कौन", "color": "#ff6b6b"},
+            "शांति निवास":    {"text": "शांति निवास", "style": "label", "tone": "white"},
+            "कमरा नंबर नौ":   {"text": "कमरा नंबर नौ", "style": "label", "tone": "green"},
+            "नौ साल":         {"text": "नौ साल", "style": "label", "tone": "red"},
+            "दो बजे":         {"text": "रात के दो बजे", "style": "label", "tone": "red"},
+            "तीन दस्तक":      {"text": "तीन दस्तकें", "style": "label", "tone": "red"},
+            "कौन है":         {"text": "कौन है?", "style": "label", "tone": "red"},
         }
         for w, cap in CAP.items():
             if w in text:

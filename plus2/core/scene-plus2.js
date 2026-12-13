@@ -728,69 +728,66 @@ export function drawSceneFramePlus2(ctx, S, t) {
     ctx.globalCompositeOperation = "source-over";
   }
 
-  // ON-SCREEN TEXT — reference video (CBA CLI lecture) se seekha:
-  //  bada bold UPPERCASE, top par, GLOW, aur **keyword ka rang alag**
-  //  ('SHELL' pink, 'DIRECT KITCHEN LINE' green, baaki safed)
+  // ON-SCREEN TEXT — do reference videos se seekha:
+  //  CBA CLI lecture: keyword ka rang alag, glow
+  //  Beyond Quantum: LABEL BAR — rangeen patti, thoda tirchha, bada uppercase
   const cap = S.shot && S.shot.caption;
   if (cap) {
-    // caption string ya {text, hi} — hi = highlight word
     const raw = typeof cap === "string" ? { text: cap } : cap;
-    const words = String(raw.text || "").split(/\s+/).filter(Boolean);
-    const hi = raw.hi ? String(raw.hi) : null;
-    const accent = raw.color || "#7dffb0";
-    const line2 = raw.line2 ? String(raw.line2) : null;
+    const label = String(raw.text || "");
+    const style = raw.style || "label";          // "label" = patti, "plain" = sirf text
+    const tone = raw.tone || "green";            // green = nateeja, red = concept/warning
+    const BG = { green: "#1f9d55", red: "#e23b2e", white: "#f2f6f4", amber: "#d9a441" };
 
     ctx.save();
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
 
-    const maxW = W * 0.88;
-    let fs = HGT * 0.058;
-    const fit = (str) => {
-      let f = fs;
-      ctx.font = `bold ${f}px ${HF}`;
-      while (ctx.measureText(str).width > maxW && f > 10) { f -= 1; ctx.font = `bold ${f}px ${HF}`; }
-      return f;
-    };
-
-    // ek line ka width nikaalo (highlight ke saath)
-    const SP = () => { ctx.font = `bold ${fs}px ${HF}`; return ctx.measureText(" ").width; };
-    const measure = (arr) => {
-      let wsum = 0;
-      for (const wd of arr) { ctx.font = `bold ${fs}px ${HF}`; wsum += ctx.measureText(wd).width + SP(); }
-      return wsum;
-    };
-
-    let rows = [words];
-    if (line2) rows = [words, String(line2).split(/\s+/).filter(Boolean)];
-    // agar bahut lamba hai to aadha-aadha
-    if (!line2 && measure(words) > maxW && words.length > 2) {
-      const mid = Math.ceil(words.length / 2);
-      rows = [words.slice(0, mid), words.slice(mid)];
+    const maxW = W * 0.80;
+    let fs = HGT * 0.055;
+    ctx.font = `bold ${fs}px ${HF}`;
+    while (ctx.measureText(label).width > maxW && fs > 10) {
+      fs -= 1; ctx.font = `bold ${fs}px ${HF}`;
     }
-    for (const r of rows) fs = Math.min(fs, fit(r.join(" ")));
+    const tw = ctx.measureText(label).width;
+    const padX = fs * 0.55, padY = fs * 0.34;
+    const bw = tw + padX * 2, bh = fs + padY * 2;
+    const cx2 = W / 2, cy2 = HGT * 0.135;
 
-    const lh = fs * 1.32;
-    let y = HGT * 0.075 + (rows.length > 1 ? 0 : lh * 0.5);
-    if (rows.length > 1) y = HGT * 0.065;
-
-    for (const r of rows) {
-      const total = measure(r) - SP();
+    if (style === "label") {
+      // PATTI — thoda tirchha (reference me har patti tirchhi hai)
+      const tilt = (raw.tilt !== undefined ? raw.tilt : -0.018);
+      ctx.save();
+      ctx.translate(cx2, cy2); ctx.rotate(tilt);
+      ctx.fillStyle = BG[tone] || BG.green;
+      ctx.fillRect(-bw / 2, -bh / 2, bw, bh);
+      // text — patti par kaala ya safed, rang ke hisaab se
+      ctx.fillStyle = tone === "white" ? "#101010" : "#ffffff";
+      ctx.font = `bold ${fs}px ${HF}`;
+      ctx.fillText(label, 0, fs * 0.04);
+      ctx.restore();
+    } else {
+      // plain — sirf text, glow ke saath (CBA lecture jaisa)
+      const hi = raw.hi ? String(raw.hi) : null;
+      const accent = raw.color || "#7dffb0";
+      const words = label.split(/\s+/).filter(Boolean);
+      const SP = () => ctx.measureText(" ").width;
+      let total = 0;
+      for (const wd of words) { ctx.font = `bold ${fs}px ${HF}`; total += ctx.measureText(wd).width + SP(); }
+      total -= SP();
       let x = W / 2 - total / 2;
-      for (const wd of r) {
+      for (const wd of words) {
         const isHi = hi && wd.replace(/[^\w\u0900-\u097F]/g, "") === hi.replace(/[^\w\u0900-\u097F]/g, "");
         ctx.font = `bold ${fs}px ${HF}`;
         const ww = ctx.measureText(wd).width + SP();
-        // glow — reference me har text chamakta hai
         ctx.shadowColor = isHi ? accent : "rgba(255,255,255,0.55)";
         ctx.shadowBlur = fs * (isHi ? 0.75 : 0.40);
         ctx.fillStyle = isHi ? accent : "#f2f6f4";
         ctx.textAlign = "left";
-        ctx.fillText(wd, x, y);
+        ctx.fillText(wd, x, cy2);
         x += ww;
       }
-      y += lh;
+      ctx.shadowBlur = 0;
     }
-    ctx.shadowBlur = 0;
     ctx.restore();
   }
 

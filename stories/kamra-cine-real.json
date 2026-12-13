@@ -213,8 +213,8 @@
    },
    "caption": {
     "text": "शांति निवास",
-    "hi": "शांति",
-    "color": "#7dffb0"
+    "style": "label",
+    "tone": "white"
    },
    "scene": "lodge_bahar — शांति निवास",
    "emotion": "neutral",
@@ -1180,8 +1180,8 @@
    },
    "caption": {
     "text": "कमरा नंबर नौ",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "green"
    },
    "scene": "room — कमरा नंबर नौ खाली है।",
    "emotion": "neutral",
@@ -2037,8 +2037,8 @@
    },
    "caption": {
     "text": "कमरा नंबर नौ",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "green"
    },
    "scene": "room — कमरा नंबर नौ।",
    "emotion": "neutral",
@@ -2844,8 +2844,8 @@
    },
    "caption": {
     "text": "रात के दो बजे",
-    "hi": "दो",
-    "color": "#ffd166"
+    "style": "label",
+    "tone": "red"
    },
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "emotion": "scared",
@@ -2939,8 +2939,8 @@
    },
    "caption": {
     "text": "रात के दो बजे",
-    "hi": "दो",
-    "color": "#ffd166"
+    "style": "label",
+    "tone": "red"
    },
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "emotion": "scared",
@@ -4026,8 +4026,8 @@
    },
    "caption": {
     "text": "कौन है?",
-    "hi": "कौन",
-    "color": "#ff6b6b"
+    "style": "label",
+    "tone": "red"
    },
    "scene": "room — कौन है?",
    "emotion": "scared",
@@ -5020,8 +5020,8 @@
    },
    "caption": {
     "text": "कमरा नंबर नौ",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "green"
    },
    "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
@@ -5115,8 +5115,8 @@
    },
    "caption": {
     "text": "कमरा नंबर नौ",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "green"
    },
    "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
@@ -5594,8 +5594,8 @@
    },
    "caption": {
     "text": "नौ साल",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "red"
    },
    "scene": "lodge_bahar — नौ साल से",
    "emotion": "surprise",
@@ -6222,8 +6222,8 @@
    },
    "caption": {
     "text": "नौ साल",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "red"
    },
    "scene": "room — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "emotion": "scared",
@@ -6317,8 +6317,8 @@
    },
    "caption": {
     "text": "नौ साल",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "red"
    },
    "scene": "room — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "emotion": "scared",
@@ -7514,8 +7514,8 @@
    },
    "caption": {
     "text": "कमरा नंबर नौ",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "green"
    },
    "scene": "room — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
@@ -7617,8 +7617,8 @@
    },
    "caption": {
     "text": "कमरा नंबर नौ",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "green"
    },
    "scene": "room — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
@@ -7717,8 +7717,8 @@
    },
    "caption": {
     "text": "कमरा नंबर नौ",
-    "hi": "नौ",
-    "color": "#ff8fbf"
+    "style": "label",
+    "tone": "green"
    },
    "scene": "room — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
