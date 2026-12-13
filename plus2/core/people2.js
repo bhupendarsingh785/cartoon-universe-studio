@@ -764,10 +764,10 @@ export function drawRig(ctx, P, x, y, H, R, st = {}) {
   // RIM LIGHT — reference images se: roshni ke kinaare par halki chamak
   // (har reference me subject ka kinara roshan hai, warna flat lagta hai)
   if (st.rim !== 0) {
-    const rc = st.rimColor || "rgba(255,196,120,0.55)";
+    const rc = st.rimColor || "rgba(255,200,130,0.85)";
     ctx.globalCompositeOperation = "lighter";
     ctx.strokeStyle = rc;
-    ctx.lineWidth = Math.max(1.5, H * 0.012);
+    ctx.lineWidth = Math.max(2.5, H * 0.020);
     ctx.lineCap = "round";
     // sar ka kinara
     ctx.beginPath();

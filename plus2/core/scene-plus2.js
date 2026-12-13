@@ -669,6 +669,24 @@ export function drawSceneFramePlus2(ctx, S, t) {
   if (S.isNew) { if (S.Wd.vines) drawVinesFront(ctx, camX, t, S.night, S.seed); drawFront2(ctx, S.world, S.time, camX, t, S.seed); }
   if (!indoor) drawWeatherFront(ctx, S.weather, t, camX);
 
+  // LIGHT POOL — roshni zameen par girti hai (har reference me hai)
+  if (S.night) {
+    const spots = indoor
+      ? [{ x: 700, y: 640, r: 260, a: 0.20 }]          // kamre ka diya
+      : [{ x: 980, y: 660, r: 320, a: 0.16 }];         // bahar ka lamp
+    ctx.globalCompositeOperation = "lighter";
+    for (const sp of spots) {
+      const g = ctx.createRadialGradient(sp.x, sp.y, 4, sp.x, sp.y, sp.r);
+      g.addColorStop(0, `rgba(255,196,120,${sp.a})`);
+      g.addColorStop(0.5, `rgba(255,170,90,${sp.a * 0.45})`);
+      g.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = g;
+      ctx.save(); ctx.translate(sp.x, sp.y); ctx.scale(1, 0.30); ctx.translate(-sp.x, -sp.y);
+      ctx.beginPath(); ctx.arc(sp.x, sp.y, sp.r, 0, 7); ctx.fill(); ctx.restore();
+    }
+    ctx.globalCompositeOperation = "source-over";
+  }
+
   // ---- CINEMATIC GRADE (reference images se) ----
   // 1. VIGNETTE — kinare gehra (har reference me hai)
   {
