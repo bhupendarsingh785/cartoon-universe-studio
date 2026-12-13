@@ -237,6 +237,23 @@ def main(src, out):
             if k == ("prop", "door") and sh.get("world") != "room":
                 continue
             out_objs.append(dict(o))
+        # RASTA KHALI — kirdaar furniture ke aar-paar se nahi guzrega
+        # room me chalne ki lane x=450..1000 hai; prop usse hat kar, peeche (y kam)
+        if sh.get("world") == "room":
+            LEFT = [140, 250, 350]        # khidki ki taraf
+            RIGHT = [1150, 1230]
+            li = ri = 0
+            for o in out_objs:
+                if o.get("kind") != "prop" or o.get("preset") == "door":
+                    continue
+                ox = o.get("x", 700)
+                if 450 <= ox <= 1000:      # lane me hai — hatao
+                    if li < len(LEFT):
+                        o["x"] = LEFT[li]; li += 1
+                    else:
+                        o["x"] = RIGHT[ri % len(RIGHT)]; ri += 1
+                o["y"] = min(o.get("y", 620), 600)   # peeche
+
         # is shot ke apne naye objects ko age rakho
         for o in sh.get("objects", []):
             if not any((p2.get("kind"), p2.get("preset")) == (o.get("kind"), o.get("preset")) for p2 in out_objs):

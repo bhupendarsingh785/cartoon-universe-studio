@@ -1215,8 +1215,8 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     }
    ],
    "animals": [],
@@ -1273,8 +1273,8 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     }
    ],
    "animals": [],
@@ -1331,14 +1331,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -1404,14 +1404,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -1477,14 +1477,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -1549,14 +1549,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -1622,14 +1622,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -1695,14 +1695,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -1767,14 +1767,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -1839,14 +1839,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -1911,14 +1911,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -1984,14 +1984,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2057,14 +2057,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2130,14 +2130,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2203,14 +2203,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2275,14 +2275,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2347,14 +2347,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2368,20 +2368,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -2438,14 +2438,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2459,20 +2459,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -2529,14 +2529,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2550,20 +2550,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -2619,14 +2619,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2640,20 +2640,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -2709,14 +2709,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2730,20 +2730,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -2800,14 +2800,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2821,20 +2821,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -2894,14 +2894,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -2915,20 +2915,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -2990,14 +2990,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3011,20 +3011,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3086,14 +3086,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3107,20 +3107,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3177,14 +3177,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3198,20 +3198,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3268,14 +3268,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3289,20 +3289,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3358,14 +3358,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3379,20 +3379,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3449,14 +3449,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3470,20 +3470,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3540,14 +3540,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3561,20 +3561,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3633,14 +3633,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3654,20 +3654,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3726,14 +3726,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3747,20 +3747,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3816,14 +3816,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3837,20 +3837,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3906,14 +3906,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -3927,20 +3927,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -3996,14 +3996,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4017,20 +4017,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4086,14 +4086,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4107,20 +4107,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4176,14 +4176,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4197,20 +4197,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4278,14 +4278,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4299,20 +4299,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4368,14 +4368,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4389,20 +4389,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4458,14 +4458,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4479,20 +4479,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4548,14 +4548,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4569,20 +4569,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4639,14 +4639,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4660,20 +4660,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4730,14 +4730,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4751,20 +4751,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4820,14 +4820,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4841,20 +4841,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -4916,14 +4916,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -4937,20 +4937,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5012,14 +5012,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5033,20 +5033,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5103,14 +5103,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5124,20 +5124,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5194,14 +5194,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5215,20 +5215,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5284,14 +5284,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5305,20 +5305,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5374,14 +5374,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5395,20 +5395,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5465,14 +5465,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5486,20 +5486,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5556,14 +5556,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5577,20 +5577,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 560,
-     "y": 660
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5649,14 +5649,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5670,20 +5670,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5742,14 +5742,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5763,20 +5763,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5832,14 +5832,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5853,20 +5853,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -5922,14 +5922,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -5943,20 +5943,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -6012,14 +6012,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -6033,20 +6033,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -6102,14 +6102,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -6123,20 +6123,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -6195,14 +6195,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -6216,20 +6216,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -6286,14 +6286,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -6307,20 +6307,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
@@ -6380,14 +6380,14 @@
     {
      "kind": "prop",
      "preset": "radio",
-     "x": 700,
-     "y": 620
+     "x": 140,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "frame",
-     "x": 700,
-     "y": 620
+     "x": 250,
+     "y": 600
     },
     {
      "kind": "prop",
@@ -6401,20 +6401,20 @@
     {
      "kind": "prop",
      "preset": "mirror",
-     "x": 700,
-     "y": 620
+     "x": 350,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "table",
-     "x": 700,
-     "y": 620
+     "x": 1150,
+     "y": 600
     },
     {
      "kind": "prop",
      "preset": "charpai",
-     "x": 700,
-     "y": 620
+     "x": 1230,
+     "y": 600
     }
    ],
    "animals": [],
