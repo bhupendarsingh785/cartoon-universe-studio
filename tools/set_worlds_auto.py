@@ -69,7 +69,8 @@ def main(lines_json, out_json):
         for s2 in shots:
             text = str(s2.get("desc", ""))
             w, ww = score(text, RULES)
-            world = w if (w and ww >= 4) else (prev if lone_hits == 0 else "lodge_bahar")
+            # kuch match na ho to PICHHLE world me raho — context na kho
+            world = w if (w and ww >= 4) else prev
             if lone_hits and world in ("colony", "shehar2", "gaon2", "nala"):
                 world = "lodge_bahar"
             s2["world"] = world
@@ -99,7 +100,8 @@ def main(lines_json, out_json):
         text = str(t.get("text", ""))
         w, ww = score(text, RULES)
         # line me kuch na mile to poore script ka mood
-        world = w if (w and ww >= 4) else (lone if lone_w >= 8 else prev_world)
+        # kuch match na ho to PICHHLE world me raho — context na kho
+        world = w if (w and ww >= 4) else prev_world
 
         # AKELA GHAR ki kahani me colony/gaon/shehar NAHI dikhega.
         # Script me 'bazaar' ka zikr ho sakta hai — par dikhana zaroori nahi.

@@ -163,7 +163,10 @@ def main(src, out):
         # pichhle shot me pahuncha nahi? to pehle wahan chalo
         if pending is not None and tx is None and sh.get("world") == "room":
             tx = pending
-        if tx is not None and sh.get("world") in ("room", "lodge_andar"):
+        # darwaze ka x world ke hisaab se (bahar lodge ka darwaza 640, andar 975)
+        if tx is not None and sh.get("world") == "lodge_bahar":
+            tx = 640
+        if tx is not None and sh.get("world") in ("room", "lodge_andar", "lodge_bahar"):
             for c in sh.get("cast", []):
                 prev_x = cur_x
                 # jagah badli hai to CHAL kar jaye (teleport nahi)
@@ -298,8 +301,9 @@ def main(src, out):
         fx = {e.get("type") for e in sh.get("effects", []) if isinstance(e, dict)}
         w2, wx, tm = sh.get("world", ""), sh.get("weather", ""), sh.get("time", "")
         if w2 == "room" and tm == "night" and "diyas" not in fx:
-            # kamre me jalta diya — roshni ka srot
-            sh.setdefault("effects", []).append({"type": "diyas", "x": 700, "y": 620})
+            # diya DEHLI par — darwaze ke paas, raste se hat kar
+            # (pehle x=700 par the — kirdaar unke upar se chal deta tha)
+            sh.setdefault("effects", []).append({"type": "diyas", "x": 1120, "y": 700, "count": 5})
         if w2 == "lodge_bahar" and wx == "rain" and "splash" not in fx:
             # geele raste par barish ki chhitnein
             sh.setdefault("effects", []).append({"type": "splash", "x": 500, "y": 700, "size": 0.6})
