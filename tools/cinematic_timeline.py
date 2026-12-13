@@ -8,21 +8,53 @@ from pathlib import Path
 
 # ---- shabd -> engine ka action (plus/core/actions.js ke naam) ----
 ACT = [
-    (("भाग", "दौड़"), "run"),                          # sabse pehle — bhaagna zyada zaroori
+    # --- sabse pehle: tez/zaroori harkat ---
+    (("भाग", "दौड़"), "run"),
+    (("कूद", "उछल"), "jump"),
+    (("गिर", "गिरा", "गिर पड़ा"), "fall"),
     (("रुक गया", "जम गया", "ठिठक"), "shiver"),
-    (("दरवाज़ा खोल", "खोला", "खोलने"), "point"),      # haath handle tak
-    (("रुक गया", "जम गया", "ठिठक"), "shiver"),        # darr se jamna
-    (("काँप", "कांप"), "shiver"),
-    (("लेट गया", "लेटा"), "lie"),
-    (("बैठा", "बैठ गया"), "sit"),
-    (("उठा", "खड़ा हुआ"), "stand"),
-    (("सोचा", "याद आई", "याद आया"), "think"),
-    (("हाँफ", "हांफ"), "bend"),
-    (("देखा", "देखने", "नज़र", "नजर"), "point"),
+    (("काँप", "कांप", "ठंड लग"), "shiver"),
+
+    # --- baithna / letna ---
+    (("लेट गया", "लेटा", "लेट गई"), "lie"),
+    (("सो गया", "सोई", "नींद"), "sleep"),
+    (("ज़मीन पर बैठ", "जमीन पर बैठ", "फर्श पर बैठ"), "sit_ground"),
+    (("बैठा", "बैठ गया", "बैठी"), "sit"),
+    (("घुटने", "घुटनों"), "kneel"),
+
+    # --- sharir ---
+    (("उठा", "खड़ा हुआ", "खड़ी हो"), "stand"),
     (("झुका", "झुक"), "bend"),
+    (("अंगड़ाई", "तान कर"), "stretch"),
+    (("उठाया", "बोझ", "थैला उठा"), "carry"),
+
+    # --- haath ---
+    (("दरवाज़ा खोल", "खोला", "खोलने"), "point"),
     (("हाथ बढ़ा", "हाथ रखा", "छुआ", "हैंडल", "हाथ खींच"), "point"),
-    (("मुस्कुरा", "हँस"), "laugh"),
-    (("पूछा",), "point"),
+    (("हाथ हिला", "अलविदा"), "wave"),
+    (("ताली",), "clap"),
+    (("नमस्ते", "प्रणाम", "चरण"), "namaste"),
+    (("प्रार्थना", "भगवान", "माथा टेक"), "pray"),
+    (("सलाम", "सलूट"), "salute"),
+    (("फेंका", "फेंक"), "throw"),
+    (("मुक्का", "घूंसा"), "punch"),
+    (("लात",), "kick"),
+    (("कंधे", "कमर पर हाथ"), "hips"),
+
+    # --- bhav ka sharir ---
+    (("रोया", "रोने", "आँसू", "आंसू"), "cry"),
+    (("गुस्सा", "चिल्लाया", "भड़क"), "angry"),
+    (("मुस्कुरा", "हँस", "हंस"), "laugh"),
+    (("नाच", "थिरक"), "dance"),
+    (("भांगड़ा", "भंगड़ा"), "bhangra"),
+    (("खुशी से", "जश्न"), "cheer"),
+
+    # --- roz ka kaam ---
+    (("फोन", "मोबाइल"), "phone"),
+    (("खाया", "चाय", "रोटी", "पानी पी"), "eat"),
+    (("सोचा", "याद आई", "याद आया", "याद किया"), "think"),
+    (("हाँफ", "हांफ"), "bend"),
+    (("देखा", "देखने", "नज़र", "नजर", "निहारा"), "think"),   # dekhna = sochne jaisa
     (("सिर हिला", "सिर उठा"), "point"),
 ]
 
@@ -139,7 +171,11 @@ def main(src, out):
                 c["action"] = carry_a          # sirf ek shot aage
                 carry_a = None
             else:
-                c["action"] = "stand"
+                # koi action word nahi — NATURAL idle (frozen stand nahi)
+                # deterministic rotation, taaki har render me same rahe
+                IDLE = ["stand", "think", "hips", "stand", "point", "bend", "stand", "think"]
+                c["action"] = IDLE[(sh.get("id", 0) * 7 + len(c.get("name", ""))) % len(IDLE)]
+                c["idle"] = True
             # emotion: line se, warna pichhla
             if emo:
                 c["expression"] = emo

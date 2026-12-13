@@ -405,6 +405,7 @@
      "hairStyle": "short",
      "mustache": true,
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 327
     },
@@ -417,7 +418,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "neutral",
      "x": 627
     }
@@ -474,7 +476,8 @@
      "skin": "#cf9068",
      "hairStyle": "short",
      "mustache": true,
-     "action": "stand",
+     "action": "hips",
+     "idle": true,
      "expression": "neutral",
      "x": 280
     },
@@ -488,6 +491,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 580
     }
@@ -544,7 +548,8 @@
      "skin": "#cf9068",
      "hairStyle": "short",
      "mustache": true,
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "neutral",
      "x": 293
     },
@@ -557,7 +562,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "hips",
+     "idle": true,
      "expression": "neutral",
      "x": 593
     }
@@ -615,6 +621,7 @@
      "hairStyle": "short",
      "mustache": true,
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 306
     },
@@ -627,7 +634,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "neutral",
      "x": 606
     }
@@ -759,7 +767,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 250
@@ -806,7 +815,8 @@
      "skin": "#cf9068",
      "hairStyle": "short",
      "mustache": true,
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "neutral",
      "x": 700
     },
@@ -820,6 +830,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 250
@@ -866,7 +877,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "neutral",
      "x": 250,
      "faceAt": 700
@@ -949,7 +961,8 @@
        "shape": "wide"
       }
      ],
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "neutral",
      "x": 250,
      "faceAt": 1065
@@ -1031,6 +1044,7 @@
       }
      ],
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 250,
      "faceAt": 1065
@@ -1196,6 +1210,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 250,
      "faceAt": 1065
@@ -1248,7 +1263,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "neutral",
      "x": 250,
      "faceAt": 700
@@ -1262,7 +1278,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 250
@@ -1310,6 +1327,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 250,
      "faceAt": 700
@@ -1324,6 +1342,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 250
@@ -1370,7 +1389,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "neutral",
      "x": 250,
      "faceAt": 700
@@ -1384,7 +1404,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 250
@@ -1431,7 +1452,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "neutral",
      "x": 250,
      "faceAt": 700
@@ -1445,7 +1467,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 250
@@ -1585,7 +1608,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "neutral",
      "x": 250,
      "faceAt": 700
@@ -1725,6 +1749,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 250
@@ -1770,7 +1795,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 250
@@ -1817,7 +1843,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 250
@@ -1865,6 +1892,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 292
     }
@@ -1921,7 +1949,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "hips",
+     "idle": true,
      "expression": "neutral",
      "x": 305
     }
@@ -1978,7 +2007,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 1065
@@ -2037,6 +2067,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 700,
      "faceAt": 1065
@@ -2097,6 +2128,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "walk",
+     "idle": true,
      "expression": "neutral",
      "from_x": 700,
      "x": 700,
@@ -2179,6 +2211,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "stand",
+     "idle": true,
      "expression": "neutral",
      "x": 300,
      "faceAt": 250
@@ -2257,7 +2290,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "scared",
      "x": 300,
      "faceAt": 250
@@ -2335,7 +2369,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "scared",
      "x": 300,
      "faceAt": 250
@@ -2414,6 +2449,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 300,
      "faceAt": 250
@@ -2492,7 +2528,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "hips",
+     "idle": true,
      "expression": "scared",
      "x": 300,
      "faceAt": 250
@@ -2837,6 +2874,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 520,
      "faceAt": 1065
@@ -2930,7 +2968,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "scared",
      "x": 520,
      "faceAt": 1065
@@ -3018,7 +3057,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "scared",
      "x": 520,
      "faceAt": 1065
@@ -3108,6 +3148,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 520,
      "faceAt": 1065
@@ -3730,7 +3771,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -3818,7 +3860,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "point",
+     "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -3918,7 +3961,8 @@
        "shape": "small"
       }
      ],
-     "action": "point",
+     "action": "hips",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -4011,7 +4055,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -4100,6 +4145,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -4187,7 +4233,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -4277,6 +4324,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -4365,7 +4413,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "scared",
      "x": 322
     }
@@ -4421,7 +4470,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "scared",
      "x": 275
     }
@@ -4485,6 +4535,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 288
     }
@@ -4547,7 +4598,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "hips",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -4636,7 +4688,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -4902,6 +4955,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -4995,7 +5049,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "scared",
      "x": 975,
      "faceAt": 1065
@@ -5089,7 +5144,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "surprise",
      "x": 975,
      "faceAt": 1065
@@ -5178,6 +5234,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "walk",
+     "idle": true,
      "expression": "surprise",
      "from_x": 975,
      "x": 975,
@@ -5269,6 +5326,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "walk",
+     "idle": true,
      "expression": "surprise",
      "from_x": 657,
      "x": 657,
@@ -5359,7 +5417,7 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "point",
+     "action": "think",
      "expression": "surprise",
      "x": 720,
      "faceAt": 720
@@ -5447,7 +5505,7 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "point",
+     "action": "think",
      "expression": "surprise",
      "x": 311
     }
@@ -5503,7 +5561,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "surprise",
      "x": 324
     }
@@ -6001,6 +6060,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "walk",
+     "idle": true,
      "expression": "scared",
      "from_x": 250,
      "x": 700,
@@ -6050,6 +6110,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 700,
      "faceAt": 250
@@ -6095,7 +6156,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "scared",
      "x": 700,
      "faceAt": 1065
@@ -6189,7 +6251,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "scared",
      "x": 700,
      "faceAt": 1065
@@ -6284,6 +6347,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 700,
      "faceAt": 1065
@@ -6708,7 +6772,7 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "point",
+     "action": "think",
      "expression": "scared",
      "x": 700,
      "faceAt": 1065
@@ -6796,7 +6860,7 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "point",
+     "action": "think",
      "expression": "scared",
      "x": 292
     }
@@ -6853,6 +6917,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "stand",
+     "idle": true,
      "expression": "scared",
      "x": 700,
      "faceAt": 250
@@ -6898,7 +6963,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "bend",
+     "idle": true,
      "expression": "surprise",
      "x": 250,
      "faceAt": 700
@@ -6945,7 +7011,8 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "surprise",
      "x": 250,
      "faceAt": 700
@@ -6993,6 +7060,7 @@
      "skin": "#b07a52",
      "hairStyle": "short",
      "action": "stand",
+     "idle": true,
      "expression": "surprise",
      "x": 250,
      "faceAt": 700
@@ -7038,7 +7106,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "hips",
+     "idle": true,
      "expression": "surprise",
      "x": 700,
      "faceAt": 250
@@ -7156,7 +7225,8 @@
        "shape": "rest"
       }
      ],
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "surprise",
      "x": 700,
      "faceAt": 250
@@ -7276,6 +7346,7 @@
       }
      ],
      "action": "stand",
+     "idle": true,
      "expression": "surprise",
      "x": 700,
      "faceAt": 250
@@ -7322,7 +7393,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "think",
+     "idle": true,
      "expression": "surprise",
      "x": 700,
      "faceAt": 250
@@ -7369,6 +7441,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "walk",
+     "idle": true,
      "expression": "surprise",
      "from_x": 700,
      "x": 700,
@@ -7471,6 +7544,7 @@
      "hairStyle": "bald_edge",
      "glasses": true,
      "action": "walk",
+     "idle": true,
      "expression": "surprise",
      "from_x": 366,
      "x": 366,
@@ -7572,7 +7646,8 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "point",
+     "idle": true,
      "expression": "surprise",
      "x": 300,
      "faceAt": 250
