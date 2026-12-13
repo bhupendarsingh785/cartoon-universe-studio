@@ -305,7 +305,10 @@ export function buildScenePlus2(shot) {
     } else if (isPlant(pre)) {
       ents.push({ kind: "plant", type: pre, x0: o.x, y: Wd.interior ? 660 : Math.min(o.y, 560), o: { scale: (o.scale || 1) * (pre.startsWith("tree") ? 0.8 : 1), seed: r.int(1, 999) } });
     } else if (PROPS.has(pre)) {
-      ents.push({ kind: "prop", type: pre, x0: o.x, y: o.y + 15, o: { night, indoor: Wd.interior, flip: o.flip } });
+      // o ke apne fields (w/h/knock/open) bhi le jao — warna drop ho jaate hain
+      ents.push({ kind: "prop", type: pre, x0: o.x, y: o.y + 15,
+                  o: { night, indoor: Wd.interior, flip: o.flip,
+                       w: o.w, h: o.h, knock: o.knock, open: o.open } });
     }
   }
   ents.push(...seatProps);
