@@ -7,7 +7,7 @@ export const PLANTS = {
   tree:   { h: 6, col: "#5aa645" }, tree_big: { h: 8, col: "#3f8a3a" }, tree_small: { h: 4.5, col: "#5aa645" },
   bush:   { h: 1.1, col: "#4f9a3e" }, fern: { h: 1.0, col: "#3f9a4a" }, grass: { h: 0.45, col: "#5fae46" },
   flower: { h: 0.6, col: "#e2523b" }, flowers: { h: 0.6, col: "#e2523b" }, rock: { h: 0.8, col: "#8d8a86" },
-  cactus: { h: 2.2, col: "#5a9a4a" }, banana: { h: 4, col: "#6cb24a" }, jungle_tree: { h: 12, col: "#2e7a3a" },
+  cactus: { h: 2.2, col: "#5a9a4a" }, tree_dead: { h: 6.5, col: "#5a4a38" }, banana: { h: 4, col: "#6cb24a" }, jungle_tree: { h: 12, col: "#2e7a3a" },
 };
 export function isPlant(k) { return !!PLANTS[k]; }
 
@@ -15,7 +15,9 @@ export function isPlant(k) { return !!PLANTS[k]; }
 export function drawPlant(ctx, k, x, y, ppm, t = 0, seed = 1, o = {}) {
   const P = PLANTS[k] || PLANTS.tree;
   const H = (o.h || P.h) * ppm * (o.scale || 1);
-  const col = o.color || P.col;
+  // RAAT — ped/paudhe gehere (pehle din ka bright green raat me bhi rehta tha)
+  const base = o.color || P.col;
+  const col = o.night ? shade(base, -0.62) : base;
   const ow = Math.max(1, H * 0.006 + 0.8);
   const r = rng(seed);
   const sway = Math.sin(t * 1.3 + seed) * 0.02 + Math.sin(t * 2.7 + seed * 2) * 0.008;
