@@ -27,6 +27,8 @@ jobs:
         run: node tools/check_worlds.js
       - name: system audit (18 tools)
         run: python3 tools/audit.py --fast
+      - name: physics parity (python = js)
+        run: python3 tools/check_physics_parity.py
       - name: physics formulas
         run: python3 tools/check_physics.py
       - name: viseme cues

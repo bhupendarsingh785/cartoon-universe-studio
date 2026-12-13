@@ -74,9 +74,23 @@ export function makePerson(r, o = {}) {
   return spec;
 }
 
+// PHYSICS — hardcoded spd ki jagah physics se (lambi taang = tez chaal).
+// BODY.spd sirf fallback hai. physics.js ek hi sach hai (parity test se protected).
+import { stepSpeedFromHeight, stepInterval } from "../../../plus2/core/physics.js";
+
 export function walkSpeed(spec, running = false) {
   const b = BODY[spec.age] || BODY.adult;
-  return b.spd * (running ? 2.6 : 1);   // m/s
+  const h = spec.heightM || 1.65;
+  // bachche/buzurg ke liye umar ka factor bhi (physics sirf height dekhti hai)
+  const ageFactor = spec.age === "elder" ? 0.78 : spec.age === "child" ? 1.05 : 1;
+  const base = stepSpeedFromHeight(h) * ageFactor;
+  return (base || b.spd) * (running ? 2.6 : 1);   // m/s
+}
+
+/** Kadam ka waqt (second) — audio ka footstep SFX isi se sync hota hai */
+export function stepSeconds(spec, running = false) {
+  const v = walkSpeed(spec, running);
+  return stepInterval(v, running ? 1.2 : 0.72);
 }
 // ek chaal-chakra me kitna aage (meter) — paanv fisalte nahi
 export function cycleLength(spec, running = false) {
