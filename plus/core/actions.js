@@ -123,7 +123,27 @@ function legCols(P) {
 
 // ---------- pose me insaan banao (samne se) ----------
 // P: makePerson ka look, (x,y) paanv, H pixel unchai, pose, t samay, o.heightM
+// POSTURE — bhav se sharir badalta hai (knowledge/cs/video/body-language.md)
+const POSTURE_P = {
+  scared:   { lean: -0.10, crouch: 0.014, tilt: 0.05, armOut: 0.55 },
+  surprise: { lean: -0.06, crouch: 0.008, tilt: 0.02, armOut: 0.40 },
+  sad:      { lean:  0.13, crouch: 0.032, tilt: -0.08, armOut: -0.15 },
+  angry:    { lean:  0.02, crouch: 0.010, tilt: 0.00, armOut: -0.30 },
+  happy:    { lean: -0.035, crouch: -0.006, tilt: 0.03, armOut: 0.22 },
+};
+
 export function drawPosed(ctx, P, x, y, H, pose, t, o = {}) {
+  // bhav ka posture — chehra pehle se lag raha hai, ab sharir
+  const po = POSTURE_P[P.expression || ""];
+  if (po) {
+    pose = { ...pose,
+      lean: (pose.lean || 0) + po.lean,
+      tilt: (pose.tilt || 0) + po.tilt,
+      crouch: (pose.crouch || 0) + po.crouch,
+      la: [pose.la[0] + po.armOut, pose.la[1]],
+      ra: [pose.ra[0] + po.armOut, pose.ra[1]],
+    };
+  }
   const B = BODY[P.age] || BODY.adult, fem = P.gender === "f";
   const ow = Math.max(1.2, H * 0.010);
   const r = H * B.hr, L = H * B.L, footH = H * 0.035, footLen = H * 0.085;

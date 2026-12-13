@@ -698,7 +698,28 @@ export const RIG_DUR = { sit_down: 1.3, stand_up: 1.35, lie_down: 2.15, get_up: 
 
 // ---- rig ko banao
 // st: { t, dir, talk, eyes, scaleX (mudte waqt) }
+// POSTURE — bhav se SHARIR badalta hai, sirf chehra nahi
+// (knowledge/cs/video/body-language.md — Animation Mentor / Inside Out)
+const POSTURE = {
+  scared:  { lean: -0.10, crouch: 0.012, tilt: 0.05, armOut: 0.55, shoulder: 0.030 },
+  surprise:{ lean: -0.06, crouch: 0.006, tilt: 0.02, armOut: 0.40, shoulder: 0.025 },
+  sad:     { lean:  0.13, crouch: 0.030, tilt: -0.08, armOut: -0.15, shoulder: -0.020 },
+  angry:   { lean:  0.02, crouch: 0.008, tilt: 0.00, armOut: -0.30, shoulder: 0.018 },
+  happy:   { lean: -0.035, crouch: -0.006, tilt: 0.03, armOut: 0.22, shoulder: 0.014 },
+  neutral: { lean: 0, crouch: 0, tilt: 0, armOut: 0, shoulder: 0 },
+};
+
 export function drawRig(ctx, P, x, y, H, R, st = {}) {
+  // bhav ka posture lagao (chehra pehle se lag raha hai)
+  const po = POSTURE[st.expression || "neutral"];
+  if (po && (po.lean || po.crouch || po.armOut)) {
+    R = { ...R,
+      lean: (R.lean || 0) + po.lean,
+      tilt: (R.tilt || 0) + po.tilt,
+      hip: [R.hip[0], R.hip[1] + po.crouch * H],
+      arms: R.arms.map((a) => ({ ...a, a: a.a + po.armOut * (a.a >= 0 ? 1 : -1) })),
+    };
+  }
   const B = BODY[P.age] || BODY.adult, fem = P.gender === "f", D = rigDims(P, H);
   const ow = Math.max(1.2, H * 0.010);
   ctx.save(); ctx.translate(x, y);
