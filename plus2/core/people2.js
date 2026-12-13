@@ -761,24 +761,53 @@ export function drawRig(ctx, P, x, y, H, R, st = {}) {
   ctx.restore();
   drawArm(R.arms[0], false);
   if ((P.outfit === "saree" || P.outfit === "salwar") && !lying) drawDrapeSide(ctx, P, D, shoulder, hip, ow, R.drape || 0, true);
-  // RIM LIGHT — reference images se: roshni ke kinaare par halki chamak
-  // (har reference me subject ka kinara roshan hai, warna flat lagta hai)
-  if (st.rim !== 0) {
-    const rc = st.rimColor || "rgba(255,200,130,0.85)";
-    ctx.globalCompositeOperation = "lighter";
-    ctx.strokeStyle = rc;
-    ctx.lineWidth = Math.max(2.5, H * 0.020);
-    ctx.lineCap = "round";
-    // sar ka kinara
+  // 2D LIGHTING (knowledge/cs/video/2d-lighting.md se)
+  // 1. TONE — roshni se DOOR wala hissa gehra (body shadow)
+  // 2. RIM  — sirf roshni wale KINAARE par, halka (poore silhouette par = cardboard cutout)
+  // 3. REFLECTED — shadow me background ka rang 20%
+  {
+    const lit = (st.rim || 0) >= 0 ? 1 : -1;      // roshni kis taraf se
+    // TONE — shadow side par ek patla gehra hissa
+    ctx.save();
+    ctx.globalAlpha = 0.28;
+    ctx.fillStyle = st.toneColor || "rgba(8,10,22,1)";
     ctx.beginPath();
-    ctx.arc(headC[0], headC[1], D.r * 0.98, -0.9, 0.9, (st.rim || 1) < 0);
-    ctx.stroke();
-    // kandha se kamar tak
+    ctx.moveTo(shoulder[0] - lit * D.sw * 0.10, shoulder[1] + H * 0.005);
+    ctx.lineTo(shoulder[0] - lit * D.sw * 0.46, shoulder[1] + H * 0.02);
+    ctx.lineTo(hip[0] - lit * D.sw * 0.36, hip[1]);
+    ctx.lineTo(hip[0] - lit * D.sw * 0.06, hip[1]);
+    ctx.closePath(); ctx.fill();
+    ctx.restore();
+
+    // REFLECTED LIGHT — shadow me background ka rang
+    ctx.save();
+    ctx.globalCompositeOperation = "screen";
+    ctx.globalAlpha = 0.16;
+    ctx.fillStyle = st.reflectColor || "rgba(90,120,190,1)";
     ctx.beginPath();
-    ctx.moveTo(shoulder[0] + (st.rim || 1) * D.sw * 0.42, shoulder[1] + H * 0.01);
-    ctx.lineTo(hip[0] + (st.rim || 1) * D.sw * 0.30, hip[1]);
-    ctx.stroke();
-    ctx.globalCompositeOperation = "source-over";
+    ctx.ellipse(shoulder[0] - lit * D.sw * 0.30, shoulder[1] + H * 0.05,
+                D.sw * 0.16, H * 0.10, 0, 0, 7);
+    ctx.fill();
+    ctx.restore();
+
+    // RIM — sirf roshni wale kinaare par
+    if (st.rim !== 0) {
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      ctx.strokeStyle = st.rimColor || "rgba(255,200,130,0.55)";
+      ctx.lineWidth = Math.max(1.4, H * 0.009);
+      ctx.lineCap = "round";
+      // sar ka sirf lit side (aadha arc)
+      ctx.beginPath();
+      ctx.arc(headC[0], headC[1], D.r * 0.97, -Math.PI / 2 * lit, Math.PI / 2 * lit, lit < 0);
+      ctx.stroke();
+      // kandhe se kamar tak, sirf ek taraf
+      ctx.beginPath();
+      ctx.moveTo(shoulder[0] + lit * D.sw * 0.40, shoulder[1] + H * 0.01);
+      ctx.lineTo(hip[0] + lit * D.sw * 0.26, hip[1] - H * 0.02);
+      ctx.stroke();
+      ctx.restore();
+    }
   }
   ctx.restore();
   return { headC, shoulder, hip };
