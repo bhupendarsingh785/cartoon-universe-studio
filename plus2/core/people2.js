@@ -772,6 +772,11 @@ export function drawRig(ctx, P, x, y, H, R, st = {}) {
     const { el, hd } = armPts(arm);
     const sleeve = dark ? shade(P.outfit === "saree" ? P.extra : P.top, -0.18) : (P.outfit === "saree" ? P.extra : P.top);
     const sk = dark ? shade(P.skin, -0.12) : P.skin;
+    // KANDHA ka jod — warna arm torso se alag chalta dikhta hai
+    ellipse(ctx, shoulder[0] + (el[0] - shoulder[0]) * 0.10,
+            shoulder[1] + (el[1] - shoulder[1]) * 0.10,
+            D.armW * 0.62, D.armW * 0.62);
+    paint(ctx, ls ? sleeve : sk, ow * 0.7);
     limb(ctx, [shoulder, el], D.armW, ls ? sleeve : sk, ow);
     limb(ctx, [el, hd], D.armW * 0.9, ls ? sleeve : sk, ow);
     if (!ls) limb(ctx, [shoulder, lerpP(shoulder, el, 0.55)], D.armW * 1.25, sleeve, ow);
