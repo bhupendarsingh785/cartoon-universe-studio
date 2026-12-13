@@ -326,15 +326,32 @@ function drawHeadSide(ctx, P, D, c, ow, st, fem) {
   const mx = hx + r * 0.7, my = hy + r * 0.5;
   ctx.strokeStyle = "#6b2a22"; ctx.lineWidth = Math.max(1, ow * 0.9);
   if (st.viseme) {
-    // 7 viseme shapes (v0.2 pack se) — bolte waqt akshar ke hisaab se munh
-    const V = st.viseme;
-    if (V === "closed") { ctx.beginPath(); ctx.moveTo(mx - r * 0.10, my); ctx.lineTo(mx + r * 0.08, my); ctx.lineWidth = Math.max(1.5, ow * 1.2); ctx.strokeStyle = "#6b2a22"; ctx.stroke(); }
-    else if (V === "teeth") { ellipse(ctx, mx, my, r * 0.10, r * 0.05); paint(ctx, "#5a1e1a", ow * 0.6); ctx.fillStyle = "#f4f1ea"; ctx.fillRect(mx - r * 0.08, my - r * 0.045, r * 0.16, r * 0.03); }
-    else if (V === "round") { ellipse(ctx, mx, my, r * 0.07, r * 0.08); paint(ctx, "#5a1e1a", ow * 0.6); }
-    else if (V === "open") { ellipse(ctx, mx, my, r * 0.10, r * 0.13); paint(ctx, "#5a1e1a", ow * 0.6); }
-    else if (V === "wide") { ellipse(ctx, mx, my, r * 0.15, r * 0.05); paint(ctx, "#5a1e1a", ow * 0.6); }
-    else if (V === "small") { ellipse(ctx, mx, my, r * 0.09, r * 0.04); paint(ctx, "#5a1e1a", ow * 0.6); }
-    else { ellipse(ctx, mx, my, r * 0.10, r * 0.02); paint(ctx, "#5a1e1a", ow * 0.4); }
+    // VISEME + JAW + CO-ARTICULATION
+    // Research (VisemeNet, Disney 2018): hoth ki shape aur JAAB (khulna) alag parameter hain,
+    // aur viseme ek doosre me GHULTA hai (co-articulation) — katta nahi.
+    const VW = { closed: [0.09, 0.006], teeth: [0.10, 0.050], round: [0.070, 0.080],
+                 open: [0.100, 0.130], wide: [0.150, 0.050], small: [0.090, 0.040],
+                 rest: [0.100, 0.020] };
+    const a = VW[st.viseme] || VW.rest;
+    const b = VW[st.visemePrev] || a;
+    const k = Math.max(0, Math.min(1, st.visemeBlend ?? 1));   // 0 = pichhla, 1 = abhi
+    let vw = b[0] + (a[0] - b[0]) * k;
+    let vh = b[1] + (a[1] - b[1]) * k;
+    // JAW — awaaz jitni tez, munh utna khula (loud vowel = zyada khula)
+    const amp = Math.max(0, Math.min(1, st.amp ?? 0.55));
+    vh *= 0.55 + 0.85 * amp;
+    if (st.viseme === "closed" && amp < 0.15) {
+      ctx.beginPath(); ctx.moveTo(mx - r * 0.10, my); ctx.lineTo(mx + r * 0.08, my);
+      ctx.lineWidth = Math.max(1.5, ow * 1.2); ctx.strokeStyle = "#6b2a22"; ctx.stroke();
+    } else {
+      ellipse(ctx, mx, my, r * vw, r * Math.max(0.006, vh));
+      paint(ctx, "#5a1e1a", ow * 0.6);
+      // dant — jab hoth kaafi khule
+      if (vh > 0.045 && st.viseme !== "closed") {
+        ctx.fillStyle = "#f4f1ea";
+        ctx.fillRect(mx - r * vw * 0.72, my - r * vh * 0.82, r * vw * 1.44, r * Math.min(0.03, vh * 0.30));
+      }
+    }
   }
   else if (talking) { const m = mouthAmt(st.t); ellipse(ctx, mx, my, r * 0.11, r * (0.03 + 0.1 * m)); paint(ctx, "#5a1e1a", ow * 0.6); }
   else if (E.mouth === "smile" || E.mouth === "grin") { ctx.beginPath(); ctx.arc(mx - r * 0.05, my - r * 0.1, r * 0.15, 0.25 * Math.PI, 0.75 * Math.PI); ctx.stroke(); }

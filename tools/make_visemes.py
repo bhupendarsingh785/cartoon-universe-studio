@@ -52,7 +52,8 @@ def build(text, start_ms, end_ms, min_cue_ms=55, env=None):
         t1 = min(end_ms, start_ms + (i + 1) * step)
         if t1 - t0 < min(min_cue_ms, (end_ms - start_ms) / len(tokens)):
             continue
-        # asli awaaz se: chup jagah par hoth band (NIYAM 3)
+        # asli awaaz se: chup jagah par hoth band + JAW ki taakat (amp)
+        amp = 0.55
         if env is not None:
             e0, hop = env
             i0, i1 = int(t0 / hop), max(int(t0 / hop) + 1, int(t1 / hop))
@@ -60,8 +61,11 @@ def build(text, start_ms, end_ms, min_cue_ms=55, env=None):
             loud = float(seg.max()) if len(seg) else 0.0
             if loud < 0.012:          # is waqt awaaz hi nahi — munh band
                 continue
+            # 0.012..0.35 -> 0..1 (jaw kitna khulega)
+            amp = max(0.0, min(1.0, (loud - 0.012) / 0.34))
         cues.append({"timeMs": round(t0), "endMs": round(t1),
-                     "grapheme": tok, "shape": grapheme_to_viseme(tok), "confidence": 0.25})
+                     "grapheme": tok, "shape": grapheme_to_viseme(tok),
+                     "amp": round(amp, 3), "confidence": 0.25})
     return cues
 
 def main(timeline_json, out_json, audio=None):

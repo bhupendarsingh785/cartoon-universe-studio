@@ -229,10 +229,22 @@ function genRows(rowKind, r, span, time) {
 
 // ---------------- scene banao
 // viseme cue dhoondo — line ke andar ka waqt
+const COART = 0.08;   // 80ms co-articulation (VisemeNet: viseme ek doosre me ghulta hai)
+
 function visemeAt(cues, t) {
-  // cues: [{t0, t1, shape}] line ke andar (second)
-  for (const c of cues) {
-    if (t >= c.t0 && t < c.t1) return c.shape;
+  // cues: [{t0, t1, shape, amp?}] — line ke andar (second)
+  for (let i = 0; i < cues.length; i++) {
+    const c = cues[i];
+    if (t >= c.t0 && t < c.t1) {
+      // shuru ke 80ms me pichhle viseme se ghulta hua aata hai
+      const u = (t - c.t0) / Math.max(0.001, Math.min(COART, c.t1 - c.t0));
+      return {
+        shape: c.shape,
+        prev: i > 0 ? cues[i - 1].shape : c.shape,
+        blend: Math.max(0, Math.min(1, u)),
+        amp: c.amp ?? 0.55,
+      };
+    }
   }
   return null;
 }
@@ -513,7 +525,14 @@ export function drawSceneFramePlus2(ctx, S, t) {
       } else draw = () => {
         // NIYAM 3: viseme — jo bol raha hai sirf usi ka munh, aur uske akshar ki shape
         const vs = e.look.visemes ? visemeAt(e.look.visemes, t) : null;
-        drawPerson(ctx, e.look, sx, e.y, H, { mode: vs ? "talk" : st.mode, dir: st.dir, phase: st.phase, t: t + (e.look.blink || 0) * 0.1, viseme: vs });
+        drawPerson(ctx, e.look, sx, e.y, H, {
+          mode: vs ? "talk" : st.mode, dir: st.dir, phase: st.phase,
+          t: t + (e.look.blink || 0) * 0.1,
+          viseme: vs ? vs.shape : null,
+          visemePrev: vs ? vs.prev : null,
+          visemeBlend: vs ? vs.blend : 1,
+          amp: vs ? vs.amp : 0.55,
+        });
         if (rainy) umbrella(ctx, sx, e.y, H, st.dir, e.look.top, t, wind);
       };
     } else if (e.kind === "animal") {
