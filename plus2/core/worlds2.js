@@ -14,6 +14,10 @@ export const WORLDS2 = {
   // purana lodge, khamosh sadak, raat — kahani ke liye (koi bus/car/dukaan nahi)
   lodge_bahar: { label: "पुराना लॉज (बाहर, रात)", crowd: 0, bands: [[600, 700]], animals: [], birds: {},
                  quiet: true, interior: false },
+  // COLONY — kai ghar, log, jaanwar, ped. Zinda jagah.
+  colony:      { label: "कॉलोनी (आबाद)", crowd: 7, bands: [[600, 705]],
+                 animals: ["dog", "dog", "cat", "cow", "goat"],
+                 birds: { sparrow: 4, pigeon: 3, kite: 1, perched: 5, ground: 3 } },
   purani_sadak:{ label: "पुरानी सड़क (वीरान)", crowd: 0, bands: [[605, 705]], animals: [], birds: {},
                  quiet: true, interior: false },
   nala:        { label: "गाँव का नाला", crowd: 4, bands: [[610, 700]], animals: ["cow", "goat", "dog"], birds: { egret: 2, ground: 4, perched: 4 } },
@@ -144,6 +148,18 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
         ctx.restore();
       }
       break;
+    case "colony": {
+      // kai chhote ghar, ped, khambhe, kuaan
+      fill(470, 330, (x) => add("building2", pick(["chawl", "shop_row", "kirana", "ruined_house", "lodge"]), x, 470,
+                                { scale: 0.42 + R() * 0.10 }));
+      fill(492, 420, (x) => add("plant", pick(["neem", "mango", "tree_small", "bush"]), x, 492,
+                                { scale: 0.34 + R() * 0.16 }));
+      fill(505, 620, (x) => add("pole", "pole", x, 505, {}));
+      fill(540, 900, (x) => add("plant", pick(["grass", "flower", "bush", "rock"]), x, 542, { scale: 0.7 }));
+      fill(700, 460, (x) => add("plant", pick(["grass", "flower", "rock"]), x, 706, { scale: 0.9 }));
+      if (R() < 0.5) add("prop", "well", 300 + R() * 600, 500, {});
+      break;
+    }
     case "lodge_bahar": case "purani_sadak": {
       // AKELA GHAR — Arjun: "aaspaas koi market nahi, koi colony nahi, akela ghar hai"
       // Isliye: koi skyline nahi, koi padosi imarat nahi. Sirf khamosh raat, dhundh, aur zameen.
@@ -153,6 +169,29 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
         g.addColorStop(0, "rgba(0,0,0,0)");
         g.addColorStop(1, "rgba(40,52,80,0.55)");
         ctx.fillStyle = g; ctx.fillRect(0, HOR - 150, W, 172);
+      }
+      break;
+    }
+    case "colony": {
+      // aabaad colony — kai chhoti imaratein, darwaze, khidkiyan, bijli ke taar
+      const P = 3000;
+      for (let L = 0; L < 2; L++) {
+        const par = 0.10 + L * 0.09;
+        const col = night(time) ? ["#2b3450", "#232b42"][L] : ["#c8cfd6", "#aab4c0"][L];
+        ctx.fillStyle = col;
+        for (let i = 0; i < 30; i++) {
+          const w = 80 + hash(L * 91 + i) * 110;
+          const h = 110 + hash(L * 53 + i) * (L ? 130 : 90);
+          const sx = wrap(i * 130 + hash(i * 3) * 50, camX * par, P) - 200;
+          ctx.fillRect(sx, HOR + 6 - h, w, h);
+          if (night(time)) {
+            ctx.fillStyle = "rgba(255,205,120,0.55)";
+            for (let k = 0; k < 8; k++)
+              if (hash(i * 31 + k + L) < 0.45)
+                ctx.fillRect(sx + 8 + (k % 3) * (w / 3.4), HOR - h + 18 + Math.floor(k / 3) * 26, 7, 9);
+            ctx.fillStyle = col;
+          }
+        }
       }
       break;
     }
@@ -208,8 +247,36 @@ export function drawGround2(ctx, name, time, camX, t, seed) {
       break;
     }
     case "ghana_jungle": band(HOR, HG, "#2f6a30"); { const g = ctx.createLinearGradient(0, HOR, 0, HG); g.addColorStop(0, "rgba(10,30,10,0.5)"); g.addColorStop(1, "rgba(0,0,0,0.05)"); ctx.fillStyle = g; ctx.fillRect(0, HOR, W, HG - HOR); } path(606, 676, "#7a5a3a"); tufts(HOR + 5, 600, 220, "#1f5a22"); tufts(680, HG, 80, "#1f5a22"); ctx.fillStyle = dk("#8a6a2a", time); for (let i = 0; i < 60; i++) { const y = 470 + hash(i * 2.2) * 250, x = wrap(hash(i * 5.5) * 3000, off(y), 3000) - 200; ell(ctx, x, y, 4 * depth2(y), 2 * depth2(y), hash(i)); ctx.fill(); } break;
+    case "colony": {
+      band(HOR, 540, "#4a4a44");            // aangan
+      band(540, 620, "#3f3f3a");
+      band(620, HG, "#45453f");             // gali
+      tufts(HOR + 8, 545, 60, "#4a6a3c");
+      pebbles(628, 706, 40, "#55554e");
+      break;
+    }
     case "shehar2": band(HOR, 505, "#c9ccd2"); band(503, 512, "#8d9099"); band(512, 605, "#55585f"); { ctx.fillStyle = dk("#f2f2f2", time); const o = off(558) % 120; for (let x = -o - 120; x < W + 120; x += 120) ctx.fillRect(x, 556, 60, 5); } band(605, 616, "#8d9099"); band(616, HG, "#bfc3c9"); { ctx.strokeStyle = dk("#a9adb4", time); ctx.lineWidth = 1.5; const o = off(668) % 90; for (let x = -o - 90; x < W + 90; x += 90) { ctx.beginPath(); ctx.moveTo(x, 616); ctx.lineTo(x - 18, HG); ctx.stroke(); } } break;
     case "gaon2": band(HOR, HG, "#8cc463"); path(585, 685, "#cfa874"); pebbles(590, 682, 50, "#b08a58"); tufts(HOR + 5, 580, 90, "#5f9e44"); tufts(688, HG, 40, "#5f9e44"); break;
+    case "colony": {
+      band(HOR, 540, "#4a4a44");            // aangan
+      band(540, 620, "#3f3f3a");
+      band(620, HG, "#45453f");             // gali
+      tufts(HOR + 8, 545, 60, "#4a6a3c");
+      pebbles(628, 706, 40, "#55554e");
+      break;
+    }
+    case "colony": {
+      // kai chhote ghar, ped, khambhe, kuaan
+      fill(470, 330, (x) => add("building2", pick(["chawl", "shop_row", "kirana", "ruined_house", "lodge"]), x, 470,
+                                { scale: 0.42 + R() * 0.10 }));
+      fill(492, 420, (x) => add("plant", pick(["neem", "mango", "tree_small", "bush"]), x, 492,
+                                { scale: 0.34 + R() * 0.16 }));
+      fill(505, 620, (x) => add("pole", "pole", x, 505, {}));
+      fill(540, 900, (x) => add("plant", pick(["grass", "flower", "bush", "rock"]), x, 542, { scale: 0.7 }));
+      fill(700, 460, (x) => add("plant", pick(["grass", "flower", "rock"]), x, 706, { scale: 0.9 }));
+      if (R() < 0.5) add("prop", "well", 300 + R() * 600, 500, {});
+      break;
+    }
     case "lodge_bahar": case "purani_sadak": {
       // research: near plane sabse dark; geele raste par roshni ka aks
       band(HOR, 512, "#3a4152");              // aangan / deewar ke neeche
@@ -371,6 +438,18 @@ export function rows2(name, span, time, R) {
       fill(596, 110, (x) => add("plant2", pick(["fern2", "mushroom", "log", "fern2", "fern2", "stone", "fern2", "termite"]), x, 594 + R() * 8, { scale: R() < 0.2 ? 0.3 : 0.5 + R() * 0.3 }));
       fill(712, 150, (x) => add("plant2", pick(["fern2", "fern2", "stone"]), x, 718, { scale: 0.45 }));
       break;
+    case "colony": {
+      // kai chhote ghar, ped, khambhe, kuaan
+      fill(470, 330, (x) => add("building2", pick(["chawl", "shop_row", "kirana", "ruined_house", "lodge"]), x, 470,
+                                { scale: 0.42 + R() * 0.10 }));
+      fill(492, 420, (x) => add("plant", pick(["neem", "mango", "tree_small", "bush"]), x, 492,
+                                { scale: 0.34 + R() * 0.16 }));
+      fill(505, 620, (x) => add("pole", "pole", x, 505, {}));
+      fill(540, 900, (x) => add("plant", pick(["grass", "flower", "bush", "rock"]), x, 542, { scale: 0.7 }));
+      fill(700, 460, (x) => add("plant", pick(["grass", "flower", "rock"]), x, 706, { scale: 0.9 }));
+      if (R() < 0.5) add("prop", "well", 300 + R() * 600, 500, {});
+      break;
+    }
     case "lodge_bahar": case "purani_sadak": {
       // research: "anavashyak hospital, bazaar, sadak, ped, vaahan, log mat jodo"
       // isliye: 1 lodge + 2 lamp + 1 sookha ped + deewar. Bas.
