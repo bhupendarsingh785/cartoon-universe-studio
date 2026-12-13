@@ -693,8 +693,10 @@ export function drawSceneFramePlus2(ctx, S, t) {
     const g = ctx.createRadialGradient(W / 2, HGT * 0.52, HGT * 0.30,
                                        W / 2, HGT * 0.52, HGT * 0.95);
     g.addColorStop(0, "rgba(0,0,0,0)");
-    g.addColorStop(0.65, "rgba(0,0,0,0.18)");
-    g.addColorStop(1, "rgba(0,0,0,0.55)");
+    // bahar ke wide shot me halka — warna raat me sab kaala ho jaata hai
+    const edge = (S.shot && S.shot.cam === "wide" && !indoor) ? 0.30 : 0.50;
+    g.addColorStop(0.65, "rgba(0,0,0,0.14)");
+    g.addColorStop(1, `rgba(0,0,0,${edge})`);
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, HGT);
   }
   // 2. WARM vs COLD — raat me neela, roshni me garam (reference ka core)
