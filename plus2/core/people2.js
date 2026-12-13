@@ -280,7 +280,7 @@ function drawHeadSide(ctx, P, D, c, ow, st, fem) {
   // naak (pehle, taaki sir ki outline uspar na dikhe)
   ellipse(ctx, hx + r * 0.97, hy + r * 0.12, r * 0.17, r * 0.15); paint(ctx, P.skin, ow);
   ellipse(ctx, hx, hy, r, r * 1.02);
-  paint(ctx, bodyGrad(ctx, P.skin, hx - r, hy - r * 0.6, hx + r, hy + r * 0.6, 0.14, -0.20), ow);
+  paint(ctx, bodyGrad(ctx, P.skin, hx - r, hy - r * 0.6, hx + r, hy + r * 0.6, 0.30, -0.38), ow);
   ellipse(ctx, hx + r * 0.9, hy + r * 0.12, r * 0.15, r * 0.12); ctx.fillStyle = P.skin; ctx.fill();
   // naak ki parchhai — warna naak dikhti hi nahi
   ctx.beginPath();
@@ -462,7 +462,7 @@ function drawHeadFront(ctx, P, D, c, ow, st, fem, talking) {
   if (style === "pigtails") for (const s of [-1, 1]) { ellipse(ctx, hx + s * r * 1.15, hy + r * 0.2, r * 0.25, r * 0.5); paint(ctx, hc, ow); }
   for (const s of [-1, 1]) { ellipse(ctx, hx + s * r * 0.98, hy + r * 0.1, r * 0.17, r * 0.22); paint(ctx, shade(P.skin, -0.05), ow * 0.8); }
   ellipse(ctx, hx, hy, r, r * 1.04);
-  paint(ctx, bodyGrad(ctx, P.skin, hx - r, hy - r * 0.6, hx + r, hy + r * 0.6, 0.14, -0.20), ow);
+  paint(ctx, bodyGrad(ctx, P.skin, hx - r, hy - r * 0.6, hx + r, hy + r * 0.6, 0.30, -0.38), ow);
   if (P.beard) { ctx.beginPath(); ctx.arc(hx, hy, r * 1.0, Math.PI * 0.05, Math.PI * 0.95); ctx.quadraticCurveTo(hx, hy + r * 0.55, hx + r, hy + r * 0.1); ctx.closePath(); paint(ctx, hc, ow * 0.8); }
   if (P.turban) {
     ctx.beginPath(); ctx.arc(hx, hy - r * 0.15, r * 1.15, Math.PI * 1.0, Math.PI * 2.0); ctx.quadraticCurveTo(hx, hy - r * 0.25, hx - r * 1.15, hy - r * 0.15); ctx.closePath(); paint(ctx, P.turban, ow);
@@ -725,7 +725,7 @@ const POSTURE = {
 };
 
 // GRADIENT — flat fill ki jagah roshni se andhere tak (yahi 3D ka asli farak hai)
-function bodyGrad(ctx, col, x0, y0, x1, y1, light = 0.16, dark = -0.22) {
+function bodyGrad(ctx, col, x0, y0, x1, y1, light = 0.34, dark = -0.42) {
   const g = ctx.createLinearGradient(x0, y0, x1, y1);
   g.addColorStop(0, shade(col, light));
   g.addColorStop(0.55, col);
