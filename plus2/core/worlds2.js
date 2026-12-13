@@ -176,6 +176,17 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
         const x = wrap(hash(i * 7.3) * 2400, camX * 0.15, 2400) - 200;
         ell(ctx, x, 140 + hash(i * 3.1) * 240, 26 + hash(i) * 40, 18 + hash(i * 5) * 26); ctx.fill();
       }
+      // ek bulb chhat se latakta — warna reception me kuch dikhta hi nahi
+      const bx0 = wrap(700, camX * 0.2, 2600) - 200;
+      ctx.strokeStyle = "#2a2018"; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.moveTo(bx0, 0); ctx.lineTo(bx0, 96); ctx.stroke();
+      ctx.beginPath(); ctx.arc(bx0, 108, 13, 0, 7); ctx.fillStyle = "#ffe9a8"; ctx.fill();
+      const gg = ctx.createRadialGradient(bx0, 108, 6, bx0, 108, 300);
+      gg.addColorStop(0, "rgba(255,225,150,0.42)");
+      gg.addColorStop(0.45, "rgba(255,205,120,0.16)");
+      gg.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = gg; ctx.fillRect(bx0 - 320, 0, 640, 420);
+
       // chaabi ka board — kamre 1..9
       const bx = wrap(980, camX * 0.22, 2600) - 200;
       ctx.fillStyle = "#5a4a34"; ctx.fillRect(bx, 150, 150, 120);
