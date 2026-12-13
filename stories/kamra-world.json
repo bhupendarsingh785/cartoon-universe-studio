@@ -347,7 +347,7 @@
    "line": 13,
    "start": 47.186,
    "dur": 5.92,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "clear",
    "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
@@ -361,6 +361,16 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true
     }
    ],
    "objects": [
@@ -380,7 +390,7 @@
    "line": 14,
    "start": 53.111,
    "dur": 3.61,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "clear",
    "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
@@ -394,6 +404,16 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short"
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true
     }
    ],
    "objects": [
@@ -413,7 +433,7 @@
    "line": 15,
    "start": 56.717,
    "dur": 1.65,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "clear",
    "desc": "विनोद हँसा।",
@@ -439,7 +459,7 @@
    "line": 16,
    "start": 58.367,
    "dur": 3.72,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "clear",
    "desc": "कौन खटखटाएगा? कोई तो नहीं है।",

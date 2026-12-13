@@ -14,6 +14,9 @@ export const WORLDS2 = {
   // purana lodge, khamosh sadak, raat — kahani ke liye (koi bus/car/dukaan nahi)
   lodge_bahar: { label: "पुराना लॉज (बाहर, रात)", crowd: 0, bands: [[600, 700]], animals: [], birds: {},
                  quiet: true, interior: false },
+  // LODGE ANDAR — reception: counter, register, kamre ki chaabi, ek lamp
+  lodge_andar: { label: "लॉज (अंदर, काउंटर)", crowd: 0, bands: [[600, 700]], animals: [], birds: {},
+                 quiet: true, interior: true },
   // COLONY — kai ghar, log, jaanwar, ped. Zinda jagah.
   colony:      { label: "कॉलोनी (आबाद)", crowd: 7, bands: [[600, 705]],
                  animals: ["dog", "dog", "cat", "cow", "goat"],
@@ -160,6 +163,29 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
       }
       break;
     }
+    case "lodge_andar": {
+      // reception ki deewar — purana plaster, chaabi ka board, ek bulb
+      const g = ctx.createLinearGradient(0, 0, 0, HOR + 40);
+      g.addColorStop(0, "#3a3229"); g.addColorStop(1, "#4a4034");
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, HOR + 40);
+      // peeling patches
+      ctx.fillStyle = "#322b23";
+      for (let i = 0; i < 14; i++) {
+        const x = wrap(hash(i * 7.3) * 2400, camX * 0.15, 2400) - 200;
+        ell(ctx, x, 140 + hash(i * 3.1) * 240, 26 + hash(i) * 40, 18 + hash(i * 5) * 26); ctx.fill();
+      }
+      // chaabi ka board — kamre 1..9
+      const bx = wrap(980, camX * 0.22, 2600) - 200;
+      ctx.fillStyle = "#5a4a34"; ctx.fillRect(bx, 150, 150, 120);
+      ctx.strokeStyle = "#2a2018"; ctx.lineWidth = 2; ctx.strokeRect(bx, 150, 150, 120);
+      for (let r = 0; r < 3; r++) for (let c2 = 0; c2 < 3; c2++) {
+        ctx.fillStyle = "#c9b48a";
+        ctx.fillRect(bx + 14 + c2 * 46, 164 + r * 36, 10, 22);      // latakti chaabi
+        ctx.fillStyle = "#8a7a5a";
+        ctx.fillRect(bx + 8 + c2 * 46, 190 + r * 36, 24, 5);
+      }
+      break;
+    }
     case "colony": {
       // aabaad colony — kai chhoti imaratein, darwaze, khidkiyan, bijli ke taar
       const P = 3000;
@@ -235,6 +261,12 @@ export function drawGround2(ctx, name, time, camX, t, seed) {
       break;
     }
     case "ghana_jungle": band(HOR, HG, "#2f6a30"); { const g = ctx.createLinearGradient(0, HOR, 0, HG); g.addColorStop(0, "rgba(10,30,10,0.5)"); g.addColorStop(1, "rgba(0,0,0,0.05)"); ctx.fillStyle = g; ctx.fillRect(0, HOR, W, HG - HOR); } path(606, 676, "#7a5a3a"); tufts(HOR + 5, 600, 220, "#1f5a22"); tufts(680, HG, 80, "#1f5a22"); ctx.fillStyle = dk("#8a6a2a", time); for (let i = 0; i < 60; i++) { const y = 470 + hash(i * 2.2) * 250, x = wrap(hash(i * 5.5) * 3000, off(y), 3000) - 200; ell(ctx, x, y, 4 * depth2(y), 2 * depth2(y), hash(i)); ctx.fill(); } break;
+    case "lodge_andar": {
+      band(HOR, 512, "#3d342a");          // deewar ka neeche
+      band(512, 600, "#4a3f32");          // farsh
+      band(600, HG, "#42382c");
+      break;
+    }
     case "colony": {
       band(HOR, 540, "#4a4a44");            // aangan
       band(540, 620, "#3f3f3a");
@@ -406,6 +438,14 @@ export function rows2(name, span, time, R) {
       fill(596, 110, (x) => add("plant2", pick(["fern2", "mushroom", "log", "fern2", "fern2", "stone", "fern2", "termite"]), x, 594 + R() * 8, { scale: R() < 0.2 ? 0.3 : 0.5 + R() * 0.3 }));
       fill(712, 150, (x) => add("plant2", pick(["fern2", "fern2", "stone"]), x, 718, { scale: 0.45 }));
       break;
+    case "lodge_andar": {
+      // COUNTER — ghar ke andar, jahan malik baithta hai
+      add("prop", "counter", 700, 560, {});
+      add("prop", "stool", 700, 600, {});
+      add("prop", "frame", 300, 470, {});
+      add("prop", "shelf", 1100, 500, {});
+      break;
+    }
     case "colony": {
       // kai chhote ghar, ped, khambhe, kuaan
       // mandir ek — colony ka beech

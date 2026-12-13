@@ -58,7 +58,8 @@ export function legacyCast(o) {
 // ---------------- props (chhoti cheezein)
 const PROPS = new Set(["bench", "chair", "table", "lamp", "street_lamp", "fence", "signboard", "haystack", "umbrella", "charpai", "diya", "pot", "fountain", "railing", "swing", "boat_prop",
   // kahani ke liye (9 Dec 2026)
-  "picture", "frame", "radio", "well", "mirror", "clock_wall", "shelf", "door"]);
+  "picture", "frame", "radio", "well", "mirror", "clock_wall", "shelf", "door",
+  "counter", "stool"]);
 function drawProp(ctx, k, x, y, ppm, o, lights, t) {
   const ow = Math.max(1, ppm * 0.025 + 0.6), s = ppm;
   ctx.save(); ctx.translate(x, y); if (o.flip) ctx.scale(-1, 1);
@@ -66,6 +67,28 @@ function drawProp(ctx, k, x, y, ppm, o, lights, t) {
   switch (k) {
     case "bench": softShadow(ctx, 0, 0, s * 0.9, s * 0.08); for (const d of [-0.7, 0.7]) limb(ctx, [[d * s, 0], [d * s, -s * 0.45]], s * 0.07, "#555b66", ow); rrect(ctx, -s * 0.9, -s * 0.5, s * 1.8, s * 0.1, 3); paint(ctx, wood, ow); rrect(ctx, -s * 0.9, -s * 0.85, s * 1.8, s * 0.1, 3); paint(ctx, wood, ow); rrect(ctx, -s * 0.9, -s * 0.7, s * 1.8, s * 0.1, 3); paint(ctx, wood, ow); break;
     case "chair": softShadow(ctx, 0, 0, s * 0.3, s * 0.05); limb(ctx, [[-s * 0.22, 0], [-s * 0.22, -s * 0.95]], s * 0.06, wood, ow); limb(ctx, [[s * 0.22, 0], [s * 0.22, -s * 0.48]], s * 0.06, wood, ow); rrect(ctx, -s * 0.28, -s * 0.52, s * 0.56, s * 0.08, 2); paint(ctx, shade(wood, 0.1), ow); rrect(ctx, -s * 0.28, -s * 0.95, s * 0.12, s * 0.45, 2); paint(ctx, wood, ow); break;
+    case "counter": {
+      // reception ka counter — ooncha takhta, register, ghanti
+      const w = s * 1.9, hh = s * 0.95;
+      softShadow(ctx, 0, 0, w * 0.55, s * 0.07);
+      rrect(ctx, -w / 2, -hh, w, hh, 2); paint(ctx, "#5a4128", ow);          // aage ka panel
+      rrect(ctx, -w / 2 - s * 0.06, -hh - s * 0.09, w + s * 0.12, s * 0.10, 2);
+      paint(ctx, shade("#7a5a34", 0.12), ow);                               // takhta
+      // register — khula, safed panna
+      rrect(ctx, -w * 0.20, -hh - s * 0.055, w * 0.40, s * 0.05, 1);
+      paint(ctx, "#efe7d2", ow * 0.6);
+      ctx.strokeStyle = "#a89878"; ctx.lineWidth = Math.max(1, ow * 0.4);
+      for (let i = 1; i < 4; i++) { ctx.beginPath(); ctx.moveTo(-w * 0.17, -hh - s * 0.045 + i * s * 0.011); ctx.lineTo(w * 0.17, -hh - s * 0.045 + i * s * 0.011); ctx.stroke(); }
+      // ghanti
+      ellipse(ctx, w * 0.32, -hh - s * 0.10, s * 0.045, s * 0.035); paint(ctx, "#c9a24a", ow * 0.6);
+      break;
+    }
+    case "stool": {
+      const w = s * 0.42;
+      for (const d of [-0.5, 0.5]) limb(ctx, [[d * w, 0], [d * w * 1.3, -s * 0.34]], s * 0.05, "#4a3a26", ow);
+      rrect(ctx, -w * 0.75, -s * 0.40, w * 1.5, s * 0.07, 2); paint(ctx, "#6a5032", ow);
+      break;
+    }
     case "table": softShadow(ctx, 0, 0, s * 0.7, s * 0.06); for (const d of [-0.55, 0.55]) limb(ctx, [[d * s, 0], [d * s, -s * 0.72]], s * 0.07, wood, ow); rrect(ctx, -s * 0.72, -s * 0.8, s * 1.44, s * 0.1, 3); paint(ctx, shade(wood, 0.1), ow); ellipse(ctx, s * 0.3, -s * 0.88, s * 0.08, s * 0.08); paint(ctx, "#c0392b", ow); rrect(ctx, -s * 0.4, -s * 0.86, s * 0.35, s * 0.06, 1); paint(ctx, "#f4efe0", ow * 0.7); break;
     case "lamp": case "street_lamp": {
       if (o.indoor) { rrect(ctx, -s * 0.08, -s * 0.12, s * 0.16, s * 0.12, 2); paint(ctx, "#b0703a", ow); ellipse(ctx, 0, -s * 0.18, s * 0.04, s * 0.07); ctx.fillStyle = "#ffcf5a"; ctx.fill(); if (lights) { const m = ctx.getTransform(); lights.push({ x: m.e, y: m.f - s * 0.18, r: s * 2.2, warm: true, flick: true }); } break; }

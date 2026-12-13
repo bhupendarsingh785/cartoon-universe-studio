@@ -6,6 +6,7 @@ from pathlib import Path
 # (line se, line tak, world, weather, kaun scene me)
 ACTS = [
     (0,  12, "lodge_bahar", "rain",  ["vinod", "buddha"]),   # bahar, lodge ka darwaza
+    (12, 16, "lodge_andar", "clear", ["vinod", "buddha"]),   # ANDAR — counter par malik
     (13, 18, "room",    "clear", ["vinod"]),             # seedhi, kamra
     (19, 24, "room",    "rain",  ["vinod"]),             # kamre ke andar
     (25, 44, "room",    "rain",  ["vinod"]),             # dastak

@@ -69,6 +69,8 @@ def base_emotion(line):
 # STAGING — kahani me kirdaar kahan khada hoga (yahi asli kami thi: woh beech me hi khada rehta tha)
 # room ka darwaza x≈1065 par hai (backdrop me), khidki x≈250
 STAGE = [
+    # ANDAR — malik counter ke PEECHE baithta hai, aane wala darwaze par khada
+    (("काउंटर पर", "रजिस्टर", "बूढ़े ने रजिस्टर"), 700),
     (("दरवाज़े तक", "दरवाज़े के पास", "हैंडल", "दरवाज़ा खोल"), 975),
     (("खिड़की", "खिड़की खोली"), 300),
     (("आईने", "आईना"), 720),
@@ -161,7 +163,7 @@ def main(src, out):
         # pichhle shot me pahuncha nahi? to pehle wahan chalo
         if pending is not None and tx is None and sh.get("world") == "room":
             tx = pending
-        if tx is not None and sh.get("world") == "room":
+        if tx is not None and sh.get("world") in ("room", "lodge_andar"):
             for c in sh.get("cast", []):
                 prev_x = cur_x
                 # jagah badli hai to CHAL kar jaye (teleport nahi)
@@ -223,6 +225,14 @@ def main(src, out):
         if cur_face is not None and sh.get("world") == "room":
             for c in sh.get("cast", []):
                 c["faceAt"] = cur_face
+
+        # LODGE ANDAR — malik counter ke peeche, aane wala darwaze ki taraf
+        if sh.get("world") == "lodge_andar":
+            SIT = {"बूढ़ा": 700, "विनोद": 250}
+            for c in sh.get("cast", []):
+                if c.get("name") in SIT:
+                    c["x"] = SIT[c["name"]]
+                    c["faceAt"] = 700 if c["name"] == "विनोद" else 250
 
         # cur_x ko hamesha update karo (chahe staging word na ho)
         if sh.get("cast"):
