@@ -345,10 +345,18 @@ def main(src, out):
 
         # CAPTION — reference video se: bada saaf text, sirf jab zaroori ho
         # (har shot par nahi — warna clutter)
-        CAP_WORDS = ("शांति निवास", "कमरा नंबर नौ", "नौ साल", "दो बजे", "तीन दस्तक", "कौन है")
-        for w in CAP_WORDS:
+        # CAPTION — reference video se: keyword ka rang alag, baaki safed
+        CAP = {
+            "शांति निवास":    {"text": "शांति निवास", "hi": "शांति", "color": "#7dffb0"},
+            "कमरा नंबर नौ":   {"text": "कमरा नंबर नौ", "hi": "नौ", "color": "#ff8fbf"},
+            "नौ साल":         {"text": "नौ साल", "hi": "नौ", "color": "#ff8fbf"},
+            "दो बजे":         {"text": "रात के दो बजे", "hi": "दो", "color": "#ffd166"},
+            "तीन दस्तक":      {"text": "तीन दस्तकें", "hi": "तीन", "color": "#ffd166"},
+            "कौन है":         {"text": "कौन है?", "hi": "कौन", "color": "#ff6b6b"},
+        }
+        for w, cap in CAP.items():
             if w in text:
-                sh["caption"] = w
+                sh["caption"] = cap
                 break
 
         # MODULE 6 ke fields

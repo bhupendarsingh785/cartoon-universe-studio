@@ -705,23 +705,67 @@ export function drawSceneFramePlus2(ctx, S, t) {
     ctx.globalCompositeOperation = "source-over";
   }
 
-  // ON-SCREEN TEXT — reference video se: bada, saaf, ek idea
-  // (knowledge/cs/video/explainer-video-visual-language-mascot-big-text.md)
+  // ON-SCREEN TEXT — reference video (CBA CLI lecture) se seekha:
+  //  bada bold UPPERCASE, top par, GLOW, aur **keyword ka rang alag**
+  //  ('SHELL' pink, 'DIRECT KITCHEN LINE' green, baaki safed)
   const cap = S.shot && S.shot.caption;
   if (cap) {
-    const t2 = String(cap);
+    // caption string ya {text, hi} — hi = highlight word
+    const raw = typeof cap === "string" ? { text: cap } : cap;
+    const words = String(raw.text || "").split(/\s+/).filter(Boolean);
+    const hi = raw.hi ? String(raw.hi) : null;
+    const accent = raw.color || "#7dffb0";
+    const line2 = raw.line2 ? String(raw.line2) : null;
+
     ctx.save();
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    let fs = HGT * 0.062;
-    ctx.font = `bold ${fs}px ${HF}`;
-    while (ctx.measureText(t2).width > W * 0.84 && fs > 12) {
-      fs -= 1; ctx.font = `bold ${fs}px ${HF}`;
+
+    const maxW = W * 0.88;
+    let fs = HGT * 0.058;
+    const fit = (str) => {
+      let f = fs;
+      ctx.font = `bold ${f}px ${HF}`;
+      while (ctx.measureText(str).width > maxW && f > 10) { f -= 1; ctx.font = `bold ${f}px ${HF}`; }
+      return f;
+    };
+
+    // ek line ka width nikaalo (highlight ke saath)
+    const measure = (arr) => {
+      let wsum = 0;
+      for (const wd of arr) { ctx.font = `bold ${fs}px ${HF}`; wsum += ctx.measureText(wd + " ").width; }
+      return wsum;
+    };
+
+    let rows = [words];
+    if (line2) rows = [words, String(line2).split(/\s+/).filter(Boolean)];
+    // agar bahut lamba hai to aadha-aadha
+    if (!line2 && measure(words) > maxW && words.length > 2) {
+      const mid = Math.ceil(words.length / 2);
+      rows = [words.slice(0, mid), words.slice(mid)];
     }
-    const cy = HGT * 0.145;   // upar se na kate
-    // glow — reference me text chamakta hai
-    ctx.shadowColor = "rgba(120,255,190,0.85)"; ctx.shadowBlur = fs * 0.55;
-    ctx.fillStyle = "#eafff2";
-    ctx.fillText(t2, W / 2, cy);
+    for (const r of rows) fs = Math.min(fs, fit(r.join(" ")));
+
+    const lh = fs * 1.32;
+    let y = HGT * 0.075 + (rows.length > 1 ? 0 : lh * 0.5);
+    if (rows.length > 1) y = HGT * 0.065;
+
+    for (const r of rows) {
+      const total = measure(r) - ctx.measureText(" ").width;
+      let x = W / 2 - total / 2;
+      for (const wd of r) {
+        const isHi = hi && wd.replace(/[^\w\u0900-\u097F]/g, "") === hi.replace(/[^\w\u0900-\u097F]/g, "");
+        ctx.font = `bold ${fs}px ${HF}`;
+        const ww = ctx.measureText(wd + " ").width;
+        // glow — reference me har text chamakta hai
+        ctx.shadowColor = isHi ? accent : "rgba(255,255,255,0.55)";
+        ctx.shadowBlur = fs * (isHi ? 0.75 : 0.40);
+        ctx.fillStyle = isHi ? accent : "#f2f6f4";
+        ctx.textAlign = "left";
+        ctx.fillText(wd, x, y);
+        x += ww;
+      }
+      y += lh;
+    }
     ctx.shadowBlur = 0;
     ctx.restore();
   }
