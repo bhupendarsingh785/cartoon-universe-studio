@@ -8,7 +8,7 @@
    "dur": 2.65,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "(opening) raat, kohra, chand",
    "cast": [],
    "objects": [
@@ -24,14 +24,7 @@
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
@@ -45,7 +38,7 @@
    "scene": "lodge_bahar — (opening) raat, kohra, chand",
    "emotion": "neutral",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": null,
    "validation_status": "pending"
   },
@@ -56,7 +49,7 @@
    "dur": 2.35,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "रात के ग्यारह बजे थे।",
    "cast": [],
    "objects": [
@@ -72,14 +65,7 @@
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 0,
@@ -92,7 +78,7 @@
    "scene": "lodge_bahar — रात के ग्यारह बजे थे।",
    "emotion": "neutral",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 1,
    "validation_status": "pending"
   },
@@ -103,7 +89,7 @@
    "dur": 1.8,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "शहर के आखिरी छोर पर एक पुराना लॉज था —",
    "cast": [],
    "objects": [
@@ -120,12 +106,6 @@
    ],
    "animals": [],
    "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    },
     {
      "type": "dust",
      "x": 900,
@@ -146,7 +126,7 @@
    "scene": "lodge_bahar — शहर के आखिरी छोर पर एक पुराना लॉज था —",
    "emotion": "neutral",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 2,
    "validation_status": "pending"
   },
@@ -157,7 +137,7 @@
    "dur": 1.8,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "शहर के आखिरी छोर पर एक पुराना लॉज था —",
    "cast": [],
    "objects": [
@@ -174,12 +154,6 @@
    ],
    "animals": [],
    "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    },
     {
      "type": "dust",
      "x": 900,
@@ -200,7 +174,7 @@
    "scene": "lodge_bahar — शहर के आखिरी छोर पर एक पुराना लॉज था —",
    "emotion": "neutral",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 3,
    "validation_status": "pending"
   },
@@ -211,7 +185,7 @@
    "dur": 2.0,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "शांति निवास",
    "cast": [],
    "objects": [
@@ -227,14 +201,7 @@
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
@@ -252,7 +219,7 @@
    "scene": "lodge_bahar — शांति निवास",
    "emotion": "neutral",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 4,
    "validation_status": "pending"
   },
@@ -425,9 +392,22 @@
    "dur": 2.4,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 327
+    },
     {
      "name": "विनोद",
      "gender": "m",
@@ -439,7 +419,7 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 327
+     "x": 627
     }
    ],
    "objects": [
@@ -455,14 +435,7 @@
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 0,
@@ -478,7 +451,7 @@
    "scene": "lodge_bahar — दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "emotion": "neutral",
    "camera_angle": "medium — darwaza",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 8,
    "validation_status": "pending"
   },
@@ -489,9 +462,22 @@
    "dur": 2.4,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 280
+    },
     {
      "name": "विनोद",
      "gender": "m",
@@ -503,7 +489,7 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 280
+     "x": 580
     }
    ],
    "objects": [
@@ -519,14 +505,7 @@
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
@@ -542,7 +521,7 @@
    "scene": "lodge_bahar — दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "emotion": "neutral",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 9,
    "validation_status": "pending"
   },
@@ -553,9 +532,22 @@
    "dur": 2.7,
    "world": "lodge_bahar",
    "time": "day",
-   "weather": "rain",
+   "weather": "clear",
    "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
    "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 293
+    },
     {
      "name": "विनोद",
      "gender": "m",
@@ -567,7 +559,7 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 293
+     "x": 593
     }
    ],
    "objects": [
@@ -583,14 +575,7 @@
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "close",
    "sub": 0,
@@ -606,7 +591,7 @@
    "scene": "lodge_bahar — तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से स",
    "emotion": "neutral",
    "camera_angle": "close-up — chehra",
-   "environment": "rain",
+   "environment": "clear",
    "continuity_reference": 10,
    "validation_status": "pending"
   },
@@ -617,9 +602,22 @@
    "dur": 2.7,
    "world": "lodge_bahar",
    "time": "day",
-   "weather": "rain",
+   "weather": "clear",
    "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
    "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 306
+    },
     {
      "name": "विनोद",
      "gender": "m",
@@ -631,7 +629,7 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 306
+     "x": 606
     }
    ],
    "objects": [
@@ -647,14 +645,7 @@
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
@@ -670,7 +661,7 @@
    "scene": "lodge_bahar — तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से स",
    "emotion": "neutral",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "clear",
    "continuity_reference": 11,
    "validation_status": "pending"
   },
@@ -679,11 +670,27 @@
    "line": 6,
    "start": 27.8,
    "dur": 3.0,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "day",
-   "weather": "rain",
+   "weather": "clear",
    "desc": "काउंटर पर एक बूढ़ा आदमी बैठा था।",
    "cast": [
+    {
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "walk",
+     "expression": "neutral",
+     "from_x": 300,
+     "x": 300,
+     "toX": 700,
+     "walkTo": 700
+    },
     {
      "name": "बूढ़ा",
      "gender": "m",
@@ -695,45 +702,28 @@
      "glasses": true,
      "action": "sit",
      "expression": "neutral",
-     "x": 319
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 472,
+    "x": 672,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — काउंटर पर एक बूढ़ा आदमी बैठा था।",
+   "scene": "lodge_andar — काउंटर पर एक बूढ़ा आदमी बैठा था।",
    "emotion": "neutral",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "clear",
    "continuity_reference": 12,
    "validation_status": "pending"
   },
@@ -742,75 +732,24 @@
    "line": 7,
    "start": 30.8,
    "dur": 2.725,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "day",
-   "weather": "rain",
+   "weather": "clear",
    "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
    "cast": [
     {
-     "name": "बूढ़ा",
+     "name": "आदमी",
      "gender": "m",
-     "age": "elder",
+     "age": "adult",
      "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
      "action": "sit",
      "expression": "neutral",
-     "x": 272
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 1.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
-   "crowd": 0,
-   "cam": "wide",
-   "sub": 0,
-   "subof": 2,
-   "motion": "slow",
-   "zoom": {
-    "x": 460,
-    "y": 440,
-    "z": 1.12,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "lodge_bahar — रजिस्टर खुला था, पर उसमें पिछले दो साल से को",
-   "emotion": "neutral",
-   "camera_angle": "wide",
-   "environment": "rain",
-   "continuity_reference": 13,
-   "validation_status": "pending"
-  },
-  {
-   "id": 15,
-   "line": 7,
-   "start": 33.525,
-   "dur": 2.725,
-   "world": "lodge_bahar",
-   "time": "day",
-   "weather": "rain",
-   "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
-   "cast": [
+     "x": 700
+    },
     {
      "name": "बूढ़ा",
      "gender": "m",
@@ -822,46 +761,89 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 285
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 1.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "zoom": {
+    "x": 860,
+    "y": 440,
+    "z": 1.12,
+    "rule": "thirds",
+    "space": 1
+   },
+   "scene": "lodge_andar — रजिस्टर खुला था, पर उसमें पिछले दो साल से को",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "clear",
+   "continuity_reference": 13,
+   "validation_status": "pending"
+  },
+  {
+   "id": 15,
+   "line": 7,
+   "start": 33.525,
+   "dur": 2.725,
+   "world": "lodge_andar",
+   "time": "day",
+   "weather": "clear",
+   "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
+   "cast": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "name": "आदमी",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "kurta",
+     "top": "#f1ede3",
+     "skin": "#cf9068",
+     "hairStyle": "short",
+     "mustache": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 700
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 700,
+     "faceAt": 250
     }
    ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 438,
+    "x": 838,
     "y": 440,
     "z": 1.3,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — रजिस्टर खुला था, पर उसमें पिछले दो साल से को",
+   "scene": "lodge_andar — रजिस्टर खुला था, पर उसमें पिछले दो साल से को",
    "emotion": "neutral",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "clear",
    "continuity_reference": 14,
    "validation_status": "pending"
   },
@@ -870,9 +852,9 @@
    "line": 8,
    "start": 36.25,
    "dur": 1.35,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "day",
-   "weather": "rain",
+   "weather": "clear",
    "desc": "विनोद ने कहा,",
    "cast": [
     {
@@ -886,45 +868,28 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 298
+     "x": 250,
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 466,
+    "x": 416,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — विनोद ने कहा,",
+   "scene": "lodge_andar — विनोद ने कहा,",
    "emotion": "neutral",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "clear",
    "continuity_reference": 15,
    "validation_status": "pending"
   },
@@ -933,9 +898,9 @@
    "line": 9,
    "start": 37.6,
    "dur": 1.575,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "एक कमरा चाहिए। सिर्फ एक रात।",
    "cast": [
     {
@@ -986,28 +951,18 @@
      ],
      "action": "stand",
      "expression": "neutral",
-     "x": 311
+     "x": 250,
+     "faceAt": 1065
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -1016,16 +971,16 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 389,
+    "x": 339,
     "y": 440,
     "z": 2.01,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — एक कमरा चाहिए। सिर्फ एक रात।",
+   "scene": "room — एक कमरा चाहिए। सिर्फ एक रात।",
    "emotion": "neutral",
    "camera_angle": "close",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 16,
    "validation_status": "pending"
   },
@@ -1034,9 +989,9 @@
    "line": 9,
    "start": 39.175,
    "dur": 1.575,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "एक कमरा चाहिए। सिर्फ एक रात।",
    "cast": [
     {
@@ -1077,28 +1032,18 @@
      ],
      "action": "stand",
      "expression": "neutral",
-     "x": 324
+     "x": 250,
+     "faceAt": 1065
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -1107,16 +1052,16 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 434,
+    "x": 384,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — एक कमरा चाहिए। सिर्फ एक रात।",
+   "scene": "room — एक कमरा चाहिए। सिर्फ एक रात।",
    "emotion": "neutral",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 17,
    "validation_status": "pending"
   },
@@ -1125,9 +1070,9 @@
    "line": 10,
    "start": 40.75,
    "dur": 2.05,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बूढ़े ने सिर उठाया।",
    "cast": [
     {
@@ -1141,28 +1086,18 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 277
+     "x": 250,
+     "faceAt": 1065
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -1170,16 +1105,16 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 460,
+    "x": 410,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — बूढ़े ने सिर उठाया।",
+   "scene": "room — बूढ़े ने सिर उठाया।",
    "emotion": "neutral",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 18,
    "validation_status": "pending"
   },
@@ -1188,9 +1123,9 @@
    "line": 11,
    "start": 42.8,
    "dur": 2.5,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कमरा नंबर नौ खाली है।",
    "cast": [
     {
@@ -1204,28 +1139,18 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 290
+     "x": 250,
+     "faceAt": 1065
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -1233,7 +1158,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 479,
+    "x": 429,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -1244,10 +1169,10 @@
     "hi": "नौ",
     "color": "#ff8fbf"
    },
-   "scene": "lodge_bahar — कमरा नंबर नौ खाली है।",
+   "scene": "room — कमरा नंबर नौ खाली है।",
    "emotion": "neutral",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 19,
    "validation_status": "pending"
   },
@@ -1256,9 +1181,9 @@
    "line": 12,
    "start": 45.3,
    "dur": 2.0,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने पैसे रखे।",
    "cast": [
     {
@@ -1272,7 +1197,676 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "neutral",
-     "x": 303
+     "x": 250,
+     "faceAt": 1065
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [
+    {
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
+    }
+   ],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "zoom": {
+    "x": 416,
+    "y": 440,
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
+   },
+   "scene": "room — विनोद ने पैसे रखे।",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "fog",
+   "continuity_reference": 20,
+   "validation_status": "pending"
+  },
+  {
+   "id": 22,
+   "line": 13,
+   "start": 47.3,
+   "dur": 2.975,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral",
+     "x": 250,
+     "faceAt": 700
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 700,
+     "faceAt": 250
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "zoom": {
+    "x": 404,
+    "y": 440,
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
+   },
+   "scene": "lodge_andar — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "fog",
+   "continuity_reference": 21,
+   "validation_status": "pending"
+  },
+  {
+   "id": 23,
+   "line": 13,
+   "start": 50.275,
+   "dur": 2.975,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral",
+     "x": 250,
+     "faceAt": 700
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 700,
+     "faceAt": 250
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "zoom": {
+    "x": 384,
+    "y": 440,
+    "z": 1.34,
+    "rule": "thirds",
+    "space": 1
+   },
+   "scene": "lodge_andar — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "fog",
+   "continuity_reference": 22,
+   "validation_status": "pending"
+  },
+  {
+   "id": 24,
+   "line": 14,
+   "start": 53.25,
+   "dur": 1.8,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral",
+     "x": 250,
+     "faceAt": 700
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 700,
+     "faceAt": 250
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "zoom": {
+    "x": 376,
+    "y": 440,
+    "z": 1.42,
+    "rule": "thirds",
+    "space": 1
+   },
+   "scene": "lodge_andar — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "emotion": "neutral",
+   "camera_angle": "medium — darwaza",
+   "environment": "fog",
+   "continuity_reference": 23,
+   "validation_status": "pending"
+  },
+  {
+   "id": 25,
+   "line": 14,
+   "start": 55.05,
+   "dur": 1.8,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral",
+     "x": 250,
+     "faceAt": 700
+    },
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 700,
+     "faceAt": 250
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "zoom": {
+    "x": 326,
+    "y": 440,
+    "z": 2.35,
+    "rule": "thirds",
+    "space": 1
+   },
+   "scene": "lodge_andar — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "fog",
+   "continuity_reference": 24,
+   "validation_status": "pending"
+  },
+  {
+   "id": 26,
+   "line": 15,
+   "start": 56.85,
+   "dur": 1.65,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "विनोद हँसा।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "laugh",
+     "expression": "happy",
+     "x": 250,
+     "faceAt": 700
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "zoom": {
+    "x": 416,
+    "y": 440,
+    "z": 1.08,
+    "rule": "thirds",
+    "space": 1
+   },
+   "scene": "lodge_andar — विनोद हँसा।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "fog",
+   "continuity_reference": 25,
+   "validation_status": "pending"
+  },
+  {
+   "id": 27,
+   "line": 16,
+   "start": 58.5,
+   "dur": 1.85,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कौन खटखटाएगा? कोई तो नहीं है।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "laugh",
+     "expression": "happy",
+     "x": 250,
+     "faceAt": 700
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "close",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "zoom": {
+    "x": 404,
+    "y": 440,
+    "z": 1.16,
+    "rule": "thirds",
+    "space": 1
+   },
+   "scene": "lodge_andar — कौन खटखटाएगा? कोई तो नहीं है।",
+   "emotion": "neutral",
+   "camera_angle": "close-up — darwaza (dastak)",
+   "environment": "fog",
+   "continuity_reference": 26,
+   "validation_status": "pending"
+  },
+  {
+   "id": 28,
+   "line": 16,
+   "start": 60.35,
+   "dur": 1.85,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "कौन खटखटाएगा? कोई तो नहीं है।",
+   "cast": [
+    {
+     "name": "विनोद",
+     "gender": "m",
+     "age": "adult",
+     "outfit": "shirt_pants",
+     "top": "#4a5568",
+     "bottom": "#2d3748",
+     "skin": "#b07a52",
+     "hairStyle": "short",
+     "action": "stand",
+     "expression": "neutral",
+     "x": 250,
+     "faceAt": 700
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "zoom": {
+    "x": 384,
+    "y": 440,
+    "z": 1.34,
+    "rule": "thirds",
+    "space": 1
+   },
+   "scene": "lodge_andar — कौन खटखटाएगा? कोई तो नहीं है।",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "fog",
+   "continuity_reference": 27,
+   "validation_status": "pending"
+  },
+  {
+   "id": 29,
+   "line": 17,
+   "start": 62.2,
+   "dur": 2.05,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "बूढ़ा मुस्कुराया।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "laugh",
+     "expression": "happy",
+     "x": 700,
+     "faceAt": 250
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "zoom": {
+    "x": 540,
+    "y": 440,
+    "z": 1.12,
+    "rule": "thirds",
+    "space": -1
+   },
+   "scene": "lodge_andar — बूढ़ा मुस्कुराया।",
+   "emotion": "happy",
+   "camera_angle": "wide",
+   "environment": "fog",
+   "continuity_reference": 28,
+   "validation_status": "pending"
+  },
+  {
+   "id": 30,
+   "line": 18,
+   "start": 64.25,
+   "dur": 2.0,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "इसीलिए तो कह रहा हूँ।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "laugh",
+     "expression": "happy",
+     "x": 700,
+     "faceAt": 250
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "zoom": {
+    "x": 521,
+    "y": 440,
+    "z": 1.0,
+    "rule": "thirds",
+    "space": -1
+   },
+   "scene": "lodge_andar — इसीलिए तो कह रहा हूँ।",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "fog",
+   "continuity_reference": 29,
+   "validation_status": "pending"
+  },
+  {
+   "id": 31,
+   "line": 19,
+   "start": 66.25,
+   "dur": 2.25,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "सीढ़ी पुरानी थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 700,
+     "faceAt": 250
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 1,
+   "zoom": {
+    "x": 534,
+    "y": 440,
+    "z": 1.08,
+    "rule": "thirds",
+    "space": -1
+   },
+   "scene": "lodge_andar — सीढ़ी पुरानी थी।",
+   "emotion": "neutral",
+   "camera_angle": "wide — seedhi",
+   "environment": "fog",
+   "continuity_reference": 30,
+   "validation_status": "pending"
+  },
+  {
+   "id": 32,
+   "line": 20,
+   "start": 68.5,
+   "dur": 1.65,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "हर कदम पर लकड़ी चरमराती थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 700,
+     "faceAt": 250
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "wide",
+   "sub": 0,
+   "subof": 2,
+   "motion": "slow",
+   "zoom": {
+    "x": 546,
+    "y": 440,
+    "z": 1.16,
+    "rule": "thirds",
+    "space": -1
+   },
+   "scene": "lodge_andar — हर कदम पर लकड़ी चरमराती थी।",
+   "emotion": "neutral",
+   "camera_angle": "wide",
+   "environment": "fog",
+   "continuity_reference": 31,
+   "validation_status": "pending"
+  },
+  {
+   "id": 33,
+   "line": 20,
+   "start": 70.15,
+   "dur": 1.65,
+   "world": "lodge_andar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "हर कदम पर लकड़ी चरमराती थी।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 700,
+     "faceAt": 250
+    }
+   ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
+   "crowd": 0,
+   "cam": "medium",
+   "sub": 1,
+   "subof": 2,
+   "motion": "settle",
+   "zoom": {
+    "x": 566,
+    "y": 440,
+    "z": 1.34,
+    "rule": "thirds",
+    "space": -1
+   },
+   "scene": "lodge_andar — हर कदम पर लकड़ी चरमराती थी।",
+   "emotion": "neutral",
+   "camera_angle": "medium",
+   "environment": "fog",
+   "continuity_reference": 32,
+   "validation_status": "pending"
+  },
+  {
+   "id": 34,
+   "line": 21,
+   "start": 71.8,
+   "dur": 2.4,
+   "world": "lodge_bahar",
+   "time": "night",
+   "weather": "fog",
+   "desc": "दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से खींचे गए हों।",
+   "cast": [
+    {
+     "name": "बूढ़ा",
+     "gender": "m",
+     "age": "elder",
+     "outfit": "kurta",
+     "top": "#d9cbb0",
+     "skin": "#a07048",
+     "hairStyle": "bald_edge",
+     "glasses": true,
+     "action": "stand",
+     "expression": "neutral",
+     "x": 292
     }
    ],
    "objects": [
@@ -1288,965 +1882,7 @@
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
-   "crowd": 0,
-   "cam": "wide",
-   "sub": 0,
-   "subof": 1,
-   "zoom": {
-    "x": 466,
-    "y": 440,
-    "z": 1.08,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "lodge_bahar — विनोद ने पैसे रखे।",
-   "emotion": "neutral",
-   "camera_angle": "wide",
-   "environment": "rain",
-   "continuity_reference": 20,
-   "validation_status": "pending"
-  },
-  {
-   "id": 22,
-   "line": 13,
-   "start": 47.3,
-   "dur": 2.975,
-   "world": "room",
-   "time": "night",
-   "weather": "clear",
-   "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
-   "cast": [
-    {
-     "name": "विनोद",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "shirt_pants",
-     "top": "#4a5568",
-     "bottom": "#2d3748",
-     "skin": "#b07a52",
-     "hairStyle": "short",
-     "action": "stand",
-     "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "wide",
-   "sub": 0,
-   "subof": 2,
-   "motion": "slow",
-   "zoom": {
-    "x": 454,
-    "y": 440,
-    "z": 1.16,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
-   "emotion": "neutral",
-   "camera_angle": "wide",
-   "environment": "clear",
-   "continuity_reference": 21,
-   "validation_status": "pending"
-  },
-  {
-   "id": 23,
-   "line": 13,
-   "start": 50.275,
-   "dur": 2.975,
-   "world": "room",
-   "time": "night",
-   "weather": "clear",
-   "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
-   "cast": [
-    {
-     "name": "विनोद",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "shirt_pants",
-     "top": "#4a5568",
-     "bottom": "#2d3748",
-     "skin": "#b07a52",
-     "hairStyle": "short",
-     "action": "stand",
-     "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "medium",
-   "sub": 1,
-   "subof": 2,
-   "motion": "settle",
-   "zoom": {
-    "x": 434,
-    "y": 440,
-    "z": 1.34,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
-   "emotion": "neutral",
-   "camera_angle": "medium",
-   "environment": "clear",
-   "continuity_reference": 22,
-   "validation_status": "pending"
-  },
-  {
-   "id": 24,
-   "line": 14,
-   "start": 53.25,
-   "dur": 1.8,
-   "world": "room",
-   "time": "night",
-   "weather": "clear",
-   "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
-   "cast": [
-    {
-     "name": "विनोद",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "shirt_pants",
-     "top": "#4a5568",
-     "bottom": "#2d3748",
-     "skin": "#b07a52",
-     "hairStyle": "short",
-     "action": "stand",
-     "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "medium",
-   "sub": 0,
-   "subof": 2,
-   "motion": "slow",
-   "zoom": {
-    "x": 426,
-    "y": 440,
-    "z": 1.42,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
-   "emotion": "neutral",
-   "camera_angle": "medium — darwaza",
-   "environment": "clear",
-   "continuity_reference": 23,
-   "validation_status": "pending"
-  },
-  {
-   "id": 25,
-   "line": 14,
-   "start": 55.05,
-   "dur": 1.8,
-   "world": "room",
-   "time": "night",
-   "weather": "clear",
-   "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
-   "cast": [
-    {
-     "name": "विनोद",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "shirt_pants",
-     "top": "#4a5568",
-     "bottom": "#2d3748",
-     "skin": "#b07a52",
-     "hairStyle": "short",
-     "action": "stand",
-     "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "medium",
-   "sub": 1,
-   "subof": 2,
-   "motion": "settle",
-   "zoom": {
-    "x": 376,
-    "y": 440,
-    "z": 2.35,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
-   "emotion": "neutral",
-   "camera_angle": "medium",
-   "environment": "clear",
-   "continuity_reference": 24,
-   "validation_status": "pending"
-  },
-  {
-   "id": 26,
-   "line": 15,
-   "start": 56.85,
-   "dur": 1.65,
-   "world": "room",
-   "time": "night",
-   "weather": "clear",
-   "desc": "विनोद हँसा।",
-   "cast": [
-    {
-     "name": "विनोद",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "shirt_pants",
-     "top": "#4a5568",
-     "bottom": "#2d3748",
-     "skin": "#b07a52",
-     "hairStyle": "short",
-     "action": "laugh",
-     "expression": "happy",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "wide",
-   "sub": 0,
-   "subof": 1,
-   "zoom": {
-    "x": 466,
-    "y": 440,
-    "z": 1.08,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — विनोद हँसा।",
-   "emotion": "happy",
-   "camera_angle": "wide",
-   "environment": "clear",
-   "continuity_reference": 25,
-   "validation_status": "pending"
-  },
-  {
-   "id": 27,
-   "line": 16,
-   "start": 58.5,
-   "dur": 1.85,
-   "world": "room",
-   "time": "night",
-   "weather": "clear",
-   "desc": "कौन खटखटाएगा? कोई तो नहीं है।",
-   "cast": [
-    {
-     "name": "विनोद",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "shirt_pants",
-     "top": "#4a5568",
-     "bottom": "#2d3748",
-     "skin": "#b07a52",
-     "hairStyle": "short",
-     "action": "laugh",
-     "expression": "happy",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "close",
-   "sub": 0,
-   "subof": 2,
-   "motion": "slow",
-   "zoom": {
-    "x": 454,
-    "y": 440,
-    "z": 1.16,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
-   "emotion": "neutral",
-   "camera_angle": "close-up — darwaza (dastak)",
-   "environment": "clear",
-   "continuity_reference": 26,
-   "validation_status": "pending"
-  },
-  {
-   "id": 28,
-   "line": 16,
-   "start": 60.35,
-   "dur": 1.85,
-   "world": "room",
-   "time": "night",
-   "weather": "clear",
-   "desc": "कौन खटखटाएगा? कोई तो नहीं है।",
-   "cast": [
-    {
-     "name": "विनोद",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "shirt_pants",
-     "top": "#4a5568",
-     "bottom": "#2d3748",
-     "skin": "#b07a52",
-     "hairStyle": "short",
-     "action": "stand",
-     "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "medium",
-   "sub": 1,
-   "subof": 2,
-   "motion": "settle",
-   "zoom": {
-    "x": 434,
-    "y": 440,
-    "z": 1.34,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
-   "emotion": "neutral",
-   "camera_angle": "medium",
-   "environment": "clear",
-   "continuity_reference": 27,
-   "validation_status": "pending"
-  },
-  {
-   "id": 29,
-   "line": 17,
-   "start": 62.2,
-   "dur": 2.05,
-   "world": "room",
-   "time": "night",
-   "weather": "clear",
-   "desc": "बूढ़ा मुस्कुराया।",
-   "cast": [
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "laugh",
-     "expression": "happy",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "wide",
-   "sub": 0,
-   "subof": 1,
-   "zoom": {
-    "x": 460,
-    "y": 440,
-    "z": 1.12,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — बूढ़ा मुस्कुराया।",
-   "emotion": "happy",
-   "camera_angle": "wide",
-   "environment": "clear",
-   "continuity_reference": 28,
-   "validation_status": "pending"
-  },
-  {
-   "id": 30,
-   "line": 18,
-   "start": 64.25,
-   "dur": 2.0,
-   "world": "room",
-   "time": "night",
-   "weather": "clear",
-   "desc": "इसीलिए तो कह रहा हूँ।",
-   "cast": [
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "laugh",
-     "expression": "happy",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "wide",
-   "sub": 0,
-   "subof": 1,
-   "zoom": {
-    "x": 479,
-    "y": 440,
-    "z": 1.0,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — इसीलिए तो कह रहा हूँ।",
-   "emotion": "neutral",
-   "camera_angle": "wide",
-   "environment": "clear",
-   "continuity_reference": 29,
-   "validation_status": "pending"
-  },
-  {
-   "id": 31,
-   "line": 19,
-   "start": 66.25,
-   "dur": 2.25,
-   "world": "room",
-   "time": "night",
-   "weather": "rain",
-   "desc": "सीढ़ी पुरानी थी।",
-   "cast": [
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "wide",
-   "sub": 0,
-   "subof": 1,
-   "zoom": {
-    "x": 466,
-    "y": 440,
-    "z": 1.08,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — सीढ़ी पुरानी थी।",
-   "emotion": "neutral",
-   "camera_angle": "wide — seedhi",
-   "environment": "rain",
-   "continuity_reference": 30,
-   "validation_status": "pending"
-  },
-  {
-   "id": 32,
-   "line": 20,
-   "start": 68.5,
-   "dur": 1.65,
-   "world": "room",
-   "time": "night",
-   "weather": "rain",
-   "desc": "हर कदम पर लकड़ी चरमराती थी।",
-   "cast": [
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "wide",
-   "sub": 0,
-   "subof": 2,
-   "motion": "slow",
-   "zoom": {
-    "x": 454,
-    "y": 440,
-    "z": 1.16,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
-   "emotion": "neutral",
-   "camera_angle": "wide",
-   "environment": "rain",
-   "continuity_reference": 31,
-   "validation_status": "pending"
-  },
-  {
-   "id": 33,
-   "line": 20,
-   "start": 70.15,
-   "dur": 1.65,
-   "world": "room",
-   "time": "night",
-   "weather": "rain",
-   "desc": "हर कदम पर लकड़ी चरमराती थी।",
-   "cast": [
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
-   "crowd": 0,
-   "cam": "medium",
-   "sub": 1,
-   "subof": 2,
-   "motion": "settle",
-   "zoom": {
-    "x": 434,
-    "y": 440,
-    "z": 1.34,
-    "rule": "thirds",
-    "space": 1
-   },
-   "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
-   "emotion": "neutral",
-   "camera_angle": "medium",
-   "environment": "rain",
-   "continuity_reference": 32,
-   "validation_status": "pending"
-  },
-  {
-   "id": 34,
-   "line": 21,
-   "start": 71.8,
-   "dur": 2.4,
-   "world": "room",
-   "time": "night",
-   "weather": "rain",
-   "desc": "दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से खींचे गए हों।",
-   "cast": [
-    {
-     "name": "बूढ़ा",
-     "gender": "m",
-     "age": "elder",
-     "outfit": "kurta",
-     "top": "#d9cbb0",
-     "skin": "#a07048",
-     "hairStyle": "bald_edge",
-     "glasses": true,
-     "action": "stand",
-     "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "detail",
    "sub": 0,
@@ -2259,10 +1895,10 @@
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
+   "scene": "lodge_bahar — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
    "emotion": "neutral",
    "camera_angle": "detail",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 33,
    "validation_status": "pending"
   },
@@ -2271,9 +1907,9 @@
    "line": 21,
    "start": 74.2,
    "dur": 2.4,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से खींचे गए हों।",
    "cast": [
     {
@@ -2287,42 +1923,23 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 300,
-     "faceAt": 1065
+     "x": 305
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
+     "x": 640,
+     "y": 470,
+     "w": 46,
+     "h": 82,
+     "knock": 0.0,
      "open": 0.0
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "close",
    "sub": 1,
@@ -2335,10 +1952,10 @@
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
+   "scene": "lodge_bahar — दीवार पर नमी के धब्बे थे, जैसे कोई उँगली से ",
    "emotion": "neutral",
    "camera_angle": "close",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 34,
    "validation_status": "pending"
   },
@@ -2349,7 +1966,7 @@
    "dur": 2.3,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कमरा नंबर नौ।",
    "cast": [
     {
@@ -2363,40 +1980,18 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 300,
+     "x": 700,
      "faceAt": 1065
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2404,7 +1999,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 466,
+    "x": 866,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -2418,7 +2013,7 @@
    "scene": "room — कमरा नंबर नौ।",
    "emotion": "neutral",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 35,
    "validation_status": "pending"
   },
@@ -2429,7 +2024,7 @@
    "dur": 1.85,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दरवाज़ा खुला।",
    "cast": [
     {
@@ -2443,40 +2038,25 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 300,
+     "x": 700,
      "faceAt": 1065
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2484,7 +2064,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 423,
+    "x": 823,
     "y": 440,
     "z": 1.46,
     "rule": "thirds",
@@ -2493,7 +2073,7 @@
    "scene": "room — दरवाज़ा खुला।",
    "emotion": "neutral",
    "camera_angle": "medium — darwaza",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 36,
    "validation_status": "pending"
   },
@@ -2504,7 +2084,7 @@
    "dur": 2.475,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक पुराना आईना।",
    "cast": [
     {
@@ -2516,51 +2096,38 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "walk",
      "expression": "neutral",
-     "x": 300,
+     "from_x": 700,
+     "x": 700,
+     "toX": 325,
+     "walkTo": 300,
      "faceAt": 250
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2568,8 +2135,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2578,7 +2146,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 166,
+    "x": 379,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -2587,7 +2155,7 @@
    "scene": "room — अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक ",
    "emotion": "neutral",
    "camera_angle": "close-up — aaina",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 37,
    "validation_status": "pending"
   },
@@ -2598,7 +2166,7 @@
    "dur": 2.475,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक पुराना आईना।",
    "cast": [
     {
@@ -2619,42 +2187,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2662,8 +2214,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2681,7 +2234,7 @@
    "scene": "room — अंदर एक पलंग, एक मेज़, एक बंद खिड़की, और एक ",
    "emotion": "neutral",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 38,
    "validation_status": "pending"
   },
@@ -2692,7 +2245,7 @@
    "dur": 2.05,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने बैग रखा।",
    "cast": [
     {
@@ -2713,42 +2266,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2756,8 +2293,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2774,7 +2312,7 @@
    "scene": "room — विनोद ने बैग रखा।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 39,
    "validation_status": "pending"
   },
@@ -2785,7 +2323,7 @@
    "dur": 1.95,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "खिड़की खोली।",
    "cast": [
     {
@@ -2806,42 +2344,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2849,8 +2371,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2867,7 +2390,7 @@
    "scene": "room — खिड़की खोली।",
    "emotion": "scared",
    "camera_angle": "medium — khidki",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 40,
    "validation_status": "pending"
   },
@@ -2899,42 +2422,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2942,8 +2449,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2993,42 +2501,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -3036,8 +2528,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3066,7 +2559,7 @@
    "dur": 1.575,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने बत्ती बुझाई और लेट गया।",
    "cast": [
     {
@@ -3090,42 +2583,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -3138,8 +2615,9 @@
     },
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3157,7 +2635,7 @@
    "scene": "room — उसने बत्ती बुझाई और लेट गया।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 43,
    "validation_status": "pending"
   },
@@ -3168,7 +2646,7 @@
    "dur": 1.575,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने बत्ती बुझाई और लेट गया।",
    "cast": [
     {
@@ -3189,42 +2667,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -3237,8 +2699,9 @@
     },
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3256,7 +2719,7 @@
    "scene": "room — उसने बत्ती बुझाई और लेट गया।",
    "emotion": "scared",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 44,
    "validation_status": "pending"
   },
@@ -3267,7 +2730,7 @@
    "dur": 1.95,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "cast": [
     {
@@ -3288,14 +2751,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3307,32 +2782,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3355,7 +2813,7 @@
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "emotion": "scared",
    "camera_angle": "medium — darwaza",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 45,
    "validation_status": "pending"
   },
@@ -3366,7 +2824,7 @@
    "dur": 1.95,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "cast": [
     {
@@ -3387,14 +2845,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3406,32 +2876,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3454,7 +2907,7 @@
    "scene": "room — रात के दो बजे, दरवाज़े पर खटखटाहट हुई।",
    "emotion": "scared",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 46,
    "validation_status": "pending"
   },
@@ -3465,7 +2918,7 @@
    "dur": 2.35,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "तीन धीमी दस्तकें।",
    "cast": [
     {
@@ -3486,14 +2939,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3505,32 +2970,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3547,7 +2995,7 @@
    "scene": "room — तीन धीमी दस्तकें।",
    "emotion": "scared",
    "camera_angle": "close-up — darwaza (dastak)",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 47,
    "validation_status": "pending"
   },
@@ -3558,7 +3006,7 @@
    "dur": 1.975,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "इतनी धीमी कि विनोद को लगा सपना है।",
    "cast": [
     {
@@ -3579,14 +3027,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3598,32 +3058,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3641,7 +3084,7 @@
    "scene": "room — इतनी धीमी कि विनोद को लगा सपना है।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 48,
    "validation_status": "pending"
   },
@@ -3652,7 +3095,7 @@
    "dur": 1.975,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "इतनी धीमी कि विनोद को लगा सपना है।",
    "cast": [
     {
@@ -3673,14 +3116,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3692,32 +3147,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3735,7 +3173,7 @@
    "scene": "room — इतनी धीमी कि विनोद को लगा सपना है।",
    "emotion": "scared",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 49,
    "validation_status": "pending"
   },
@@ -3746,7 +3184,7 @@
    "dur": 1.5,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "वह उठा।",
    "cast": [
     {
@@ -3767,14 +3205,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3786,32 +3236,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3828,7 +3261,7 @@
    "scene": "room — वह उठा।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 50,
    "validation_status": "pending"
   },
@@ -3839,7 +3272,7 @@
    "dur": 1.95,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दरवाज़े तक गया।",
    "cast": [
     {
@@ -3863,14 +3296,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3882,32 +3327,15 @@
      "h": 312,
      "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3924,7 +3352,7 @@
    "scene": "room — दरवाज़े तक गया।",
    "emotion": "scared",
    "camera_angle": "medium — darwaza",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 51,
    "validation_status": "pending"
   },
@@ -3935,7 +3363,7 @@
    "dur": 2.5,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "हाथ हैंडल पर रखा।",
    "cast": [
     {
@@ -3959,14 +3387,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3978,32 +3418,15 @@
      "h": 312,
      "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4020,7 +3443,7 @@
    "scene": "room — हाथ हैंडल पर रखा।",
    "emotion": "scared",
    "camera_angle": "medium — darwaza",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 52,
    "validation_status": "pending"
   },
@@ -4031,7 +3454,7 @@
    "dur": 2.0,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बूढ़े की बात याद आई।",
    "cast": [
     {
@@ -4052,14 +3475,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4071,32 +3506,15 @@
      "h": 312,
      "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4113,7 +3531,7 @@
    "scene": "room — बूढ़े की बात याद आई।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 53,
    "validation_status": "pending"
   },
@@ -4124,7 +3542,7 @@
    "dur": 2.2,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने हाथ खींच लिया।",
    "cast": [
     {
@@ -4145,14 +3563,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4164,32 +3594,15 @@
      "h": 312,
      "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4206,7 +3619,7 @@
    "scene": "room — उसने हाथ खींच लिया।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 54,
    "validation_status": "pending"
   },
@@ -4217,7 +3630,7 @@
    "dur": 2.15,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "दस्तक फिर हुई।",
    "cast": [
     {
@@ -4238,14 +3651,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4257,32 +3682,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4299,7 +3707,7 @@
    "scene": "room — दस्तक फिर हुई।",
    "emotion": "scared",
    "camera_angle": "close-up — darwaza (dastak)",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 55,
    "validation_status": "pending"
   },
@@ -4310,7 +3718,7 @@
    "dur": 2.35,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "इस बार ज़्यादा तेज़।",
    "cast": [
     {
@@ -4331,14 +3739,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4350,32 +3770,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4392,7 +3795,7 @@
    "scene": "room — इस बार ज़्यादा तेज़।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 56,
    "validation_status": "pending"
   },
@@ -4403,7 +3806,7 @@
    "dur": 1.55,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने पूछा,",
    "cast": [
     {
@@ -4424,14 +3827,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4443,32 +3858,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4485,7 +3883,7 @@
    "scene": "room — विनोद ने पूछा,",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 57,
    "validation_status": "pending"
   },
@@ -4496,7 +3894,7 @@
    "dur": 1.35,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कौन है?",
    "cast": [
     {
@@ -4529,14 +3927,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4548,32 +3958,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4595,7 +3988,7 @@
    "scene": "room — कौन है?",
    "emotion": "scared",
    "camera_angle": "close",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 58,
    "validation_status": "pending"
   },
@@ -4606,7 +3999,7 @@
    "dur": 2.1,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "जवाब नहीं आया।",
    "cast": [
     {
@@ -4627,14 +4020,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4646,32 +4051,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4688,7 +4076,7 @@
    "scene": "room — जवाब नहीं आया।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 59,
    "validation_status": "pending"
   },
@@ -4720,14 +4108,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4739,32 +4139,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4792,7 +4175,7 @@
    "dur": 1.7,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने आँख को दरवाज़े की झिरी पर रखा।",
    "cast": [
     {
@@ -4813,14 +4196,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4832,32 +4227,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4875,7 +4253,7 @@
    "scene": "room — उसने आँख को दरवाज़े की झिरी पर रखा।",
    "emotion": "scared",
    "camera_angle": "medium — darwaza",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 61,
    "validation_status": "pending"
   },
@@ -4886,7 +4264,7 @@
    "dur": 1.7,
    "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने आँख को दरवाज़े की झिरी पर रखा।",
    "cast": [
     {
@@ -4907,14 +4285,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4926,32 +4316,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4969,7 +4342,7 @@
    "scene": "room — उसने आँख को दरवाज़े की झिरी पर रखा।",
    "emotion": "scared",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 62,
    "validation_status": "pending"
   },
@@ -4978,9 +4351,9 @@
    "line": 44,
    "start": 131.65,
    "dur": 2.2,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बाहर कोई नहीं था।",
    "cast": [
     {
@@ -4994,75 +4367,38 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "scared",
-     "x": 975,
-     "faceAt": 250
+     "x": 322
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
+     "x": 640,
+     "y": 470,
+     "w": 46,
+     "h": 82,
+     "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 815,
+    "x": 460,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
-    "space": -1
+    "space": 1
    },
-   "scene": "room — बाहर कोई नहीं था।",
+   "scene": "lodge_bahar — बाहर कोई नहीं था।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 63,
    "validation_status": "pending"
   },
@@ -5071,9 +4407,9 @@
    "line": 45,
    "start": 133.85,
    "dur": 1.875,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "गलियारा खाली था, बत्ती जल रही थी।",
    "cast": [
     {
@@ -5087,50 +4423,19 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "scared",
-     "x": 975,
-     "faceAt": 250
+     "x": 275
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
+     "x": 640,
+     "y": 470,
+     "w": 46,
+     "h": 82,
+     "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
@@ -5138,11 +4443,6 @@
     {
      "type": "torch",
      "x": 600,
-     "y": 620
-    },
-    {
-     "type": "diyas",
-     "x": 700,
      "y": 620
     }
    ],
@@ -5152,16 +4452,16 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 796,
+    "x": 479,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
-    "space": -1
+    "space": 1
    },
-   "scene": "room — गलियारा खाली था, बत्ती जल रही थी।",
+   "scene": "lodge_bahar — गलियारा खाली था, बत्ती जल रही थी।",
    "emotion": "scared",
    "camera_angle": "wide — seedhi",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 64,
    "validation_status": "pending"
   },
@@ -5170,9 +4470,9 @@
    "line": 45,
    "start": 135.725,
    "dur": 1.875,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "गलियारा खाली था, बत्ती जल रही थी।",
    "cast": [
     {
@@ -5186,50 +4486,19 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "scared",
-     "x": 975,
-     "faceAt": 250
+     "x": 288
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
+     "x": 640,
+     "y": 470,
+     "w": 46,
+     "h": 82,
+     "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
@@ -5237,11 +4506,6 @@
     {
      "type": "torch",
      "x": 600,
-     "y": 620
-    },
-    {
-     "type": "diyas",
-     "x": 700,
      "y": 620
     }
    ],
@@ -5251,16 +4515,16 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 845,
+    "x": 430,
     "y": 440,
     "z": 1.38,
     "rule": "thirds",
-    "space": -1
+    "space": 1
    },
-   "scene": "room — गलियारा खाली था, बत्ती जल रही थी।",
+   "scene": "lodge_bahar — गलियारा खाली था, बत्ती जल रही थी।",
    "emotion": "scared",
    "camera_angle": "medium",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 65,
    "validation_status": "pending"
   },
@@ -5271,7 +4535,7 @@
    "dur": 2.325,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर से आई।",
    "cast": [
     {
@@ -5292,14 +4556,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5311,32 +4587,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5354,7 +4613,7 @@
    "scene": "room — फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर",
    "emotion": "scared",
    "camera_angle": "close-up — darwaza (dastak)",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 66,
    "validation_status": "pending"
   },
@@ -5365,7 +4624,7 @@
    "dur": 2.325,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर से आई।",
    "cast": [
     {
@@ -5386,14 +4645,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5405,32 +4676,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5448,7 +4702,7 @@
    "scene": "room — फिर दस्तक हुई — और इस बार आवाज़ कमरे के अंदर",
    "emotion": "scared",
    "camera_angle": "medium",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 67,
    "validation_status": "pending"
   },
@@ -5459,7 +4713,7 @@
    "dur": 2.45,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "विनोद जम गया।",
    "cast": [
     {
@@ -5480,14 +4734,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5499,32 +4765,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5541,7 +4790,7 @@
    "scene": "room — विनोद जम गया।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 68,
    "validation_status": "pending"
   },
@@ -5552,7 +4801,7 @@
    "dur": 1.5,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "आवाज़ आई,",
    "cast": [
     {
@@ -5573,14 +4822,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5592,32 +4853,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5634,7 +4878,7 @@
    "scene": "room — आवाज़ आई,",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 69,
    "validation_status": "pending"
   },
@@ -5645,7 +4889,7 @@
    "dur": 2.55,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "cast": [
     {
@@ -5666,14 +4910,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5685,32 +4941,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5733,7 +4972,7 @@
    "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 70,
    "validation_status": "pending"
   },
@@ -5744,7 +4983,7 @@
    "dur": 2.55,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "cast": [
     {
@@ -5765,14 +5004,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5784,32 +5035,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5832,7 +5066,7 @@
    "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
    "camera_angle": "medium",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 71,
    "validation_status": "pending"
   },
@@ -5843,7 +5077,7 @@
    "dur": 1.8,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "विनोद पलटा।",
    "cast": [
     {
@@ -5864,14 +5098,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5883,32 +5129,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5925,7 +5154,7 @@
    "scene": "room — विनोद पलटा।",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 72,
    "validation_status": "pending"
   },
@@ -5936,7 +5165,7 @@
    "dur": 2.1,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "पलंग खाली था।",
    "cast": [
     {
@@ -5960,14 +5189,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5979,32 +5220,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -6021,7 +5245,7 @@
    "scene": "room — पलंग खाली था।",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 73,
    "validation_status": "pending"
   },
@@ -6032,7 +5256,7 @@
    "dur": 3.0,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "आईने में सिर्फ वह खुद दिख रहा था।",
    "cast": [
     {
@@ -6056,14 +5280,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -6075,32 +5311,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -6117,7 +5336,7 @@
    "scene": "room — आईने में सिर्फ वह खुद दिख रहा था।",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 74,
    "validation_status": "pending"
   },
@@ -6128,7 +5347,7 @@
    "dur": 2.7,
    "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "उसने आईने के पास जाकर देखा।",
    "cast": [
     {
@@ -6149,14 +5368,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -6168,32 +5399,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 700,
-     "y": 620
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -6210,7 +5424,7 @@
    "scene": "room — उसने आईने के पास जाकर देखा।",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 75,
    "validation_status": "pending"
   },
@@ -6219,9 +5433,9 @@
    "line": 54,
    "start": 160.9,
    "dur": 2.95,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "काँच पर उँगली से कुछ लिखा था —",
    "cast": [
     {
@@ -6235,75 +5449,38 @@
      "hairStyle": "short",
      "action": "point",
      "expression": "surprise",
-     "x": 720,
-     "faceAt": 720
+     "x": 311
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
+     "x": 640,
+     "y": 470,
+     "w": 46,
+     "h": 82,
+     "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 874,
+    "x": 454,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — काँच पर उँगली से कुछ लिखा था —",
+   "scene": "lodge_bahar — काँच पर उँगली से कुछ लिखा था —",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 76,
    "validation_status": "pending"
   },
@@ -6312,9 +5489,9 @@
    "line": 55,
    "start": 163.85,
    "dur": 1.9,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "नौ साल से",
    "cast": [
     {
@@ -6328,66 +5505,29 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 720,
-     "faceAt": 720
+     "x": 324
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
+     "x": 640,
+     "y": 470,
+     "w": 46,
+     "h": 82,
+     "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 892,
+    "x": 472,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -6398,10 +5538,10 @@
     "hi": "नौ",
     "color": "#ff8fbf"
    },
-   "scene": "room — नौ साल से",
+   "scene": "lodge_bahar — नौ साल से",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 77,
    "validation_status": "pending"
   },
@@ -6410,9 +5550,9 @@
    "line": 56,
    "start": 165.75,
    "dur": 1.3,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "उसका हाथ काँपा।",
    "cast": [
     {
@@ -6426,75 +5566,38 @@
      "hairStyle": "short",
      "action": "shiver",
      "expression": "scared",
-     "x": 720,
-     "faceAt": 720
+     "x": 277
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
+     "x": 640,
+     "y": 470,
+     "w": 46,
+     "h": 82,
+     "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 880,
+    "x": 460,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — उसका हाथ काँपा।",
+   "scene": "lodge_bahar — उसका हाथ काँपा।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 78,
    "validation_status": "pending"
   },
@@ -6503,9 +5606,9 @@
    "line": 57,
    "start": 167.05,
    "dur": 2.375,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
    "cast": [
     {
@@ -6521,77 +5624,40 @@
      "expression": "scared",
      "from_x": 720,
      "x": 720,
-     "toX": 975,
-     "walkTo": 975,
-     "faceAt": 1065
+     "toX": 640,
+     "walkTo": 640
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
+     "x": 640,
+     "y": 470,
+     "w": 46,
+     "h": 82,
      "knock": 0.0,
      "open": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 0,
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 985,
+    "x": 818,
     "y": 440,
     "z": 1.3,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
+   "scene": "lodge_bahar — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
    "emotion": "surprise",
    "camera_angle": "medium — darwaza",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 79,
    "validation_status": "pending"
   },
@@ -6600,9 +5666,9 @@
    "line": 57,
    "start": 169.425,
    "dur": 2.375,
-   "world": "room",
+   "world": "lodge_bahar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
    "cast": [
     {
@@ -6616,76 +5682,39 @@
      "hairStyle": "short",
      "action": "run",
      "expression": "surprise",
-     "x": 975,
-     "faceAt": 1065
+     "x": 640
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
+     "x": 640,
+     "y": 470,
+     "w": 46,
+     "h": 82,
      "knock": 0.0,
      "open": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 700,
-     "y": 620
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 1049,
+    "x": 714,
     "y": 440,
     "z": 2.43,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
+   "scene": "lodge_bahar — उसने दरवाज़ा खोला और सीढ़ियों की तरफ भागा।",
    "emotion": "surprise",
    "camera_angle": "medium",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 80,
    "validation_status": "pending"
   },
@@ -6694,9 +5723,9 @@
    "line": 58,
    "start": 171.8,
    "dur": 3.0,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "काउंटर पर बूढ़ा अब भी बैठा था।",
    "cast": [
     {
@@ -6708,80 +5737,30 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "walk",
+     "action": "sit",
      "expression": "surprise",
-     "from_x": 975,
-     "x": 975,
-     "toX": 700,
-     "walkTo": 700,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 0.0,
-     "open": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
-    }
-   ],
-   "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
      "x": 700,
-     "y": 620
+     "faceAt": 250
     }
    ],
+   "objects": [],
+   "animals": [],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 992,
+    "x": 546,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "room — काउंटर पर बूढ़ा अब भी बैठा था।",
+   "scene": "lodge_andar — काउंटर पर बूढ़ा अब भी बैठा था।",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 81,
    "validation_status": "pending"
   },
@@ -6790,9 +5769,9 @@
    "line": 59,
    "start": 174.8,
    "dur": 2.0,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "रजिस्टर खुला था।",
    "cast": [
     {
@@ -6806,45 +5785,28 @@
      "glasses": true,
      "action": "sit",
      "expression": "scared",
-     "x": 329
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 1.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 472,
+    "x": 528,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — रजिस्टर खुला था।",
+   "scene": "lodge_andar — रजिस्टर खुला था।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 82,
    "validation_status": "pending"
   },
@@ -6853,9 +5815,9 @@
    "line": 60,
    "start": 176.8,
    "dur": 2.1,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने हाँफते हुए कहा,",
    "cast": [
     {
@@ -6869,45 +5831,28 @@
      "hairStyle": "short",
      "action": "bend",
      "expression": "scared",
-     "x": 282
+     "x": 250,
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 460,
+    "x": 410,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — विनोद ने हाँफते हुए कहा,",
+   "scene": "lodge_andar — विनोद ने हाँफते हुए कहा,",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 83,
    "validation_status": "pending"
   },
@@ -6916,9 +5861,9 @@
    "line": 61,
    "start": 178.9,
    "dur": 1.8,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कमरे में कोई है!",
    "cast": [
     {
@@ -6969,28 +5914,53 @@
      ],
      "action": "bend",
      "expression": "scared",
-     "x": 295
+     "x": 250,
+     "faceAt": 1065
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
      "open": 0.0
     }
    ],
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -6998,16 +5968,16 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 397,
+    "x": 347,
     "y": 440,
     "z": 1.85,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — कमरे में कोई है!",
+   "scene": "room — कमरे में कोई है!",
    "emotion": "scared",
    "camera_angle": "close",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 84,
    "validation_status": "pending"
   },
@@ -7016,9 +5986,9 @@
    "line": 62,
    "start": 180.7,
    "dur": 2.35,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बूढ़े ने रजिस्टर पलटा।",
    "cast": [
     {
@@ -7030,47 +6000,33 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "walk",
      "expression": "scared",
-     "x": 308
+     "from_x": 250,
+     "x": 700,
+     "toX": 606,
+     "walkTo": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 466,
+    "x": 487,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — बूढ़े ने रजिस्टर पलटा।",
+   "scene": "lodge_andar — बूढ़े ने रजिस्टर पलटा।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 85,
    "validation_status": "pending"
   },
@@ -7079,9 +6035,9 @@
    "line": 63,
    "start": 183.05,
    "dur": 2.2,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसका चेहरा नहीं बदला।",
    "cast": [
     {
@@ -7095,45 +6051,28 @@
      "glasses": true,
      "action": "stand",
      "expression": "scared",
-     "x": 321
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "close",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 389,
+    "x": 611,
     "y": 440,
     "z": 2.01,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — उसका चेहरा नहीं बदला।",
+   "scene": "lodge_andar — उसका चेहरा नहीं बदला।",
    "emotion": "scared",
    "camera_angle": "close-up — chehra",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 86,
    "validation_status": "pending"
   },
@@ -7142,9 +6081,9 @@
    "line": 64,
    "start": 185.25,
    "dur": 2.675,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "cast": [
     {
@@ -7158,28 +6097,53 @@
      "glasses": true,
      "action": "stand",
      "expression": "scared",
-     "x": 274
+     "x": 700,
+     "faceAt": 1065
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
      "open": 0.0
     }
    ],
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7188,7 +6152,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 472,
+    "x": 872,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -7199,10 +6163,10 @@
     "hi": "नौ",
     "color": "#ff8fbf"
    },
-   "scene": "lodge_bahar — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
+   "scene": "room — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 87,
    "validation_status": "pending"
   },
@@ -7211,9 +6175,9 @@
    "line": 64,
    "start": 187.925,
    "dur": 2.675,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "cast": [
     {
@@ -7227,28 +6191,53 @@
      "glasses": true,
      "action": "stand",
      "expression": "scared",
-     "x": 287
+     "x": 700,
+     "faceAt": 1065
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
      "open": 0.0
     }
    ],
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7257,7 +6246,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 426,
+    "x": 826,
     "y": 440,
     "z": 1.42,
     "rule": "thirds",
@@ -7268,10 +6257,10 @@
     "hi": "नौ",
     "color": "#ff8fbf"
    },
-   "scene": "lodge_bahar — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
+   "scene": "room — कमरा नौ में पिछले नौ साल से कोई ठहरा नहीं।",
    "emotion": "scared",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 88,
    "validation_status": "pending"
   },
@@ -7280,9 +6269,9 @@
    "line": 65,
    "start": 190.6,
    "dur": 1.3,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "उसने कहा,",
    "cast": [
     {
@@ -7296,28 +6285,53 @@
      "glasses": true,
      "action": "stand",
      "expression": "scared",
-     "x": 300
+     "x": 700,
+     "faceAt": 1065
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
      "open": 0.0
     }
    ],
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7325,16 +6339,16 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 479,
+    "x": 879,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — उसने कहा,",
+   "scene": "room — उसने कहा,",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 89,
    "validation_status": "pending"
   },
@@ -7343,9 +6357,9 @@
    "line": 66,
    "start": 191.9,
    "dur": 2.9,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज तक नहीं खोला।",
    "cast": [
     {
@@ -7441,17 +6455,42 @@
      ],
      "action": "point",
      "expression": "scared",
-     "x": 313
+     "x": 700,
+     "faceAt": 1065
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
      "knock": 1.0,
      "open": 1.0
     }
@@ -7459,10 +6498,10 @@
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7471,16 +6510,16 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 430,
+    "x": 830,
     "y": 440,
     "z": 1.38,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज त",
+   "scene": "room — पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज त",
    "emotion": "scared",
    "camera_angle": "medium — darwaza",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 90,
    "validation_status": "pending"
   },
@@ -7489,9 +6528,9 @@
    "line": 66,
    "start": 194.8,
    "dur": 2.9,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज तक नहीं खोला।",
    "cast": [
     {
@@ -7582,17 +6621,42 @@
      ],
      "action": "point",
      "expression": "scared",
-     "x": 326
+     "x": 700,
+     "faceAt": 1065
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
      "knock": 1.0,
      "open": 1.0
     }
@@ -7600,10 +6664,10 @@
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7612,16 +6676,16 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 371,
+    "x": 771,
     "y": 440,
     "z": 2.51,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज त",
+   "scene": "room — पर हर रात कोई दरवाज़ा खटखटाता है। मैंने आज त",
    "emotion": "scared",
    "camera_angle": "medium",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 91,
    "validation_status": "pending"
   },
@@ -7630,9 +6694,9 @@
    "line": 67,
    "start": 197.7,
    "dur": 2.05,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "विनोद ने पीछे देखा।",
    "cast": [
     {
@@ -7646,28 +6710,53 @@
      "hairStyle": "short",
      "action": "point",
      "expression": "scared",
-     "x": 279
+     "x": 700,
+     "faceAt": 1065
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
+     "open": 1.0
     }
    ],
    "animals": [],
    "effects": [
     {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7675,16 +6764,16 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 472,
+    "x": 872,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — विनोद ने पीछे देखा।",
+   "scene": "room — विनोद ने पीछे देखा।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 92,
    "validation_status": "pending"
   },
@@ -7695,7 +6784,7 @@
    "dur": 2.45,
    "world": "lodge_bahar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "सीढ़ियों पर कोई नहीं था।",
    "cast": [
     {
@@ -7725,14 +6814,7 @@
     }
    ],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
@@ -7747,7 +6829,7 @@
    "scene": "lodge_bahar — सीढ़ियों पर कोई नहीं था।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 93,
    "validation_status": "pending"
   },
@@ -7756,9 +6838,9 @@
    "line": 69,
    "start": 202.2,
    "dur": 2.5,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "rain",
+   "weather": "fog",
    "desc": "बूढ़े ने चाबी वापस माँगी।",
    "cast": [
     {
@@ -7772,45 +6854,28 @@
      "glasses": true,
      "action": "stand",
      "expression": "scared",
-     "x": 305
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 479,
+    "x": 521,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — बूढ़े ने चाबी वापस माँगी।",
+   "scene": "lodge_andar — बूढ़े ने चाबी वापस माँगी।",
    "emotion": "scared",
    "camera_angle": "wide",
-   "environment": "rain",
+   "environment": "fog",
    "continuity_reference": 94,
    "validation_status": "pending"
   },
@@ -7819,9 +6884,9 @@
    "line": 70,
    "start": 204.7,
    "dur": 1.675,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "विनोद ने जेब में हाथ डाला।",
    "cast": [
     {
@@ -7835,21 +6900,11 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 318
+     "x": 250,
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -7858,16 +6913,16 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 466,
+    "x": 416,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — विनोद ने जेब में हाथ डाला।",
+   "scene": "lodge_andar — विनोद ने जेब में हाथ डाला।",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 95,
    "validation_status": "pending"
   },
@@ -7876,9 +6931,9 @@
    "line": 70,
    "start": 206.375,
    "dur": 1.675,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "विनोद ने जेब में हाथ डाला।",
    "cast": [
     {
@@ -7892,21 +6947,11 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 271
+     "x": 250,
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -7915,16 +6960,16 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 423,
+    "x": 373,
     "y": 440,
     "z": 1.46,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — विनोद ने जेब में हाथ डाला।",
+   "scene": "lodge_andar — विनोद ने जेब में हाथ डाला।",
    "emotion": "surprise",
    "camera_angle": "medium",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 96,
    "validation_status": "pending"
   },
@@ -7933,9 +6978,9 @@
    "line": 71,
    "start": 208.05,
    "dur": 1.6,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "जेब खाली थी।",
    "cast": [
     {
@@ -7949,21 +6994,11 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 284
+     "x": 250,
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -7971,16 +7006,16 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 472,
+    "x": 422,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — जेब खाली थी।",
+   "scene": "lodge_andar — जेब खाली थी।",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 97,
    "validation_status": "pending"
   },
@@ -7989,9 +7024,9 @@
    "line": 72,
    "start": 209.65,
    "dur": 2.15,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "बूढ़े ने धीरे से कहा,",
    "cast": [
     {
@@ -8005,21 +7040,11 @@
      "glasses": true,
      "action": "stand",
      "expression": "surprise",
-     "x": 297
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -8027,16 +7052,16 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 460,
+    "x": 540,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — बूढ़े ने धीरे से कहा,",
+   "scene": "lodge_andar — बूढ़े ने धीरे से कहा,",
    "emotion": "surprise",
    "camera_angle": "wide",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 98,
    "validation_status": "pending"
   },
@@ -8045,9 +7070,9 @@
    "line": 73,
    "start": 211.8,
    "dur": 2.3,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़ेगी नहीं।",
    "cast": [
     {
@@ -8133,21 +7158,11 @@
      ],
      "action": "stand",
      "expression": "surprise",
-     "x": 310
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -8156,16 +7171,16 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 397,
+    "x": 603,
     "y": 440,
     "z": 1.85,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
+   "scene": "lodge_andar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
    "emotion": "surprise",
    "camera_angle": "close",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 99,
    "validation_status": "pending"
   },
@@ -8174,9 +7189,9 @@
    "line": 73,
    "start": 214.1,
    "dur": 2.3,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़ेगी नहीं।",
    "cast": [
     {
@@ -8262,21 +7277,11 @@
      ],
      "action": "stand",
      "expression": "surprise",
-     "x": 323
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -8285,16 +7290,16 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 430,
+    "x": 570,
     "y": 440,
     "z": 1.38,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
+   "scene": "lodge_andar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
    "emotion": "surprise",
    "camera_angle": "medium",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 100,
    "validation_status": "pending"
   },
@@ -8303,9 +7308,9 @@
    "line": 74,
    "start": 216.4,
    "dur": 2.45,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
-   "weather": "clear",
+   "weather": "rain",
    "desc": "बाहर बारिश रुक गई थी।",
    "cast": [
     {
@@ -8319,21 +7324,11 @@
      "glasses": true,
      "action": "stand",
      "expression": "surprise",
-     "x": 276
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -8341,16 +7336,16 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 454,
+    "x": 546,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — बाहर बारिश रुक गई थी।",
+   "scene": "lodge_andar — बाहर बारिश रुक गई थी।",
    "emotion": "surprise",
    "camera_angle": "wide — bahar baarish",
-   "environment": "clear",
+   "environment": "rain",
    "continuity_reference": 101,
    "validation_status": "pending"
   },
@@ -8359,9 +7354,9 @@
    "line": 75,
    "start": 218.85,
    "dur": 2.2067,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
    "cast": [
     {
@@ -8373,21 +7368,49 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "walk",
      "expression": "surprise",
-     "x": 289
+     "from_x": 700,
+     "x": 700,
+     "toX": 366,
+     "walkTo": 300,
+     "faceAt": 250
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
+     "open": 1.0
     }
    ],
    "animals": [],
@@ -8396,6 +7419,12 @@
      "type": "smoke",
      "x": 600,
      "y": 620
+    },
+    {
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -8404,21 +7433,21 @@
    "subof": 3,
    "motion": "slow",
    "zoom": {
-    "x": 434,
+    "x": 399,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
    "caption": {
     "text": "कमरा नंबर नौ",
     "hi": "नौ",
     "color": "#ff8fbf"
    },
-   "scene": "lodge_bahar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
+   "scene": "room — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
    "camera_angle": "medium — khidki",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 102,
    "validation_status": "pending"
   },
@@ -8427,9 +7456,9 @@
    "line": 75,
    "start": 221.0567,
    "dur": 2.2067,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
    "cast": [
     {
@@ -8441,21 +7470,49 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "walk",
      "expression": "surprise",
-     "x": 302
+     "from_x": 366,
+     "x": 366,
+     "toX": 300,
+     "walkTo": 300,
+     "faceAt": 250
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
+     "open": 1.0
     }
    ],
    "animals": [],
@@ -8464,6 +7521,12 @@
      "type": "smoke",
      "x": 600,
      "y": 620
+    },
+    {
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -8472,21 +7535,21 @@
    "subof": 3,
    "motion": "drift",
    "zoom": {
-    "x": 373,
+    "x": 260,
     "y": 440,
     "z": 2.47,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
    "caption": {
     "text": "कमरा नंबर नौ",
     "hi": "नौ",
     "color": "#ff8fbf"
    },
-   "scene": "lodge_bahar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
+   "scene": "room — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
    "camera_angle": "medium",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 103,
    "validation_status": "pending"
   },
@@ -8495,9 +7558,9 @@
    "line": 75,
    "start": 223.2633,
    "dur": 2.2067,
-   "world": "lodge_bahar",
+   "world": "room",
    "time": "night",
-   "weather": "clear",
+   "weather": "fog",
    "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
    "cast": [
     {
@@ -8511,19 +7574,44 @@
      "glasses": true,
      "action": "stand",
      "expression": "surprise",
-     "x": 315
+     "x": 300,
+     "faceAt": 250
     }
    ],
    "objects": [
     {
      "kind": "prop",
+     "preset": "frame",
+     "x": 140,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "mirror",
+     "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
+     "y": 600
+    },
+    {
+     "kind": "prop",
      "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
+     "x": 1065,
+     "y": 462,
+     "w": 170,
+     "h": 312,
+     "knock": 1.0,
+     "open": 1.0
     }
    ],
    "animals": [],
@@ -8532,6 +7620,12 @@
      "type": "smoke",
      "x": 600,
      "y": 620
+    },
+    {
+     "type": "diyas",
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -8540,21 +7634,21 @@
    "subof": 3,
    "motion": "settle",
    "zoom": {
-    "x": 479,
+    "x": 121,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
    "caption": {
     "text": "कमरा नंबर नौ",
     "hi": "नौ",
     "color": "#ff8fbf"
    },
-   "scene": "lodge_bahar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
+   "scene": "room — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
    "camera_angle": "close-up — chehra",
-   "environment": "clear",
+   "environment": "fog",
    "continuity_reference": 104,
    "validation_status": "pending"
   }
