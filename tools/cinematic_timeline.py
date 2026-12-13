@@ -121,6 +121,7 @@ def main(src, out):
     cur_face = None      # kis taraf munh hai — yaad rehta hai
     place_props = {}     # jagah -> wahan ki cheezein (ek baar aayi to rehti hain)
     prev_z = None        # pichhle shot ka zoom — do shot kabhi same na hon
+    pending = None       # pahuncha nahi — agle shot me chalna baaki hai
     for i, sh in enumerate(d["shots"]):
         text = sh.get("desc", "")
         act = pick(text, ACT, None)
@@ -156,6 +157,9 @@ def main(src, out):
 
         # STAGING — kirdaar ko sahi jagah bhejo
         tx = stage_x(text)
+        # pichhle shot me pahuncha nahi? to pehle wahan chalo
+        if pending is not None and tx is None and sh.get("world") == "room":
+            tx = pending
         if tx is not None and sh.get("world") == "room":
             for c in sh.get("cast", []):
                 prev_x = cur_x
@@ -164,10 +168,24 @@ def main(src, out):
                     c["action"] = "walk"
                     c["from_x"] = prev_x
                     c["x"] = prev_x          # chalo wahan se
+                    # PHYSICS: itne waqt me kitna chal sakta hai
+                    # speed = step_speed_from_height(height) m/s, ppm = ~135 px/m
+                    h = c.get("heightM", 1.65)
+                    spd_ms = 1.1 + 0.22 * (h - 1.55)
+                    px_per_s = spd_ms * 135.0
+                    reach = px_per_s * float(sh.get("dur", 2.0))
+                    delta = tx - prev_x
+                    step = max(-reach, min(reach, delta))
+                    c["toX"] = round(prev_x + step)
                     c["walkTo"] = tx
+                    # bacha hua raasta agle shot me
+                    cur_x = round(prev_x + step)
+                    # pahuncha ya nahi
+                    pending = tx if abs(cur_x - tx) > 20 else None
                 else:
                     c["x"] = tx
-                cur_x = tx
+                    cur_x = tx
+                    pending = None
 
         # DASTAK — darwaza object + us waqt hilna
         # (darwaze ke paas gaya ho to bhi darwaza dikhna chahiye)
@@ -200,8 +218,9 @@ def main(src, out):
         # cur_x ko hamesha update karo (chahe staging word na ho)
         if sh.get("cast"):
             c0 = sh["cast"][0]
-            if c0.get("walkTo") is not None:
-                cur_x = c0["walkTo"]
+            # toX = is shot ke ANT me kahan pahuncha (walkTo target nahi)
+            if c0.get("toX") is not None:
+                cur_x = c0["toX"]
             elif c0.get("x") is not None:
                 cur_x = c0["x"]
 

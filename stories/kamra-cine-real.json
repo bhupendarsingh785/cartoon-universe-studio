@@ -2885,6 +2885,7 @@
      "expression": "scared",
      "from_x": 300,
      "x": 300,
+     "toX": 520,
      "walkTo": 520,
      "faceAt": 520
     }
@@ -3623,6 +3624,7 @@
      "expression": "scared",
      "from_x": 520,
      "x": 520,
+     "toX": 815,
      "walkTo": 975,
      "faceAt": 1065
     }
@@ -3711,9 +3713,12 @@
      "bottom": "#2d3748",
      "skin": "#b07a52",
      "hairStyle": "short",
-     "action": "point",
+     "action": "walk",
      "expression": "scared",
-     "x": 975,
+     "from_x": 815,
+     "x": 815,
+     "toX": 975,
+     "walkTo": 975,
      "faceAt": 1065
     }
    ],
@@ -5635,6 +5640,7 @@
      "expression": "surprise",
      "from_x": 975,
      "x": 975,
+     "toX": 657,
      "walkTo": 520,
      "faceAt": 1065
     }
@@ -5725,8 +5731,9 @@
      "hairStyle": "short",
      "action": "walk",
      "expression": "surprise",
-     "from_x": 520,
-     "x": 520,
+     "from_x": 657,
+     "x": 657,
+     "toX": 720,
      "walkTo": 720,
      "faceAt": 720
     }
@@ -6179,6 +6186,7 @@
      "expression": "scared",
      "from_x": 720,
      "x": 720,
+     "toX": 975,
      "walkTo": 975,
      "faceAt": 1065
     }
@@ -6363,6 +6371,7 @@
      "expression": "surprise",
      "from_x": 975,
      "x": 975,
+     "toX": 700,
      "walkTo": 700,
      "faceAt": 1065
     }
