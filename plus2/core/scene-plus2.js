@@ -730,9 +730,10 @@ export function drawSceneFramePlus2(ctx, S, t) {
     };
 
     // ek line ka width nikaalo (highlight ke saath)
+    const SP = () => { ctx.font = `bold ${fs}px ${HF}`; return ctx.measureText(" ").width; };
     const measure = (arr) => {
       let wsum = 0;
-      for (const wd of arr) { ctx.font = `bold ${fs}px ${HF}`; wsum += ctx.measureText(wd + " ").width; }
+      for (const wd of arr) { ctx.font = `bold ${fs}px ${HF}`; wsum += ctx.measureText(wd).width + SP(); }
       return wsum;
     };
 
@@ -750,12 +751,12 @@ export function drawSceneFramePlus2(ctx, S, t) {
     if (rows.length > 1) y = HGT * 0.065;
 
     for (const r of rows) {
-      const total = measure(r) - ctx.measureText(" ").width;
+      const total = measure(r) - SP();
       let x = W / 2 - total / 2;
       for (const wd of r) {
         const isHi = hi && wd.replace(/[^\w\u0900-\u097F]/g, "") === hi.replace(/[^\w\u0900-\u097F]/g, "");
         ctx.font = `bold ${fs}px ${HF}`;
-        const ww = ctx.measureText(wd + " ").width;
+        const ww = ctx.measureText(wd).width + SP();
         // glow — reference me har text chamakta hai
         ctx.shadowColor = isHi ? accent : "rgba(255,255,255,0.55)";
         ctx.shadowBlur = fs * (isHi ? 0.75 : 0.40);
