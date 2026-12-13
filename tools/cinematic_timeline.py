@@ -119,6 +119,7 @@ def main(src, out):
     cam_used = {}
     cur_x = 300          # kirdaar abhi kahan hai (shot se shot track)
     cur_face = None      # kis taraf munh hai — yaad rehta hai
+    place_props = {}     # jagah -> wahan ki cheezein (ek baar aayi to rehti hain)
     for i, sh in enumerate(d["shots"]):
         text = sh.get("desc", "")
         act = pick(text, ACT, None)
@@ -202,6 +203,38 @@ def main(src, out):
                 cur_x = c0["walkTo"]
             elif c0.get("x") is not None:
                 cur_x = c0["x"]
+
+        # PROP CONTINUITY — ek jagah ki cheezein wahan rehti hain
+        # (Arjun: "kamre mein jo chijen dikh rahi hain vah dusre frame mein bhi honi chahiye")
+        w = sh.get("world", "")
+        keep = place_props.setdefault(w, {})
+        for o in sh.get("objects", []):
+            k = (o.get("kind"), o.get("preset"))
+            keep[k] = dict(o)                 # naya ya update
+        # door sirf tab jab us shot me dastak/paas ho (warna har shot me darwaza na dikhe)
+        out_objs = []
+        for k, o in keep.items():
+            if k == ("prop", "door") and sh.get("world") != "room":
+                continue
+            out_objs.append(dict(o))
+        # is shot ke apne naye objects ko age rakho
+        for o in sh.get("objects", []):
+            if not any((p2.get("kind"), p2.get("preset")) == (o.get("kind"), o.get("preset")) for p2 in out_objs):
+                out_objs.append(dict(o))
+        sh["objects"] = out_objs
+
+        # VFX — khud, bina kahe (jagah + mausam + waqt se)
+        # Arjun: "VFX tools bhi hai, tum kisi ka use nahi kar rahe"
+        fx = {e.get("type") for e in sh.get("effects", []) if isinstance(e, dict)}
+        w2, wx, tm = sh.get("world", ""), sh.get("weather", ""), sh.get("time", "")
+        if w2 == "room" and tm == "night" and "diyas" not in fx:
+            # kamre me jalta diya — roshni ka srot
+            sh.setdefault("effects", []).append({"type": "diyas", "x": 700, "y": 620})
+        if w2 == "lodge_bahar" and wx == "rain" and "splash" not in fx:
+            # geele raste par barish ki chhitnein
+            sh.setdefault("effects", []).append({"type": "splash", "x": 500, "y": 700, "size": 0.6})
+        if w2 == "lodge_bahar" and "dust" not in fx and any(k in text for k in ("पुराना", "टूटा", "खंडहर", "जला")):
+            sh.setdefault("effects", []).append({"type": "dust", "x": 900, "y": 660, "size": 0.5})
 
         # MODULE 4 — har shot me kuch badle. Room ke frames bilkul same the (47/107).
         # camera_angle se base zoom + shot id se halka farak -> do shot kabhi same nahi

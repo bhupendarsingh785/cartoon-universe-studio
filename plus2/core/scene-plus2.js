@@ -250,7 +250,12 @@ function visemeAt(cues, t) {
 }
 
 export function buildScenePlus2(shot) {
-  const seed = (shot.seed ?? 0) + hashStr(`${shot.id ?? ""}${shot.world}`);
+  // SEED — JAGAH se, shot se nahi.
+  // Pehle shot.id seed me tha -> har shot me poora kamra/gaon dobara banta tha
+  // (Arjun: "kamre mein jo chijen dikh rahi hain vah dusre frame mein bhi honi chahiye")
+  // Ek hi jagah = ek hi layout. Sirf camera/disha badalne se drishya badalta hai.
+  const locKey = `${shot.world || ""}|${shot.place || shot.set || ""}`;
+  const seed = (shot.seed ?? 0) + hashStr(locKey);
   const r = rng(seed);
   let wname = shot.world, wtime = shot.time;
   const legacyObjs = !shot.cast && Array.isArray(shot.objects);

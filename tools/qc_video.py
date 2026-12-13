@@ -105,7 +105,32 @@ def main(video, shots_json, audio, fps=24):
                     off.append(s2["id"])
     t("Zoom on Character", not off, f"shot {off[:3]} me kirdaar frame ke bahar")
 
-    # 13 Audio completeness
+    # 13 Jagah consistency — ek jagah ki cheezein har shot me wahi rahein
+    from collections import defaultdict
+    props_by_world = defaultdict(set)
+    worlds_seen = defaultdict(set)
+    for s2 in shots:
+        w = s2.get("world")
+        for o in s2.get("objects", []):
+            if o.get("kind") == "prop":
+                props_by_world[w].add(o.get("preset"))
+        worlds_seen[w].add(s2["id"])
+    drift = []
+    for s2 in shots:
+        w = s2.get("world")
+        have = {o.get("preset") for o in s2.get("objects", []) if o.get("kind") == "prop"}
+        # jo cheez baad me aayi woh pehle nahi hogi — sirf "gayab hona" galat hai
+        if s2["id"] > min(worlds_seen[w]):
+            later = set()
+            for s3 in shots:
+                if s3.get("world") == w and s3["id"] <= s2["id"]:
+                    later |= {o.get("preset") for o in s3.get("objects", []) if o.get("kind") == "prop"}
+            gone = later - have
+            if gone and not (gone == {"door"}):
+                drift.append((s2["id"], sorted(gone)))
+    t("Location Consistency", not drift, f"shot {drift[:2]} me cheezein gayab")
+
+    # 14 Audio completeness
     t("Audio Completeness", abs(exp - ad) <= 1.0, f"shots {exp:.2f}s vs audio {ad:.2f}s")
 
     print(f"=== QC: {Path(video).name} ===")
