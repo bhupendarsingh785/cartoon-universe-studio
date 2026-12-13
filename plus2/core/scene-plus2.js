@@ -709,11 +709,11 @@ export function drawSceneFramePlus2(ctx, S, t) {
   }
   // 3. FOG LAYER — door ke plane alag dikhein (depth)
   if (S.night && !indoor) {
-    const f = ctx.createLinearGradient(0, HOR - 60, 0, HOR + 120);
+    const HORIZ = 455; const f = ctx.createLinearGradient(0, HORIZ - 60, 0, HORIZ + 120);
     f.addColorStop(0, "rgba(120,140,180,0.00)");
     f.addColorStop(0.5, "rgba(120,140,180,0.14)");
     f.addColorStop(1, "rgba(120,140,180,0.00)");
-    ctx.fillStyle = f; ctx.fillRect(0, HOR - 60, W, 180);
+    ctx.fillStyle = f; ctx.fillRect(0, HORIZ - 60, W, 180);
   }
   // --- roshni ---
   const overcast = (S.weather && S.weather.cloud > 0.45 && S.time === "day") || S.world === "gufa_andar";
