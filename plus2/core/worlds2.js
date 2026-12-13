@@ -408,14 +408,23 @@ export function rows2(name, span, time, R) {
       break;
     case "colony": {
       // kai chhote ghar, ped, khambhe, kuaan
-      fill(470, 330, (x) => add("building2", pick(["chawl", "shop_row", "kirana", "ruined_house", "lodge"]), x, 470,
+      // mandir ek — colony ka beech
+      add("building2", "mandir", 780, 470, { scale: 0.40 });
+      // school ek
+      add("building2", "school2", 320, 470, { scale: 0.34 });
+      // baaki ghar + dukaanein
+      fill(470, 330, (x) => add("building2", pick(["chawl", "shop_row", "kirana", "dhaba", "thana", "post_office"]), x, 470,
                                 { scale: 0.42 + R() * 0.10 }));
+      // bazaar ki chhoti chhatri wali dukaanein
+      fill(500, 260, (x) => add("building2", "stall", x, 500, { scale: 0.85 }));
       fill(492, 420, (x) => add("plant", pick(["neem", "mango", "tree_small", "bush"]), x, 492,
                                 { scale: 0.34 + R() * 0.16 }));
       fill(505, 620, (x) => add("pole", "pole", x, 505, {}));
       fill(540, 900, (x) => add("plant", pick(["grass", "flower", "bush", "rock"]), x, 542, { scale: 0.7 }));
       fill(700, 460, (x) => add("plant", pick(["grass", "flower", "rock"]), x, 706, { scale: 0.9 }));
       if (R() < 0.5) add("prop", "well", 300 + R() * 600, 500, {});
+      // gaadiyan — scooter, car, cycle
+      fill(640, 900, (x) => add("vehicle", pick(["scooter", "car", "car", "scooter"]), x, 640, { flip: R() < 0.5 }));
       break;
     }
     case "lodge_bahar": case "purani_sadak": {

@@ -13,6 +13,8 @@ export const BUILD2 = {
   // --- jala/khandar makaan (kahani ke liye) ---
   // purana lodge — 2 manzil, toota board, ek jalti khidki (focal point)
   lodge: { w: 13, h: 9.5 },
+  mandir: { w: 8, h: 12 },        // shikhara, dhwaja, ghanti
+  stall:  { w: 3.2, h: 2.6 },     // bazaar ki chhoti dukaan
   ruined_house: { w: 9, h: 5.5, ruined: true },
   burnt_house:  { w: 8, h: 5, ruined: true, burnt: true },
 };
@@ -121,6 +123,49 @@ export function drawBuilding2(ctx, k, x, y, ppm, o = {}, lights = null) {
       door(-w * 0.12, w * 0.16, h * 0.42, "#5a3420"); win(w * 0.12, -h * 0.45, w * 0.14, h * 0.16, 1);
       // aangan ki deewar pe chitrakari
       ctx.strokeStyle = "#f6efe2"; ctx.lineWidth = Math.max(1, ow * 0.6); for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.arc(-w * 0.4 + i * w * 0.14, -h * 0.08, w * 0.025, 0, Math.PI * 2); ctx.stroke(); }
+      break;
+    }
+    case "mandir": {
+      // shikhara (tirchha pyramid), kalash, dhwaja, darwaza, ghanti
+      const wall = "#d9c9a8", wall2 = "#c4b090", trim = "#8a6a3a", gold = "#d9a441";
+      rect(ctx, -w / 2, -h * 0.55, w, h * 0.55, wall, ow);              // mandir ka base
+      // shikhara — tirchhi chhat
+      poly(ctx, [[-w * 0.40, -h * 0.55], [0, -h * 0.98], [w * 0.40, -h * 0.55]], wall2, ow);
+      // sीढ़ीनुमा kinare
+      for (let i = 1; i <= 4; i++) {
+        const t = i / 5, y = -h * 0.55 - (h * 0.43) * t, halfW = w * 0.40 * (1 - t);
+        ctx.beginPath(); ctx.moveTo(-halfW, y); ctx.lineTo(halfW, y);
+        ctx.strokeStyle = trim; ctx.lineWidth = Math.max(1, ow * 0.6); ctx.stroke();
+      }
+      // kalash
+      ell(ctx, 0, -h * 1.00, w * 0.05, h * 0.035); paint(ctx, gold, ow * 0.6);
+      // dhwaja
+      ctx.strokeStyle = trim; ctx.lineWidth = Math.max(1, ow * 0.5);
+      ctx.beginPath(); ctx.moveTo(0, -h * 1.02); ctx.lineTo(0, -h * 1.16); ctx.stroke();
+      poly(ctx, [[0, -h * 1.16], [w * 0.16, -h * 1.12], [0, -h * 1.07]], "#c8402a", ow * 0.4);
+      // darwaza (mehrab)
+      ctx.beginPath(); ctx.moveTo(-w * 0.10, 0); ctx.lineTo(-w * 0.10, -h * 0.22);
+      ctx.arc(0, -h * 0.22, w * 0.10, Math.PI, 0); ctx.lineTo(w * 0.10, 0); ctx.closePath();
+      paint(ctx, "#6a4423", ow);
+      // ghanti
+      ell(ctx, 0, -h * 0.40, w * 0.045, h * 0.045); paint(ctx, gold, ow * 0.5);
+      // chabutra
+      rect(ctx, -w * 0.58, -h * 0.04, w * 1.16, h * 0.04, wall2, ow * 0.8);
+      break;
+    }
+    case "stall": {
+      // bazaar ki chhoti dukaan — chhatri, saamaan, dukaandaar ki jagah
+      rect(ctx, -w / 2, -h * 0.75, w, h * 0.75, "#b8a684", ow);        // peeche ki deewar
+      // chhatri (tirchhi)
+      poly(ctx, [[-w * 0.58, -h * 0.75], [0, -h * 1.02], [w * 0.58, -h * 0.75]], "#8a5a34", ow);
+      // saamaan — rangeen dibbe
+      const cols = ["#c8402a", "#3a7ac8", "#d9a441", "#4a9a4a", "#a04a9a"];
+      for (let i = 0; i < 5; i++) {
+        rect(ctx, -w * 0.40 + i * w * 0.17, -h * 0.34, w * 0.14, h * 0.16, cols[i], ow * 0.5);
+        rect(ctx, -w * 0.40 + i * w * 0.17, -h * 0.16, w * 0.14, h * 0.12, cols[(i + 2) % 5], ow * 0.5);
+      }
+      // counter
+      rect(ctx, -w * 0.52, -h * 0.10, w * 1.04, h * 0.10, "#6a4a2a", ow * 0.7);
       break;
     }
     case "lodge": {
@@ -237,6 +282,49 @@ export function drawBuilding2(ctx, k, x, y, ppm, o = {}, lights = null) {
       door(-w * 0.12, w * 0.16, h * 0.42, "#5a3420"); win(w * 0.12, -h * 0.45, w * 0.14, h * 0.16, 1);
       // aangan ki deewar pe chitrakari
       ctx.strokeStyle = "#f6efe2"; ctx.lineWidth = Math.max(1, ow * 0.6); for (let i = 0; i < 6; i++) { ctx.beginPath(); ctx.arc(-w * 0.4 + i * w * 0.14, -h * 0.08, w * 0.025, 0, Math.PI * 2); ctx.stroke(); }
+      break;
+    }
+    case "mandir": {
+      // shikhara (tirchha pyramid), kalash, dhwaja, darwaza, ghanti
+      const wall = "#d9c9a8", wall2 = "#c4b090", trim = "#8a6a3a", gold = "#d9a441";
+      rect(ctx, -w / 2, -h * 0.55, w, h * 0.55, wall, ow);              // mandir ka base
+      // shikhara — tirchhi chhat
+      poly(ctx, [[-w * 0.40, -h * 0.55], [0, -h * 0.98], [w * 0.40, -h * 0.55]], wall2, ow);
+      // sीढ़ीनुमा kinare
+      for (let i = 1; i <= 4; i++) {
+        const t = i / 5, y = -h * 0.55 - (h * 0.43) * t, halfW = w * 0.40 * (1 - t);
+        ctx.beginPath(); ctx.moveTo(-halfW, y); ctx.lineTo(halfW, y);
+        ctx.strokeStyle = trim; ctx.lineWidth = Math.max(1, ow * 0.6); ctx.stroke();
+      }
+      // kalash
+      ellipse(ctx, 0, -h * 1.00, w * 0.05, h * 0.035); paint(ctx, gold, ow * 0.6);
+      // dhwaja
+      ctx.strokeStyle = trim; ctx.lineWidth = Math.max(1, ow * 0.5);
+      ctx.beginPath(); ctx.moveTo(0, -h * 1.02); ctx.lineTo(0, -h * 1.16); ctx.stroke();
+      poly(ctx, [[0, -h * 1.16], [w * 0.16, -h * 1.12], [0, -h * 1.07]], "#c8402a", ow * 0.4);
+      // darwaza (mehrab)
+      ctx.beginPath(); ctx.moveTo(-w * 0.10, 0); ctx.lineTo(-w * 0.10, -h * 0.22);
+      ctx.arc(0, -h * 0.22, w * 0.10, Math.PI, 0); ctx.lineTo(w * 0.10, 0); ctx.closePath();
+      paint(ctx, "#6a4423", ow);
+      // ghanti
+      ellipse(ctx, 0, -h * 0.40, w * 0.045, h * 0.045); paint(ctx, gold, ow * 0.5);
+      // chabutra
+      rect(ctx, -w * 0.58, -h * 0.04, w * 1.16, h * 0.04, wall2, ow * 0.8);
+      break;
+    }
+    case "stall": {
+      // bazaar ki chhoti dukaan — chhatri, saamaan, dukaandaar ki jagah
+      rect(ctx, -w / 2, -h * 0.75, w, h * 0.75, "#b8a684", ow);        // peeche ki deewar
+      // chhatri (tirchhi)
+      poly(ctx, [[-w * 0.58, -h * 0.75], [0, -h * 1.02], [w * 0.58, -h * 0.75]], "#8a5a34", ow);
+      // saamaan — rangeen dibbe
+      const cols = ["#c8402a", "#3a7ac8", "#d9a441", "#4a9a4a", "#a04a9a"];
+      for (let i = 0; i < 5; i++) {
+        rect(ctx, -w * 0.40 + i * w * 0.17, -h * 0.34, w * 0.14, h * 0.16, cols[i], ow * 0.5);
+        rect(ctx, -w * 0.40 + i * w * 0.17, -h * 0.16, w * 0.14, h * 0.12, cols[(i + 2) % 5], ow * 0.5);
+      }
+      // counter
+      rect(ctx, -w * 0.52, -h * 0.10, w * 1.04, h * 0.10, "#6a4a2a", ow * 0.7);
       break;
     }
     case "lodge": {
