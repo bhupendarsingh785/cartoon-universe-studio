@@ -716,6 +716,17 @@ export function drawSceneFramePlus2(ctx, S, t) {
     g.addColorStop(1, `rgba(0,0,0,${edge})`);
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, HGT);
   }
+  // 1b. SHADOW LIFT — raat me kaale hisse bilkul band na hon (grading ka basic)
+  // Reference images me andhera hai par detail dikhti hai. Mere render me sab murky tha.
+  if (S.night) {
+    ctx.globalCompositeOperation = "lighter";
+    ctx.fillStyle = indoor ? "rgba(26,22,34,1)" : "rgba(18,24,40,1)";
+    ctx.globalAlpha = 0.22;
+    ctx.fillRect(0, 0, W, HGT);
+    ctx.globalAlpha = 1;
+    ctx.globalCompositeOperation = "source-over";
+  }
+
   // 2. WARM vs COLD — raat me neela, roshni me garam (reference ka core)
   if (S.night) {
     ctx.globalCompositeOperation = "soft-light";
