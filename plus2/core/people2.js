@@ -243,7 +243,7 @@ function drawTorsoSide(ctx, P, D, hip, sh, ow, lean, tlen) {
   ctx.quadraticCurveTo(w * 0.55, sy - w * 0.05, w * 0.55, sy + w * 0.4);
   ctx.quadraticCurveTo(w * (P.gender === "f" ? 0.62 : 0.52), sy * 0.55, w * 0.5, bottomY);
   ctx.closePath();
-  paint(ctx, topCol, ow);
+  paint(ctx, bodyGrad(ctx, topCol, -w * 0.55, sy, w * 0.55, bottomY), ow);
   if (P.outfit === "saree") { rrect(ctx, -w * 0.48, bottomY - 1, w * 0.96, D.L * 0.13, 2); paint(ctx, P.skin, 0); }
   if (P.outfit === "shirt_pants" || P.outfit === "school_m" || P.outfit === "school_f") {
     ctx.strokeStyle = shade(topCol, -0.3); ctx.lineWidth = Math.max(1, ow * 0.6);
@@ -279,7 +279,8 @@ function drawHeadSide(ctx, P, D, c, ow, st, fem) {
   if (style === "bun") { ellipse(ctx, hx - r * 0.95, hy - r * 0.05, r * 0.38, r * 0.36); paint(ctx, hc, ow); }
   // naak (pehle, taaki sir ki outline uspar na dikhe)
   ellipse(ctx, hx + r * 0.97, hy + r * 0.12, r * 0.17, r * 0.15); paint(ctx, P.skin, ow);
-  ellipse(ctx, hx, hy, r, r * 1.02); paint(ctx, P.skin, ow);
+  ellipse(ctx, hx, hy, r, r * 1.02);
+  paint(ctx, bodyGrad(ctx, P.skin, hx - r, hy - r * 0.6, hx + r, hy + r * 0.6, 0.14, -0.20), ow);
   ellipse(ctx, hx + r * 0.9, hy + r * 0.12, r * 0.15, r * 0.12); ctx.fillStyle = P.skin; ctx.fill();
   // naak ki parchhai — warna naak dikhti hi nahi
   ctx.beginPath();
@@ -425,7 +426,7 @@ function drawFront(ctx, P, B, H, ow, st, fem) {
   ctx.lineTo(hipX + D.hw * 0.5, botY);
   ctx.lineTo(hipX - D.hw * 0.5, botY);
   ctx.closePath();
-  paint(ctx, topCol, ow);
+  paint(ctx, bodyGrad(ctx, topCol, hipX - D.hw * 0.5, topY, hipX + D.hw * 0.5, botY), ow);
   // gale ka V
   ctx.beginPath(); ctx.moveTo(hipX - sw * 0.14, shY - sw * 0.07); ctx.lineTo(hipX, shY + sw * 0.2); ctx.lineTo(hipX + sw * 0.14, shY - sw * 0.07); ctx.closePath();
   paint(ctx, P.skin, ow * 0.7);
@@ -460,7 +461,8 @@ function drawHeadFront(ctx, P, D, c, ow, st, fem, talking) {
   if (style === "bun") { ellipse(ctx, hx, hy - r * 1.05, r * 0.42, r * 0.34); paint(ctx, hc, ow); }
   if (style === "pigtails") for (const s of [-1, 1]) { ellipse(ctx, hx + s * r * 1.15, hy + r * 0.2, r * 0.25, r * 0.5); paint(ctx, hc, ow); }
   for (const s of [-1, 1]) { ellipse(ctx, hx + s * r * 0.98, hy + r * 0.1, r * 0.17, r * 0.22); paint(ctx, shade(P.skin, -0.05), ow * 0.8); }
-  ellipse(ctx, hx, hy, r, r * 1.04); paint(ctx, P.skin, ow);
+  ellipse(ctx, hx, hy, r, r * 1.04);
+  paint(ctx, bodyGrad(ctx, P.skin, hx - r, hy - r * 0.6, hx + r, hy + r * 0.6, 0.14, -0.20), ow);
   if (P.beard) { ctx.beginPath(); ctx.arc(hx, hy, r * 1.0, Math.PI * 0.05, Math.PI * 0.95); ctx.quadraticCurveTo(hx, hy + r * 0.55, hx + r, hy + r * 0.1); ctx.closePath(); paint(ctx, hc, ow * 0.8); }
   if (P.turban) {
     ctx.beginPath(); ctx.arc(hx, hy - r * 0.15, r * 1.15, Math.PI * 1.0, Math.PI * 2.0); ctx.quadraticCurveTo(hx, hy - r * 0.25, hx - r * 1.15, hy - r * 0.15); ctx.closePath(); paint(ctx, P.turban, ow);
@@ -722,6 +724,15 @@ const POSTURE = {
   neutral: { lean: 0, crouch: 0, tilt: 0, armOut: 0, shoulder: 0 },
 };
 
+// GRADIENT — flat fill ki jagah roshni se andhere tak (yahi 3D ka asli farak hai)
+function bodyGrad(ctx, col, x0, y0, x1, y1, light = 0.16, dark = -0.22) {
+  const g = ctx.createLinearGradient(x0, y0, x1, y1);
+  g.addColorStop(0, shade(col, light));
+  g.addColorStop(0.55, col);
+  g.addColorStop(1, shade(col, dark));
+  return g;
+}
+
 export function drawRig(ctx, P, x, y, H, R, st = {}) {
   // bhav ka posture lagao (chehra pehle se lag raha hai)
   const po = POSTURE[st.expression || "neutral"];
@@ -777,7 +788,8 @@ export function drawRig(ctx, P, x, y, H, R, st = {}) {
             shoulder[1] + (el[1] - shoulder[1]) * 0.10,
             D.armW * 0.62, D.armW * 0.62);
     paint(ctx, ls ? sleeve : sk, ow * 0.7);
-    limb(ctx, [shoulder, el], D.armW, ls ? sleeve : sk, ow);
+    const armCol = ls ? sleeve : sk;
+    limb(ctx, [shoulder, el], D.armW, bodyGrad(ctx, armCol, shoulder[0] - D.armW, shoulder[1], shoulder[0] + D.armW, el[1]), ow);
     limb(ctx, [el, hd], D.armW * 0.9, ls ? sleeve : sk, ow);
     if (!ls) limb(ctx, [shoulder, lerpP(shoulder, el, 0.55)], D.armW * 1.25, sleeve, ow);
     ellipse(ctx, hd[0], hd[1], D.hand, D.hand); paint(ctx, sk, ow);
