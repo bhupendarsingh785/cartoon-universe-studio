@@ -148,18 +148,6 @@ export function drawBack2(ctx, name, time, camX, t, seed) {
         ctx.restore();
       }
       break;
-    case "colony": {
-      // kai chhote ghar, ped, khambhe, kuaan
-      fill(470, 330, (x) => add("building2", pick(["chawl", "shop_row", "kirana", "ruined_house", "lodge"]), x, 470,
-                                { scale: 0.42 + R() * 0.10 }));
-      fill(492, 420, (x) => add("plant", pick(["neem", "mango", "tree_small", "bush"]), x, 492,
-                                { scale: 0.34 + R() * 0.16 }));
-      fill(505, 620, (x) => add("pole", "pole", x, 505, {}));
-      fill(540, 900, (x) => add("plant", pick(["grass", "flower", "bush", "rock"]), x, 542, { scale: 0.7 }));
-      fill(700, 460, (x) => add("plant", pick(["grass", "flower", "rock"]), x, 706, { scale: 0.9 }));
-      if (R() < 0.5) add("prop", "well", 300 + R() * 600, 500, {});
-      break;
-    }
     case "lodge_bahar": case "purani_sadak": {
       // AKELA GHAR — Arjun: "aaspaas koi market nahi, koi colony nahi, akela ghar hai"
       // Isliye: koi skyline nahi, koi padosi imarat nahi. Sirf khamosh raat, dhundh, aur zameen.
@@ -257,26 +245,6 @@ export function drawGround2(ctx, name, time, camX, t, seed) {
     }
     case "shehar2": band(HOR, 505, "#c9ccd2"); band(503, 512, "#8d9099"); band(512, 605, "#55585f"); { ctx.fillStyle = dk("#f2f2f2", time); const o = off(558) % 120; for (let x = -o - 120; x < W + 120; x += 120) ctx.fillRect(x, 556, 60, 5); } band(605, 616, "#8d9099"); band(616, HG, "#bfc3c9"); { ctx.strokeStyle = dk("#a9adb4", time); ctx.lineWidth = 1.5; const o = off(668) % 90; for (let x = -o - 90; x < W + 90; x += 90) { ctx.beginPath(); ctx.moveTo(x, 616); ctx.lineTo(x - 18, HG); ctx.stroke(); } } break;
     case "gaon2": band(HOR, HG, "#8cc463"); path(585, 685, "#cfa874"); pebbles(590, 682, 50, "#b08a58"); tufts(HOR + 5, 580, 90, "#5f9e44"); tufts(688, HG, 40, "#5f9e44"); break;
-    case "colony": {
-      band(HOR, 540, "#4a4a44");            // aangan
-      band(540, 620, "#3f3f3a");
-      band(620, HG, "#45453f");             // gali
-      tufts(HOR + 8, 545, 60, "#4a6a3c");
-      pebbles(628, 706, 40, "#55554e");
-      break;
-    }
-    case "colony": {
-      // kai chhote ghar, ped, khambhe, kuaan
-      fill(470, 330, (x) => add("building2", pick(["chawl", "shop_row", "kirana", "ruined_house", "lodge"]), x, 470,
-                                { scale: 0.42 + R() * 0.10 }));
-      fill(492, 420, (x) => add("plant", pick(["neem", "mango", "tree_small", "bush"]), x, 492,
-                                { scale: 0.34 + R() * 0.16 }));
-      fill(505, 620, (x) => add("pole", "pole", x, 505, {}));
-      fill(540, 900, (x) => add("plant", pick(["grass", "flower", "bush", "rock"]), x, 542, { scale: 0.7 }));
-      fill(700, 460, (x) => add("plant", pick(["grass", "flower", "rock"]), x, 706, { scale: 0.9 }));
-      if (R() < 0.5) add("prop", "well", 300 + R() * 600, 500, {});
-      break;
-    }
     case "lodge_bahar": case "purani_sadak": {
       // research: near plane sabse dark; geele raste par roshni ka aks
       band(HOR, 512, "#3a4152");              // aangan / deewar ke neeche
