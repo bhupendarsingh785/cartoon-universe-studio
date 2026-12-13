@@ -694,7 +694,7 @@ export function drawSceneFramePlus2(ctx, S, t) {
                                        W / 2, HGT * 0.52, HGT * 0.95);
     g.addColorStop(0, "rgba(0,0,0,0)");
     // bahar ke wide shot me halka — warna raat me sab kaala ho jaata hai
-    const edge = (S.shot && S.shot.cam === "wide" && !indoor) ? 0.30 : 0.50;
+    const edge = indoor ? 0.50 : 0.26;   // bahar raat me halka — warna sab kaala
     g.addColorStop(0.65, "rgba(0,0,0,0.14)");
     g.addColorStop(1, `rgba(0,0,0,${edge})`);
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, HGT);
