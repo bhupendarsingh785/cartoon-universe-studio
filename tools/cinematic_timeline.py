@@ -69,7 +69,7 @@ def base_emotion(line):
 # STAGING — kahani me kirdaar kahan khada hoga (yahi asli kami thi: woh beech me hi khada rehta tha)
 # room ka darwaza x≈1065 par hai (backdrop me), khidki x≈250
 STAGE = [
-    (("दरवाज़े तक", "दरवाज़े के पास", "हैंडल", "दरवाज़ा खोल", "दरवाज़े पर"), 950),
+    (("दरवाज़े तक", "दरवाज़े के पास", "हैंडल", "दरवाज़ा खोल", "दरवाज़े पर"), 975),
     (("खिड़की", "खिड़की खोली"), 300),
     (("आईने", "आईना"), 720),
     (("बिस्तर", "लेट गया", "लेटा", "पलंग"), 520),
@@ -146,7 +146,7 @@ def main(src, out):
             have = {(o.get("kind"), o.get("preset")) for o in sh.get("objects", [])}
             if ("prop", "door") not in have:
                 sh.setdefault("objects", []).append(
-                    {"kind": "prop", "preset": "door", "x": 1065, "y": 660,
+                    {"kind": "prop", "preset": "door", "x": 1065, "y": 462, "w": 170, "h": 312,
                      "knock": 1.0 if any(k in text for k in KNOCK) else 0.0})
             else:
                 for o in sh["objects"]:

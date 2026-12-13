@@ -86,7 +86,7 @@ function drawProp(ctx, k, x, y, ppm, o, lights, t) {
       const knock = o.knock || 0;               // 0..1 — dastak ki taakat
       const open = o.open || 0;                 // 0..1 — khula
       const sh = knock * Math.sin(t * 42) * s * 0.012;
-      const dw = s * 0.62, dh = s * 1.30;
+      const dw = o.w || s * 0.62, dh = o.h || s * 1.30;   // backdrop ke barabar fit karne ke liye
       // chaukat
       rrect(ctx, -dw / 2 - 4 + sh, -dh, dw + 8, dh, 3); paint(ctx, "#4a3020", ow);
       // panel — khulta hua (perspective: chaurai kam hoti hai)
