@@ -18,7 +18,7 @@ from pathlib import Path
 # shabd -> jagah (kitna strong, utna pehle)
 RULES = [
     # ANDAR ke sign — sabse pehle (kahani ke andar ka hissa)
-    (("काउंटर", "रजिस्टर", "रिसेप्शन"), "lodge_andar", 9),
+    (("काउंटर", "रजिस्टर", "रिसेप्शन", "चाबी", "किराया", "कमरा दिया"), "lodge_andar", 9),
     (("कमरा", "कमरे", "बिस्तर", "पलंग", "चारपाई", "खिड़की"), "room", 6),
     # AKELA — yeh sabse strong negative signal hai
     (("अकेला", "सुनसान", "वीरान", "कोई नहीं", "खाली सड़क", "आखिरी छोर"), "lodge_bahar", 10),

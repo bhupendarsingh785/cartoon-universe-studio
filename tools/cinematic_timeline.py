@@ -303,7 +303,7 @@ def main(src, out):
         if w2 == "room" and tm == "night" and "diyas" not in fx:
             # diya DEHLI par — darwaze ke paas, raste se hat kar
             # (pehle x=700 par the — kirdaar unke upar se chal deta tha)
-            sh.setdefault("effects", []).append({"type": "diyas", "x": 1120, "y": 700, "count": 5})
+            sh.setdefault("effects", []).append({"type": "diyas", "x": 1040, "y": 706, "count": 4})
         if w2 == "lodge_bahar" and wx == "rain" and "splash" not in fx:
             # geele raste par barish ki chhitnein
             sh.setdefault("effects", []).append({"type": "splash", "x": 500, "y": 700, "size": 0.6})

@@ -960,9 +960,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -1041,9 +1041,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -1095,9 +1095,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -1148,9 +1148,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -1206,9 +1206,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -1234,7 +1234,7 @@
    "line": 13,
    "start": 47.3,
    "dur": 2.975,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
@@ -1251,7 +1251,7 @@
      "action": "stand",
      "expression": "neutral",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     },
     {
      "name": "बूढ़ा",
@@ -1264,27 +1264,13 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
@@ -1297,7 +1283,7 @@
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
+   "scene": "lodge_andar — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "fog",
@@ -1309,7 +1295,7 @@
    "line": 13,
    "start": 50.275,
    "dur": 2.975,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "बूढ़े ने चाबी दी — और साथ में एक बात कही जो विनोद समझ नहीं प",
@@ -1326,7 +1312,7 @@
      "action": "stand",
      "expression": "neutral",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     },
     {
      "name": "बूढ़ा",
@@ -1339,27 +1325,13 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
@@ -1372,7 +1344,7 @@
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
+   "scene": "lodge_andar — बूढ़े ने चाबी दी — और साथ में एक बात कही जो ",
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "fog",
@@ -1384,7 +1356,7 @@
    "line": 14,
    "start": 53.25,
    "dur": 1.8,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
@@ -1401,7 +1373,7 @@
      "action": "stand",
      "expression": "neutral",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     },
     {
      "name": "बूढ़ा",
@@ -1414,43 +1386,13 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 0,
@@ -1463,7 +1405,7 @@
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "scene": "lodge_andar — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
    "emotion": "neutral",
    "camera_angle": "medium — darwaza",
    "environment": "fog",
@@ -1475,7 +1417,7 @@
    "line": 14,
    "start": 55.05,
    "dur": 1.8,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
@@ -1492,7 +1434,7 @@
      "action": "stand",
      "expression": "neutral",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     },
     {
      "name": "बूढ़ा",
@@ -1505,43 +1447,13 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
@@ -1554,7 +1466,7 @@
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
+   "scene": "lodge_andar — अगर रात में दरवाज़ा खटके, तो मत खोलिएगा।",
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "fog",
@@ -1566,7 +1478,7 @@
    "line": 15,
    "start": 56.85,
    "dur": 1.65,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "विनोद हँसा।",
@@ -1583,42 +1495,12 @@
      "action": "laugh",
      "expression": "happy",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
@@ -1630,7 +1512,7 @@
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — विनोद हँसा।",
+   "scene": "lodge_andar — विनोद हँसा।",
    "emotion": "happy",
    "camera_angle": "wide",
    "environment": "fog",
@@ -1642,7 +1524,7 @@
    "line": 16,
    "start": 58.5,
    "dur": 1.85,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "कौन खटखटाएगा? कोई तो नहीं है।",
@@ -1659,42 +1541,12 @@
      "action": "laugh",
      "expression": "happy",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "close",
    "sub": 0,
@@ -1707,7 +1559,7 @@
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
+   "scene": "lodge_andar — कौन खटखटाएगा? कोई तो नहीं है।",
    "emotion": "neutral",
    "camera_angle": "close-up — darwaza (dastak)",
    "environment": "fog",
@@ -1719,7 +1571,7 @@
    "line": 16,
    "start": 60.35,
    "dur": 1.85,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "कौन खटखटाएगा? कोई तो नहीं है।",
@@ -1736,42 +1588,12 @@
      "action": "stand",
      "expression": "neutral",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
@@ -1784,7 +1606,7 @@
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — कौन खटखटाएगा? कोई तो नहीं है।",
+   "scene": "lodge_andar — कौन खटखटाएगा? कोई तो नहीं है।",
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "fog",
@@ -1796,7 +1618,7 @@
    "line": 17,
    "start": 62.2,
    "dur": 2.05,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "बूढ़ा मुस्कुराया।",
@@ -1812,55 +1634,25 @@
      "glasses": true,
      "action": "laugh",
      "expression": "happy",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 410,
+    "x": 540,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "room — बूढ़ा मुस्कुराया।",
+   "scene": "lodge_andar — बूढ़ा मुस्कुराया।",
    "emotion": "happy",
    "camera_angle": "wide",
    "environment": "fog",
@@ -1872,7 +1664,7 @@
    "line": 18,
    "start": 64.25,
    "dur": 2.0,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "इसीलिए तो कह रहा हूँ।",
@@ -1888,55 +1680,25 @@
      "glasses": true,
      "action": "laugh",
      "expression": "happy",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 429,
+    "x": 521,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "room — इसीलिए तो कह रहा हूँ।",
+   "scene": "lodge_andar — इसीलिए तो कह रहा हूँ।",
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "fog",
@@ -1948,7 +1710,7 @@
    "line": 19,
    "start": 66.25,
    "dur": 2.25,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "सीढ़ी पुरानी थी।",
@@ -1964,55 +1726,25 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 416,
+    "x": 534,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "room — सीढ़ी पुरानी थी।",
+   "scene": "lodge_andar — सीढ़ी पुरानी थी।",
    "emotion": "neutral",
    "camera_angle": "wide — seedhi",
    "environment": "fog",
@@ -2024,7 +1756,7 @@
    "line": 20,
    "start": 68.5,
    "dur": 1.65,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "हर कदम पर लकड़ी चरमराती थी।",
@@ -2040,56 +1772,26 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 404,
+    "x": 546,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
+   "scene": "lodge_andar — हर कदम पर लकड़ी चरमराती थी।",
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "fog",
@@ -2101,7 +1803,7 @@
    "line": 20,
    "start": 70.15,
    "dur": 1.65,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "हर कदम पर लकड़ी चरमराती थी।",
@@ -2117,56 +1819,26 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 384,
+    "x": 566,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "room — हर कदम पर लकड़ी चरमराती थी।",
+   "scene": "lodge_andar — हर कदम पर लकड़ी चरमराती थी।",
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "fog",
@@ -2308,41 +1980,18 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
+     "x": 700,
      "faceAt": 1065
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "radio",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2350,7 +1999,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 416,
+    "x": 866,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -2389,41 +2038,25 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
+     "x": 700,
      "faceAt": 1065
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2431,7 +2064,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 373,
+    "x": 823,
     "y": 440,
     "z": 1.46,
     "rule": "thirds",
@@ -2463,51 +2096,38 @@
      "skin": "#a07048",
      "hairStyle": "bald_edge",
      "glasses": true,
-     "action": "stand",
+     "action": "walk",
      "expression": "neutral",
-     "x": 300,
+     "from_x": 700,
+     "x": 700,
+     "toX": 325,
+     "walkTo": 300,
      "faceAt": 250
     }
    ],
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2515,9 +2135,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2526,7 +2146,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 166,
+    "x": 379,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -2567,42 +2187,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2610,9 +2214,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2662,42 +2266,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2705,9 +2293,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2756,42 +2344,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2799,9 +2371,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2850,42 +2422,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2893,9 +2449,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -2945,42 +2501,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -2988,9 +2528,9 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3043,42 +2583,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -3091,9 +2615,9 @@
     },
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3143,42 +2667,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
+     "preset": "table",
      "x": 350,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
      "preset": "charpai",
-     "x": 1230,
+     "x": 1150,
      "y": 600
     }
    ],
@@ -3191,9 +2699,9 @@
     },
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3243,14 +2751,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3262,33 +2782,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3343,14 +2845,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3362,33 +2876,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3443,14 +2939,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3462,33 +2970,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3537,14 +3027,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3556,33 +3058,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3632,14 +3116,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3651,33 +3147,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3727,14 +3205,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3746,33 +3236,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3824,14 +3296,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3843,33 +3327,15 @@
      "h": 312,
      "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -3921,14 +3387,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -3940,33 +3418,15 @@
      "h": 312,
      "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4015,14 +3475,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4034,33 +3506,15 @@
      "h": 312,
      "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4109,14 +3563,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4128,33 +3594,15 @@
      "h": 312,
      "knock": 0.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4203,14 +3651,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4222,33 +3682,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4297,14 +3739,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4316,33 +3770,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4391,14 +3827,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4410,33 +3858,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4497,14 +3927,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4516,33 +3958,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4596,14 +4020,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4615,33 +4051,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4690,14 +4108,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4709,33 +4139,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4784,14 +4196,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4803,33 +4227,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -4879,14 +4285,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -4898,33 +4316,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5156,14 +4556,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5175,33 +4587,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5251,14 +4645,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5270,33 +4676,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5346,14 +4734,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5365,33 +4765,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5440,14 +4822,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5459,33 +4853,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5534,14 +4910,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5553,33 +4941,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5634,14 +5004,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5653,33 +5035,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5734,14 +5098,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5753,33 +5129,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5831,14 +5189,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5850,33 +5220,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -5928,14 +5280,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -5947,33 +5311,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -6022,14 +5368,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -6041,33 +5399,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -6581,14 +5921,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -6600,33 +5952,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -6770,14 +6104,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -6789,33 +6135,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -6870,14 +6198,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -6889,33 +6229,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -6970,14 +6292,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -6989,33 +6323,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 0.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7146,14 +6462,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -7165,33 +6493,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7318,14 +6628,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -7337,33 +6659,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7413,14 +6717,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -7432,33 +6748,15 @@
      "h": 312,
      "knock": 1.0,
      "open": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
    "effects": [
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -7540,7 +6838,7 @@
    "line": 69,
    "start": 202.2,
    "dur": 2.5,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "बूढ़े ने चाबी वापस माँगी।",
@@ -7556,21 +6854,11 @@
      "glasses": true,
      "action": "stand",
      "expression": "scared",
-     "x": 305
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -7578,13 +6866,13 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 479,
+    "x": 521,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — बूढ़े ने चाबी वापस माँगी।",
+   "scene": "lodge_andar — बूढ़े ने चाबी वापस माँगी।",
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "fog",
@@ -7596,7 +6884,7 @@
    "line": 70,
    "start": 204.7,
    "dur": 1.675,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "विनोद ने जेब में हाथ डाला।",
@@ -7612,21 +6900,11 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 318
+     "x": 250,
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -7635,13 +6913,13 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 466,
+    "x": 416,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — विनोद ने जेब में हाथ डाला।",
+   "scene": "lodge_andar — विनोद ने जेब में हाथ डाला।",
    "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "fog",
@@ -7653,7 +6931,7 @@
    "line": 70,
    "start": 206.375,
    "dur": 1.675,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "विनोद ने जेब में हाथ डाला।",
@@ -7669,21 +6947,11 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 271
+     "x": 250,
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -7692,13 +6960,13 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 423,
+    "x": 373,
     "y": 440,
     "z": 1.46,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — विनोद ने जेब में हाथ डाला।",
+   "scene": "lodge_andar — विनोद ने जेब में हाथ डाला।",
    "emotion": "surprise",
    "camera_angle": "medium",
    "environment": "fog",
@@ -7710,7 +6978,7 @@
    "line": 71,
    "start": 208.05,
    "dur": 1.6,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "जेब खाली थी।",
@@ -7726,21 +6994,11 @@
      "hairStyle": "short",
      "action": "stand",
      "expression": "surprise",
-     "x": 284
+     "x": 250,
+     "faceAt": 700
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -7748,13 +7006,13 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 472,
+    "x": 422,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "lodge_bahar — जेब खाली थी।",
+   "scene": "lodge_andar — जेब खाली थी।",
    "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "fog",
@@ -7766,7 +7024,7 @@
    "line": 72,
    "start": 209.65,
    "dur": 2.15,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "बूढ़े ने धीरे से कहा,",
@@ -7782,21 +7040,11 @@
      "glasses": true,
      "action": "stand",
      "expression": "surprise",
-     "x": 297
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -7804,13 +7052,13 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 460,
+    "x": 540,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — बूढ़े ने धीरे से कहा,",
+   "scene": "lodge_andar — बूढ़े ने धीरे से कहा,",
    "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "fog",
@@ -7822,7 +7070,7 @@
    "line": 73,
    "start": 211.8,
    "dur": 2.3,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़ेगी नहीं।",
@@ -7910,21 +7158,11 @@
      ],
      "action": "stand",
      "expression": "surprise",
-     "x": 310
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -7933,13 +7171,13 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 397,
+    "x": 603,
     "y": 440,
     "z": 1.85,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
+   "scene": "lodge_andar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
    "emotion": "surprise",
    "camera_angle": "close",
    "environment": "fog",
@@ -7951,7 +7189,7 @@
    "line": 73,
    "start": 214.1,
    "dur": 2.3,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़ेगी नहीं।",
@@ -8039,21 +7277,11 @@
      ],
      "action": "stand",
      "expression": "surprise",
-     "x": 323
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [],
    "crowd": 0,
@@ -8062,13 +7290,13 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 430,
+    "x": 570,
     "y": 440,
     "z": 1.38,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
+   "scene": "lodge_andar — चाबी अंदर ही रह गई, बेटा। अब वो तुम्हें छोड़",
    "emotion": "surprise",
    "camera_angle": "medium",
    "environment": "fog",
@@ -8080,7 +7308,7 @@
    "line": 74,
    "start": 216.4,
    "dur": 2.45,
-   "world": "lodge_bahar",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "rain",
    "desc": "बाहर बारिश रुक गई थी।",
@@ -8096,42 +7324,25 @@
      "glasses": true,
      "action": "stand",
      "expression": "surprise",
-     "x": 276
+     "x": 700,
+     "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 640,
-     "y": 470,
-     "w": 46,
-     "h": 82,
-     "knock": 0.0,
-     "open": 0.0
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "splash",
-     "x": 500,
-     "y": 700,
-     "size": 0.6
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 454,
+    "x": 546,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "lodge_bahar — बाहर बारिश रुक गई थी।",
+   "scene": "lodge_andar — बाहर बारिश रुक गई थी।",
    "emotion": "surprise",
    "camera_angle": "wide — bahar baarish",
    "environment": "rain",
@@ -8169,14 +7380,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -8188,24 +7411,6 @@
      "h": 312,
      "knock": 1.0,
      "open": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
@@ -8217,9 +7422,9 @@
     },
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -8277,14 +7482,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -8296,24 +7513,6 @@
      "h": 312,
      "knock": 1.0,
      "open": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
@@ -8325,9 +7524,9 @@
     },
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
@@ -8382,14 +7581,26 @@
    "objects": [
     {
      "kind": "prop",
-     "preset": "radio",
+     "preset": "frame",
      "x": 140,
      "y": 600
     },
     {
      "kind": "prop",
-     "preset": "frame",
+     "preset": "mirror",
      "x": 250,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "table",
+     "x": 350,
+     "y": 600
+    },
+    {
+     "kind": "prop",
+     "preset": "charpai",
+     "x": 1150,
      "y": 600
     },
     {
@@ -8401,24 +7612,6 @@
      "h": 312,
      "knock": 1.0,
      "open": 1.0
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1230,
-     "y": 600
     }
    ],
    "animals": [],
@@ -8430,9 +7623,9 @@
     },
     {
      "type": "diyas",
-     "x": 1120,
-     "y": 700,
-     "count": 5
+     "x": 1040,
+     "y": 706,
+     "count": 4
     }
    ],
    "crowd": 0,
