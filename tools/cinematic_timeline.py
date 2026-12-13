@@ -20,7 +20,7 @@ ACT = [
     (("हाँफ", "हांफ"), "bend"),
     (("देखा", "देखने", "नज़र", "नजर"), "point"),
     (("झुका", "झुक"), "bend"),
-    (("हाथ बढ़ा", "हाथ रखा", "छुआ"), "point"),
+    (("हाथ बढ़ा", "हाथ रखा", "छुआ", "हैंडल", "हाथ खींच"), "point"),
     (("मुस्कुरा", "हँस"), "laugh"),
     (("पूछा",), "point"),
     (("सिर हिला", "सिर उठा"), "point"),
@@ -69,7 +69,7 @@ def base_emotion(line):
 # STAGING — kahani me kirdaar kahan khada hoga (yahi asli kami thi: woh beech me hi khada rehta tha)
 # room ka darwaza x≈1065 par hai (backdrop me), khidki x≈250
 STAGE = [
-    (("दरवाज़े तक", "दरवाज़े के पास", "हैंडल", "दरवाज़ा खोल", "दरवाज़े पर"), 975),
+    (("दरवाज़े तक", "दरवाज़े के पास", "हैंडल", "दरवाज़ा खोल"), 975),
     (("खिड़की", "खिड़की खोली"), 300),
     (("आईने", "आईना"), 720),
     (("बिस्तर", "लेट गया", "लेटा", "पलंग"), 520),
@@ -99,6 +99,7 @@ def main(src, out):
     carry_a = None
     carry_e = None
     cam_used = {}
+    cur_x = 300          # kirdaar abhi kahan hai (shot se shot track)
     for i, sh in enumerate(d["shots"]):
         text = sh.get("desc", "")
         act = pick(text, ACT, None)
@@ -136,8 +137,16 @@ def main(src, out):
         tx = stage_x(text)
         if tx is not None and sh.get("world") == "room":
             for c in sh.get("cast", []):
-                c["walkTo"] = tx
-                c["x"] = tx
+                prev_x = cur_x
+                # jagah badli hai to CHAL kar jaye (teleport nahi)
+                if abs(tx - prev_x) > 60:
+                    c["action"] = "walk"
+                    c["from_x"] = prev_x
+                    c["x"] = prev_x          # chalo wahan se
+                    c["walkTo"] = tx
+                else:
+                    c["x"] = tx
+                cur_x = tx
 
         # DASTAK — darwaza object + us waqt hilna
         # (darwaze ke paas gaya ho to bhi darwaza dikhna chahiye)
@@ -173,6 +182,19 @@ def main(src, out):
         for k, c in enumerate(cast):
             if "x" not in c:
                 c["x"] = 300 + k * 300 + ((sh["id"] * 13) % 60) - 30
+
+        # staging word na ho to kirdaar wahin rahe jahan tha (teleport wapas nahi)
+        if tx is None and sh.get("world") == "room":
+            for c in sh.get("cast", []):
+                c["x"] = cur_x
+
+        # cur_x ko hamesha update karo (chahe staging word na ho)
+        if sh.get("cast"):
+            c0 = sh["cast"][0]
+            if c0.get("walkTo") is not None:
+                cur_x = c0["walkTo"]
+            elif c0.get("x") is not None:
+                cur_x = c0["x"]
 
         # MODULE 6 ke fields
         sh["scene"] = f'{sh["world"]} — {text[:44]}'
