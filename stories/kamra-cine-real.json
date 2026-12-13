@@ -27,9 +27,9 @@
    "subof": 1,
    "motion": "slow",
    "zoom": {
-    "x": 640,
-    "y": 470,
-    "z": 1.0
+    "x": 593,
+    "y": 500,
+    "z": 1.15
    },
    "scene": "lodge_bahar — (opening) raat, kohra, chand",
    "emotion": "neutral",
@@ -63,9 +63,9 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 640,
-    "y": 470,
-    "z": 1.0
+    "x": 766,
+    "y": 500,
+    "z": 1.1
    },
    "scene": "lodge_bahar — रात के ग्यारह बजे थे।",
    "emotion": "neutral",
@@ -106,9 +106,9 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 640,
-    "y": 470,
-    "z": 1.0
+    "x": 479,
+    "y": 500,
+    "z": 1.05
    },
    "scene": "lodge_bahar — शहर के आखिरी छोर पर एक पुराना लॉज था —",
    "emotion": "neutral",
@@ -149,8 +149,8 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 640,
-    "y": 470,
+    "x": 652,
+    "y": 500,
     "z": 1.0
    },
    "scene": "lodge_bahar — शहर के आखिरी छोर पर एक पुराना लॉज था —",
@@ -185,9 +185,9 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 640,
-    "y": 470,
-    "z": 1.0
+    "x": 825,
+    "y": 500,
+    "z": 1.15
    },
    "scene": "lodge_bahar — शांति निवास",
    "emotion": "neutral",
@@ -228,9 +228,9 @@
    "subof": 3,
    "motion": "slow",
    "zoom": {
-    "x": 640,
-    "y": 470,
-    "z": 1.0
+    "x": 538,
+    "y": 500,
+    "z": 1.1
    },
    "scene": "lodge_bahar — बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घ",
    "emotion": "neutral",
@@ -271,9 +271,9 @@
    "subof": 3,
    "motion": "drift",
    "zoom": {
-    "x": 640,
-    "y": 470,
-    "z": 1.0
+    "x": 711,
+    "y": 500,
+    "z": 1.05
    },
    "scene": "lodge_bahar — बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घ",
    "emotion": "neutral",
@@ -314,8 +314,8 @@
    "subof": 3,
    "motion": "settle",
    "zoom": {
-    "x": 640,
-    "y": 470,
+    "x": 424,
+    "y": 500,
     "z": 1.0
    },
    "scene": "lodge_bahar — बाहर बोर्ड टूटा हुआ था, और बरसात पिछले तीन घ",

@@ -120,6 +120,7 @@ def main(src, out):
     cur_x = 300          # kirdaar abhi kahan hai (shot se shot track)
     cur_face = None      # kis taraf munh hai — yaad rehta hai
     place_props = {}     # jagah -> wahan ki cheezein (ek baar aayi to rehti hain)
+    prev_z = None        # pichhle shot ka zoom — do shot kabhi same na hon
     for i, sh in enumerate(d["shots"]):
         text = sh.get("desc", "")
         act = pick(text, ACT, None)
@@ -242,6 +243,12 @@ def main(src, out):
               "wide_low": 1.10, "over_shoulder": 1.45}
         base = sh.get("cam", "wide")
         z = ZB.get(base, 1.0) + ((sh["id"] * 7) % 5) * 0.04
+        # seed fix ke baad ek hi jagah ke shot bilkul same ho jaate the —
+        # zoom ko guarantee se alag karo (0.06 se kam farak = dhakka do)
+        if prev_z is not None and abs(z - prev_z) < 0.06:
+            z = prev_z + (0.09 if (sh["id"] % 2) else -0.09)
+            z = max(1.0, min(2.8, z))
+        prev_z = z
         # kirdaar ka chehra/body centre me aaye
         cast = sh.get("cast", [])
         if cast:
@@ -249,8 +256,11 @@ def main(src, out):
             cy = cast[0].get("y", 650)
             zy = max(100, cy - 210)
         else:
-            # koi kirdaar nahi — aasman ke andhere me zoom mat karo (flat/dark aa jaata hai)
-            cx, zy, z = 640, 470, 1.0        # horizon par, bina zoom
+            # koi kirdaar nahi — aasman ke andhere me zoom mat karo,
+            # par camera halka chale (warna lagatar shots bilkul same ho jaate hain)
+            cx = 420 + (sh["id"] * 173) % 460      # halka pan
+            zy = 500
+            z = 1.0 + ((sh["id"] * 3) % 4) * 0.05  # 1.00 - 1.15
         sh["zoom"] = {"x": cx, "y": zy, "z": round(z, 2)}
         # kirdaar ki jagah bhi thodi badle (room me wahi khada nahi rehta)
         for k, c in enumerate(cast):
