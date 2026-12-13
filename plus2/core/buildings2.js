@@ -138,7 +138,7 @@ export function drawBuilding2(ctx, k, x, y, ppm, o = {}, lights = null) {
         ctx.strokeStyle = trim; ctx.lineWidth = Math.max(1, ow * 0.6); ctx.stroke();
       }
       // kalash
-      ell(ctx, 0, -h * 1.00, w * 0.05, h * 0.035); paint(ctx, gold, ow * 0.6);
+      ell(ctx, 0, -h * 1.00, w * 0.05, h * 0.035); fillStroke(ctx, gold, ow * 0.6);
       // dhwaja
       ctx.strokeStyle = trim; ctx.lineWidth = Math.max(1, ow * 0.5);
       ctx.beginPath(); ctx.moveTo(0, -h * 1.02); ctx.lineTo(0, -h * 1.16); ctx.stroke();
@@ -146,9 +146,9 @@ export function drawBuilding2(ctx, k, x, y, ppm, o = {}, lights = null) {
       // darwaza (mehrab)
       ctx.beginPath(); ctx.moveTo(-w * 0.10, 0); ctx.lineTo(-w * 0.10, -h * 0.22);
       ctx.arc(0, -h * 0.22, w * 0.10, Math.PI, 0); ctx.lineTo(w * 0.10, 0); ctx.closePath();
-      paint(ctx, "#6a4423", ow);
+      fillStroke(ctx, "#6a4423", ow);
       // ghanti
-      ell(ctx, 0, -h * 0.40, w * 0.045, h * 0.045); paint(ctx, gold, ow * 0.5);
+      ell(ctx, 0, -h * 0.40, w * 0.045, h * 0.045); fillStroke(ctx, gold, ow * 0.5);
       // chabutra
       rect(ctx, -w * 0.58, -h * 0.04, w * 1.16, h * 0.04, wall2, ow * 0.8);
       break;
