@@ -808,6 +808,24 @@ export function drawSceneFramePlus2(ctx, S, t) {
     ctx.restore();
   }
 
+  // GRAIN — research (Zuhuri): "Vector animation has a tell. Fills are uniform...
+  // Nothing physical looks like that. Paper has fibre." Grain isse todta hai.
+  // 1-5% opacity, midtone, fine. Har frame par naya (seeded) — film jaisa.
+  if (S.grain !== false) {
+    const gi = Math.floor(t * 24) % 4;          // 4 tile, har frame badalta
+    const rnd = (n) => { let x = Math.sin(n * 127.1 + gi * 311.7) * 43758.5453; return x - Math.floor(x); };
+    ctx.save();
+    ctx.globalCompositeOperation = "overlay";
+    ctx.globalAlpha = 0.035;                    // 3.5% — research ki range (1-5%)
+    for (let i = 0; i < 900; i++) {
+      const gx = rnd(i * 1.7) * W, gy = rnd(i * 2.3) * HGT;
+      const v = 120 + Math.floor(rnd(i * 3.1) * 90);
+      ctx.fillStyle = `rgb(${v},${v},${v})`;
+      ctx.fillRect(gx, gy, 1.5, 1.5);
+    }
+    ctx.restore();
+  }
+
   // ---- CINEMATIC GRADE (reference images se) ----
   // 1. VIGNETTE — kinare gehra (har reference me hai)
   {

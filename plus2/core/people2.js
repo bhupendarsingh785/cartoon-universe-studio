@@ -726,10 +726,12 @@ const POSTURE = {
 
 // GRADIENT — flat fill ki jagah roshni se andhere tak (yahi 3D ka asli farak hai)
 function bodyGrad(ctx, col, x0, y0, x1, y1, light = 0.34, dark = -0.42) {
+  // BOUNCE LIGHT (The Owl House): zameen roshni wapas upar bhejti hai.
+  // Isliye NEECHE roshan, UPAR gehra — mere pehle ulta tha.
   const g = ctx.createLinearGradient(x0, y0, x1, y1);
-  g.addColorStop(0, shade(col, light));
-  g.addColorStop(0.55, col);
-  g.addColorStop(1, shade(col, dark));
+  g.addColorStop(0, shade(col, dark));      // upar — gehra
+  g.addColorStop(0.45, col);
+  g.addColorStop(1, shade(col, light));     // neeche — roshan (farsh se bounce)
   return g;
 }
 
