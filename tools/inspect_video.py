@@ -83,5 +83,10 @@ def main(video, shots_json, out_json=None):
     return 0 if not issues else 1
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("inspect_video.py: PART T — poori video ki jaanch. 3 frame kaafi nahi.")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["/scratch/output/kamra-nau-final.mp4", "stories/kamra-cine.json", "/tmp/inspect.json"]
     sys.exit(main(*a))

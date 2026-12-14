@@ -53,4 +53,9 @@ def main():
     return 0
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("attempts.py: Loop guard — ek sub-task me kitni koshish hui, ginti rakho.")
+        _s.exit(0)
+
     sys.exit(main())

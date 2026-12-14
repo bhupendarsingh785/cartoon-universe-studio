@@ -149,5 +149,10 @@ def main(video, shots_json, audio, fps=24):
     return 0 if not fails else 1
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("qc_video.py: MODULE 11 — Automatic Quality Control. 12 test, timestamp ke saath.")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["kamra-nau.mp4", "stories/kamra-cine.json", "stories/audio/kamra-nau.mp3"]
     sys.exit(main(*a))

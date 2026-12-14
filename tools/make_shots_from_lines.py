@@ -139,5 +139,10 @@ def build(timeline_json, story_json, out_json):
     return shots
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("make_shots_from_lines.py: Har audio line -> ek shot. Jo line bole, wahi frame me dikhe.")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["/tmp/aakhiri-sawaari.json", "stories/aakhiri-sawaari.json", "stories/sawaari-lines.json"]
     build(a[0], a[1], a[2])

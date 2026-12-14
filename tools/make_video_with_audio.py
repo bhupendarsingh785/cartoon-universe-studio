@@ -14,8 +14,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audio_fx as A
 
-SHOTS = Path(os.environ["SHOTS_JSON"])
-AUDIO = os.environ["NARRATION"]
+SHOTS = Path(os.environ.get("SHOTS_JSON", ""))
+AUDIO = os.environ.get("NARRATION", "")
 OUT = os.environ.get("FINAL", "final.mp4")
 VIDEO = os.environ.get("VIDEO", "video.mp4")
 DUR = float(os.environ.get("DUR", "0"))
@@ -41,4 +41,9 @@ def main():
     print("FINAL:", OUT, round(Path(OUT).stat().st_size / 1048576, 1), "MB")
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("make_video_with_audio.py: Video banao + mausam ki awaaz + narration — ek hi MP4 me.")
+        _s.exit(0)
+
     main()

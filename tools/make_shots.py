@@ -68,6 +68,11 @@ def build():
     return {"total": round(t, 1), "shots": shots}
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("make_shots.py: Kahani ko shot list me todo — asset ids studio se match karte hue.")
+        _s.exit(0)
+
     out = Path(sys.argv[1] if len(sys.argv) > 1 else "stories/kali-raat-shots.json")
     out.parent.mkdir(parents=True, exist_ok=True)
     data = build()

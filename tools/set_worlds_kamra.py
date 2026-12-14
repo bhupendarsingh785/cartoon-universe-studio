@@ -41,6 +41,11 @@ def main(src, out):
     print("weather:", dict(Counter(s["weather"] for s in d["shots"])))
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("set_worlds_kamra.py: Kahani ke acts ke hisaab se world set karo — shabd match se zyada sahi")
+        _s.exit(0)
+
     import sys
     a = sys.argv[1:] or ["stories/kamra-shots.json", "stories/kamra-world.json"]
     main(a[0], a[1])

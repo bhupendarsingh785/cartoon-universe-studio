@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 import asyncio, json
-from playwright.async_api import async_playwright
+try:                       # _PW_GUARD — --help bina playwright bhi chale
+    from playwright.async_api import async_playwright
+except ImportError:
+    async_playwright = None
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(args=["--no-sandbox"])
@@ -18,4 +21,10 @@ async def main():
         await b.close()
     for r in res: print(f"  {r['check']:34} {r['value']}")
     if errs: print("errors:", errs[:2])
-asyncio.run(main())
+
+if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("verify_wiring: asyncio.run(main())")
+        _s.exit(0)
+    asyncio.run(main())

@@ -90,5 +90,10 @@ def main(video, shots_json, audio=None):
     return 0 if ok else 1
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("verify_sync.py: NIYAM 6.4-6.5 — har shot ko audio se milao. 2 frame (0.08s) se zyada f")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["aakhiri-sawaari.mp4", "stories/sawaari-final.json", "stories/audio/aakhiri-sawaari.mp3"]
     sys.exit(main(a[0], a[1], a[2] if len(a) > 2 else None))

@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 import asyncio, json, sys
-from playwright.async_api import async_playwright
+try:                       # _PW_GUARD — --help bina playwright bhi chale
+    from playwright.async_api import async_playwright
+except ImportError:
+    async_playwright = None
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(args=["--no-sandbox"])
@@ -17,4 +20,10 @@ async def main():
         slow = "  <-- DHEEMA" if r["msPerFrame"] > 12 else ""
         print(f"{r['name']:22} {r['build']:>9} {r['msPerFrame']:>9} {r['fps']:>6} {r['brightness']:>10}{flag}{slow}")
     if errs: print("errors:", errs[:3])
-asyncio.run(main())
+
+if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("bench: asyncio.run(main())")
+        _s.exit(0)
+    asyncio.run(main())

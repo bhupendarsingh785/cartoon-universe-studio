@@ -132,4 +132,9 @@ class T(unittest.TestCase):
 
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("test_kb.py: Tests for kb.py. Run: python test_kb.py")
+        _s.exit(0)
+
     unittest.main(verbosity=2)

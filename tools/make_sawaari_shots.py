@@ -101,6 +101,11 @@ def build():
     return {"total": round(t, 1), "shots": shots}
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("make_sawaari_shots.py: आखिरी सवारी — shot list (plus2 format).")
+        _s.exit(0)
+
     import os
     d = build()
     # audio ki lambai par scale karo (aakhiri sawaari.mp3 = 589s)

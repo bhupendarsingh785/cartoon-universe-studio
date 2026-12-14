@@ -92,4 +92,9 @@ def main():
 
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("independence.py: INDEPENDENCE AUDIT — kya mera system kisi ek bahari cheez se bandha hu")
+        _s.exit(0)
+
     sys.exit(main())

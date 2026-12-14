@@ -141,5 +141,10 @@ def main(lines_json, out_json):
 
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("set_worlds_auto.py: WORLD AUTO — script padh kar KHUD jagah chuno. Kisi ek kahani ke liye ")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["stories/kamra-timeline-real.json", "stories/kamra-world-auto.json"]
     sys.exit(main(*a))

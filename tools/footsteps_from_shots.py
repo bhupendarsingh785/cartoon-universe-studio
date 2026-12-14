@@ -56,5 +56,10 @@ def main(shots_json, out_json, fps=24):
 
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("footsteps_from_shots.py: KADAM — physics se. Har walk shot me kadmon ki awaaz, rukne par band.")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["stories/kamra-cine-real.json", "stories/kamra-steps.json"]
     sys.exit(main(*a))

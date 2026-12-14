@@ -115,4 +115,9 @@ def main(path):
 
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("invariants.py: INVARIANTS — woh niyam jo HAR shot me sach hone chahiye.")
+        _s.exit(0)
+
     sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else "stories/kamra-cine-real.json"))

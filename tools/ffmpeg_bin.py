@@ -44,5 +44,10 @@ FFMPEG = find_ffmpeg()
 FFPROBE = find_ffprobe()
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("ffmpeg_bin.py: Ek jagah ffmpeg ka raasta — poore repo me yahi use hoga.")
+        _s.exit(0)
+
     print("ffmpeg :", FFMPEG)
     print("ffprobe:", FFPROBE)

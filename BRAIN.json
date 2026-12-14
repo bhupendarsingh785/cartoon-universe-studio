@@ -233,6 +233,10 @@
    "label": "पुराना लॉज (बाहर, रात)"
   },
   {
+   "id": "lodge_andar",
+   "label": "लॉज (अंदर, काउंटर)"
+  },
+  {
    "id": "colony",
    "label": "कॉलोनी (आबाद)"
   },
@@ -358,6 +362,7 @@
   "fuzz",
   "independence",
   "inspect_video",
+  "invariants",
   "kb",
   "make_sawaari_shots",
   "make_shots",
@@ -374,6 +379,7 @@
   "render_story",
   "render_toon_story",
   "serve",
+  "set_worlds_auto",
   "set_worlds_kamra",
   "smoke",
   "test_kb",
@@ -479,11 +485,11 @@
  },
  "counts": {
   "sounds": 33,
-  "worlds": 13,
+  "worlds": 14,
   "buildings": 28,
   "effects": 12,
   "actions": 29,
-  "tools": 44,
+  "tools": 46,
   "stories": 7
  }
 }

@@ -148,4 +148,9 @@ def main():
     print(f"\nkul: {len(man)} awaaz")
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("collect_sounds.py: Open-source (CC) awaaz collect karo archive.org se.")
+        _s.exit(0)
+
     main()

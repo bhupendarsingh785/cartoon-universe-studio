@@ -89,5 +89,10 @@ def convert(src_path, out_path):
     return len(shots)
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("convert_to_plus2.py: Kahani ki shot list -> plus2 format (actions timeline, weather, effect")
+        _s.exit(0)
+
     n = convert("stories/kali-raat-shots.json", "stories/kali-raat-plus2.json")
     print(f"{n} shot -> stories/kali-raat-plus2.json")

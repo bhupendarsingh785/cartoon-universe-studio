@@ -97,5 +97,10 @@ def main(story_p, shots_p):
     return 0
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("check_continuity.py: Continuity checker — kahani aur shot list match karte hain ya nahi.")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["/scratch/output/aakhiri-sawaari.md", "stories/sawaari-shots.json"]
     sys.exit(main(a[0], a[1]))

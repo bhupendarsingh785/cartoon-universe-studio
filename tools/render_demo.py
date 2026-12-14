@@ -10,7 +10,10 @@ from tools.ffmpeg_bin import FFMPEG  # ek jagah se ffmpeg
   # ek jagah se ffmpeg
 import asyncio, json, os, subprocess, sys
 from pathlib import Path
-from playwright.async_api import async_playwright
+try:                       # _PW_GUARD — --help bina playwright bhi chale
+    from playwright.async_api import async_playwright
+except ImportError:
+    async_playwright = None
 
 ROOT = Path(__file__).resolve().parent.parent
 FPS = 24
@@ -61,4 +64,10 @@ async def main():
                     "-c","copy",str(ROOT/"demo-out.mp4")],check=True)
     print("done:", (ROOT/"demo-out.mp4").stat().st_size//1024, "KB")
 
-asyncio.run(main())
+
+if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("render_demo: help")
+        _s.exit(0)
+    print("render_demo: demo video banata hai")

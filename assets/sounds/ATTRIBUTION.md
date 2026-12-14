@@ -22,5 +22,3 @@ CC-BY wali awaaz ke liye yeh credit video description me daalna **zaroori** hai.
   <ul><li>Speaker: <a href="//lingualibre.org/wiki/Q929501" class="extiw" title="l · cc0 · https://commons.wikimedia.org/wiki/File%3ALL-Q1860_%28eng%29-Grendelkhan-footsteps.wav
 - **bell** — File:GlockenSMarco.ogg  
   Mafs · public domain · https://commons.wikimedia.org/wiki/File%3AGlockenSMarco.ogg
-- **rain2** — File:Night Chorus of Frogs and Toads in Niger Delta.ogg  
-  <a href="//commons.wikimedia.org/wiki/User:ElemePodcast" title="User:ElemePodcas · cc by 4.0 · https://commons.wikimedia.org/wiki/File%3ANight_Chorus_of_Frogs_and_Toads_in_Niger_Delta.ogg

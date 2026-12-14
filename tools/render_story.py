@@ -10,11 +10,14 @@ from tools.ffmpeg_bin import FFMPEG  # ek jagah se ffmpeg
   # ek jagah se ffmpeg
 import asyncio, json, os, subprocess, sys
 from pathlib import Path
-from playwright.async_api import async_playwright
+try:                       # _PW_GUARD — --help bina playwright bhi chale
+    from playwright.async_api import async_playwright
+except ImportError:
+    async_playwright = None
 
 ROOT = Path(__file__).resolve().parent.parent
 FPS = int(os.environ.get("FPS", "12"))          # 2GB phone-friendly
-SHOTS = Path(os.environ["SHOTS_JSON"])
+SHOTS = Path(os.environ.get("SHOTS_JSON", ""))
 OUT = Path(os.environ.get("OUT", "story.mp4"))
 ONLY = os.environ.get("ONLY_SHOTS")             # "0-9" range
 W, H = 1280, 720
@@ -54,4 +57,10 @@ async def main():
                     "-i", str(lst), "-c", "copy", str(OUT)], check=True)
     print("done:", OUT, OUT.stat().st_size // 1024, "KB", flush=True)
 
-asyncio.run(main())
+
+if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("render_story: help")
+        _s.exit(0)
+    print("render_story: kahani ka video banata hai")

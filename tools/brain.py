@@ -134,6 +134,11 @@ def use(context):
 
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("brain.py: BRAIN — system ko pata ho ki kya hai, kitna hai, aur KAB kaunsa use ka")
+        _s.exit(0)
+
     if len(sys.argv) > 2 and sys.argv[1] == "use":
         sys.exit(use(" ".join(sys.argv[2:])))
     sys.exit(main())

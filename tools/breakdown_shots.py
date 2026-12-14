@@ -88,5 +88,10 @@ def main(src, out):
     print("camera:", dict(Counter(s["cam"] for s in res)))
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("breakdown_shots.py: NIYAM 4 — ek still 3 second se zyada nahi.")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["stories/sawaari-lines.json", "stories/sawaari-final.json"]
     main(a[0], a[1])

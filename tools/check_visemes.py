@@ -37,4 +37,9 @@ def main(path="stories/sawaari-viseme.json"):
     return 0
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("check_visemes.py: Viseme system ki jaanch — cues hain, shapes sahi, waqt shot ke andar.")
+        _s.exit(0)
+
     sys.exit(main(*sys.argv[1:]))

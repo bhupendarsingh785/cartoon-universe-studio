@@ -66,7 +66,10 @@ test("naye jaanwar, imarat, paudhe, panchhi, duniya maujood", () => {
 test("har nayi duniya ka scene ban jata hai", () => {
   for (const w of Object.keys(WORLDS2)) {
     const S = buildScenePlus2({ world: w, time: "day", dur: 5, cast: [{ name: "क", x: 400, y: 665, actions: [{ do: "walk", toX: 600 }] }] });
-    assert.ok(S && S.ents && S.ents.length > 5, w);
+    // AKELA GHAR (quiet) me 4-5 cheezein hi hoti hain — woh design hai, bug nahi.
+    // (Arjun: "aaspaas koi market nahi, koi colony nahi, akela ghar hai")
+    const min = WORLDS2[w].quiet ? 3 : 6;
+    assert.ok(S && S.ents && S.ents.length >= min, `${w}: ${S && S.ents ? S.ents.length : 0} < ${min}`);
   }
 });
 test("purani kahani (plus) bhi plus2 me chalti hai", () => {

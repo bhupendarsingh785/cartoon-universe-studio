@@ -639,4 +639,9 @@ def main(argv=None) -> int:
 
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("kb.py: kb.py - Knowledge Base helper for the Deep Research Module (Part D).")
+        _s.exit(0)
+
     sys.exit(main())

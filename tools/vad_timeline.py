@@ -122,6 +122,11 @@ def main(audio, script_json, out_json):
 
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("vad_timeline.py: VAD TIMELINE — audio se ASLI line timing nikaalo.")
+        _s.exit(0)
+
     a = sys.argv[1:]
     if len(a) < 3:
         print("use: vad_timeline.py <audio> <script.json> <out.json>"); sys.exit(2)

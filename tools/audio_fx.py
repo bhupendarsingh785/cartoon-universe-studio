@@ -279,5 +279,10 @@ def mix_with_narration(fx_wav, narration_mp3, out_mp3, fx_db=-17.0, ffmpeg=None)
 
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("audio_fx.py: Mausam aur effects ki awaaz — shot list se sync, physics se level.")
+        _s.exit(0)
+
     sp, dur, out = sys.argv[1], float(sys.argv[2]), sys.argv[3]
     build(sp, dur, out)

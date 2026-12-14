@@ -14,8 +14,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import audio_fx as A
 
-SHOTS = Path(os.environ["SHOTS_JSON"])
-NARR = os.environ["NARRATION"]
+SHOTS = Path(os.environ.get("SHOTS_JSON", ""))
+NARR = os.environ.get("NARRATION", "")
 OUT = os.environ.get("FINAL", "final.mp4")
 def _num(p):
     """chunk2 < chunk10 — alphabetical nahi, numeric order"""
@@ -66,4 +66,9 @@ def main():
     print("FINAL:", OUT, round(Path(OUT).stat().st_size / 1048576, 1), "MB")
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("merge_chunks.py: Chunk videos jodo, awaaz lagao — ek final MP4.")
+        _s.exit(0)
+
     main()

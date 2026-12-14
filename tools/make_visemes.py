@@ -89,6 +89,11 @@ def main(timeline_json, out_json, audio=None):
     return 0
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("make_visemes.py: Line text -> hoth ki shape (viseme). NIYAM 3: sirf bolne wale ke hoth ")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["/tmp/aakhiri-sawaari.json", "stories/visemes.json",
                          "stories/audio/aakhiri-sawaari.mp3"]
     sys.exit(main(a[0], a[1], a[2] if len(a) > 2 else None))

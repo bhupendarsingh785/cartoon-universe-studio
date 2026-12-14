@@ -81,5 +81,10 @@ def main(timeline_json, out_md, out_csv):
     return rows
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("make_timeline_table.py: NIYAM 2 — script ko timeline table me badlo.")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["/tmp/aakhiri-sawaari.json", "docs/timeline-table.md", "docs/timeline-table.csv"]
     main(a[0], a[1], a[2])

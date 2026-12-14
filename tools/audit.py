@@ -124,4 +124,9 @@ def main():
     return 0 if not problems else 1
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("audit: poore system ka audit (tool map + tests)")
+        print("  python3 tools/audit.py [--fast] [--json]")
+        _s.exit(0)
     sys.exit(main())

@@ -104,4 +104,9 @@ def main():
             f.unlink()
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("verify_sounds.py: Download ki hui awaaz ko naap kar jaancho — category se match karti ha")
+        _s.exit(0)
+
     main()

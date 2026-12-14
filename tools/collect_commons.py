@@ -142,4 +142,9 @@ def main():
     print(f"\nkul: {len(man)} | ATTRIBUTION.md bana")
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("collect_commons.py: Wikimedia Commons se CC0/PD awaaz — license pehle jaancho, phir downlo")
+        _s.exit(0)
+
     main()

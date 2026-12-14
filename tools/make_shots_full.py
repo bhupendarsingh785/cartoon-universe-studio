@@ -108,6 +108,11 @@ def build():
     return {"total": round(t, 1), "shots": shots}
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("make_shots_full.py: Kahani ke 72 shot — agent ki list se (860 second).")
+        _s.exit(0)
+
     out = Path("stories/kali-raat-shots.json")
     out.parent.mkdir(parents=True, exist_ok=True)
     d = build()

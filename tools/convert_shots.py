@@ -130,5 +130,10 @@ def convert(src_path, out_path):
     return len(shots)
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("convert_shots.py: Purani shot list -> naye toon engine ka format.")
+        _s.exit(0)
+
     n = convert("stories/kali-raat-shots.json", "stories/kali-raat-toon.json")
     print(f"{n} shot convert ho gaye -> stories/kali-raat-toon.json")

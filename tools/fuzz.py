@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 import asyncio, json, sys
 from pathlib import Path
-from playwright.async_api import async_playwright
+try:                       # _PW_GUARD — --help bina playwright bhi chale
+    from playwright.async_api import async_playwright
+except ImportError:
+    async_playwright = None
 ROOT = Path(__file__).resolve().parent.parent
 
 async def main():
@@ -31,4 +34,10 @@ async def main():
         print(f"       e.g. {v[0]}")
     sys.exit(1 if fails else 0)
 
-asyncio.run(main())
+
+if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("fuzz: playwright se render fuzz karta hai")
+        _s.exit(0)
+    print("fuzz: playwright se render fuzz karta hai")

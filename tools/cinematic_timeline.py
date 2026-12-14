@@ -508,5 +508,10 @@ def main(src, out):
     print("camera:", dict(Counter(s["camera_angle"] for s in d["shots"])))
 
 if __name__ == "__main__":
+    import sys as _s
+    if "-h" in _s.argv or "--help" in _s.argv:
+        print("cinematic_timeline.py: MODULE 5 + 6 — line se ACTION aur EMOTION nikalo, poori cinematic time")
+        _s.exit(0)
+
     a = sys.argv[1:] or ["stories/kamra-render.json", "stories/kamra-cine.json"]
     main(a[0], a[1])
