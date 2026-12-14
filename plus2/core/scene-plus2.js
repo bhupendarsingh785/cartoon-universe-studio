@@ -890,6 +890,24 @@ export function drawSceneFramePlus2(ctx, S, t) {
     g.addColorStop(0, "rgba(180,195,220,0)"); g.addColorStop(0.5, `rgba(180,195,220,${S.fog * 0.5})`); g.addColorStop(1, `rgba(180,195,220,${S.fog * 0.2})`);
     ctx.fillStyle = g; ctx.fillRect(0, 300, W, HGT - 300);
   }
+  // LIGHT POOL dobara — sab ke UPAR. Pehle wala multiply se daba jaata tha,
+  // isliye raat me koi highlight nahi bachta (max brightness 118).
+  if (S.night) {
+    const sp = indoor
+      ? { x: 700, y: 640, r: 280, a: 0.40 }
+      : { x: 980, y: 662, r: 330, a: 0.34 };
+    ctx.globalCompositeOperation = "lighter";
+    const gp = ctx.createRadialGradient(sp.x, sp.y, 3, sp.x, sp.y, sp.r);
+    gp.addColorStop(0, `rgba(255,238,196,${Math.min(1, sp.a * 2.0)})`);
+    gp.addColorStop(0.14, `rgba(255,212,146,${sp.a})`);
+    gp.addColorStop(0.55, `rgba(255,180,100,${sp.a * 0.35})`);
+    gp.addColorStop(1, "rgba(0,0,0,0)");
+    ctx.fillStyle = gp;
+    ctx.save(); ctx.translate(sp.x, sp.y); ctx.scale(1, 0.30); ctx.translate(-sp.x, -sp.y);
+    ctx.beginPath(); ctx.arc(sp.x, sp.y, sp.r, 0, 7); ctx.fill(); ctx.restore();
+    ctx.globalCompositeOperation = "source-over";
+  }
+
   for (const g of glows) g();     // lapten/chingari/aatishbaazi andhere ke baad — chamakti dikhen
   drawLightning(ctx, S.weather, t);
   // halka vignette
