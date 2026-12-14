@@ -747,8 +747,8 @@ export function drawSceneFramePlus2(ctx, S, t) {
   // LIGHT POOL — roshni zameen par girti hai (har reference me hai)
   if (S.night) {
     const spots = indoor
-      ? [{ x: 700, y: 640, r: 260, a: 0.20 }]          // kamre ka diya
-      : [{ x: 980, y: 660, r: 320, a: 0.16 }];         // bahar ka lamp
+      ? [{ x: 700, y: 640, r: 260, a: 0.42 }]          // kamre ka diya
+      : [{ x: 980, y: 660, r: 320, a: 0.38 }];         // bahar ka lamp
     ctx.globalCompositeOperation = "lighter";
     for (const sp of spots) {
       const g = ctx.createRadialGradient(sp.x, sp.y, 4, sp.x, sp.y, sp.r);
@@ -842,7 +842,7 @@ export function drawSceneFramePlus2(ctx, S, t) {
   if (S.night) {
     ctx.globalCompositeOperation = "lighter";
     ctx.fillStyle = indoor ? "rgba(26,22,34,1)" : "rgba(18,24,40,1)";
-    ctx.globalAlpha = 0.22;
+    ctx.globalAlpha = 0.10;
     ctx.fillRect(0, 0, W, HGT);
     ctx.globalAlpha = 1;
     ctx.globalCompositeOperation = "source-over";
@@ -862,7 +862,7 @@ export function drawSceneFramePlus2(ctx, S, t) {
   if (S.night && !indoor) {
     const HORIZ = 455; const f = ctx.createLinearGradient(0, HORIZ - 60, 0, HORIZ + 120);
     f.addColorStop(0, "rgba(120,140,180,0.00)");
-    f.addColorStop(0.5, "rgba(120,140,180,0.14)");
+    f.addColorStop(0.5, "rgba(120,140,180,0.07)");
     f.addColorStop(1, "rgba(120,140,180,0.00)");
     ctx.fillStyle = f; ctx.fillRect(0, HORIZ - 60, W, 180);
   }
