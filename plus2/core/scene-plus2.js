@@ -499,28 +499,31 @@ function wrapScreen(sx) {
 // AMBIENT OCCLUSION (2D) — research se: jahan do rang milte hain (body ke jod),
 // wahan thoda gehra karo. Isse flat parts me gehrai aati hai.
 // Source: 2D ambient shadows (triangularpixels), yoyopixel passAO
-export function aoPass(ctx, w, h, strength = 0.16) {
+export function aoPass(ctx, w, h, strength = 0.18) {
+  // 2x2 block par chalta hai — 4x sasta. Har pixel par karna render timeout kar deta tha.
   let img;
   try { img = ctx.getImageData(0, 0, w, h); } catch { return; }
   const d = img.data;
-  const snap = new Uint8ClampedArray(d);      // original copy
-  const TH = 42;                              // colour difference threshold
-  for (let y = 1; y < h - 1; y++) {
-    for (let x = 1; x < w - 1; x++) {
+  const snap = new Uint8ClampedArray(d);
+  const TH = 42, STEP = 2;
+  for (let y = 2; y < h - 2; y += STEP) {
+    for (let x = 2; x < w - 2; x += STEP) {
       const i = (y * w + x) << 2;
       const r = snap[i], g = snap[i + 1], b = snap[i + 2];
+      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+      if (lum < 46) continue;                 // outline chhodo
       let diff = 0;
-      // 4 padosi — kitne alag rang ke hain
-      for (const [dx, dy] of [[-1, 0], [1, 0], [0, -1], [0, 1]]) {
+      for (const [dx, dy] of [[-2, 0], [2, 0], [0, -2], [0, 2]]) {
         const ni = ((y + dy) * w + (x + dx)) << 2;
         if (Math.abs(snap[ni] - r) + Math.abs(snap[ni + 1] - g) + Math.abs(snap[ni + 2] - b) > TH) diff++;
       }
-      // OUTLINE ko chhodo — woh pehle se gehra hai. AO se double-dark lagta tha
-      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
-      if (lum < 46) continue;
       if (diff >= 2) {
-        const ao = strength * (diff / 4);
-        d[i] = d[i] * (1 - ao); d[i + 1] = d[i + 1] * (1 - ao); d[i + 2] = d[i + 2] * (1 - ao);
+        const k = 1 - strength * (diff / 4);
+        // 2x2 block par lagao
+        for (let oy = 0; oy < STEP; oy++) for (let ox = 0; ox < STEP; ox++) {
+          const j = ((y + oy) * w + (x + ox)) << 2;
+          d[j] *= k; d[j + 1] *= k; d[j + 2] *= k;
+        }
       }
     }
   }
