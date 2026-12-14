@@ -808,21 +808,31 @@ export function drawSceneFramePlus2(ctx, S, t) {
     ctx.restore();
   }
 
-  // GRAIN — research (Zuhuri): "Vector animation has a tell. Fills are uniform...
-  // Nothing physical looks like that. Paper has fibre." Grain isse todta hai.
-  // 1-5% opacity, midtone, fine. Har frame par naya (seeded) — film jaisa.
+  // GRAIN — research (Zuhuri): "Fills are uniform... Nothing physical looks like that.
+  // Paper has fibre." Grain 1-5%, midtone, fine. Tile pattern — poore frame par.
   if (S.grain !== false) {
-    const gi = Math.floor(t * 24) % 4;          // 4 tile, har frame badalta
-    const rnd = (n) => { let x = Math.sin(n * 127.1 + gi * 311.7) * 43758.5453; return x - Math.floor(x); };
+    const gi = Math.floor(t * 24) % 3;
+    const key = "__grain" + gi;
+    if (!ctx[key]) {
+      const c = document.createElement("canvas");
+      c.width = c.height = 96;
+      const g2 = c.getContext("2d");
+      const id = g2.createImageData(96, 96);
+      let seed = gi * 977 + 13;
+      for (let i = 0; i < id.data.length; i += 4) {
+        seed = (seed * 1103515245 + 12345) & 0x7fffffff;
+        const v = 96 + ((seed >> 16) & 0x7f);      // 96-223 — midtone
+        id.data[i] = id.data[i + 1] = id.data[i + 2] = v;
+        id.data[i + 3] = 255;
+      }
+      g2.putImageData(id, 0, 0);
+      ctx[key] = ctx.createPattern(c, "repeat");
+    }
     ctx.save();
     ctx.globalCompositeOperation = "overlay";
-    ctx.globalAlpha = 0.035;                    // 3.5% — research ki range (1-5%)
-    for (let i = 0; i < 900; i++) {
-      const gx = rnd(i * 1.7) * W, gy = rnd(i * 2.3) * HGT;
-      const v = 120 + Math.floor(rnd(i * 3.1) * 90);
-      ctx.fillStyle = `rgb(${v},${v},${v})`;
-      ctx.fillRect(gx, gy, 1.5, 1.5);
-    }
+    ctx.globalAlpha = 0.045;
+    ctx.fillStyle = ctx[key];
+    ctx.fillRect(0, 0, W, HGT);
     ctx.restore();
   }
 
