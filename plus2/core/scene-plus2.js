@@ -871,7 +871,7 @@ export function drawSceneFramePlus2(ctx, S, t) {
   const overcast = (S.weather && S.weather.cloud > 0.45 && S.time === "day") || S.world === "gufa_andar";
   if (S.time !== "day" || overcast) {
     ctx.globalCompositeOperation = "multiply";
-    ctx.fillStyle = S.world === "gufa_andar" ? "#b0a496" : S.night ? "#6b79b4" : overcast ? (S.weather.dust > 0.5 ? "#e8c89a" : "#a9b2c0") : "#f3c4a8";
+    ctx.fillStyle = S.world === "gufa_andar" ? "#b0a496" : S.night ? "#9aa8d8" : overcast ? (S.weather.dust > 0.5 ? "#e8c89a" : "#a9b2c0") : "#f3c4a8";
     ctx.fillRect(0, 0, W, HGT);
     ctx.globalCompositeOperation = "lighter";
     for (const L of lights) {
