@@ -752,7 +752,8 @@ export function drawSceneFramePlus2(ctx, S, t) {
     ctx.globalCompositeOperation = "lighter";
     for (const sp of spots) {
       const g = ctx.createRadialGradient(sp.x, sp.y, 4, sp.x, sp.y, sp.r);
-      g.addColorStop(0, `rgba(255,196,120,${sp.a})`);
+      g.addColorStop(0, `rgba(255,232,180,${Math.min(1, sp.a * 2.2)})`);   // tez core — highlight chahiye
+      g.addColorStop(0.12, `rgba(255,205,135,${sp.a})`);
       g.addColorStop(0.5, `rgba(255,170,90,${sp.a * 0.45})`);
       g.addColorStop(1, "rgba(0,0,0,0)");
       ctx.fillStyle = g;
