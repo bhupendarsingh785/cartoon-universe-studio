@@ -407,7 +407,8 @@
      "action": "stand",
      "idle": true,
      "expression": "neutral",
-     "x": 327
+     "x": 327,
+     "faceAt": 627
     },
     {
      "name": "विनोद",
@@ -421,7 +422,8 @@
      "action": "point",
      "idle": true,
      "expression": "neutral",
-     "x": 627
+     "x": 627,
+     "faceAt": 327
     }
    ],
    "objects": [
@@ -479,7 +481,8 @@
      "action": "hips",
      "idle": true,
      "expression": "neutral",
-     "x": 280
+     "x": 280,
+     "faceAt": 580
     },
     {
      "name": "विनोद",
@@ -493,7 +496,8 @@
      "action": "stand",
      "idle": true,
      "expression": "neutral",
-     "x": 580
+     "x": 580,
+     "faceAt": 280
     }
    ],
    "objects": [
@@ -551,7 +555,8 @@
      "action": "think",
      "idle": true,
      "expression": "neutral",
-     "x": 293
+     "x": 293,
+     "faceAt": 593
     },
     {
      "name": "विनोद",
@@ -565,7 +570,8 @@
      "action": "hips",
      "idle": true,
      "expression": "neutral",
-     "x": 593
+     "x": 593,
+     "faceAt": 293
     }
    ],
    "objects": [
@@ -623,7 +629,8 @@
      "action": "stand",
      "idle": true,
      "expression": "neutral",
-     "x": 306
+     "x": 306,
+     "faceAt": 606
     },
     {
      "name": "विनोद",
@@ -637,7 +644,8 @@
      "action": "think",
      "idle": true,
      "expression": "neutral",
-     "x": 606
+     "x": 606,
+     "faceAt": 306
     }
    ],
    "objects": [
@@ -697,7 +705,8 @@
      "from_x": 300,
      "x": 300,
      "toX": 700,
-     "walkTo": 700
+     "walkTo": 700,
+     "faceAt": 700
     },
     {
      "name": "बूढ़ा",
@@ -711,7 +720,7 @@
      "action": "sit",
      "expression": "neutral",
      "x": 700,
-     "faceAt": 250
+     "faceAt": 300
     }
    ],
    "objects": [],
@@ -756,7 +765,8 @@
      "mustache": true,
      "action": "sit",
      "expression": "neutral",
-     "x": 700
+     "x": 700,
+     "faceAt": 700
     },
     {
      "name": "बूढ़ा",
@@ -771,7 +781,7 @@
      "idle": true,
      "expression": "neutral",
      "x": 700,
-     "faceAt": 250
+     "faceAt": 700
     }
    ],
    "objects": [],
@@ -818,7 +828,8 @@
      "action": "bend",
      "idle": true,
      "expression": "neutral",
-     "x": 700
+     "x": 700,
+     "faceAt": 700
     },
     {
      "name": "बूढ़ा",
@@ -833,7 +844,7 @@
      "idle": true,
      "expression": "neutral",
      "x": 700,
-     "faceAt": 250
+     "faceAt": 700
     }
    ],
    "objects": [],

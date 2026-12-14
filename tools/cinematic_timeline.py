@@ -393,8 +393,28 @@ def main(src, out):
             if "x" not in c:
                 c["x"] = 300 + k * 300 + ((sh["id"] * 13) % 60) - 30
 
+        # DO KIRDAR = ek doosre ki taraf munh
+        # (sabse aakhir me — jab x pakka ho gaya. Pehle daala to x None tha)
+        cc = [c for c in sh.get("cast", []) if c.get("x") is not None]
+        if len(cc) >= 2:
+            for c in cc:
+                others = [o for o in cc if o is not c]
+                if others:
+                    near = min(others, key=lambda o: abs(o["x"] - c["x"]))
+                    c["faceAt"] = near["x"]
+
         # CAPTION — reference video se: bada saaf text, sirf jab zaroori ho
         # (har shot par nahi — warna clutter)
+        # DO KIRDAR = ek doosre ki taraf munh
+        # (sabse aakhir me — jab x pakka ho gaya. Pehle daala to x None tha)
+        cc = [c for c in sh.get("cast", []) if c.get("x") is not None]
+        if len(cc) >= 2:
+            for c in cc:
+                others = [o for o in cc if o is not c]
+                if others:
+                    near = min(others, key=lambda o: abs(o["x"] - c["x"]))
+                    c["faceAt"] = near["x"]
+
         # CAPTION — reference video se: keyword ka rang alag, baaki safed
         # LABEL BAR — Beyond Quantum video se: rangen patti, tirchha, bada text
         # laal = concept/warning, hara = nateeja, safed = neutral
