@@ -27,6 +27,8 @@ jobs:
         run: node tools/check_worlds.js
       - name: system audit (18 tools)
         run: python3 tools/audit.py --fast
+      - name: invariants (har shot ke niyam)
+        run: python3 tools/invariants.py stories/kamra-cine-real.json
       - name: independence (lock-in check)
         run: python3 tools/independence.py
       - name: brain (kya hai, kitna hai, kab use karna)

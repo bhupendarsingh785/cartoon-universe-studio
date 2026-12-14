@@ -396,21 +396,6 @@
    "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "stand",
-     "idle": true,
-     "expression": "neutral",
-     "x": 327,
-     "faceAt": 627
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -423,7 +408,7 @@
      "idle": true,
      "expression": "neutral",
      "x": 627,
-     "faceAt": 327
+     "faceAt": 640
     }
    ],
    "objects": [
@@ -446,7 +431,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 460,
+    "x": 558,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -470,21 +455,6 @@
    "desc": "दरवाज़े पर एक आदमी खड़ा था — विनोद।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "hips",
-     "idle": true,
-     "expression": "neutral",
-     "x": 280,
-     "faceAt": 580
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -497,7 +467,7 @@
      "idle": true,
      "expression": "neutral",
      "x": 580,
-     "faceAt": 280
+     "faceAt": 640
     }
    ],
    "objects": [
@@ -520,7 +490,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 438,
+    "x": 521,
     "y": 440,
     "z": 1.3,
     "rule": "thirds",
@@ -544,21 +514,6 @@
    "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "think",
-     "idle": true,
-     "expression": "neutral",
-     "x": 293,
-     "faceAt": 593
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -571,7 +526,7 @@
      "idle": true,
      "expression": "neutral",
      "x": 593,
-     "faceAt": 293
+     "faceAt": 640
     }
    ],
    "objects": [
@@ -594,7 +549,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 393,
+    "x": 553,
     "y": 440,
     "z": 1.93,
     "rule": "thirds",
@@ -618,21 +573,6 @@
    "desc": "तीस साल, एक बैग, और ऐसा चेहरा जो दो दिन से सोया नहीं था।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "stand",
-     "idle": true,
-     "expression": "neutral",
-     "x": 306,
-     "faceAt": 606
-    },
-    {
      "name": "विनोद",
      "gender": "m",
      "age": "adult",
@@ -645,7 +585,7 @@
      "idle": true,
      "expression": "neutral",
      "x": 606,
-     "faceAt": 306
+     "faceAt": 640
     }
    ],
    "objects": [
@@ -668,7 +608,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 423,
+    "x": 553,
     "y": 440,
     "z": 1.46,
     "rule": "thirds",
@@ -692,23 +632,6 @@
    "desc": "काउंटर पर एक बूढ़ा आदमी बैठा था।",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "walk",
-     "expression": "neutral",
-     "from_x": 300,
-     "x": 300,
-     "toX": 700,
-     "walkTo": 700,
-     "faceAt": 700
-    },
-    {
      "name": "बूढ़ा",
      "gender": "m",
      "age": "elder",
@@ -720,7 +643,7 @@
      "action": "sit",
      "expression": "neutral",
      "x": 700,
-     "faceAt": 300
+     "faceAt": 250
     }
    ],
    "objects": [],
@@ -731,7 +654,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 672,
+    "x": 774,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -755,20 +678,6 @@
    "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "sit",
-     "expression": "neutral",
-     "x": 700,
-     "faceAt": 700
-    },
-    {
      "name": "बूढ़ा",
      "gender": "m",
      "age": "elder",
@@ -781,7 +690,7 @@
      "idle": true,
      "expression": "neutral",
      "x": 700,
-     "faceAt": 700
+     "faceAt": 250
     }
    ],
    "objects": [],
@@ -793,7 +702,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 860,
+    "x": 769,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -817,21 +726,6 @@
    "desc": "रजिस्टर खुला था, पर उसमें पिछले दो साल से कोई नाम नहीं लिखा ",
    "cast": [
     {
-     "name": "आदमी",
-     "gender": "m",
-     "age": "adult",
-     "outfit": "kurta",
-     "top": "#f1ede3",
-     "skin": "#cf9068",
-     "hairStyle": "short",
-     "mustache": true,
-     "action": "bend",
-     "idle": true,
-     "expression": "neutral",
-     "x": 700,
-     "faceAt": 700
-    },
-    {
      "name": "बूढ़ा",
      "gender": "m",
      "age": "elder",
@@ -844,7 +738,7 @@
      "idle": true,
      "expression": "neutral",
      "x": 700,
-     "faceAt": 700
+     "faceAt": 250
     }
    ],
    "objects": [],
@@ -856,7 +750,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 838,
+    "x": 759,
     "y": 440,
     "z": 1.3,
     "rule": "thirds",
@@ -903,7 +797,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 416,
+    "x": 179,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -921,7 +815,7 @@
    "line": 9,
    "start": 37.6,
    "dur": 1.575,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "एक कमरा चाहिए। सिर्फ एक रात।",
@@ -976,32 +870,25 @@
      "idle": true,
      "expression": "neutral",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     }
    ],
    "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "close",
    "sub": 0,
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 339,
+    "x": 212,
     "y": 440,
     "z": 2.01,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — एक कमरा चाहिए। सिर्फ एक रात।",
+   "scene": "lodge_andar — एक कमरा चाहिए। सिर्फ एक रात।",
    "emotion": "neutral",
    "camera_angle": "close",
    "environment": "fog",
@@ -1013,7 +900,7 @@
    "line": 9,
    "start": 39.175,
    "dur": 1.575,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "एक कमरा चाहिए। सिर्फ एक रात।",
@@ -1058,32 +945,25 @@
      "idle": true,
      "expression": "neutral",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     }
    ],
    "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 384,
+    "x": 193,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — एक कमरा चाहिए। सिर्फ एक रात।",
+   "scene": "lodge_andar — एक कमरा चाहिए। सिर्फ एक रात।",
    "emotion": "neutral",
    "camera_angle": "medium",
    "environment": "fog",
@@ -1095,7 +975,7 @@
    "line": 10,
    "start": 40.75,
    "dur": 2.05,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "बूढ़े ने सिर उठाया।",
@@ -1111,32 +991,25 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
    "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 410,
+    "x": 769,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "room — बूढ़े ने सिर उठाया।",
+   "scene": "lodge_andar — बूढ़े ने सिर उठाया।",
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "fog",
@@ -1148,7 +1021,7 @@
    "line": 11,
    "start": 42.8,
    "dur": 2.5,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "कमरा नंबर नौ खाली है।",
@@ -1164,37 +1037,30 @@
      "glasses": true,
      "action": "stand",
      "expression": "neutral",
-     "x": 250,
-     "faceAt": 1065
+     "x": 700,
+     "faceAt": 250
     }
    ],
    "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 429,
+    "x": 777,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
    "caption": {
     "text": "कमरा नंबर नौ",
     "style": "label",
     "tone": "green"
    },
-   "scene": "room — कमरा नंबर नौ खाली है।",
+   "scene": "lodge_andar — कमरा नंबर नौ खाली है।",
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "fog",
@@ -1206,7 +1072,7 @@
    "line": 12,
    "start": 45.3,
    "dur": 2.0,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "विनोद ने पैसे रखे।",
@@ -1224,31 +1090,24 @@
      "idle": true,
      "expression": "neutral",
      "x": 250,
-     "faceAt": 1065
+     "faceAt": 700
     }
    ],
    "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 416,
+    "x": 179,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — विनोद ने पैसे रखे।",
+   "scene": "lodge_andar — विनोद ने पैसे रखे।",
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "fog",
@@ -1305,7 +1164,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 404,
+    "x": 409,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -1368,7 +1227,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 384,
+    "x": 418,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -1431,7 +1290,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 376,
+    "x": 421,
     "y": 440,
     "z": 1.42,
     "rule": "thirds",
@@ -1494,9 +1353,9 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 326,
+    "x": 440,
     "y": 440,
-    "z": 2.35,
+    "z": 2.17,
     "rule": "thirds",
     "space": 1
    },
@@ -1540,7 +1399,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 416,
+    "x": 179,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -1587,7 +1446,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 404,
+    "x": 184,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -1635,7 +1494,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 384,
+    "x": 193,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -1681,7 +1540,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 540,
+    "x": 769,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -1727,7 +1586,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 521,
+    "x": 777,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -1774,7 +1633,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 534,
+    "x": 771,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -1822,7 +1681,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 546,
+    "x": 766,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -1870,7 +1729,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 566,
+    "x": 757,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -1905,7 +1764,8 @@
      "action": "stand",
      "idle": true,
      "expression": "neutral",
-     "x": 292
+     "x": 292,
+     "faceAt": 250
     }
    ],
    "objects": [
@@ -1928,7 +1788,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 373,
+    "x": 323,
     "y": 440,
     "z": 2.47,
     "rule": "thirds",
@@ -1963,7 +1823,8 @@
      "action": "hips",
      "idle": true,
      "expression": "neutral",
-     "x": 305
+     "x": 305,
+     "faceAt": 250
     }
    ],
    "objects": [
@@ -1986,7 +1847,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 397,
+    "x": 347,
     "y": 440,
     "z": 1.85,
     "rule": "thirds",
@@ -2004,7 +1865,7 @@
    "line": 22,
    "start": 76.6,
    "dur": 2.3,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "कमरा नंबर नौ।",
@@ -2022,36 +1883,29 @@
      "idle": true,
      "expression": "neutral",
      "x": 700,
-     "faceAt": 1065
+     "faceAt": 250
     }
    ],
    "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 866,
+    "x": 771,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
    "caption": {
     "text": "कमरा नंबर नौ",
     "style": "label",
     "tone": "green"
    },
-   "scene": "room — कमरा नंबर नौ।",
+   "scene": "lodge_andar — कमरा नंबर नौ।",
    "emotion": "neutral",
    "camera_angle": "wide",
    "environment": "fog",
@@ -2063,7 +1917,7 @@
    "line": 23,
    "start": 78.9,
    "dur": 1.85,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "दरवाज़ा खुला।",
@@ -2084,35 +1938,21 @@
      "faceAt": 1065
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 140,
-     "y": 600
-    }
-   ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 823,
+    "x": 647,
     "y": 440,
     "z": 1.46,
     "rule": "thirds",
-    "space": 1
+    "space": -1
    },
-   "scene": "room — दरवाज़ा खुला।",
+   "scene": "lodge_andar — दरवाज़ा खुला।",
    "emotion": "neutral",
    "camera_angle": "medium — darwaza",
    "environment": "fog",
@@ -2178,8 +2018,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2189,7 +2029,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 379,
+    "x": 757,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -2258,8 +2098,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2269,7 +2109,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 227,
+    "x": 331,
     "y": 440,
     "z": 2.47,
     "rule": "thirds",
@@ -2338,8 +2178,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2348,7 +2188,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 121,
+    "x": 377,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -2384,7 +2224,7 @@
      "idle": true,
      "expression": "scared",
      "x": 300,
-     "faceAt": 250
+     "faceAt": 1065
     }
    ],
    "objects": [
@@ -2417,8 +2257,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2427,7 +2267,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 170,
+    "x": 244,
     "y": 440,
     "z": 1.38,
     "rule": "thirds",
@@ -2496,8 +2336,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2507,7 +2347,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 146,
+    "x": 366,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -2576,8 +2416,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2587,7 +2427,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 166,
+    "x": 357,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -2663,8 +2503,8 @@
     },
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2674,7 +2514,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 570,
+    "x": 231,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -2747,8 +2587,8 @@
     },
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2758,7 +2598,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 658,
+    "x": 461,
     "y": 440,
     "z": 1.3,
     "rule": "thirds",
@@ -2836,8 +2676,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2847,7 +2687,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 686,
+    "x": 449,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -2931,8 +2771,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -2942,7 +2782,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 643,
+    "x": 467,
     "y": 440,
     "z": 1.46,
     "rule": "thirds",
@@ -3026,8 +2866,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3036,7 +2876,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 692,
+    "x": 446,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -3115,8 +2955,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3126,7 +2966,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 680,
+    "x": 451,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -3205,8 +3045,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3216,7 +3056,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 658,
+    "x": 461,
     "y": 440,
     "z": 1.3,
     "rule": "thirds",
@@ -3294,8 +3134,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3304,7 +3144,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 686,
+    "x": 449,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -3385,8 +3225,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3395,7 +3235,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 822,
+    "x": 454,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -3476,8 +3316,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3486,7 +3326,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1067,
+    "x": 741,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -3564,8 +3404,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3574,7 +3414,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1135,
+    "x": 906,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -3652,8 +3492,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3662,7 +3502,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1154,
+    "x": 898,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -3740,8 +3580,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3750,7 +3590,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1141,
+    "x": 904,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -3829,8 +3669,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3839,7 +3679,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1129,
+    "x": 909,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -3918,8 +3758,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -3928,7 +3768,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1147,
+    "x": 901,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -4019,8 +3859,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -4029,7 +3869,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1066,
+    "x": 936,
     "y": 440,
     "z": 1.97,
     "rule": "thirds",
@@ -4113,8 +3953,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -4123,7 +3963,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1154,
+    "x": 898,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -4202,8 +4042,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -4212,7 +4052,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1141,
+    "x": 904,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -4291,8 +4131,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -4302,7 +4142,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 1064,
+    "x": 937,
     "y": 440,
     "z": 2.01,
     "rule": "thirds",
@@ -4381,8 +4221,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -4392,7 +4232,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 1109,
+    "x": 918,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -4427,7 +4267,8 @@
      "action": "bend",
      "idle": true,
      "expression": "scared",
-     "x": 322
+     "x": 322,
+     "faceAt": 1065
     }
    ],
    "objects": [
@@ -4449,7 +4290,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 460,
+    "x": 253,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -4484,7 +4325,8 @@
      "action": "point",
      "idle": true,
      "expression": "scared",
-     "x": 275
+     "x": 275,
+     "faceAt": 1065
     }
    ],
    "objects": [
@@ -4513,7 +4355,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 479,
+    "x": 198,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -4548,7 +4390,8 @@
      "action": "stand",
      "idle": true,
      "expression": "scared",
-     "x": 288
+     "x": 288,
+     "faceAt": 1065
     }
    ],
    "objects": [
@@ -4577,7 +4420,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 430,
+    "x": 232,
     "y": 440,
     "z": 1.38,
     "rule": "thirds",
@@ -4656,8 +4499,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -4667,7 +4510,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 1129,
+    "x": 909,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -4746,8 +4589,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -4757,7 +4600,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 1109,
+    "x": 918,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -4835,8 +4678,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -4845,7 +4688,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1135,
+    "x": 906,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -4923,8 +4766,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -4933,7 +4776,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1154,
+    "x": 898,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -4951,7 +4794,7 @@
    "line": 49,
    "start": 146.2,
    "dur": 2.55,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
@@ -4968,62 +4811,20 @@
      "action": "stand",
      "idle": true,
      "expression": "scared",
-     "x": 975,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
      "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
+     "faceAt": 700
     }
    ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 1141,
+    "x": 179,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -5034,7 +4835,7 @@
     "style": "label",
     "tone": "green"
    },
-   "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
+   "scene": "lodge_andar — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
    "camera_angle": "wide",
    "environment": "fog",
@@ -5046,7 +4847,7 @@
    "line": 49,
    "start": 148.75,
    "dur": 2.55,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
@@ -5063,62 +4864,20 @@
      "action": "bend",
      "idle": true,
      "expression": "scared",
-     "x": 975,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
      "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
+     "faceAt": 700
     }
    ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "medium",
    "sub": 1,
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 1098,
+    "x": 197,
     "y": 440,
     "z": 1.46,
     "rule": "thirds",
@@ -5129,7 +4888,7 @@
     "style": "label",
     "tone": "green"
    },
-   "scene": "room — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
+   "scene": "lodge_andar — कमरा नंबर नौ में मैं रहता हूँ। तुम कौन हो?",
    "emotion": "scared",
    "camera_angle": "medium",
    "environment": "fog",
@@ -5141,7 +4900,7 @@
    "line": 50,
    "start": 151.3,
    "dur": 1.8,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "विनोद पलटा।",
@@ -5158,67 +4917,25 @@
      "action": "point",
      "idle": true,
      "expression": "surprise",
-     "x": 975,
-     "faceAt": 1065
-    }
-   ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
      "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 0.0
+     "faceAt": 700
     }
    ],
+   "objects": [],
    "animals": [],
-   "effects": [
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
-    }
-   ],
+   "effects": [],
    "crowd": 0,
    "cam": "wide",
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 1147,
+    "x": 176,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
     "space": 1
    },
-   "scene": "room — विनोद पलटा।",
+   "scene": "lodge_andar — विनोद पलटा।",
    "emotion": "surprise",
    "camera_angle": "wide",
    "environment": "fog",
@@ -5247,9 +4964,9 @@
      "action": "walk",
      "idle": true,
      "expression": "surprise",
-     "from_x": 975,
-     "x": 975,
-     "toX": 657,
+     "from_x": 250,
+     "x": 250,
+     "toX": 520,
      "walkTo": 520,
      "faceAt": 1065
     }
@@ -5294,8 +5011,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -5304,7 +5021,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 976,
+    "x": 181,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -5339,8 +5056,8 @@
      "action": "walk",
      "idle": true,
      "expression": "surprise",
-     "from_x": 657,
-     "x": 657,
+     "from_x": 520,
+     "x": 520,
      "toX": 720,
      "walkTo": 720,
      "faceAt": 720
@@ -5386,8 +5103,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -5396,7 +5113,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 868,
+    "x": 443,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -5474,8 +5191,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -5484,7 +5201,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 886,
+    "x": 649,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -5518,7 +5235,8 @@
      "hairStyle": "short",
      "action": "think",
      "expression": "surprise",
-     "x": 311
+     "x": 311,
+     "faceAt": 720
     }
    ],
    "objects": [
@@ -5540,7 +5258,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 454,
+    "x": 245,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -5575,7 +5293,8 @@
      "action": "think",
      "idle": true,
      "expression": "surprise",
-     "x": 324
+     "x": 324,
+     "faceAt": 720
     }
    ],
    "objects": [
@@ -5597,7 +5316,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 472,
+    "x": 250,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -5636,7 +5355,8 @@
      "hairStyle": "short",
      "action": "shiver",
      "expression": "scared",
-     "x": 277
+     "x": 277,
+     "faceAt": 720
     }
    ],
    "objects": [
@@ -5658,7 +5378,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 460,
+    "x": 208,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -5695,7 +5415,8 @@
      "from_x": 720,
      "x": 720,
      "toX": 640,
-     "walkTo": 640
+     "walkTo": 640,
+     "faceAt": 720
     }
    ],
    "objects": [
@@ -5718,7 +5439,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 818,
+    "x": 661,
     "y": 440,
     "z": 1.3,
     "rule": "thirds",
@@ -5752,7 +5473,8 @@
      "hairStyle": "short",
      "action": "run",
      "expression": "surprise",
-     "x": 640
+     "x": 640,
+     "faceAt": 720
     }
    ],
    "objects": [
@@ -5775,7 +5497,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 714,
+    "x": 608,
     "y": 440,
     "z": 2.43,
     "rule": "thirds",
@@ -5821,7 +5543,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 546,
+    "x": 766,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -5867,7 +5589,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 528,
+    "x": 774,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -5913,7 +5635,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 410,
+    "x": 181,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -6028,8 +5750,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -6038,7 +5760,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 347,
+    "x": 208,
     "y": 440,
     "z": 1.85,
     "rule": "thirds",
@@ -6088,7 +5810,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 487,
+    "x": 771,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -6135,7 +5857,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 611,
+    "x": 738,
     "y": 440,
     "z": 2.01,
     "rule": "thirds",
@@ -6214,8 +5936,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -6225,7 +5947,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 872,
+    "x": 626,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -6309,8 +6031,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -6320,7 +6042,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 826,
+    "x": 646,
     "y": 440,
     "z": 1.42,
     "rule": "thirds",
@@ -6404,8 +6126,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -6414,7 +6136,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 879,
+    "x": 623,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -6574,8 +6296,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -6585,7 +6307,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 830,
+    "x": 644,
     "y": 440,
     "z": 1.38,
     "rule": "thirds",
@@ -6740,8 +6462,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -6751,7 +6473,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 771,
+    "x": 669,
     "y": 440,
     "z": 2.51,
     "rule": "thirds",
@@ -6829,8 +6551,8 @@
    "effects": [
     {
      "type": "diyas",
-     "x": 1040,
-     "y": 706,
+     "x": 1195,
+     "y": 708,
      "count": 4
     }
    ],
@@ -6839,7 +6561,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 872,
+    "x": 626,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -6873,7 +6595,8 @@
      "hairStyle": "short",
      "action": "think",
      "expression": "scared",
-     "x": 292
+     "x": 292,
+     "faceAt": 1065
     }
    ],
    "objects": [
@@ -6895,7 +6618,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 460,
+    "x": 223,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -6942,7 +6665,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 521,
+    "x": 777,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -6990,7 +6713,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 416,
+    "x": 179,
     "y": 440,
     "z": 1.08,
     "rule": "thirds",
@@ -7038,7 +6761,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 373,
+    "x": 197,
     "y": 440,
     "z": 1.46,
     "rule": "thirds",
@@ -7085,7 +6808,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 422,
+    "x": 176,
     "y": 440,
     "z": 1.04,
     "rule": "thirds",
@@ -7132,7 +6855,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 540,
+    "x": 769,
     "y": 440,
     "z": 1.12,
     "rule": "thirds",
@@ -7252,7 +6975,7 @@
    "subof": 2,
    "motion": "slow",
    "zoom": {
-    "x": 603,
+    "x": 742,
     "y": 440,
     "z": 1.85,
     "rule": "thirds",
@@ -7372,7 +7095,7 @@
    "subof": 2,
    "motion": "settle",
    "zoom": {
-    "x": 570,
+    "x": 756,
     "y": 440,
     "z": 1.38,
     "rule": "thirds",
@@ -7419,7 +7142,7 @@
    "sub": 0,
    "subof": 1,
    "zoom": {
-    "x": 546,
+    "x": 766,
     "y": 440,
     "z": 1.16,
     "rule": "thirds",
@@ -7437,7 +7160,7 @@
    "line": 75,
    "start": 218.85,
    "dur": 2.2067,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
@@ -7461,54 +7184,13 @@
      "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 1.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [
     {
      "type": "smoke",
      "x": 600,
      "y": 620
-    },
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
     }
    ],
    "crowd": 0,
@@ -7517,7 +7199,7 @@
    "subof": 3,
    "motion": "slow",
    "zoom": {
-    "x": 399,
+    "x": 757,
     "y": 440,
     "z": 1.34,
     "rule": "thirds",
@@ -7528,7 +7210,7 @@
     "style": "label",
     "tone": "green"
    },
-   "scene": "room — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
+   "scene": "lodge_andar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
    "camera_angle": "medium — khidki",
    "environment": "fog",
@@ -7540,7 +7222,7 @@
    "line": 75,
    "start": 221.0567,
    "dur": 2.2067,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
@@ -7558,60 +7240,19 @@
      "idle": true,
      "expression": "surprise",
      "from_x": 366,
-     "x": 366,
+     "x": 700,
      "toX": 300,
      "walkTo": 300,
      "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 1.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [
     {
      "type": "smoke",
      "x": 600,
      "y": 620
-    },
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
     }
    ],
    "crowd": 0,
@@ -7620,7 +7261,7 @@
    "subof": 3,
    "motion": "drift",
    "zoom": {
-    "x": 260,
+    "x": 731,
     "y": 440,
     "z": 2.47,
     "rule": "thirds",
@@ -7631,7 +7272,7 @@
     "style": "label",
     "tone": "green"
    },
-   "scene": "room — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
+   "scene": "lodge_andar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
    "camera_angle": "medium",
    "environment": "fog",
@@ -7643,7 +7284,7 @@
    "line": 75,
    "start": 223.2633,
    "dur": 2.2067,
-   "world": "room",
+   "world": "lodge_andar",
    "time": "night",
    "weather": "fog",
    "desc": "और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई खड़ी थी।",
@@ -7660,58 +7301,17 @@
      "action": "point",
      "idle": true,
      "expression": "surprise",
-     "x": 300,
+     "x": 700,
      "faceAt": 250
     }
    ],
-   "objects": [
-    {
-     "kind": "prop",
-     "preset": "frame",
-     "x": 140,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "mirror",
-     "x": 250,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "table",
-     "x": 350,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "charpai",
-     "x": 1150,
-     "y": 600
-    },
-    {
-     "kind": "prop",
-     "preset": "door",
-     "x": 1065,
-     "y": 462,
-     "w": 170,
-     "h": 312,
-     "knock": 1.0,
-     "open": 1.0
-    }
-   ],
+   "objects": [],
    "animals": [],
    "effects": [
     {
      "type": "smoke",
      "x": 600,
      "y": 620
-    },
-    {
-     "type": "diyas",
-     "x": 1040,
-     "y": 706,
-     "count": 4
     }
    ],
    "crowd": 0,
@@ -7720,7 +7320,7 @@
    "subof": 3,
    "motion": "settle",
    "zoom": {
-    "x": 121,
+    "x": 777,
     "y": 440,
     "z": 1.0,
     "rule": "thirds",
@@ -7731,7 +7331,7 @@
     "style": "label",
     "tone": "green"
    },
-   "scene": "room — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
+   "scene": "lodge_andar — और ऊपर, कमरा नंबर नौ की खिड़की में एक परछाई ",
    "emotion": "surprise",
    "camera_angle": "close-up — chehra",
    "environment": "fog",

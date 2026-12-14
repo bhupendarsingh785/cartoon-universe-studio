@@ -11,4 +11,7 @@ python3 tools/breakdown_shots.py "$TMP/world.json" "$TMP/final.json"
 python3 tools/attach_visemes.py "$TMP/final.json" stories/kamra-visemes.json "$TMP/render.json"
 python3 tools/cinematic_timeline.py "$TMP/render.json" stories/kamra-cine-real.json
 
+# INVARIANTS — render se PEHLE. Research: constraints final document par, raw par nahi.
+python3 tools/invariants.py stories/kamra-cine-real.json || {
+  echo "❌ invariants fail — render mat karo"; exit 1; }
 echo "-> stories/kamra-cine-real.json (CI isi ko render karta hai)"

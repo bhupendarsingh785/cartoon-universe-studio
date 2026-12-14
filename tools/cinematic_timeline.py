@@ -339,7 +339,7 @@ def main(src, out):
         if w2 == "room" and tm == "night" and "diyas" not in fx:
             # diya DEHLI par — darwaze ke paas, raste se hat kar
             # (pehle x=700 par the — kirdaar unke upar se chal deta tha)
-            sh.setdefault("effects", []).append({"type": "diyas", "x": 1040, "y": 706, "count": 4})
+            sh.setdefault("effects", []).append({"type": "diyas", "x": 1195, "y": 708, "count": 4})   # darwaze se aage, raste se bahar
         if w2 == "lodge_bahar" and wx == "rain" and "splash" not in fx:
             # geele raste par barish ki chhitnein
             sh.setdefault("effects", []).append({"type": "splash", "x": 500, "y": 700, "size": 0.6})
@@ -393,28 +393,70 @@ def main(src, out):
             if "x" not in c:
                 c["x"] = 300 + k * 300 + ((sh["id"] * 13) % 60) - 30
 
-        # DO KIRDAR = ek doosre ki taraf munh
-        # (sabse aakhir me — jab x pakka ho gaya. Pehle daala to x None tha)
-        cc = [c for c in sh.get("cast", []) if c.get("x") is not None]
+        # KIRDAAAR — teen niyam (sabse aakhir me, jab x pakka ho gaya)
+
+        # 1. GENERIC naam named kirdaar me merge
+        #    ("दरवाज़े पर एक आदमी खड़ा था" — woh आदमी hi विनोद hai, do log nahi)
+        GENERIC = ("आदमी", "औरत", "लड़का", "लड़की", "आदमी ने", "एक आदमी")
+        cs = sh.get("cast", [])
+        named = [c for c in cs if c.get("name") not in GENERIC]
+        if named and len(cs) > len(named):
+            sh["cast"] = named
+            cs = named
+
+        # 2. EK HI JAGAH do kirdaar nahi — thoda alag karo
+        for i in range(len(cs)):
+            for j in range(i + 1, len(cs)):
+                if cs[i].get("x") is not None and abs(cs[i]["x"] - cs[j].get("x", 0)) < 90:
+                    cs[j]["x"] = (cs[j].get("x") or 0) + 170
+
+        # 3. MUNH — kahani ke hisaab se
+        cc = [c for c in cs if c.get("x") is not None]
         if len(cc) >= 2:
             for c in cc:
                 others = [o for o in cc if o is not c]
                 if others:
                     near = min(others, key=lambda o: abs(o["x"] - c["x"]))
                     c["faceAt"] = near["x"]
+        elif len(cc) == 1 and cc[0].get("faceAt") is None and prev and prev.get("cast"):
+            # koi naya ishara nahi — pichhla munh bana rahe (achanak camera ki taraf nahi)
+            pf = prev["cast"][0].get("faceAt") if prev["cast"] else None
+            if pf is not None:
+                cc[0]["faceAt"] = pf
+
+        elif len(cc) == 1:
+            # AKELA kirdaar bahar, darwaze par — munh DARWAZE ki taraf
+            # (aane wala bahar se aata hai, malik andar se kholta hai)
+            c = cc[0]
+            if sh.get("world") == "lodge_bahar" and any(
+                    k in text for k in ("दरवाज़", "दरवाजा", "खड़ा था", "दस्तक", "खटखट")):
+                c["faceAt"] = 640          # bahar ka darwaza
+            elif sh.get("world") in ("room", "lodge_andar") and any(
+                    k in text for k in ("दरवाज़", "दरवाजा", "खोल", "दस्तक")):
+                c["faceAt"] = 1065         # andar ka darwaza
+
+        # ZOOM ko kirdaar ke FINAL position se match karo
+        # (staging ne x badal diya, par zoom purane x par bana tha — kirdaar frame ke bahar)
+        zz = sh.get("zoom")
+        cc2 = [c for c in sh.get("cast", []) if c.get("x") is not None]
+        if zz and cc2:
+            xs = [c["x"] for c in cc2]
+            lo, hi = min(xs), max(xs)
+            mid = (lo + hi) / 2
+            span = (hi - lo) / 2 + 70        # dono ke aas-paas thodi jagah
+            z = zz.get("z", 1) or 1
+            # zoom itna hi, jitne me DONO kirdaar aayen
+            need_z = 640 / span if span > 0 else z
+            if need_z < z:
+                z = max(1.0, round(need_z, 2))
+            half = 640 / z
+            # centre dono ke beech — par rule-of-thirds ke liye thoda khiskao
+            dirn = 1 if (cc2[0].get("faceAt") or mid) >= mid else -1
+            zz["x"] = round(mid - dirn * half * 0.12)
+            zz["z"] = z
 
         # CAPTION — reference video se: bada saaf text, sirf jab zaroori ho
         # (har shot par nahi — warna clutter)
-        # DO KIRDAR = ek doosre ki taraf munh
-        # (sabse aakhir me — jab x pakka ho gaya. Pehle daala to x None tha)
-        cc = [c for c in sh.get("cast", []) if c.get("x") is not None]
-        if len(cc) >= 2:
-            for c in cc:
-                others = [o for o in cc if o is not c]
-                if others:
-                    near = min(others, key=lambda o: abs(o["x"] - c["x"]))
-                    c["faceAt"] = near["x"]
-
         # CAPTION — reference video se: keyword ka rang alag, baaki safed
         # LABEL BAR — Beyond Quantum video se: rangen patti, tirchha, bada text
         # laal = concept/warning, hara = nateeja, safed = neutral
