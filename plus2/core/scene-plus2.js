@@ -496,6 +496,34 @@ function wrapScreen(sx) {
 }
 
 // ---------------- ek frame banao
+// AMBIENT OCCLUSION (2D) — research se: jahan do rang milte hain (body ke jod),
+// wahan thoda gehra karo. Isse flat parts me gehrai aati hai.
+// Source: 2D ambient shadows (triangularpixels), yoyopixel passAO
+export function aoPass(ctx, w, h, strength = 0.16) {
+  let img;
+  try { img = ctx.getImageData(0, 0, w, h); } catch { return; }
+  const d = img.data;
+  const snap = new Uint8ClampedArray(d);      // original copy
+  const TH = 42;                              // colour difference threshold
+  for (let y = 1; y < h - 1; y++) {
+    for (let x = 1; x < w - 1; x++) {
+      const i = (y * w + x) << 2;
+      const r = snap[i], g = snap[i + 1], b = snap[i + 2];
+      let diff = 0;
+      // 4 padosi — kitne alag rang ke hain
+      for (const [dx, dy] of [[-1, 0], [1, 0], [0, -1], [0, 1]]) {
+        const ni = ((y + dy) * w + (x + dx)) << 2;
+        if (Math.abs(snap[ni] - r) + Math.abs(snap[ni + 1] - g) + Math.abs(snap[ni + 2] - b) > TH) diff++;
+      }
+      if (diff >= 2) {
+        const ao = strength * (diff / 4);
+        d[i] = d[i] * (1 - ao); d[i + 1] = d[i + 1] * (1 - ao); d[i + 2] = d[i + 2] * (1 - ao);
+      }
+    }
+  }
+  ctx.putImageData(img, 0, 0);
+}
+
 export function drawSceneFramePlus2(ctx, S, t) {
   const camX = cameraXPlus2(S, t);
   const lights = [], glows = [], poleTops = [], perchBirds = [];

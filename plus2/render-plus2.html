@@ -4,10 +4,16 @@
 <canvas id="stage" width="1280" height="720"></canvas>
 <script type="module">
 // PLUS2 render page — naye janwar, smooth insaan, nayi duniyaayein (plus aur base files nahi badli)
-import { buildScenePlus2, drawSceneFramePlus2 } from "./core/scene-plus2.js";
+import { buildScenePlus2, drawSceneFramePlus2, aoPass } from "./core/scene-plus2.js";
 const ctx = document.getElementById("stage").getContext("2d", { alpha: false });
 let scene = null;
 window.setupShot = (shot) => { scene = buildScenePlus2(shot); return scene.ents.length || 1; };
-window.renderFrame = (t) => { if (!scene) return false; drawSceneFramePlus2(ctx, scene, t); return true; };
+window.renderFrame = (t) => {
+  if (!scene) return false;
+  drawSceneFramePlus2(ctx, scene, t);
+  // AO — research se: jahan rang milte hain wahan gehrai (2D ambient occlusion)
+  if (window.AO_ON !== false) aoPass(ctx, 1280, 720, 0.18);
+  return true;
+};
 window.READY = true;
 </script></body></html>
