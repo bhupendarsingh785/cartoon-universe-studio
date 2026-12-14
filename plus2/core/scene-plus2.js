@@ -744,24 +744,6 @@ export function drawSceneFramePlus2(ctx, S, t) {
     ctx.lineTo(W, HGT); ctx.closePath(); ctx.fill();
   }
 
-  // LIGHT POOL — roshni zameen par girti hai (har reference me hai)
-  if (S.night) {
-    const spots = indoor
-      ? [{ x: 700, y: 640, r: 260, a: 0.42 }]          // kamre ka diya
-      : [{ x: 980, y: 660, r: 320, a: 0.38 }];         // bahar ka lamp
-    ctx.globalCompositeOperation = "lighter";
-    for (const sp of spots) {
-      const g = ctx.createRadialGradient(sp.x, sp.y, 4, sp.x, sp.y, sp.r);
-      g.addColorStop(0, `rgba(255,232,180,${Math.min(1, sp.a * 2.2)})`);   // tez core — highlight chahiye
-      g.addColorStop(0.12, `rgba(255,205,135,${sp.a})`);
-      g.addColorStop(0.5, `rgba(255,170,90,${sp.a * 0.45})`);
-      g.addColorStop(1, "rgba(0,0,0,0)");
-      ctx.fillStyle = g;
-      ctx.save(); ctx.translate(sp.x, sp.y); ctx.scale(1, 0.30); ctx.translate(-sp.x, -sp.y);
-      ctx.beginPath(); ctx.arc(sp.x, sp.y, sp.r, 0, 7); ctx.fill(); ctx.restore();
-    }
-    ctx.globalCompositeOperation = "source-over";
-  }
 
   // ON-SCREEN TEXT — do reference videos se seekha:
   //  CBA CLI lecture: keyword ka rang alag, glow
