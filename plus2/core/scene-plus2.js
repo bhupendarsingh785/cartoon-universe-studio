@@ -527,6 +527,15 @@ export function aoPass(ctx, w, h, strength = 0.18) {
       }
     }
   }
+
+  // TONE LIFT — naap: 98% pixels 0-95 me the, p95 sirf 86. Sab range ke neeche daba hua.
+  // Gamma lift: midtone uthta hai, kaala kaala rehta hai.
+  const _lift = (typeof window !== "undefined" && window.__toneLift !== undefined) ? window.__toneLift : 0.72;
+  if (_lift !== 1) {
+    const lut = new Uint8ClampedArray(256);
+    for (let k = 0; k < 256; k++) lut[k] = Math.round(255 * Math.pow(k / 255, _lift));
+    for (let k = 0; k < d.length; k += 4) { d[k] = lut[d[k]]; d[k+1] = lut[d[k+1]]; d[k+2] = lut[d[k+2]]; }
+  }
   ctx.putImageData(img, 0, 0);
 }
 
