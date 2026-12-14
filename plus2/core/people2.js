@@ -79,7 +79,7 @@ export function cycleLength(spec, running = false) {
 export function drawPersonBase2(ctx, P, x, y, H, st) {
   const B = BODY[P.age] || BODY.adult;
   const fem = P.gender === "f";
-  const ow = Math.max(1.2, H * 0.010);
+  const ow = Math.max(1.0, H * 0.0062);   // patla outline — mota kaala cutout jaisa lagta tha
   const side = st.mode === "walk" || st.mode === "run";
   ctx.save();
   ctx.translate(x, y);
@@ -745,7 +745,7 @@ export function drawRig(ctx, P, x, y, H, R, st = {}) {
     };
   }
   const B = BODY[P.age] || BODY.adult, fem = P.gender === "f", D = rigDims(P, H);
-  const ow = Math.max(1.2, H * 0.010);
+  const ow = Math.max(1.0, H * 0.0062);   // patla outline — mota kaala cutout jaisa lagta tha
   ctx.save(); ctx.translate(x, y);
   if (st.dir < 0) ctx.scale(-1, 1);
   if (st.scaleX !== undefined) ctx.scale(Math.max(0.05, st.scaleX), 1);

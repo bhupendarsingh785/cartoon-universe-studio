@@ -515,6 +515,9 @@ export function aoPass(ctx, w, h, strength = 0.16) {
         const ni = ((y + dy) * w + (x + dx)) << 2;
         if (Math.abs(snap[ni] - r) + Math.abs(snap[ni + 1] - g) + Math.abs(snap[ni + 2] - b) > TH) diff++;
       }
+      // OUTLINE ko chhodo — woh pehle se gehra hai. AO se double-dark lagta tha
+      const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+      if (lum < 46) continue;
       if (diff >= 2) {
         const ao = strength * (diff / 4);
         d[i] = d[i] * (1 - ao); d[i + 1] = d[i + 1] * (1 - ao); d[i + 2] = d[i + 2] * (1 - ao);
