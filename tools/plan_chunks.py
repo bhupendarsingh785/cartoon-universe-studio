@@ -3,6 +3,12 @@
 import json, os, sys
 from pathlib import Path
 
+import sys as _s0
+if "-h" in _s0.argv or "--help" in _s0.argv:
+    print("plan_chunks: plan chunks — help")
+    _s0.exit(0)
+
+
 src = Path(sys.argv[1])
 n = int(sys.argv[2]) if len(sys.argv) > 2 else 4
 out_dir = Path(os.environ.get("CHUNK_DIR", "/tmp/chunks")); out_dir.mkdir(parents=True, exist_ok=True)
@@ -29,3 +35,4 @@ for i in range(n):
     p.write_text(json.dumps({"total": sum(s["dur"] for s in part), "shots": part},
                             ensure_ascii=False), encoding="utf-8")
     print(f"chunk{i}: {len(part)} shots, {sum(s['dur'] for s in part)}s -> {p}")
+

@@ -83,6 +83,17 @@ export function drawPersonBase2(ctx, P, x, y, H, st) {
   const side = st.mode === "walk" || st.mode === "run";
   ctx.save();
   ctx.translate(x, y);
+
+  // ── SQUASH & STRETCH (Frank & Ollie #1: "most important element") ──
+  // Volume PRESERVE: sy badhe to sx ghate (1/sqrt). Warna "rubber hose"
+  // galat lagta hai — character ka mass badal jaata hai.
+  // Research: "The one WITHOUT deformation looks stiff."
+  const sq = typeof st.squash === "number" ? st.squash : 0;   // -1 squash, +1 stretch
+  if (sq !== 0) {
+    const sy = 1 + sq * 0.16;
+    const sx = 1 / Math.sqrt(sy);        // area same rahe
+    ctx.scale(sx, sy);
+  }
   if (st.dir < 0) ctx.scale(-1, 1);
   softShadow(ctx, 0, 0, H * 0.13, H * 0.025, 0.25 * (st.shadow ?? 1));
   if (st.mode === "sit") drawSitting(ctx, P, B, H, ow, st, fem);
@@ -577,6 +588,25 @@ export function standRig(P, H, t = 0) {
 }
 
 // ---- chalna/daudna: k = kadam ka anupaat (0 = ruka, 1 = poora kadam) — raftaar ke saath badhta
+
+// ── SQUASH & STRETCH from animation phase (Frank & Ollie #1) ──────
+// Walk me do footfall per cycle — isliye 2x frequency.
+// Contact par SQUASH (body dabta hai), push-off par STRETCH (khinchta hai).
+// Volume preserve hota hai drawRig me (1/sqrt).
+export function squashAt(phase, mode = "walk", run = false) {
+  const p = ((phase % 1) + 1) % 1;
+  if (mode === "walk" || mode === "run") {
+    const amp = run ? 0.62 : 0.40;
+    // p=0 contact -> -amp (squash), p=0.25 -> +amp (stretch)
+    return -amp * Math.cos(4 * Math.PI * p);
+  }
+  if (mode === "stand" || mode === "talk" || mode === "idle") {
+    // saans — bahut halka, 0.08
+    return 0.08 * Math.sin(2 * Math.PI * p);
+  }
+  return 0;
+}
+
 export function walkRig(P, H, phase, k = 1, run = false) {
   const D = rigDims(P, H);
   const p = ((phase % 1) + 1) % 1;
@@ -736,6 +766,25 @@ function bodyGrad(ctx, col, x0, y0, x1, y1, light = 0.34, dark = -0.42) {
 }
 
 export function drawRig(ctx, P, x, y, H, R, st = {}) {
+  // ── SQUASH & STRETCH — volume preserve (Frank & Ollie #1) ──────
+  // Research: "The one WITHOUT deformation looks stiff."
+  const _sq = typeof st.squash === "number" ? st.squash
+            : squashAt(st.phase ?? 0, st.mode || "stand", st.mode === "run");
+  if (Math.abs(_sq) > 0.001) {
+    const _sy = 1 + _sq * 0.16;
+    const _sx = 1 / Math.sqrt(_sy);        // area same — mass nahi badalta
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(_sx, _sy);
+    ctx.translate(-x, -y);
+    drawRigBody(ctx, P, x, y, H, R, st);
+    ctx.restore();
+    return;
+  }
+  drawRigBody(ctx, P, x, y, H, R, st);
+}
+
+function drawRigBody(ctx, P, x, y, H, R, st) {
   // bhav ka posture lagao (chehra pehle se lag raha hai)
   const po = POSTURE[st.expression || "neutral"];
   if (po && (po.lean || po.crouch || po.armOut)) {

@@ -6,6 +6,12 @@ Har formula ka ek known jawab hai. Agar code woh na de, to physics galat hai.
 import sys, math
 from pathlib import Path
 
+import sys as _s0
+if "-h" in _s0.argv or "--help" in _s0.argv:
+    print("check_physics: check physics — help")
+    _s0.exit(0)
+
+
 FAILS = []
 def t(name, got, want, tol, unit=""):
     ok = abs(got - want) <= tol
@@ -92,3 +98,4 @@ if FAILS:
     for f in FAILS: print("  -", f)
     sys.exit(1)
 print("✅ sab physics formula sahi — asli duniya ke jawab se match")
+

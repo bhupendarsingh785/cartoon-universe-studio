@@ -578,7 +578,7 @@ export function drawSceneFramePlus2(ctx, S, t) {
         const s2 = st.st, look = s2.expression ? { ...e.look, expression: s2.expression } : e.look;
         draw = () => {
           ctx.save();
-          if (s2.view === "side") drawRig(ctx, look, sx, e.y, H, s2.pose, { dir: s2.dir, t: t + (e.look.blink || 0) * 0.1, talk: s2.talk, eyes: s2.eyes, scaleX: s2.scaleX });
+          if (s2.view === "side") drawRig(ctx, look, sx, e.y, H, s2.pose, { dir: s2.dir, t: t + (e.look.blink || 0) * 0.1, talk: s2.talk, eyes: s2.eyes, scaleX: s2.scaleX, phase: s2.phase, mode: s2.mode });
           else {
             if (s2.scaleX !== undefined) { ctx.translate(sx, 0); ctx.scale(Math.max(0.05, s2.scaleX), 1); ctx.translate(-sx, 0); }
             if (s2.front && isPosed(s2.front)) { const o = { dir: s2.dir, style: s2.style, heightM: look.heightM }; drawPosed(ctx, look, sx, e.y, H, poseOf(s2.front, s2.fu, o), t, o); }
@@ -587,7 +587,7 @@ export function drawSceneFramePlus2(ctx, S, t) {
           ctx.restore();
         };
       } else if (e.crowd && st.mode === "walk") {
-        draw = () => { drawRig(ctx, e.look, sx, e.y, H, walkRig(e.look, H, st.phase, 1, false), { dir: st.dir, t: t + (e.look.blink || 0) * 0.1 }); if (rainy) umbrella(ctx, sx, e.y, H, st.dir, e.look.top, t, wind); };
+        draw = () => { drawRig(ctx, e.look, sx, e.y, H, walkRig(e.look, H, st.phase, 1, false), { dir: st.dir, t: t + (e.look.blink || 0) * 0.1, phase: st.phase, mode: st.act || "walk" }); if (rainy) umbrella(ctx, sx, e.y, H, st.dir, e.look.top, t, wind); };
       } else if (st.mode === "posed") {
         const look = st.expression ? { ...e.look, expression: st.expression } : e.look;
         const o = { dir: st.dir, style: st.style, heightM: e.look.heightM, jumpHeight: e.jumpHeight };
