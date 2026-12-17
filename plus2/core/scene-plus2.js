@@ -585,7 +585,7 @@ export function drawSceneFramePlus2(ctx, S, t) {
           else {
             if (s2.scaleX !== undefined) { ctx.translate(sx, 0); ctx.scale(Math.max(0.05, s2.scaleX), 1); ctx.translate(-sx, 0); }
             if (s2.front && isPosed(s2.front)) { const o = { dir: s2.dir, style: s2.style, heightM: look.heightM }; drawPosed(ctx, look, sx, e.y, H, poseOf(s2.front, s2.fu, o), t, o); }
-            else drawPerson(ctx, look, sx, e.y, H, { mode: s2.front === "talk" ? "talk" : "stand", dir: 1, t, side: e.faceSide });
+            else drawPerson(ctx, look, sx, e.y, H, { mode: s2.front === "talk" ? "talk" : "stand", dir: 1, t });
           }
           ctx.restore();
         };
