@@ -325,7 +325,9 @@ export function buildScenePlus2(shot) {
     let toX = c.toX;
     if ((action === "walk" || action === "run") && toX === undefined && legacy) toX = clamp(x + dir * 380, 90, W - 90);
     if (toX !== undefined) dir = toX >= x ? 1 : -1;
-    const e = { kind: "person", look, x0: x, y, dir, action, toX, faceSide: _faceSide, at: c.at || 0, then: c.then || (legacy ? "stand" : "stand"),
+    const e = { kind: "person", look, x0: x, y, dir, action, toX, faceSide: _faceSide, at: c.at || 0,
+      // ENTRY/EXIT — additive: na do to purana behaviour (hamesha dikhe)
+      enterAt: c.enterAt, exitAt: c.exitAt, fadeIn: c.fadeIn ?? 0.4, fadeOut: c.fadeOut ?? 0.4, then: c.then || (legacy ? "stand" : "stand"),
       speed: c.speed ?? walkSpeed(look, action === "run"), scale: legacy ? 1 : (c.scale || 1), talkAt: c.talk || null, name: c.name, faceAfter: c.face,
       style: c.style, jumpHeight: c.jumpHeight };
     if (!legacy) {
@@ -567,10 +569,19 @@ export function drawSceneFramePlus2(ctx, S, t) {
 
   const items = [];
   for (const e of S.ents) {
+    let _alpha = 1;          // ENTRY/EXIT fade — 1 = poora dikhe
     const d = depth(e.y);
     const ppm = PIX(e.y);
     let sx, draw;
     if (e.kind === "person") {
+      // ENTRY/EXIT window — bahar ho to draw hi nahi
+      if (e.enterAt !== undefined && t < e.enterAt) continue;
+      if (e.exitAt !== undefined && t > e.exitAt) continue;
+      if (e.enterAt !== undefined && e.fadeIn > 0 && t < e.enterAt + e.fadeIn)
+        _alpha = (t - e.enterAt) / e.fadeIn;
+      if (e.exitAt !== undefined && e.fadeOut > 0 && t > e.exitAt - e.fadeOut)
+        _alpha = Math.min(_alpha, (e.exitAt - t) / e.fadeOut);
+      _alpha = Math.max(0, Math.min(1, _alpha));
       const st = personState(e, t);
       sx = st.x - camX * d;
       if (e.wrap) sx = wrapScreen(sx);
@@ -716,7 +727,11 @@ export function drawSceneFramePlus2(ctx, S, t) {
       draw = () => drawEffect(ctx, e.fx, sx, e.y, ppm, t, wind, lights, dark ? "base" : "all");
     } else continue;
     const pri = e.kind === "building" || e.kind === "building2" ? 0 : e.kind === "plant2" ? 1 : e.kind === "pole" ? 0.5 : e.kind === "plant" ? 1 : e.kind === "prop" ? 2 : 3;
-    items.push({ z: e.y * 10 + pri, draw });
+    // alpha < 1 ho to fade ke saath draw
+    if (_alpha < 0.999) {
+      const _d0 = draw;
+      items.push({ z: e.y * 10 + pri, draw: () => { ctx.save(); ctx.globalAlpha = _alpha; _d0(); ctx.restore(); } });
+    } else items.push({ z: e.y * 10 + pri, draw });
   }
   // bijli ke taar + un par baithe panchhi
   poleTops.sort((a, b) => a.x - b.x);

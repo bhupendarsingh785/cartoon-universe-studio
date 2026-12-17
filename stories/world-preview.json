@@ -9,7 +9,7 @@
    "world": "nadi_ghat",
    "time": "evening",
    "weather": "clear",
-   "desc": "Shaam ka nadi ghat. Paani dheema behta hai. Ek naav kinare par bandhi hai.",
+   "desc": "Shaam ka nadi ghat. Paani dheema behta hai.",
    "cast": [],
    "objects": [],
    "animals": [],
@@ -19,7 +19,7 @@
    "sub": "",
    "subof": "",
    "motion": "none",
-   "scene": "Shaam ka nadi ghat. Paani dheema behta hai. Ek naav kinare par bandhi hai.",
+   "scene": "Shaam ka nadi ghat. Paani dheema behta hai.",
    "emotion": "neutral",
    "camera_angle": "eye",
    "environment": "nadi_ghat",
@@ -34,7 +34,7 @@
    "world": "nadi_ghat",
    "time": "evening",
    "weather": "clear",
-   "desc": "रामू naav ke paas khada hai. Woh paani ki taraf dekh raha hai.",
+   "desc": "रामू naav ke paas aata hai, paani ki taraf dekhta hai.",
    "cast": [
     {
      "name": "रामू",
@@ -45,12 +45,14 @@
      "bottom": "#f1ede3",
      "skin": "#8d5a3b",
      "hairStyle": "bald_edge",
+     "hairColor": "#c9c5bd",
+     "heightM": 1.68,
      "action": "stand",
      "x": 300,
      "faceAt": 640,
-     "expression": "neutral",
-     "heightM": 1.68,
-     "hairColor": "#c9c5bd"
+     "enterAt": 0.6,
+     "fadeIn": 0.8,
+     "expression": "sad"
     }
    ],
    "objects": [],
@@ -61,7 +63,7 @@
    "sub": "रामू: Aaj der ho gayi...",
    "subof": "",
    "motion": "none",
-   "scene": "रामू naav ke paas khada hai. Woh paani ki taraf dekh raha hai.",
+   "scene": "रामू naav ke paas aata hai, paani ki taraf dekhta hai.",
    "emotion": "neutral",
    "camera_angle": "eye",
    "environment": "nadi_ghat",
@@ -76,7 +78,7 @@
    "world": "nadi_ghat",
    "time": "evening",
    "weather": "clear",
-   "desc": "Door se यात्री aata dikhta hai. रामू uski taraf mudta hai.",
+   "desc": "Door se यात्री aata dikhta hai.",
    "cast": [
     {
      "name": "रामू",
@@ -87,12 +89,12 @@
      "bottom": "#f1ede3",
      "skin": "#8d5a3b",
      "hairStyle": "bald_edge",
+     "hairColor": "#c9c5bd",
+     "heightM": 1.68,
      "action": "stand",
      "x": 300,
-     "faceAt": 640,
-     "expression": "neutral",
-     "heightM": 1.68,
-     "hairColor": "#c9c5bd"
+     "faceAt": 700,
+     "expression": "surprise"
     },
     {
      "name": "यात्री",
@@ -103,13 +105,15 @@
      "bottom": "#22262e",
      "skin": "#a8764f",
      "hairStyle": "short",
+     "hairColor": "#2b2118",
+     "heightM": 1.74,
      "action": "walk",
      "x": 980,
+     "toX": 700,
      "faceAt": 300,
-     "expression": "neutral",
-     "heightM": 1.74,
-     "toX": 760,
-     "hairColor": "#2b2118"
+     "enterAt": 0.3,
+     "fadeIn": 0.7,
+     "expression": "neutral"
     }
    ],
    "objects": [],
@@ -120,7 +124,7 @@
    "sub": "रामू: Aa gaye?",
    "subof": "",
    "motion": "none",
-   "scene": "Door se यात्री aata dikhta hai. रामू uski taraf mudta hai.",
+   "scene": "Door se यात्री aata dikhta hai.",
    "emotion": "neutral",
    "camera_angle": "eye",
    "environment": "nadi_ghat",
@@ -135,7 +139,7 @@
    "world": "nadi_ghat",
    "time": "evening",
    "weather": "clear",
-   "desc": "यात्री paas aata hai. Dono ek doosre ki taraf dekhte hain.",
+   "desc": "Dono ek doosre ki taraf dekhte hain.",
    "cast": [
     {
      "name": "रामू",
@@ -146,12 +150,44 @@
      "bottom": "#f1ede3",
      "skin": "#8d5a3b",
      "hairStyle": "bald_edge",
+     "hairColor": "#c9c5bd",
+     "heightM": 1.68,
      "action": "stand",
      "x": 300,
-     "faceAt": 760,
-     "expression": "neutral",
-     "heightM": 1.68,
-     "hairColor": "#c9c5bd"
+     "faceAt": 700,
+     "expression": "happy",
+     "visemes": [
+      {
+       "t0": 0.0,
+       "t1": 0.37,
+       "shape": "wide"
+      },
+      {
+       "t0": 0.37,
+       "t1": 0.73,
+       "shape": "small"
+      },
+      {
+       "t0": 0.73,
+       "t1": 1.1,
+       "shape": "round"
+      },
+      {
+       "t0": 1.1,
+       "t1": 1.47,
+       "shape": "wide"
+      },
+      {
+       "t0": 1.47,
+       "t1": 1.83,
+       "shape": "small"
+      },
+      {
+       "t0": 1.83,
+       "t1": 2.2,
+       "shape": "closed"
+      }
+     ]
     },
     {
      "name": "यात्री",
@@ -162,12 +198,39 @@
      "bottom": "#22262e",
      "skin": "#a8764f",
      "hairStyle": "short",
-     "action": "stand",
-     "x": 760,
-     "faceAt": 300,
-     "expression": "neutral",
+     "hairColor": "#2b2118",
      "heightM": 1.74,
-     "hairColor": "#2b2118"
+     "action": "stand",
+     "x": 700,
+     "faceAt": 300,
+     "expression": "happy",
+     "visemes": [
+      {
+       "t0": 0.0,
+       "t1": 0.4,
+       "shape": "round"
+      },
+      {
+       "t0": 0.4,
+       "t1": 0.8,
+       "shape": "wide"
+      },
+      {
+       "t0": 0.8,
+       "t1": 1.2,
+       "shape": "small"
+      },
+      {
+       "t0": 1.2,
+       "t1": 1.6,
+       "shape": "open"
+      },
+      {
+       "t0": 1.6,
+       "t1": 2.0,
+       "shape": "wide"
+      }
+     ]
     }
    ],
    "objects": [],
@@ -178,7 +241,7 @@
    "sub": "यात्री: Haan. Chalo.",
    "subof": "",
    "motion": "none",
-   "scene": "यात्री paas aata hai. Dono ek doosre ki taraf dekhte hain.",
+   "scene": "Dono ek doosre ki taraf dekhte hain.",
    "emotion": "neutral",
    "camera_angle": "eye",
    "environment": "nadi_ghat",
@@ -193,7 +256,7 @@
    "world": "nadi_ghat",
    "time": "evening",
    "weather": "clear",
-   "desc": "Naav paani me dheere khisakti hai. Ghat khaali reh jaata hai.",
+   "desc": "Naav khisakti hai. Dono dheere gayab hote hain.",
    "cast": [],
    "objects": [],
    "animals": [],
@@ -203,7 +266,7 @@
    "sub": "",
    "subof": "",
    "motion": "none",
-   "scene": "Naav paani me dheere khisakti hai. Ghat khaali reh jaata hai.",
+   "scene": "Naav khisakti hai. Dono dheere gayab hote hain.",
    "emotion": "neutral",
    "camera_angle": "eye",
    "environment": "nadi_ghat",
