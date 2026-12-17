@@ -103,7 +103,8 @@ export function drawPerson(ctx, P, x, y, H, st) {
   const B = BODY[P.age] || BODY.adult;
   const fem = P.gender === "f";
   const ow = Math.max(1.2, H * 0.010);
-  const side = st.mode === "walk" || st.mode === "run";
+  // st.side === true -> profile view (kirdaar side me dekh raha ho)
+  const side = st.side === true || st.mode === "walk" || st.mode === "run";
   ctx.save();
   ctx.translate(x, y);
   if (st.dir < 0) ctx.scale(-1, 1);
