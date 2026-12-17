@@ -49,7 +49,8 @@
      "x": 300,
      "faceAt": 640,
      "expression": "neutral",
-     "heightM": 1.68
+     "heightM": 1.68,
+     "hairColor": "#c9c5bd"
     }
    ],
    "objects": [],
@@ -90,7 +91,8 @@
      "x": 300,
      "faceAt": 640,
      "expression": "neutral",
-     "heightM": 1.68
+     "heightM": 1.68,
+     "hairColor": "#c9c5bd"
     },
     {
      "name": "यात्री",
@@ -106,7 +108,8 @@
      "faceAt": 300,
      "expression": "neutral",
      "heightM": 1.74,
-     "toX": 760
+     "toX": 760,
+     "hairColor": "#2b2118"
     }
    ],
    "objects": [],
@@ -147,7 +150,8 @@
      "x": 300,
      "faceAt": 760,
      "expression": "neutral",
-     "heightM": 1.68
+     "heightM": 1.68,
+     "hairColor": "#c9c5bd"
     },
     {
      "name": "यात्री",
@@ -162,7 +166,8 @@
      "x": 760,
      "faceAt": 300,
      "expression": "neutral",
-     "heightM": 1.74
+     "heightM": 1.74,
+     "hairColor": "#2b2118"
     }
    ],
    "objects": [],

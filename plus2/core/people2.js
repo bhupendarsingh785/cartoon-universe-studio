@@ -80,7 +80,8 @@ export function drawPersonBase2(ctx, P, x, y, H, st) {
   const B = BODY[P.age] || BODY.adult;
   const fem = P.gender === "f";
   const ow = Math.max(1.0, H * 0.0062);   // patla outline — mota kaala cutout jaisa lagta tha
-  const side = st.mode === "walk" || st.mode === "run";
+  // st.side === true -> profile view (jab kirdaar side me dekh raha ho)
+  const side = st.side === true || st.mode === "walk" || st.mode === "run";
   ctx.save();
   ctx.translate(x, y);
 

@@ -318,11 +318,14 @@ export function buildScenePlus2(shot) {
     else if (c.faceAt !== undefined) dir = (c.faceAt >= x) ? 1 : -1;   // us cheez ki taraf
     else if (c.flip) dir = -1;
     else dir = x < W / 2 ? 1 : -1;
+    // PROFILE: faceAt side me ho (camera ki taraf nahi) to profile view me draw karo.
+    // Warna dono kirdaar camera ki taraf dekhte hain — "ek doosre ki taraf" nahi lagta.
+    const _faceSide = (c.faceAt !== undefined) && Math.abs((c.faceAt ?? x) - x) > 90;
     const action = c.action || "stand";
     let toX = c.toX;
     if ((action === "walk" || action === "run") && toX === undefined && legacy) toX = clamp(x + dir * 380, 90, W - 90);
     if (toX !== undefined) dir = toX >= x ? 1 : -1;
-    const e = { kind: "person", look, x0: x, y, dir, action, toX, at: c.at || 0, then: c.then || (legacy ? "stand" : "stand"),
+    const e = { kind: "person", look, x0: x, y, dir, action, toX, faceSide: _faceSide, at: c.at || 0, then: c.then || (legacy ? "stand" : "stand"),
       speed: c.speed ?? walkSpeed(look, action === "run"), scale: legacy ? 1 : (c.scale || 1), talkAt: c.talk || null, name: c.name, faceAfter: c.face,
       style: c.style, jumpHeight: c.jumpHeight };
     if (!legacy) {
@@ -582,7 +585,7 @@ export function drawSceneFramePlus2(ctx, S, t) {
           else {
             if (s2.scaleX !== undefined) { ctx.translate(sx, 0); ctx.scale(Math.max(0.05, s2.scaleX), 1); ctx.translate(-sx, 0); }
             if (s2.front && isPosed(s2.front)) { const o = { dir: s2.dir, style: s2.style, heightM: look.heightM }; drawPosed(ctx, look, sx, e.y, H, poseOf(s2.front, s2.fu, o), t, o); }
-            else drawPerson(ctx, look, sx, e.y, H, { mode: s2.front === "talk" ? "talk" : "stand", dir: 1, t });
+            else drawPerson(ctx, look, sx, e.y, H, { mode: s2.front === "talk" ? "talk" : "stand", dir: 1, t, side: e.faceSide });
           }
           ctx.restore();
         };
