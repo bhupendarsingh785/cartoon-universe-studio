@@ -94,3 +94,42 @@ export function windLean(windMs, t, seed = 0, stiffness = 1) {
 // --- deterministic hash noise ---
 export function hash01(n) { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
 export function noise1(x) { const i = Math.floor(x), f = x - i, s = f * f * (3 - 2 * f); return hash01(i) * (1 - s) + hash01(i + 1) * s; }
+
+// ===== UPGRADE (30 Dec 2026): collision, angular, wind =====
+
+// --- 1D takkar (collision) with restitution e: momentum + energy ---
+// m1 v1 + m2 v2 = m1 v1' + m2 v2' ;  v1' - v2' = -e (v1 - v2)
+export function collide(m1, v1, m2, v2, e = 1) {
+  const M = m1 + m2;
+  const v1n = (m1 * v1 + m2 * v2 - m2 * e * (v1 - v2)) / M;
+  const v2n = (m1 * v1 + m2 * v2 + m1 * e * (v1 - v2)) / M;
+  return { v1: v1n, v2: v2n };
+}
+
+// --- angular motion (torque se) ---
+// alpha = tau / I ;  omega(t) = w0 + alpha t ;  theta(t) = th0 + w0 t + 0.5 alpha t^2
+export function angular(t, tau, I = 1, w0 = 0, th0 = 0) {
+  const alpha = tau / Math.max(1e-9, I);
+  return { theta: th0 + w0 * t + 0.5 * alpha * t * t, omega: w0 + alpha * t, alpha };
+}
+
+// --- hawa (wind) ke saath drag: relative velocity se ---
+// dv/dt = a - k (v - vw)  ->  v(t) = vw + (v0 - vw) e^{-kt} + (a/k)(1 - e^{-kt})
+// x(t) = vw t + (v0 - vw)(1 - e^{-kt})/k + (a/k)(t - (1 - e^{-kt})/k)
+export function dragWind(t, v0, a, k, vw = 0) {
+  const rel = v0 - vw;
+  if (k < 1e-6) return vw * t + rel * t + 0.5 * a * t * t;
+  const e = Math.exp(-k * t);
+  return vw * t + (rel * (1 - e)) / k + (a / k) * (t - (1 - e) / k);
+}
+export function dragWindVel(t, v0, a, k, vw = 0) {
+  const rel = v0 - vw;
+  if (k < 1e-6) return vw + rel + a * t;
+  const e = Math.exp(-k * t);
+  return vw + rel * e + (a / k) * (1 - e);
+}
+
+// --- momentum / kinetic energy / potential energy ---
+export const momentum = (m, v) => m * v;
+export const ke = (m, v) => 0.5 * m * v * v;
+export const pe = (m, h, g = G) => m * g * h;
